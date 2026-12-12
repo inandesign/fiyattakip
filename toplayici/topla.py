@@ -141,10 +141,12 @@ def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True):
 
 # ---------------- Market Fiyati ----------------
 
-def mf_fiyatlar(icerik, olcek=None):
-    """Bir Market Fiyati urununun sube fiyatlarindan market basina en dusugu."""
+def mf_fiyatlar(icerik, olcek=None, izinli=None):
+    """Bir Market Fiyati urununun sube fiyatlarindan market basina en dusugu (yalniz sehrin subeleri)."""
     marketler = {}
     for d in icerik.get("productDepotInfoList", []) or []:
+        if izinli is not None and d.get("depotId") not in izinli:
+            continue
         kod = market_kodu(d.get("marketAdi") or d.get("depotName"))
         fiyat = d.get("price")
         if not isinstance(fiyat, (int, float)) or fiyat <= 0:
@@ -169,9 +171,32 @@ def mf_baslik(c):
     return baslik
 
 
+SUBELER = {}  # sehir adi -> yakindaki sube (depot) kimlikleri, her calismada bir kez alinir
+
+
+def mf_subeler(sehir):
+    """Sehir merkezine yakin Market Fiyati subelerini getirir. Bunlar verilmezse API Istanbul subelerini dondurur."""
+    if sehir["ad"] not in SUBELER:
+        y = istek(f"{MF_API}/nearest", {"latitude": sehir["enlem"], "longitude": sehir["boylam"],
+                                         "distance": sehir.get("mesafe_km", 15)})
+        liste = y if isinstance(y, list) else (y or {}).get("content") or []
+        SUBELER[sehir["ad"]] = [d.get("id") for d in liste if isinstance(d, dict) and d.get("id")]
+        print(f"{sehir['ad']}: {len(SUBELER[sehir['ad']])} sube; ornek: " +
+              ", ".join(str(d.get("sellerName") or d.get("name") or d.get("marketName") or d.get("id")) for d in liste[:5]), flush=True)
+        time.sleep(MF_BEKLE)
+    return SUBELER[sehir["ad"]]
+
+
+def mf_konum(sehir):
+    return {"latitude": sehir["enlem"], "longitude": sehir["boylam"],
+            "distance": sehir.get("mesafe_km", 15), "depots": mf_subeler(sehir)}
+
+
 def mf_ara(urun, sehir):
-    konum = {"latitude": sehir["enlem"], "longitude": sehir["boylam"],
-             "distance": sehir.get("mesafe_km", 15)}
+    konum = mf_konum(sehir)
+    if not konum["depots"]:
+        raise RuntimeError(f"{sehir['ad']} cevresinde Market Fiyati subesi bulunamadi")
+    izinli = set(konum["depots"])
     icerik = {}
     sabit = None
     if urun.get("mf_id") or urun.get("barkod"):
@@ -196,6 +221,8 @@ def mf_ara(urun, sehir):
 
     adaylar, cesit_adaylari = [], []
     for c in icerik.values():
+        if not mf_fiyatlar(c, izinli=izinli):
+            continue  # bu sehirdeki subelerde satilmiyor
         baslik = mf_baslik(c)
         if sabit is not None and c is sabit:
             p = (2.0, 0, miktar(baslik))
@@ -222,7 +249,7 @@ def mf_ara(urun, sehir):
     for (pc, c) in sorted(cesit_adaylari, key=lambda x: (x[0][2] or ("", 0))[1]):
         if c.get("id") in gorulen:
             continue
-        mk = mf_fiyatlar(c)
+        mk = mf_fiyatlar(c, izinli=izinli)
         if not mk:
             continue
         gorulen.add(c.get("id"))
@@ -236,7 +263,7 @@ def mf_ara(urun, sehir):
     m_en = miktar(mf_baslik(en_iyi))
     return {"eslesen": en_iyi.get("title"), "mf_id": en_iyi.get("id"), "puan": puan,
             "miktar": list(m_en) if m_en else None,
-            "farkli_boyut": bool(olcek), "marketler": mf_fiyatlar(en_iyi, olcek), "cesitler": cesitler}
+            "farkli_boyut": bool(olcek), "marketler": mf_fiyatlar(en_iyi, olcek, izinli), "cesitler": cesitler}
 
 
 BIRIM_ADI = {"ml": "L", "g": "kg", "adet": "adet", "yikama": "yıkama"}
@@ -255,7 +282,8 @@ def mf_benzerler(urun, sehir, kendi_mf_idleri):
     tur = urun.get("tur")
     if not tur:
         return []
-    konum = {"latitude": sehir["enlem"], "longitude": sehir["boylam"], "distance": sehir.get("mesafe_km", 15)}
+    konum = mf_konum(sehir)
+    izinli = set(konum["depots"])
     y = istek(f"{MF_API}/search", {"keywords": tur, "pages": 0, "size": 30, **konum})
     bizim = miktar(urun.get("boyut", ""))
     tur_kel = [k for k in kelimeler(tur) if len(k) > 2 and not k.isdigit() and k not in BIRIM]
@@ -271,7 +299,7 @@ def mf_benzerler(urun, sehir, kendi_mf_idleri):
         m = miktar(baslik)
         if bizim and m and m[0] != bizim[0]:
             continue
-        mk = mf_fiyatlar(c)
+        mk = mf_fiyatlar(c, izinli=izinli)
         if not mk:
             continue
         kod, en = min(mk.items(), key=lambda x: x[1]["fiyat"])
@@ -403,6 +431,7 @@ def main():
 
     ardisik_hata = 0
     for sehir in sehirler:
+        ardisik_hata = 0
         ad = sehir["ad"]
         sehir_cikti = cikti["sehirler"].setdefault(ad, {})
         for u in urunler:
