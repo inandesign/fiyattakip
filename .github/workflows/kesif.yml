@@ -2,16 +2,19 @@ name: Kesif (deneme)
 on:
   workflow_dispatch:
     inputs:
+      siteler:
+        description: "Alan adlari (virgulle)"
+        default: "www.a101.com.tr,www.sokmarket.com.tr,www.migros.com.tr,www.carrefoursa.com,www.ozdilekteyim.com,www.bim.com.tr,www.watsons.com.tr"
       ara:
-        description: "Aranacak kelimeler (bosluklu)"
-        default: "piu marvis bee-beauty"
+        description: "Adreslerde aranacak (virgulle)"
+        default: "fairy,kirlangic,omo"
 jobs:
   kesif:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: python toplayici/kesif.py ${{ github.event.inputs.ara }}
+      - run: python toplayici/kesif.py "${{ github.event.inputs.siteler }}" "${{ github.event.inputs.ara }}"
