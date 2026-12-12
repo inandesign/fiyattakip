@@ -377,7 +377,8 @@ def main():
     urunler = oku(os.path.join(KOK, "urunler.json"), {}).get("urunler", [])
     bilinen = {u["id"] for u in urunler}
     for u in oku(os.path.join(KOK, "urunler-kullanici.json"), {}).get("urunler", []):
-        if isinstance(u, dict) and u.get("id") and u.get("marka") and u["id"] not in bilinen:
+        if isinstance(u, dict) and u.get("id") and u.get("ad") and u["id"] not in bilinen:
+            u.setdefault("marka", u["ad"].split()[0])
             urunler.append(kullanici_urunu(u))
             bilinen.add(u["id"])
     sehirler = oku(os.path.join(KOK, "sehirler.json"), {}).get("sehirler", [])

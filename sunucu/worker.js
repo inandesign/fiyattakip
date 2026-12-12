@@ -166,14 +166,16 @@ function urunDuzenle(d) {
   const id = String(d?.id || '').trim();
   if (!/^[A-Za-z0-9_~.-]{1,60}$/.test(id)) return { hata: 'Geçersiz ürün kimliği' };
   if (d?.sil === true) return { id, sil: true };
-  const marka = metin(d.marka, 40), ad = metin(d.ad, 60);
-  if (!marka || !ad) return { hata: 'Marka ve ürün adı gerekli' };
+  const ad = metin(d.ad, 60);
+  if (!ad) return { hata: 'Ürün adı gerekli' };
+  const marka = metin(d.marka, 40) || ad.split(' ')[0];
   let miktar = typeof d.miktar === 'number' ? d.miktar : parseFloat(String(d.miktar ?? '').replace(',', '.'));
   if (!(miktar > 0 && miktar < 100000)) miktar = null;
   const birim = miktar ? birimDuzelt(d.birim) : null;
   let barkod = String(d.barkod || '').replace(/\D/g, '');
   if (!/^\d{8,14}$/.test(barkod)) barkod = '';
-  const u = { id, marka, ad, cesit: metin(d.cesit, 40) || '', kategori: KATEGORILER.includes(d.kategori) ? d.kategori : 'Diğer', barkod };
+  const grp = /^[A-Za-z0-9_~.-]{1,60}$/.test(String(d.grp || '')) ? String(d.grp) : '';
+  const u = { id, marka, ad, cesit: metin(d.cesit, 40) || '', kategori: KATEGORILER.includes(d.kategori) ? d.kategori : 'Diğer', barkod, grp };
   if (miktar && birim) { u.miktar = miktar; u.birim = birim; u.boyut = String(miktar).replace('.', ',') + ' ' + birim; }
   u.ara = [marka, ad, u.cesit].filter(Boolean).join(' ');
   u.tur = ad;
