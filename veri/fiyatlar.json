@@ -8,8 +8,8 @@
    "hatalar": []
   },
   "marketfiyati": {
-   "basarili": 40,
-   "bulunamadi": 72,
+   "basarili": 72,
+   "bulunamadi": 40,
    "hata": 0,
    "hatalar": []
   }
@@ -17,56 +17,114 @@
  "eslesmeler": {
   "arko": {
    "eslesen": "Arko Men Cool Tıraş Köpüğü 200 Ml",
+   "farkli_boyut": false,
    "mf_id": "1Q5D",
    "puan": 1.2
   },
   "colhp": {
    "eslesen": "Colgate Harry Potter 6+ Yaş Çocuk Diş Fırçası 1 Adet",
+   "farkli_boyut": false,
    "mf_id": "0DUV",
    "puan": 1.2
   },
   "dalin": {
    "eslesen": "Dalin Bebek Şampuanı 500 Ml",
+   "farkli_boyut": false,
    "mf_id": "1AR8",
    "puan": 1.2
   },
+  "domes": {
+   "eslesen": "Domestos Çam Ferahlığı Çamaşır Suyu 3.24 Lt",
+   "farkli_boyut": false,
+   "mf_id": "1WKN",
+   "puan": 1.2
+  },
+  "finish": {
+   "eslesen": "Finish Quantum Hepsi 1 Arada Tablet 60 Adet",
+   "farkli_boyut": true,
+   "mf_id": "02Q2",
+   "puan": 1.0
+  },
   "fsivi": {
    "eslesen": "Fairy Sıvı Bulaşık Deterjanı Limon 650 Ml",
+   "farkli_boyut": false,
    "mf_id": "0WBJ",
    "puan": 1.2
   },
   "fus5": {
    "eslesen": "Gillette Fusion Yedek Bıçak 4 Adet",
+   "farkli_boyut": false,
    "mf_id": "1OMQ",
+   "puan": 1.2
+  },
+  "glon": {
+   "eslesen": "Schwarzkopf Gliss Oil Nutritive Şampuan 400 Ml",
+   "farkli_boyut": true,
+   "mf_id": "3YKO",
+   "puan": 1.0
+  },
+  "glur": {
+   "eslesen": "Schwarzkopf Gliss Ultimate Repair Şampuan 400 Ml",
+   "farkli_boyut": true,
+   "mf_id": "1YTT",
    "puan": 1.0
   },
   "kirl5": {
    "eslesen": "Kırlangıç Ayçiçek Yağı Pet 5 Lt",
+   "farkli_boyut": false,
    "mf_id": "03OP",
+   "puan": 1.2
+  },
+  "mach3": {
+   "eslesen": "Gillette Mach3 Start Tıraş Bıçağı 4 Adet",
+   "farkli_boyut": false,
+   "mf_id": "1SBX",
    "puan": 1.2
   },
   "maylo": {
    "eslesen": "Maylo Bambu 3 Katlı Kağıt Havlu 16 Adet",
+   "farkli_boyut": false,
    "mf_id": "00NG",
    "puan": 1.2
   },
   "morkp": {
    "eslesen": "Morfose Milk Therapy Saç Köpüğü 200 Ml",
+   "farkli_boyut": false,
    "mf_id": "1ND1",
    "puan": 1.2
   },
   "omo": {
-   "eslesen": "Omo Active Fresh Beyazlar Toz Deterjan 36 Yıkama 5.5 Kg",
-   "mf_id": "1IVM",
-   "puan": 0.857
+   "eslesen": "Omo Matik Active Fresh Beyazlar Toz Deterjan 4.5 Kg",
+   "farkli_boyut": true,
+   "mf_id": "0KDX",
+   "puan": 1.0
+  },
+  "perwol": {
+   "eslesen": "Perwoll Siyah Sıvı Deterjan 2.97 Lt",
+   "farkli_boyut": false,
+   "mf_id": "0QOY",
+   "puan": 1.0
+  },
+  "rexcl": {
+   "eslesen": "Rexona Clinical Protection Shower Clean 45 Ml",
+   "farkli_boyut": false,
+   "mf_id": "0L11",
+   "puan": 1.2
   },
   "veet": {
    "eslesen": "Veet Hassas Sprey Tüy Dökücü Krem 150 Ml",
+   "farkli_boyut": false,
    "mf_id": "0BJP",
    "puan": 1.2
+  },
+  "yumos": {
+   "eslesen": "Yumoş Extra Lilyum 2.52 Lt",
+   "farkli_boyut": false,
+   "mf_id": "00WW",
+   "puan": 1.0
   }
  },
- "guncelleme": "2026-12-12T22:55",
+ "guncelleme": "2026-12-12T23:17",
  "online": {},
  "sehirler": {
   "Ankara": {
@@ -75,6 +133,7 @@
      "birim_fiyat": "769,85 ₺/Lt",
      "fiyat": 153.97,
      "kaynak": "marketfiyati",
+     "onceki": 153.97,
      "sube": "Istanbul Kadıköy Moda Bademalt",
      "zaman": "12.12.2026 11:17"
     },
@@ -82,6 +141,7 @@
      "birim_fiyat": "699,75 ₺/Lt",
      "fiyat": 139.95,
      "kaynak": "marketfiyati",
+     "onceki": 139.95,
      "sube": "Mjet Bahariye Kadıköy",
      "zaman": "12.12.2026 11:17"
     }
@@ -91,6 +151,7 @@
      "birim_fiyat": "194,95 ₺/Adet",
      "fiyat": 194.95,
      "kaynak": "marketfiyati",
+     "onceki": 194.95,
      "sube": "Moda M Migros",
      "zaman": "12.12.2026 11:11"
     }
@@ -100,7 +161,28 @@
      "birim_fiyat": "270,00 ₺/Lt",
      "fiyat": 135.0,
      "kaynak": "marketfiyati",
+     "onceki": 135.0,
      "sube": "Yeldeğirmeni  Kadıköy",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "domes": {
+    "s": {
+     "birim_fiyat": "67,59 ₺/Lt",
+     "fiyat": 219.0,
+     "kaynak": "marketfiyati",
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "finish": {
+    "c": {
+     "birim_fiyat": "13,33 ₺/Adet",
+     "farkli_boyut": true,
+     "fiyat": 959.94,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 799.95,
+     "sube": "Istanbul Acıbadem Hıper",
      "zaman": "12.12.2026 11:17"
     }
    },
@@ -109,6 +191,7 @@
      "birim_fiyat": "229,23 ₺/Lt",
      "fiyat": 149.0,
      "kaynak": "marketfiyati",
+     "onceki": 149.0,
      "sube": "Kırtasiyeci Kadıköy Istanbul",
      "zaman": "12.12.2026 11:16"
     },
@@ -116,6 +199,7 @@
      "birim_fiyat": "229,23 ₺/Lt",
      "fiyat": 149.0,
      "kaynak": "marketfiyati",
+     "onceki": 149.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:16"
     },
@@ -123,6 +207,7 @@
      "birim_fiyat": "161,49 ₺/Lt",
      "fiyat": 104.97,
      "kaynak": "marketfiyati",
+     "onceki": 104.97,
      "sube": "Istanbul Zıverbey Mını",
      "zaman": "12.12.2026 11:16"
     },
@@ -130,6 +215,7 @@
      "birim_fiyat": "153,69 ₺/Lt",
      "fiyat": 99.9,
      "kaynak": "marketfiyati",
+     "onceki": 99.9,
      "sube": "Valide  Üsküdar",
      "zaman": "12.12.2026 11:16"
     },
@@ -137,6 +223,7 @@
      "birim_fiyat": "235,31 ₺/Lt",
      "fiyat": 152.95,
      "kaynak": "marketfiyati",
+     "onceki": 152.95,
      "sube": "Mjet Süleymanpaşa Kadıköy Ist",
      "zaman": "12.12.2026 11:16"
     }
@@ -146,8 +233,40 @@
      "birim_fiyat": "249,99 ₺/Adet",
      "fiyat": 999.95,
      "kaynak": "marketfiyati",
+     "onceki": 999.95,
      "sube": "Istanbul Karaköy Mını",
      "zaman": "12.12.2026 11:16"
+    }
+   },
+   "glon": {
+    "s": {
+     "birim_fiyat": "272,50 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 136.25,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 109.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:08"
+    }
+   },
+   "glur": {
+    "m": {
+     "birim_fiyat": "349,88 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 174.94,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 139.95,
+     "sube": "Mjet Bahariye Kadıköy",
+     "zaman": "12.12.2026 11:18"
+    },
+    "s": {
+     "birim_fiyat": "275,00 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 137.5,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 110.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:18"
     }
    },
    "kirl5": {
@@ -155,6 +274,7 @@
      "birim_fiyat": "89,80 ₺/Lt",
      "fiyat": 449.0,
      "kaynak": "marketfiyati",
+     "onceki": 449.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:17"
     },
@@ -162,7 +282,17 @@
      "birim_fiyat": "103,00 ₺/Lt",
      "fiyat": 515.0,
      "kaynak": "marketfiyati",
+     "onceki": 515.0,
      "sube": "Valide  Üsküdar",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "mach3": {
+    "m": {
+     "birim_fiyat": "149,99 ₺/Adet",
+     "fiyat": 599.95,
+     "kaynak": "marketfiyati",
+     "sube": "Çiçekçi M Migros",
      "zaman": "12.12.2026 11:17"
     }
    },
@@ -171,6 +301,7 @@
      "birim_fiyat": "11,81 ₺/Adet",
      "fiyat": 189.0,
      "kaynak": "marketfiyati",
+     "onceki": 189.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:15"
     }
@@ -180,6 +311,7 @@
      "birim_fiyat": "945,00 ₺/Lt",
      "fiyat": 189.0,
      "kaynak": "marketfiyati",
+     "onceki": 189.0,
      "sube": "Osmanağa Kadıköy Istanbul",
      "zaman": "12.12.2026 11:18"
     },
@@ -187,6 +319,7 @@
      "birim_fiyat": "1.499,75 ₺/Lt",
      "fiyat": 299.95,
      "kaynak": "marketfiyati",
+     "onceki": 299.95,
      "sube": "Moda M Migros",
      "zaman": "12.12.2026 11:18"
     },
@@ -194,24 +327,47 @@
      "birim_fiyat": "1.450,00 ₺/Lt",
      "fiyat": 290.0,
      "kaynak": "marketfiyati",
+     "onceki": 290.0,
      "sube": "Sakız Skcaferağa",
      "zaman": "12.12.2026 11:18"
     }
    },
    "omo": {
-    "c": {
-     "birim_fiyat": "81,82 ₺/Kg",
-     "fiyat": 450.0,
+    "s": {
+     "birim_fiyat": "73,33 ₺/Kg",
+     "farkli_boyut": "4.5 KG",
+     "fiyat": 293.33,
      "kaynak": "marketfiyati",
-     "sube": "Istanbul Kadıköy Hasırcıbaşı",
-     "zaman": "12.12.2026 11:16"
+     "paket_fiyati": 330.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:15"
     },
-    "m": {
-     "birim_fiyat": "72,72 ₺/Kg",
-     "fiyat": 399.95,
+    "t": {
+     "birim_fiyat": "110,89 ₺/Kg",
+     "farkli_boyut": "4.5 KG",
+     "fiyat": 443.56,
      "kaynak": "marketfiyati",
-     "sube": "Mjet Bahariye Kadıköy",
-     "zaman": "12.12.2026 11:16"
+     "paket_fiyati": 499.0,
+     "sube": "Istanbul Kadıköy Kızıltoprak",
+     "zaman": "12.12.2026 11:15"
+    }
+   },
+   "perwol": {
+    "a": {
+     "birim_fiyat": "168,18 ₺/Lt",
+     "fiyat": 499.5,
+     "kaynak": "marketfiyati",
+     "sube": "Kırtasiyeci Kadıköy Istanbul",
+     "zaman": "12.12.2026 11:15"
+    }
+   },
+   "rexcl": {
+    "m": {
+     "birim_fiyat": "12.665,56 ₺/Lt",
+     "fiyat": 569.95,
+     "kaynak": "marketfiyati",
+     "sube": "Mjet Kadıköy Rasımpaşa Istanbu",
+     "zaman": "12.12.2026 11:18"
     }
    },
    "veet": {
@@ -219,7 +375,24 @@
      "birim_fiyat": "8.393,33 ₺/Lt",
      "fiyat": 1259.0,
      "kaynak": "marketfiyati",
+     "onceki": 1259.0,
      "sube": "Istanbul Acıbadem Hıper",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "yumos": {
+    "a": {
+     "birim_fiyat": "86,90 ₺/Lt",
+     "fiyat": 219.0,
+     "kaynak": "marketfiyati",
+     "sube": "Kostak Ümraniye",
+     "zaman": "12.12.2026 11:17"
+    },
+    "c": {
+     "birim_fiyat": "95,22 ₺/Lt",
+     "fiyat": 239.95,
+     "kaynak": "marketfiyati",
+     "sube": "Istanbul Zıverbey Mını",
      "zaman": "12.12.2026 11:17"
     }
    }
@@ -230,6 +403,7 @@
      "birim_fiyat": "769,85 ₺/Lt",
      "fiyat": 153.97,
      "kaynak": "marketfiyati",
+     "onceki": 153.97,
      "sube": "Istanbul Acıbadem Hıper",
      "zaman": "12.12.2026 11:17"
     },
@@ -237,6 +411,7 @@
      "birim_fiyat": "699,75 ₺/Lt",
      "fiyat": 139.95,
      "kaynak": "marketfiyati",
+     "onceki": 139.95,
      "sube": "Mjet Bahariye Kadıköy",
      "zaman": "12.12.2026 11:17"
     }
@@ -246,6 +421,7 @@
      "birim_fiyat": "194,95 ₺/Adet",
      "fiyat": 194.95,
      "kaynak": "marketfiyati",
+     "onceki": 194.95,
      "sube": "Moda M Migros",
      "zaman": "12.12.2026 11:11"
     }
@@ -255,7 +431,28 @@
      "birim_fiyat": "270,00 ₺/Lt",
      "fiyat": 135.0,
      "kaynak": "marketfiyati",
+     "onceki": 135.0,
      "sube": "Yeldeğirmeni  Kadıköy",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "domes": {
+    "s": {
+     "birim_fiyat": "67,59 ₺/Lt",
+     "fiyat": 219.0,
+     "kaynak": "marketfiyati",
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "finish": {
+    "c": {
+     "birim_fiyat": "13,33 ₺/Adet",
+     "farkli_boyut": true,
+     "fiyat": 959.94,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 799.95,
+     "sube": "Istanbul Acıbadem Hıper",
      "zaman": "12.12.2026 11:17"
     }
    },
@@ -264,6 +461,7 @@
      "birim_fiyat": "229,23 ₺/Lt",
      "fiyat": 149.0,
      "kaynak": "marketfiyati",
+     "onceki": 149.0,
      "sube": "Kırtasiyeci Kadıköy Istanbul",
      "zaman": "12.12.2026 11:16"
     },
@@ -271,6 +469,7 @@
      "birim_fiyat": "229,23 ₺/Lt",
      "fiyat": 149.0,
      "kaynak": "marketfiyati",
+     "onceki": 149.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:16"
     },
@@ -278,6 +477,7 @@
      "birim_fiyat": "161,49 ₺/Lt",
      "fiyat": 104.97,
      "kaynak": "marketfiyati",
+     "onceki": 104.97,
      "sube": "Istanbul Zıverbey Mını",
      "zaman": "12.12.2026 11:16"
     },
@@ -285,6 +485,7 @@
      "birim_fiyat": "153,69 ₺/Lt",
      "fiyat": 99.9,
      "kaynak": "marketfiyati",
+     "onceki": 99.9,
      "sube": "Valide  Üsküdar",
      "zaman": "12.12.2026 11:16"
     },
@@ -292,6 +493,7 @@
      "birim_fiyat": "235,31 ₺/Lt",
      "fiyat": 152.95,
      "kaynak": "marketfiyati",
+     "onceki": 152.95,
      "sube": "Mjet Süleymanpaşa Kadıköy Ist",
      "zaman": "12.12.2026 11:16"
     }
@@ -301,8 +503,40 @@
      "birim_fiyat": "249,99 ₺/Adet",
      "fiyat": 999.95,
      "kaynak": "marketfiyati",
+     "onceki": 999.95,
      "sube": "Istanbul Karaköy Mını",
      "zaman": "12.12.2026 11:16"
+    }
+   },
+   "glon": {
+    "s": {
+     "birim_fiyat": "272,50 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 136.25,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 109.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:08"
+    }
+   },
+   "glur": {
+    "m": {
+     "birim_fiyat": "349,88 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 174.94,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 139.95,
+     "sube": "Mjet Bahariye Kadıköy",
+     "zaman": "12.12.2026 11:18"
+    },
+    "s": {
+     "birim_fiyat": "275,00 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 137.5,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 110.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:18"
     }
    },
    "kirl5": {
@@ -310,6 +544,7 @@
      "birim_fiyat": "89,80 ₺/Lt",
      "fiyat": 449.0,
      "kaynak": "marketfiyati",
+     "onceki": 449.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:17"
     },
@@ -317,7 +552,17 @@
      "birim_fiyat": "103,00 ₺/Lt",
      "fiyat": 515.0,
      "kaynak": "marketfiyati",
+     "onceki": 515.0,
      "sube": "Valide  Üsküdar",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "mach3": {
+    "m": {
+     "birim_fiyat": "149,99 ₺/Adet",
+     "fiyat": 599.95,
+     "kaynak": "marketfiyati",
+     "sube": "Çiçekçi M Migros",
      "zaman": "12.12.2026 11:17"
     }
    },
@@ -326,6 +571,7 @@
      "birim_fiyat": "11,81 ₺/Adet",
      "fiyat": 189.0,
      "kaynak": "marketfiyati",
+     "onceki": 189.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:15"
     }
@@ -335,6 +581,7 @@
      "birim_fiyat": "945,00 ₺/Lt",
      "fiyat": 189.0,
      "kaynak": "marketfiyati",
+     "onceki": 189.0,
      "sube": "Osmanağa Kadıköy Istanbul",
      "zaman": "12.12.2026 11:18"
     },
@@ -342,6 +589,7 @@
      "birim_fiyat": "1.499,75 ₺/Lt",
      "fiyat": 299.95,
      "kaynak": "marketfiyati",
+     "onceki": 299.95,
      "sube": "Moda M Migros",
      "zaman": "12.12.2026 11:18"
     },
@@ -349,24 +597,47 @@
      "birim_fiyat": "1.450,00 ₺/Lt",
      "fiyat": 290.0,
      "kaynak": "marketfiyati",
+     "onceki": 290.0,
      "sube": "Sakız Skcaferağa",
      "zaman": "12.12.2026 11:18"
     }
    },
    "omo": {
-    "c": {
-     "birim_fiyat": "81,82 ₺/Kg",
-     "fiyat": 450.0,
+    "s": {
+     "birim_fiyat": "73,33 ₺/Kg",
+     "farkli_boyut": "4.5 KG",
+     "fiyat": 293.33,
      "kaynak": "marketfiyati",
-     "sube": "Istanbul Kadıköy Hasırcıbaşı",
-     "zaman": "12.12.2026 11:16"
+     "paket_fiyati": 330.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:15"
     },
-    "m": {
-     "birim_fiyat": "72,72 ₺/Kg",
-     "fiyat": 399.95,
+    "t": {
+     "birim_fiyat": "110,89 ₺/Kg",
+     "farkli_boyut": "4.5 KG",
+     "fiyat": 443.56,
      "kaynak": "marketfiyati",
-     "sube": "Mjet Bahariye Kadıköy",
-     "zaman": "12.12.2026 11:16"
+     "paket_fiyati": 499.0,
+     "sube": "Istanbul Kadıköy Market",
+     "zaman": "12.12.2026 11:15"
+    }
+   },
+   "perwol": {
+    "a": {
+     "birim_fiyat": "168,18 ₺/Lt",
+     "fiyat": 499.5,
+     "kaynak": "marketfiyati",
+     "sube": "Kırtasiyeci Kadıköy Istanbul",
+     "zaman": "12.12.2026 11:15"
+    }
+   },
+   "rexcl": {
+    "m": {
+     "birim_fiyat": "12.665,56 ₺/Lt",
+     "fiyat": 569.95,
+     "kaynak": "marketfiyati",
+     "sube": "Mjet Kadıköy Rasımpaşa Istanbu",
+     "zaman": "12.12.2026 11:18"
     }
    },
    "veet": {
@@ -374,7 +645,24 @@
      "birim_fiyat": "8.393,33 ₺/Lt",
      "fiyat": 1259.0,
      "kaynak": "marketfiyati",
+     "onceki": 1259.0,
      "sube": "Istanbul Acıbadem Hıper",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "yumos": {
+    "a": {
+     "birim_fiyat": "86,90 ₺/Lt",
+     "fiyat": 219.0,
+     "kaynak": "marketfiyati",
+     "sube": "Kostak Ümraniye",
+     "zaman": "12.12.2026 11:17"
+    },
+    "c": {
+     "birim_fiyat": "95,22 ₺/Lt",
+     "fiyat": 239.95,
+     "kaynak": "marketfiyati",
+     "sube": "Istanbul Zıverbey Mını",
      "zaman": "12.12.2026 11:17"
     }
    }
@@ -385,6 +673,7 @@
      "birim_fiyat": "769,85 ₺/Lt",
      "fiyat": 153.97,
      "kaynak": "marketfiyati",
+     "onceki": 153.97,
      "sube": "Istanbul Acıbadem Hıper",
      "zaman": "12.12.2026 11:17"
     },
@@ -392,6 +681,7 @@
      "birim_fiyat": "699,75 ₺/Lt",
      "fiyat": 139.95,
      "kaynak": "marketfiyati",
+     "onceki": 139.95,
      "sube": "Mjet Bahariye Kadıköy",
      "zaman": "12.12.2026 11:17"
     }
@@ -401,6 +691,7 @@
      "birim_fiyat": "194,95 ₺/Adet",
      "fiyat": 194.95,
      "kaynak": "marketfiyati",
+     "onceki": 194.95,
      "sube": "Moda M Migros",
      "zaman": "12.12.2026 11:11"
     }
@@ -410,7 +701,28 @@
      "birim_fiyat": "270,00 ₺/Lt",
      "fiyat": 135.0,
      "kaynak": "marketfiyati",
+     "onceki": 135.0,
      "sube": "Yeldeğirmeni  Kadıköy",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "domes": {
+    "s": {
+     "birim_fiyat": "67,59 ₺/Lt",
+     "fiyat": 219.0,
+     "kaynak": "marketfiyati",
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "finish": {
+    "c": {
+     "birim_fiyat": "13,33 ₺/Adet",
+     "farkli_boyut": true,
+     "fiyat": 959.94,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 799.95,
+     "sube": "Istanbul Acıbadem Hıper",
      "zaman": "12.12.2026 11:17"
     }
    },
@@ -419,6 +731,7 @@
      "birim_fiyat": "229,23 ₺/Lt",
      "fiyat": 149.0,
      "kaynak": "marketfiyati",
+     "onceki": 149.0,
      "sube": "Kırtasiyeci Kadıköy Istanbul",
      "zaman": "12.12.2026 11:16"
     },
@@ -426,6 +739,7 @@
      "birim_fiyat": "229,23 ₺/Lt",
      "fiyat": 149.0,
      "kaynak": "marketfiyati",
+     "onceki": 149.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:16"
     },
@@ -433,6 +747,7 @@
      "birim_fiyat": "161,49 ₺/Lt",
      "fiyat": 104.97,
      "kaynak": "marketfiyati",
+     "onceki": 104.97,
      "sube": "Istanbul Zıverbey Mını",
      "zaman": "12.12.2026 11:16"
     },
@@ -440,6 +755,7 @@
      "birim_fiyat": "153,69 ₺/Lt",
      "fiyat": 99.9,
      "kaynak": "marketfiyati",
+     "onceki": 99.9,
      "sube": "Valide  Üsküdar",
      "zaman": "12.12.2026 11:16"
     },
@@ -447,6 +763,7 @@
      "birim_fiyat": "235,31 ₺/Lt",
      "fiyat": 152.95,
      "kaynak": "marketfiyati",
+     "onceki": 152.95,
      "sube": "Mjet Süleymanpaşa Kadıköy Ist",
      "zaman": "12.12.2026 11:16"
     }
@@ -456,8 +773,40 @@
      "birim_fiyat": "249,99 ₺/Adet",
      "fiyat": 999.95,
      "kaynak": "marketfiyati",
+     "onceki": 999.95,
      "sube": "Istanbul Karaköy Mını",
      "zaman": "12.12.2026 11:16"
+    }
+   },
+   "glon": {
+    "s": {
+     "birim_fiyat": "272,50 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 136.25,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 109.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:08"
+    }
+   },
+   "glur": {
+    "m": {
+     "birim_fiyat": "349,88 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 174.94,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 139.95,
+     "sube": "Mjet Bahariye Kadıköy",
+     "zaman": "12.12.2026 11:18"
+    },
+    "s": {
+     "birim_fiyat": "275,00 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 137.5,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 110.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:18"
     }
    },
    "kirl5": {
@@ -465,6 +814,7 @@
      "birim_fiyat": "89,80 ₺/Lt",
      "fiyat": 449.0,
      "kaynak": "marketfiyati",
+     "onceki": 449.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:17"
     },
@@ -472,7 +822,17 @@
      "birim_fiyat": "103,00 ₺/Lt",
      "fiyat": 515.0,
      "kaynak": "marketfiyati",
+     "onceki": 515.0,
      "sube": "Valide  Üsküdar",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "mach3": {
+    "m": {
+     "birim_fiyat": "149,99 ₺/Adet",
+     "fiyat": 599.95,
+     "kaynak": "marketfiyati",
+     "sube": "Çiçekçi M Migros",
      "zaman": "12.12.2026 11:17"
     }
    },
@@ -481,6 +841,7 @@
      "birim_fiyat": "11,81 ₺/Adet",
      "fiyat": 189.0,
      "kaynak": "marketfiyati",
+     "onceki": 189.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:15"
     }
@@ -490,6 +851,7 @@
      "birim_fiyat": "945,00 ₺/Lt",
      "fiyat": 189.0,
      "kaynak": "marketfiyati",
+     "onceki": 189.0,
      "sube": "Osmanağa Kadıköy Istanbul",
      "zaman": "12.12.2026 11:18"
     },
@@ -497,6 +859,7 @@
      "birim_fiyat": "1.499,75 ₺/Lt",
      "fiyat": 299.95,
      "kaynak": "marketfiyati",
+     "onceki": 299.95,
      "sube": "Moda M Migros",
      "zaman": "12.12.2026 11:18"
     },
@@ -504,24 +867,47 @@
      "birim_fiyat": "1.450,00 ₺/Lt",
      "fiyat": 290.0,
      "kaynak": "marketfiyati",
+     "onceki": 290.0,
      "sube": "Sakız Skcaferağa",
      "zaman": "12.12.2026 11:18"
     }
    },
    "omo": {
-    "c": {
-     "birim_fiyat": "81,82 ₺/Kg",
-     "fiyat": 450.0,
+    "s": {
+     "birim_fiyat": "73,33 ₺/Kg",
+     "farkli_boyut": "4.5 KG",
+     "fiyat": 293.33,
      "kaynak": "marketfiyati",
-     "sube": "Istanbul Kadıköy Hasırcıbaşı",
-     "zaman": "12.12.2026 11:16"
+     "paket_fiyati": 330.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:15"
     },
-    "m": {
-     "birim_fiyat": "72,72 ₺/Kg",
-     "fiyat": 399.95,
+    "t": {
+     "birim_fiyat": "110,89 ₺/Kg",
+     "farkli_boyut": "4.5 KG",
+     "fiyat": 443.56,
      "kaynak": "marketfiyati",
-     "sube": "Mjet Bahariye Kadıköy",
-     "zaman": "12.12.2026 11:16"
+     "paket_fiyati": 499.0,
+     "sube": "Istanbul Kadıköy Market",
+     "zaman": "12.12.2026 11:15"
+    }
+   },
+   "perwol": {
+    "a": {
+     "birim_fiyat": "168,18 ₺/Lt",
+     "fiyat": 499.5,
+     "kaynak": "marketfiyati",
+     "sube": "Kırtasiyeci Kadıköy Istanbul",
+     "zaman": "12.12.2026 11:15"
+    }
+   },
+   "rexcl": {
+    "m": {
+     "birim_fiyat": "12.665,56 ₺/Lt",
+     "fiyat": 569.95,
+     "kaynak": "marketfiyati",
+     "sube": "Mjet Kadıköy Rasımpaşa Istanbu",
+     "zaman": "12.12.2026 11:18"
     }
    },
    "veet": {
@@ -529,7 +915,24 @@
      "birim_fiyat": "8.393,33 ₺/Lt",
      "fiyat": 1259.0,
      "kaynak": "marketfiyati",
+     "onceki": 1259.0,
      "sube": "Istanbul Acıbadem Hıper",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "yumos": {
+    "a": {
+     "birim_fiyat": "86,90 ₺/Lt",
+     "fiyat": 219.0,
+     "kaynak": "marketfiyati",
+     "sube": "Kostak Ümraniye",
+     "zaman": "12.12.2026 11:17"
+    },
+    "c": {
+     "birim_fiyat": "95,22 ₺/Lt",
+     "fiyat": 239.95,
+     "kaynak": "marketfiyati",
+     "sube": "Istanbul Zıverbey Mını",
      "zaman": "12.12.2026 11:17"
     }
    }
@@ -540,6 +943,7 @@
      "birim_fiyat": "769,85 ₺/Lt",
      "fiyat": 153.97,
      "kaynak": "marketfiyati",
+     "onceki": 153.97,
      "sube": "Istanbul Acıbadem Hıper",
      "zaman": "12.12.2026 11:17"
     },
@@ -547,6 +951,7 @@
      "birim_fiyat": "699,75 ₺/Lt",
      "fiyat": 139.95,
      "kaynak": "marketfiyati",
+     "onceki": 139.95,
      "sube": "Mjet Bahariye Kadıköy",
      "zaman": "12.12.2026 11:17"
     }
@@ -556,6 +961,7 @@
      "birim_fiyat": "194,95 ₺/Adet",
      "fiyat": 194.95,
      "kaynak": "marketfiyati",
+     "onceki": 194.95,
      "sube": "Moda M Migros",
      "zaman": "12.12.2026 11:11"
     }
@@ -565,7 +971,28 @@
      "birim_fiyat": "270,00 ₺/Lt",
      "fiyat": 135.0,
      "kaynak": "marketfiyati",
+     "onceki": 135.0,
      "sube": "Yeldeğirmeni  Kadıköy",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "domes": {
+    "s": {
+     "birim_fiyat": "67,59 ₺/Lt",
+     "fiyat": 219.0,
+     "kaynak": "marketfiyati",
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "finish": {
+    "c": {
+     "birim_fiyat": "13,33 ₺/Adet",
+     "farkli_boyut": true,
+     "fiyat": 959.94,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 799.95,
+     "sube": "Istanbul Acıbadem Hıper",
      "zaman": "12.12.2026 11:17"
     }
    },
@@ -574,6 +1001,7 @@
      "birim_fiyat": "229,23 ₺/Lt",
      "fiyat": 149.0,
      "kaynak": "marketfiyati",
+     "onceki": 149.0,
      "sube": "Kırtasiyeci Kadıköy Istanbul",
      "zaman": "12.12.2026 11:16"
     },
@@ -581,6 +1009,7 @@
      "birim_fiyat": "229,23 ₺/Lt",
      "fiyat": 149.0,
      "kaynak": "marketfiyati",
+     "onceki": 149.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:16"
     },
@@ -588,6 +1017,7 @@
      "birim_fiyat": "161,49 ₺/Lt",
      "fiyat": 104.97,
      "kaynak": "marketfiyati",
+     "onceki": 104.97,
      "sube": "Istanbul Zıverbey Mını",
      "zaman": "12.12.2026 11:16"
     },
@@ -595,6 +1025,7 @@
      "birim_fiyat": "153,69 ₺/Lt",
      "fiyat": 99.9,
      "kaynak": "marketfiyati",
+     "onceki": 99.9,
      "sube": "Valide  Üsküdar",
      "zaman": "12.12.2026 11:16"
     },
@@ -602,6 +1033,7 @@
      "birim_fiyat": "235,31 ₺/Lt",
      "fiyat": 152.95,
      "kaynak": "marketfiyati",
+     "onceki": 152.95,
      "sube": "Mjet Süleymanpaşa Kadıköy Ist",
      "zaman": "12.12.2026 11:16"
     }
@@ -611,8 +1043,40 @@
      "birim_fiyat": "249,99 ₺/Adet",
      "fiyat": 999.95,
      "kaynak": "marketfiyati",
+     "onceki": 999.95,
      "sube": "Istanbul Karaköy Mını",
      "zaman": "12.12.2026 11:16"
+    }
+   },
+   "glon": {
+    "s": {
+     "birim_fiyat": "272,50 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 136.25,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 109.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:08"
+    }
+   },
+   "glur": {
+    "m": {
+     "birim_fiyat": "349,88 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 174.94,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 139.95,
+     "sube": "Mjet Bahariye Kadıköy",
+     "zaman": "12.12.2026 11:18"
+    },
+    "s": {
+     "birim_fiyat": "275,00 ₺/Lt",
+     "farkli_boyut": "400 ML",
+     "fiyat": 137.5,
+     "kaynak": "marketfiyati",
+     "paket_fiyati": 110.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:18"
     }
    },
    "kirl5": {
@@ -620,6 +1084,7 @@
      "birim_fiyat": "89,80 ₺/Lt",
      "fiyat": 449.0,
      "kaynak": "marketfiyati",
+     "onceki": 449.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:17"
     },
@@ -627,7 +1092,17 @@
      "birim_fiyat": "103,00 ₺/Lt",
      "fiyat": 515.0,
      "kaynak": "marketfiyati",
+     "onceki": 515.0,
      "sube": "Valide  Üsküdar",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "mach3": {
+    "m": {
+     "birim_fiyat": "149,99 ₺/Adet",
+     "fiyat": 599.95,
+     "kaynak": "marketfiyati",
+     "sube": "Çiçekçi M Migros",
      "zaman": "12.12.2026 11:17"
     }
    },
@@ -636,6 +1111,7 @@
      "birim_fiyat": "11,81 ₺/Adet",
      "fiyat": 189.0,
      "kaynak": "marketfiyati",
+     "onceki": 189.0,
      "sube": "Yeldeğirmeni  Kadıköy",
      "zaman": "12.12.2026 11:15"
     }
@@ -645,6 +1121,7 @@
      "birim_fiyat": "945,00 ₺/Lt",
      "fiyat": 189.0,
      "kaynak": "marketfiyati",
+     "onceki": 189.0,
      "sube": "Osmanağa Kadıköy Istanbul",
      "zaman": "12.12.2026 11:18"
     },
@@ -652,6 +1129,7 @@
      "birim_fiyat": "1.499,75 ₺/Lt",
      "fiyat": 299.95,
      "kaynak": "marketfiyati",
+     "onceki": 299.95,
      "sube": "Moda M Migros",
      "zaman": "12.12.2026 11:18"
     },
@@ -659,24 +1137,47 @@
      "birim_fiyat": "1.450,00 ₺/Lt",
      "fiyat": 290.0,
      "kaynak": "marketfiyati",
+     "onceki": 290.0,
      "sube": "Sakız Skcaferağa",
      "zaman": "12.12.2026 11:18"
     }
    },
    "omo": {
-    "c": {
-     "birim_fiyat": "81,82 ₺/Kg",
-     "fiyat": 450.0,
+    "s": {
+     "birim_fiyat": "73,33 ₺/Kg",
+     "farkli_boyut": "4.5 KG",
+     "fiyat": 293.33,
      "kaynak": "marketfiyati",
-     "sube": "Istanbul Kadıköy Hasırcıbaşı",
-     "zaman": "12.12.2026 11:16"
+     "paket_fiyati": 330.0,
+     "sube": "Sakız Skcaferağa",
+     "zaman": "12.12.2026 11:15"
     },
-    "m": {
-     "birim_fiyat": "72,72 ₺/Kg",
-     "fiyat": 399.95,
+    "t": {
+     "birim_fiyat": "110,89 ₺/Kg",
+     "farkli_boyut": "4.5 KG",
+     "fiyat": 443.56,
      "kaynak": "marketfiyati",
-     "sube": "Mjet Bahariye Kadıköy",
-     "zaman": "12.12.2026 11:16"
+     "paket_fiyati": 499.0,
+     "sube": "Istanbul Kadıköy Market",
+     "zaman": "12.12.2026 11:15"
+    }
+   },
+   "perwol": {
+    "a": {
+     "birim_fiyat": "168,18 ₺/Lt",
+     "fiyat": 499.5,
+     "kaynak": "marketfiyati",
+     "sube": "Kırtasiyeci Kadıköy Istanbul",
+     "zaman": "12.12.2026 11:15"
+    }
+   },
+   "rexcl": {
+    "m": {
+     "birim_fiyat": "12.665,56 ₺/Lt",
+     "fiyat": 569.95,
+     "kaynak": "marketfiyati",
+     "sube": "Mjet Kadıköy Rasımpaşa Istanbu",
+     "zaman": "12.12.2026 11:18"
     }
    },
    "veet": {
@@ -684,7 +1185,24 @@
      "birim_fiyat": "8.393,33 ₺/Lt",
      "fiyat": 1259.0,
      "kaynak": "marketfiyati",
+     "onceki": 1259.0,
      "sube": "Istanbul Acıbadem Hıper",
+     "zaman": "12.12.2026 11:17"
+    }
+   },
+   "yumos": {
+    "a": {
+     "birim_fiyat": "86,90 ₺/Lt",
+     "fiyat": 219.0,
+     "kaynak": "marketfiyati",
+     "sube": "Kostak Ümraniye",
+     "zaman": "12.12.2026 11:17"
+    },
+    "c": {
+     "birim_fiyat": "95,22 ₺/Lt",
+     "fiyat": 239.95,
+     "kaynak": "marketfiyati",
+     "sube": "Istanbul Zıverbey Mını",
      "zaman": "12.12.2026 11:17"
     }
    }
