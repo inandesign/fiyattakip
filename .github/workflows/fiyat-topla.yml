@@ -38,6 +38,9 @@ jobs:
         env:
           YALNIZ_URUN: ${{ github.event.inputs.urunler }}
           AYIKLA: ${{ github.event.inputs.ayikla }}
+          # Brosur okuma icin Google AI Studio anahtari: Settings > Secrets and variables > Actions > GEMINI_API_KEY
+          # (yoksa brosurler atlanir, diger kaynaklar calisir)
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python toplayici/topla.py
 
       - name: Sonucu kaydet

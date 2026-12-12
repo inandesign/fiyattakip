@@ -24,6 +24,9 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import katalog  # noqa: E402
+
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = timezone(timedelta(hours=3))
 UA = "AkilliSepetFiyat/1.0 (kisisel kullanim; gunde 2 istek dalgasi)"
@@ -777,6 +780,39 @@ def main():
     if os.environ.get("MAGAZALAR", "1") == "1":
         magaza_topla(urunler, cikti, durum, onceki, ak_adres, zaman)
 
+    # Brosurler (okatalog.com): sehir sayfasindaki market kataloglari, yeni olanlar bir kez Gemini ile okunur
+    katalog_yolu = os.path.join(KOK, "veri", "katalog.json")
+    katalog_onb = oku(katalog_yolu, {})
+    if os.environ.get("KATALOG", "1") == "1":
+        durum["okatalog"] = {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}
+        bugun = simdi.strftime("%Y-%m-%d")
+        for sehir in sehirler:
+            if not sehir.get("okatalog"):
+                continue
+            onb = katalog_onb.setdefault(sehir["ad"], {})
+            katalog.katalog_guncelle(onb, sehir["okatalog"], bugun, durum["okatalog"])
+
+            def normal(uid, kod, ad=sehir["ad"]):
+                for kay in ((cikti["sehirler"].get(ad) or {}).get(uid), cikti["site"].get(uid), cikti["online"].get(uid)):
+                    if kay and kod in kay and not kay[kod].get("farkli_boyut"):
+                        return kay[kod].get("fiyat")
+                return None
+
+            def olcek(u, p, fiyat):
+                bizim = miktar(u.get("boyut", ""))
+                if p[1] and p[2] and bizim and p[2][1]:
+                    return fiyat * bizim[1] / p[2][1]
+                return None
+
+            yeni = katalog.katalog_firsatlari(onb, urunler, puanla, olcek, bugun, zaman, normal)
+            for f in yeni:
+                f["sehir"] = sehir["ad"]
+            cikti["firsatlar"] += yeni
+            cikti.setdefault("kataloglar", {})[sehir["ad"]] = [
+                {k: v.get(k) for k in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "pdf", "okundu")} | {"urun_sayisi": len(v.get("urunler") or [])}
+                for v in sorted(onb.values(), key=lambda v: (v.get("bit") or "", v.get("magaza") or ""))]
+            print(f"okatalog {sehir['ad']}: {len(onb)} brosur saklandi, {len(yeni)} takip edilen urun brosurde", flush=True)
+
     # Yaklasik fiyat: hicbir kaynakta gercek fiyati bulunamayan urunler icin akakce urun sayfasindaki
     # en dusuk-en yuksek piyasa fiyati (yapisal veri). Satici/sube belli degil; "yaklasik" diye ayri tutulur.
     for u in urunler:
@@ -874,6 +910,7 @@ def main():
     yaz(fiyat_yolu, cikti)
     yaz(gecmis_yolu, gecmis)
     yaz(ak_yolu, ak_adres)
+    yaz(katalog_yolu, katalog_onb)
     open("/tmp/topla-yazdi", "w").write("1")  # is akisi yalniz bu isaret varsa kaydeder
 
 

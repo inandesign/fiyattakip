@@ -1,0 +1,210 @@
+"""okatalog.com sehir sayfasindaki market brosurlerini okur.
+
+Brosurler taranmis resim PDF'idir (metin yok). Her yeni PDF bir kez Gemini'ye
+gonderilir; okunan urun+fiyat listesi veri/katalog.json'da saklanir. Suresi gecen
+kataloglar silinir. Anahtar (GEMINI_API_KEY) GitHub Secrets'tan gelir; yoksa bu
+kaynak atlanir. Okunan fiyatlar "katalog resminden yapay zeka ile okundu" etiketiyle
+firsat olarak yazilir, kullanici brosurden dogrulayabilsin diye sayfa adresi eklenir.
+"""
+import base64, html as htmlmod, json, os, re, time, urllib.request, urllib.error
+from datetime import datetime
+
+OKATALOG = "https://www.okatalog.com"
+UA = "AkilliSepetFiyat/1.0 (kisisel kullanim; brosur okuma)"
+GEMINI_ADRES = "https://generativelanguage.googleapis.com/v1beta/models/"
+MODELLER = [m for m in [os.environ.get("GEMINI_MODEL", "")] if m] + ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+EN_COK_YENI = int(os.environ.get("KATALOG_EN_COK", "25"))  # bir turda okunacak en fazla yeni PDF
+EN_BUYUK_PDF = 18 * 1024 * 1024
+
+# okatalog magaza adi (sayfa adresindeki) -> uygulamadaki market kodu
+SLUG_KODU = {"a101": "a", "bim": "b", "sok": "s", "migros": "m", "carrefoursa": "c", "carrefoursa-super": "c",
+             "tarim-kredi-market": "t", "hakmar": "k", "hakmar-express": "k", "halkmar": "h", "duzpas-hipermarket": "d",
+             "yunus-market": "y", "file-market": "f", "bizim-toptan": "bt", "makbul": "mb", "zirhli-toptan": "zg",
+             "zirhli-gross": "zg", "sec-market": "sc", "gratis": "g", "watsons": "w", "rossmann": "r",
+             "anil-hipermarket": "n", "ozdilek": "o"}
+
+TALIMAT = """Bu bir Türk market broşürü (indirim kataloğu). Broşürdeki HER ürünü fiyatıyla birlikte çıkar.
+Yalnız JSON dizi döndür. Her öğe:
+{"marka": "...", "urun": "marka hariç ürün adı ve çeşidi", "miktar": "500 ml / 1 kg / 3x100 g / 12 adet gibi, yoksa boş",
+ "fiyat": sayı (TL, broşürde yazan satış fiyatı), "eski_fiyat": sayı ya da null (üstü çizili/önceki fiyat varsa),
+ "kosul": "kart ile, 2 al 1 öde, kg fiyatı gibi koşul varsa kısa yazı, yoksa boş", "sayfa": sayfa numarası}
+Kurallar: Fiyatı okunamayan ya da emin olmadığın ürünü YAZMA. Kuruşları doğru oku (ör. 129,50 -> 129.5).
+Tahmin yürütme, broşürde yazmayan bilgiyi ekleme."""
+
+
+def _al(url, kabul="*/*", ikili=False, zaman_asimi=40):
+    r = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": kabul, "Accept-Language": "tr-TR,tr;q=0.9"})
+    with urllib.request.urlopen(r, timeout=zaman_asimi) as y:
+        b = y.read(EN_BUYUK_PDF + 1)
+    return b if ikili else b.decode("utf-8", "replace")
+
+
+def _tarih(s):
+    try:
+        return datetime.strptime(s, "%d.%m.%Y").strftime("%Y-%m-%d")
+    except ValueError:
+        return None
+
+
+def katalog_listesi(sehir_slug):
+    """Sehir sayfasindaki brosur kartlari: [{id, pdf, magaza, slug, kod, baslik, bas, bit, sayfa}]"""
+    h = _al(f"{OKATALOG}/{sehir_slug}", "text/html")
+    sonuc, gor = [], set()
+    parcalar = re.split(r'(?=<div class="shadow-md text-center)', h)
+    for p in parcalar:
+        m_pdf = re.search(r'id="df_(\d+)"\s+source="([^"]+?\.pdf)"', p)
+        m_mag = re.search(r'href="/' + re.escape(sehir_slug) + r'/katalog-brosur/([a-z0-9-]+)"[^>]*>\s*([^<]+?)\s*</a>', p)
+        m_tar = re.search(r'(\d{2}\.\d{2}\.\d{4})\s*-\s*(\d{2}\.\d{2}\.\d{4})', p)
+        if not (m_pdf and m_mag) or m_pdf.group(1) in gor:
+            continue
+        gor.add(m_pdf.group(1))
+        m_bas = re.search(r'<p class="font-bold[^"]*">\s*([^<]+?)\s*</p>', p)
+        slug = m_mag.group(1)
+        sonuc.append({"id": m_pdf.group(1), "pdf": OKATALOG + m_pdf.group(2).replace("\\", "/"),
+                      "magaza": htmlmod.unescape(m_mag.group(2)), "slug": slug, "kod": SLUG_KODU.get(slug),
+                      "baslik": htmlmod.unescape(m_bas.group(1)) if m_bas else "",
+                      "bas": _tarih(m_tar.group(1)) if m_tar else None, "bit": _tarih(m_tar.group(2)) if m_tar else None,
+                      "sayfa": f"{OKATALOG}/{sehir_slug}/katalog-brosur/{slug}"})
+    return sonuc
+
+
+def _sayi(x):
+    if isinstance(x, (int, float)):
+        return float(x) if x > 0 else None
+    if isinstance(x, str):
+        s = x.replace("TL", "").replace("₺", "").strip()
+        if re.fullmatch(r"\d{1,3}(\.\d{3})*(,\d{1,2})?", s):
+            s = s.replace(".", "").replace(",", ".")
+        else:
+            s = s.replace(",", ".")
+        try:
+            v = float(s)
+            return v if v > 0 else None
+        except ValueError:
+            return None
+    return None
+
+
+def gemini_oku(pdf_bayt, anahtar):
+    govde = json.dumps({
+        "contents": [{"role": "user", "parts": [
+            {"inline_data": {"mime_type": "application/pdf", "data": base64.b64encode(pdf_bayt).decode()}},
+            {"text": TALIMAT}]}],
+        "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
+    }).encode()
+    son = None
+    for model in MODELLER:
+        for deneme in range(2):
+            try:
+                r = urllib.request.Request(GEMINI_ADRES + model + ":generateContent", data=govde, headers={
+                    "Content-Type": "application/json", "x-goog-api-key": anahtar})
+                with urllib.request.urlopen(r, timeout=180) as y:
+                    cevap = json.loads(y.read().decode("utf-8"))
+                metin = "".join(p.get("text", "") for p in cevap["candidates"][0]["content"]["parts"])
+                metin = re.sub(r"^```(?:json)?|```$", "", metin.strip()).strip()
+                liste = json.loads(metin)
+                if isinstance(liste, dict):
+                    liste = next((v for v in liste.values() if isinstance(v, list)), [])
+                urunler = []
+                for o in liste if isinstance(liste, list) else []:
+                    if not isinstance(o, dict):
+                        continue
+                    f = _sayi(o.get("fiyat"))
+                    ad = " ".join(str(o.get(k) or "") for k in ("urun",)).strip()
+                    if not f or not ad or f > 100000:
+                        continue
+                    e = _sayi(o.get("eski_fiyat"))
+                    urunler.append({"marka": str(o.get("marka") or "").strip()[:60], "urun": ad[:160],
+                                    "miktar": str(o.get("miktar") or "").strip()[:40], "fiyat": round(f, 2),
+                                    "eski_fiyat": round(e, 2) if e and e > f else None,
+                                    "kosul": str(o.get("kosul") or "").strip()[:80], "sayfa": o.get("sayfa")})
+                return urunler, model
+            except urllib.error.HTTPError as e:
+                son = f"{model}: HTTP {e.code}"
+                if e.code in (400, 404):
+                    break  # bu model yok/desteklemiyor: siradakine gec
+                time.sleep(20 * (deneme + 1))
+            except Exception as e:  # zaman asimi, bozuk JSON
+                son = f"{model}: {type(e).__name__} {str(e)[:120]}"
+                time.sleep(5)
+    raise RuntimeError(son)
+
+
+def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
+    """onbellek: veri/katalog.json icerigi (pdf id -> kayit). Yeni PDF'leri okur, sureleri gecenleri siler."""
+    anahtar = os.environ.get("GEMINI_API_KEY", "")
+    for k in [k for k, v in onbellek.items() if v.get("bit") and v["bit"] < bugun]:
+        del onbellek[k]
+    try:
+        liste = katalog_listesi(sehir_slug)
+    except Exception as e:
+        durum["hata"] += 1
+        durum["hatalar"].append(f"liste: {e}"[:200])
+        return
+    print(f"okatalog {sehir_slug}: {len(liste)} brosur", flush=True)
+    if not anahtar:
+        durum["hatalar"].append("GEMINI_API_KEY yok: brosurler okunmadi")
+    yeni = 0
+    for k in liste:
+        if k["bit"] and k["bit"] < bugun:
+            continue
+        kayit = onbellek.get(k["id"])
+        if kayit and kayit.get("urunler") is not None:
+            kayit.update({x: k[x] for x in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "pdf")})
+            continue
+        if not anahtar or yeni >= EN_COK_YENI:
+            continue
+        yeni += 1
+        try:
+            pdf = _al(k["pdf"], "application/pdf", ikili=True, zaman_asimi=90)
+            if len(pdf) > EN_BUYUK_PDF or not pdf.startswith(b"%PDF"):
+                raise RuntimeError(f"PDF degil ya da cok buyuk ({len(pdf)} bayt)")
+            urunler, model = gemini_oku(pdf, anahtar)
+            onbellek[k["id"]] = dict(k, urunler=urunler, model=model, okundu=datetime.now().strftime("%Y-%m-%dT%H:%M"))
+            durum["basarili"] += 1
+            print(f"  {k['magaza']} {k['baslik']} ({k['bas']}-{k['bit']}): {len(urunler)} urun okundu [{model}]", flush=True)
+        except Exception as e:
+            durum["hata"] += 1
+            durum["hatalar"].append(f"{k['magaza']} {k['id']}: {e}"[:200])
+            print(f"  {k['magaza']} {k['id']} okunamadi: {e}", flush=True)
+        time.sleep(4)
+
+
+def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, normal_fiyat):
+    """Okunan brosur urunlerini takip edilen urunlerle eslestirir; firsat kayitlari dondurur.
+    normal_fiyat(uid, kod) -> o marketin bilinen normal fiyati ya da None."""
+    cikti = []
+    for k in onbellek.values():
+        if not k.get("kod") or not k.get("urunler") or (k.get("bas") and k["bas"] > bugun):
+            continue
+        for u in urunler:
+            en_iyi = None
+            for o in k["urunler"]:
+                baslik = f"{o['marka']} {o['urun']} {o['miktar']}".strip()
+                p = puanla(u, baslik, o["marka"])
+                if not p or p[0] < 0.5:
+                    continue
+                if en_iyi is None or (p[0], -p[1]) > (en_iyi[0][0], -en_iyi[0][1]):
+                    en_iyi = (p, o, baslik)
+            if not en_iyi:
+                continue
+            p, o, baslik = en_iyi
+            fiyat = o["fiyat"]
+            olcekli = birim_fiyat(u, p, fiyat)  # farkli boyutsa bizim boyuta olcekli fiyat
+            oran = (olcekli / fiyat) if olcekli else 1
+            n = (o["eski_fiyat"] * oran) if o.get("eski_fiyat") else normal_fiyat(u["id"], k["kod"])
+            n = round(n, 2) if n else None
+            kosul = "Broşür fiyatı" + (f" ({k['bas'][8:10]}.{k['bas'][5:7]}–{k['bit'][8:10]}.{k['bit'][5:7]})" if k.get("bas") and k.get("bit") else "")
+            if o.get("kosul"):
+                kosul += f", {o['kosul']}"
+            if p[1]:
+                kosul += f", broşürdeki paket: {o['miktar'] or 'farklı boyut'} = {fiyat:.2f} TL"
+            hedef = olcekli or fiyat
+            cikti.append({"urun": u["id"], "market": k["kod"], "kaynak": "okatalog.com", "url": k["sayfa"], "pdf": k["pdf"],
+                          "baslik": baslik, "normal_fiyat": n if n and n > hedef else None, "firsat_fiyati": round(hedef, 2),
+                          "paket_fiyati": fiyat if p[1] else None, "farkli_boyut": bool(p[1]),
+                          "indirim_yuzde": round((1 - hedef / n) * 100) if n and n > hedef else None,
+                          "tur": "katalog", "kosul": kosul, "toplandi": zaman, "baslangic": k.get("bas"), "bitis": k.get("bit"),
+                          "katalog": f"{k['magaza']} {k.get('baslik', '')}".strip(),
+                          "dogrulama": "broşür resminden yapay zekâ ile okundu, broşürden kontrol et"})
+    return cikti
