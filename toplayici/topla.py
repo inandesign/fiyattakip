@@ -33,7 +33,25 @@ UA = "AkilliSepetFiyat/1.0 (kisisel kullanim; gunde 2 istek dalgasi)"
 MF_API = "https://api.marketfiyati.org.tr/api/v2"
 MF_BEKLE = float(os.environ.get("MF_BEKLE", "2"))        # saniye, istekler arasi
 AK_BEKLE = float(os.environ.get("AKAKCE_BEKLE", "45"))   # saniye, akakce istekleri arasi
-GECMIS_UZUNLUK = 60  # her urun-market icin son 60 olcum (30 gun)
+GECMIS_GUN = 75      # her urun-market icin son 75 gun tutulur (uygulama 60 gunluk ortalamaya bakar)
+GECMIS_SIK_GUN = 30  # son 30 gunde her olcum; daha eskilerde gunde tek nokta (o gunun en dusugu)
+
+
+def gecmis_kirp(seri, simdi):
+    """Seriyi 75 gune kirpar; 30 gunden eski gunleri gunun en dusuk fiyatina indirir."""
+    sinir = (simdi - timedelta(days=GECMIS_GUN)).strftime("%Y-%m-%d")
+    sik = (simdi - timedelta(days=GECMIS_SIK_GUN)).strftime("%Y-%m-%d")
+    yeni, gunluk = [], {}
+    for z, f in seri:
+        gun = z[:10]
+        if gun < sinir:
+            continue
+        if gun < sik:
+            if gun not in gunluk or f < gunluk[gun][1]:
+                gunluk[gun] = [z, f]
+        else:
+            yeni.append([z, f])
+    seri[:] = sorted(gunluk.values()) + yeni
 ANORMAL_ORAN = 0.4  # onceki olcume gore %40'tan fazla degisim incelemeye isaretlenir
 
 # Kaynaktaki market adini uygulamadaki market koduna cevirir.
@@ -904,7 +922,7 @@ def main():
                 seri = gecmis.setdefault(anahtar, {}).setdefault(uid, {}).setdefault(kod, [])
                 if not seri or seri[-1][0] != zaman:
                     seri.append([zaman, v["fiyat"]])
-                del seri[:-GECMIS_UZUNLUK]
+                gecmis_kirp(seri, simdi)
 
     for ad, tablo in cikti["sehirler"].items():
         isle(ad, tablo, onceki.get("sehirler", {}).get(ad, {}))
