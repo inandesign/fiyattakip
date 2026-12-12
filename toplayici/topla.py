@@ -43,6 +43,7 @@ MARKET_KODU = [
     ("gratis", "g"), ("watsons", "w"), ("rossmann", "r"),
     ("trendyol", "ty"), ("hepsiburada", "hb"), ("amazon", "az"), ("n11", "n1"),
     ("getir", "gt"), ("ozdilek", "o"), ("file", "f"), ("yunus", "y"),
+    ("bizim", "bt"), ("halkmar", "h"), ("duzpas", "d"),
 ]
 
 
@@ -435,12 +436,16 @@ MAGAZA_SITELERI = {
     "o": {"ad": "Özdilekteyim", "alan": "ozdilekteyim.com", "bolum": "site",
           "haritalar": ["https://www.ozdilekteyim.com/medias2/sitemap.xml"], "alt_filtre": r"product-",
           "urun_deseni": r"ozdilekteyim\.com/(?:market|magaza)/"},
+    "bt": {"ad": "Bizim Toptan", "alan": "bizimtoptan.com.tr", "bolum": "site",
+           "haritalar": ["https://www.bizimtoptan.com.tr/common/sitemapxmlbytype?type=Products"],
+           "urun_deseni": r"^https://www\.bizimtoptan\.com\.tr/[a-z0-9-]+$"},
 }
 # A101, CarrefourSA, Watsons site haritalari otomatik istemcilere 403 veriyor; BIM'in online katalogu yok.
 # Bunlar icin Market Fiyati (TUBITAK) ve brosurler kullanilir; erisim engeli asilmaya calisilmaz.
 MARKET_ALANI = {"a": "a101.com.tr", "b": "bim.com.tr", "s": "sokmarket.com.tr", "m": "migros.com.tr",
                 "c": "carrefoursa.com", "t": "tarimkredi.org.tr", "k": "hakmarexpress.com.tr",
-                "g": "gratis.com", "r": "rossmann.com.tr", "o": "ozdilekteyim.com"}
+                "g": "gratis.com", "r": "rossmann.com.tr", "o": "ozdilekteyim.com",
+                "bt": "bizimtoptan.com.tr", "y": "yunusonline.com"}
 SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
 
 
@@ -550,6 +555,14 @@ def _magaza_sayfasi(html):
             sonuc["stok"] = stok.group(1) == "true"
         bas = re.search(r'<h1[^>]*>([^<]{3,150})</h1>', html)
         sonuc["baslik"] = bas.group(1).strip() if bas else None
+        return sonuc
+    # Bizim Toptan: sayfaya gomulu ProductDataLayer {"id","name","price"} (+ oldPrice/specialPrice)
+    m = re.search(r'"ProductDataLayer"\s*:\s*\[\{"id":"\d+","name":"([^"]{3,200})","price":([\d.]+)', html)
+    if m and float(m.group(2)) > 0:
+        sonuc = {"fiyat": round(float(m.group(2)), 2), "baslik": m.group(1), "stok": None, "barkod": None}
+        eski = re.search(r'"oldPrice":([\d.]+)', html)
+        if eski and float(eski.group(1)) > sonuc["fiyat"]:
+            sonuc["liste_fiyati"] = float(eski.group(1))
         return sonuc
     # Genel: sayfadaki yapisal veride ilk TRY fiyati (Migros)
     m = re.search(r'"price"\s*:\s*"?([\d.]+)"?\s*,\s*"priceCurrency"\s*:\s*"TRY"', html)
