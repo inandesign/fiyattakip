@@ -413,6 +413,9 @@ MAGAZA_SITELERI = {
 }
 # A101, CarrefourSA, Watsons site haritalari otomatik istemcilere 403 veriyor; BIM'in online katalogu yok.
 # Bunlar icin Market Fiyati (TUBITAK) ve brosurler kullanilir; erisim engeli asilmaya calisilmaz.
+MARKET_ALANI = {"a": "a101.com.tr", "b": "bim.com.tr", "s": "sokmarket.com.tr", "m": "migros.com.tr",
+                "c": "carrefoursa.com", "t": "tarimkredi.org.tr", "k": "hakmarexpress.com.tr",
+                "g": "gratis.com", "r": "rossmann.com.tr", "o": "ozdilekteyim.com"}
 SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
 
 
@@ -649,7 +652,7 @@ def main():
     durum = {"marketfiyati": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []},
              "akakce": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}}
     cikti = {"guncelleme": zaman, "dilim": "sabah" if simdi.hour < 13 else "aksam",
-             "sehirler": {}, "cesitler": {}, "benzerler": {}, "inceleme": [], "bulunamadi": {}, "firsatlar": [], "site": {}, "online": {}, "eslesmeler": {}, "durum": durum}
+             "sehirler": {}, "cesitler": {}, "benzerler": {}, "inceleme": [], "bulunamadi": {}, "firsatlar": [], "yaklasik": {}, "baglantilar": {}, "site": {}, "online": {}, "eslesmeler": {}, "durum": durum}
 
     ardisik_hata = 0
     for sehir in sehirler:
@@ -745,6 +748,54 @@ def main():
 
     if os.environ.get("MAGAZALAR", "1") == "1":
         magaza_topla(urunler, cikti, durum, onceki, ak_adres, zaman)
+
+    # Yaklasik fiyat: hicbir kaynakta gercek fiyati bulunamayan urunler icin akakce urun sayfasindaki
+    # en dusuk-en yuksek piyasa fiyati (yapisal veri). Satici/sube belli degil; "yaklasik" diye ayri tutulur.
+    for u in urunler:
+        if any(u["id"] in t for t in cikti["sehirler"].values()) or u["id"] in cikti["online"] or u["id"] in cikti["site"]:
+            continue
+        adres = u.get("akakce") or ak_adres.get(u["id"])
+        if not adres:
+            continue
+        try:
+            html = istek(adres, json_mu=False, bekle_hatada=30, deneme=1)
+            for blok in re.findall(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', html, re.S):
+                try:
+                    v = json.loads(blok)
+                except ValueError:
+                    continue
+                for o in (v if isinstance(v, list) else [v]):
+                    t = (o or {}).get("offers") or {}
+                    alt, ust = t.get("lowPrice") or t.get("price"), t.get("highPrice")
+                    if alt:
+                        cikti["yaklasik"].setdefault("genel", {})[u["id"]] = {
+                            "min": float(alt), "max": float(ust) if ust else None, "medyan": None, "para": "TRY",
+                            "kaynak": "akakce.com", "toplandi": zaman, "sorgu": adres, "url": adres,
+                            "baslik": o.get("name"), "satici_sayisi": t.get("offerCount"), "teklifler": [],
+                            "not": "Yaklaşık piyasa fiyatı; satıcı ve stok doğrulanmadı"}
+                        print(f"yaklasik {u['id']}: {alt}-{ust} ({o.get('name')})", flush=True)
+                        break
+                if u["id"] in cikti["yaklasik"].get("genel", {}):
+                    break
+        except Exception as e:
+            print(f"yaklasik hatasi {u['id']}: {e}"[:200], flush=True)
+        time.sleep(AK_BEKLE)
+
+    # Her urun icin teyit baglantilari: Google Alisveris aramasi (kullanici tarayicida acar; otomatik okunmaz)
+    for u in urunler:
+        q = urllib.parse.quote_plus(" ".join(x for x in [u.get("marka"), u.get("ad"), u.get("boyut")] if x))
+        cikti["baglantilar"][u["id"]] = {"google_alisveris": f"https://www.google.com/search?tbm=shop&q={q}",
+                                        "akakce": u.get("akakce") or ak_adres.get(u["id"]) or None}
+    # Market Fiyati kayitlarinda urun adresi yok: marketin sitesinde o urunu arayan baglanti eklenir
+    for ad, tablo in cikti["sehirler"].items():
+        for uid, mk in tablo.items():
+            baslik = (cikti["eslesmeler"].get(uid) or {}).get("eslesen") or uid
+            for kod, v in mk.items():
+                if not v.get("url"):
+                    alan = MARKET_ALANI.get(kod)
+                    q = urllib.parse.quote_plus((f"site:{alan} " if alan else "") + baslik)
+                    v["url"] = f"https://www.google.com/search?q={q}"
+                    v["url_tur"] = "arama"
 
     # Kapsama: her urun icin gercek fiyat var mi, yoksa neden yok
     for u in urunler:
