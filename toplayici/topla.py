@@ -382,7 +382,8 @@ def akakce_bul(urun):
     html = istek(f"https://www.akakce.com/arama/?q={q}", json_mu=False, bekle_hatada=60, deneme=1)
     for yol in dict.fromkeys(AKAKCE_LINK.findall(html)):
         ad = yol.rsplit("/", 1)[-1].replace("en-ucuz-", "").split(",")[0].replace("-fiyati", "")
-        if puanla(dict(urun, ara=urun.get("ara") or urun["marka"]), ad.replace("-", " "), "") is not None:
+        # Adres icin boyut birebir tutmali (paket/set sayfalarini elemek icin)
+        if puanla(dict(urun, ara=urun.get("ara") or urun["marka"], boyut_kesin=True), ad.replace("-", " "), "") is not None:
             return yol if yol.startswith("http") else "https://www.akakce.com" + yol
     return ""
 
@@ -496,6 +497,9 @@ def main():
         if not u.get("akakce") and ak_adres.get(u["id"]):
             u["akakce"] = ak_adres[u["id"]]
     ak_urunler = [u for u in urunler if u.get("akakce", "").startswith("https://www.akakce.com/")]
+    # akakce sayfa ayristirmasi henuz dogrulanmadi (yanlis saticiya fiyat yazabiliyor): AKAKCE=1 olmadan fiyat alinmaz
+    if os.environ.get("AKAKCE") != "1":
+        ak_urunler = []
     for i, u in enumerate(ak_urunler):
         if i:
             time.sleep(AK_BEKLE)
