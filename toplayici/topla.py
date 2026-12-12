@@ -82,6 +82,16 @@ def miktarlar(s):
     return sonuc
 
 
+def boyut_yaz(m):
+    """('ml', 1500) -> '1,5 L'; ('g', 400) -> '400 g'; ('adet', 40) -> '40 adet'."""
+    if not m:
+        return None
+    tur, d = m
+    if tur in ("ml", "g") and d >= 1000:
+        return f"{d / 1000:g}".replace(".", ",") + (" L" if tur == "ml" else " kg")
+    return f"{d:g}".replace(".", ",") + {"ml": " ml", "g": " g", "adet": " adet", "yikama": " yıkama"}.get(tur, " " + tur)
+
+
 def miktar(s):
     """'3,2 L' -> ('ml', 3200). Bulamazsa None."""
     m = miktarlar(s)
@@ -248,20 +258,23 @@ def mf_ara(urun, sehir):
     bizim = miktar(urun.get("boyut", ""))
     olcek = (bizim[1] / onlarin[1]) if (fark and bizim and onlarin and onlarin[1]) else None
 
-    # Cesitler: ayni urunun diger boyutlari (en cok 8, boyuta gore sirali)
-    cesitler, gorulen = [], set()
+    # Cesitler: ayni urunun diger boyutlari. Ayni boyut (%3 tolerans) tek kayit; ana urunle ayni olcu turu.
+    ana_m = miktar(mf_baslik(en_iyi)) or miktar(urun.get("boyut", ""))
+    cesitler = []
     for (pc, c) in sorted(cesit_adaylari, key=lambda x: (x[0][2] or ("", 0))[1]):
-        if c.get("id") in gorulen:
+        m = miktar(mf_baslik(c))
+        if not m or (ana_m and m[0] != ana_m[0]):
             continue
         mk = mf_fiyatlar(c, izinli=izinli)
         if not mk:
             continue
-        gorulen.add(c.get("id"))
-        m = miktar(mf_baslik(c))
-        cesitler.append({"baslik": c.get("title"), "mf_id": c.get("id"),
-                         "boyut": c.get("refinedVolumeOrWeight") or (f"{m[1]:g} {m[0]}" if m else None),
-                         "miktar": list(m) if m else None,
-                         "marketler": {k: {"fiyat": v["fiyat"], "birim_fiyat": v["birim_fiyat"]} for k, v in mk.items()}})
+        ayni = next((x for x in cesitler if abs(x["miktar"][1] - m[1]) <= m[1] * 0.03), None)
+        if ayni is None:
+            ayni = {"baslik": c.get("title"), "mf_id": c.get("id"), "boyut": boyut_yaz(m), "miktar": list(m), "marketler": {}}
+            cesitler.append(ayni)
+        for k, v in mk.items():
+            if k not in ayni["marketler"] or v["fiyat"] < ayni["marketler"][k]["fiyat"]:
+                ayni["marketler"][k] = {"fiyat": v["fiyat"], "birim_fiyat": v["birim_fiyat"]}
         if len(cesitler) >= 8:
             break
     m_en = miktar(mf_baslik(en_iyi))
@@ -308,12 +321,20 @@ def mf_benzerler(urun, sehir, kendi_mf_idleri):
             continue
         kod, en = min(mk.items(), key=lambda x: x[1]["fiyat"])
         sonuc.append({"baslik": c.get("title"), "marka": c.get("brand"), "mf_id": c.get("id"),
-                      "boyut": c.get("refinedVolumeOrWeight") or (f"{m[1]:g} {m[0]}" if m else None),
+                      "boyut": boyut_yaz(m),
                       "miktar": list(m) if m else None, "market": kod, "fiyat": en["fiyat"],
                       "birim_tl": birim_tl(en["fiyat"], m), "birim": BIRIM_ADI.get(m[0]) if m else None,
                       "market_sayisi": len(mk)})
-    sonuc.sort(key=lambda x: (x["birim_tl"] is None, x["birim_tl"] or 0))
-    return sonuc[:8]
+    sonuc.sort(key=lambda x: (x["birim_tl"] is None, x["birim_tl"] or 0, x["fiyat"]))
+    tekil = []
+    for x in sonuc:  # ayni marka + ayni ad + ayni boyut (%3) tek kayit, en ucuzu kalir
+        ad = sade(re.sub(r"\d+(?:[.,]\d+)?\s*(?:ml|l|lt|g|gr|kg|adet)\b.*$", "", x["baslik"] or "", flags=re.I))
+        if any(sade(y["marka"] or "") == sade(x["marka"] or "") and y["_ad"] == ad and
+               (x["miktar"] and y["miktar"] and abs(x["miktar"][1] - y["miktar"][1]) <= x["miktar"][1] * 0.03)
+               for y in tekil):
+            continue
+        tekil.append(dict(x, _ad=ad))
+    return [{k: v for k, v in x.items() if k != "_ad"} for x in tekil[:8]]
 
 
 def kullanici_urunu(u):
