@@ -388,6 +388,137 @@ def akakce_bul(urun):
     return ""
 
 
+# ---------------- Kozmetik magaza siteleri (site haritasi + urun sayfasi) ----------------
+# Arama sayfalari robots.txt ile yasak; site haritasi ve urun sayfalari serbest. Bu yuzden urun adresleri
+# site haritasindan eslestirilir, fiyat urun sayfasindaki yapisal veriden (schema.org Product) okunur.
+MAGAZA_SITELERI = {
+    "g": {"ad": "Gratis", "haritalar": ["https://www.gratis.com/sitemap/Product-tr-TRY.xml"],
+          "urun_deseni": r"-p-\d+$"},
+    "r": {"ad": "Rossmann", "haritalar": ["https://www.rossmann.com.tr/media/sitemap/sitemap.xml"],
+          "urun_deseni": r"\.html$|/[a-z0-9-]+-p\d+$|^https://www\.rossmann\.com\.tr/[a-z0-9-]+$"},
+}
+SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
+
+
+def site_haritasi(url, derinlik=0):
+    xml = istek(url, json_mu=False, bekle_hatada=10, deneme=2)
+    loclar = re.findall(r"<loc>\s*([^<]+?)\s*</loc>", xml)
+    if "<sitemapindex" in xml and derinlik < 2:
+        sonuc = []
+        for alt in loclar[:30]:
+            try:
+                sonuc += site_haritasi(alt, derinlik + 1)
+            except Exception as e:
+                print(f"site haritasi hatasi {alt}: {e}"[:200], flush=True)
+            time.sleep(1)
+        return sonuc
+    return loclar
+
+
+def magaza_eslestir(urun, adresler):
+    """Site haritasindaki adres adlarindan urune uyanlar: (puan, boyut_farki, adres), en iyisi once."""
+    adaylar = []
+    for adres in adresler:
+        ad = adres.rstrip("/").rsplit("/", 1)[-1]
+        ad = re.sub(r"-p-?\d+$|\.html$", "", ad).replace("-", " ")
+        p = puanla(urun, ad, "")
+        if p is not None and p[0] >= 0.6:
+            adaylar.append((p[1], -p[0], adres))
+    adaylar.sort()
+    return adaylar
+
+
+def magaza_sayfasi(html):
+    """Urun sayfasindan fiyat, stok, ad ve (varsa) kart/kampanya fiyati."""
+    for blok in re.findall(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', html, re.S):
+        try:
+            v = json.loads(blok)
+        except ValueError:
+            continue
+        for o in (v if isinstance(v, list) else v.get("@graph", [v]) if isinstance(v, dict) else []):
+            if not isinstance(o, dict) or o.get("@type") != "Product":
+                continue
+            teklif = o.get("offers") or {}
+            if isinstance(teklif, list):
+                teklif = teklif[0] if teklif else {}
+            try:
+                fiyat = float(teklif.get("price") or teklif.get("lowPrice"))
+            except (TypeError, ValueError):
+                continue
+            sonuc = {"fiyat": round(fiyat, 2), "baslik": o.get("name"),
+                     "stok": None if not teklif.get("availability") else "InStock" in str(teklif.get("availability")),
+                     "barkod": o.get("gtin13") or o.get("gtin") or None}
+            # Kart/kampanya fiyati: yalniz bu urunun fiyat blogunda (normalPrice = sayfa fiyati) aranir
+            blok = re.search(r'(?:normalPrice|discountedPrice)\\?"\s*:\s*' + str(round(fiyat * 100)) + r'\b(.{0,600})', html, re.S)
+            ic = blok.group(1) if blok else ""
+            kart = re.search(r'promotionPrice\\?"\s*:\s*(\d+)', ic)
+            metin = re.search(r'discountedText\\?"\s*:\s*\\?"([^"\\]{2,40})', ic)
+            if kart and 0 < int(kart.group(1)) / 100 < fiyat:
+                sonuc["kart_fiyati"] = int(kart.group(1)) / 100
+                sonuc["kart_kosulu"] = metin.group(1) if metin else "uyelik/kampanya kosullu"
+            return sonuc
+    return None
+
+
+def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek):
+    for kod, site in MAGAZA_SITELERI.items():
+        kaynak = site["ad"].lower()
+        d = durum.setdefault(kaynak, {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []})
+        try:
+            adresler = []
+            for h in site["haritalar"]:
+                adresler += site_haritasi(h)
+            adresler = [a for a in dict.fromkeys(adresler) if re.search(site["urun_deseni"], a)]
+            print(f"{site['ad']}: site haritasinda {len(adresler)} urun adresi", flush=True)
+        except Exception as e:
+            d["hata"] += 1
+            d["hatalar"].append(f"site haritasi: {e}"[:200])
+            print(f"{site['ad']} site haritasi alinamadi: {e}"[:200], flush=True)
+            continue
+        if not adresler:
+            continue
+        for u in urunler:
+            eslesme = magaza_eslestir(u, adresler)
+            if not eslesme:
+                d["bulunamadi"] += 1
+                cikti["bulunamadi"].setdefault(u["id"], {})[kaynak] = "sitede uyan urun yok"
+                continue
+            fark, eksi_puan, adres = eslesme[0]
+            try:
+                html = istek(adres, json_mu=False, bekle_hatada=10, deneme=2)
+                r = magaza_sayfasi(html)
+            except Exception as e:
+                d["hata"] += 1
+                if len(d["hatalar"]) < 10:
+                    d["hatalar"].append(f"{u['id']}: {e}"[:200])
+                eski = (onceki.get("online", {}).get(u["id"]) or {}).get(kod)
+                if eski:
+                    cikti["online"].setdefault(u["id"], {})[kod] = dict(eski, eski=True, durum="erisilemedi")
+                time.sleep(SITE_BEKLE)
+                continue
+            time.sleep(SITE_BEKLE)
+            if not r:
+                d["bulunamadi"] += 1
+                cikti["bulunamadi"].setdefault(u["id"], {})[kaynak] = "urun sayfasinda fiyat okunamadi"
+                continue
+            d["basarili"] += 1
+            bizim = miktar(u.get("boyut", ""))
+            onlarin = miktar(r.get("baslik") or adres.replace("-", " "))
+            v = {"fiyat": r["fiyat"], "kaynak": site["ad"].lower() + ".com", "kanal": "online", "url": adres,
+                 "baslik": r.get("baslik"), "stok": r.get("stok"),
+                 "guven": "yuksek" if fark == 0 and u.get("zorunlu") else "orta"}
+            for k in ("kart_fiyati", "kart_kosulu"):
+                if r.get(k):
+                    v[k] = r[k]
+            if fark and bizim and onlarin and bizim[0] == onlarin[0] and onlarin[1]:
+                v["paket_fiyati"] = v["fiyat"]
+                v["fiyat"] = round(v["fiyat"] * bizim[1] / onlarin[1], 2)
+                v["farkli_boyut"] = f"{onlarin[1]:g} {onlarin[0]}"
+            cikti["online"].setdefault(u["id"], {})[kod] = v
+            print(f"{site['ad']} {u['id']}: {r.get('baslik')} -> {r['fiyat']} TL" +
+                  (f" (kart {r['kart_fiyati']})" if r.get("kart_fiyati") else ""), flush=True)
+
+
 # ---------------- ana akis ----------------
 
 def oku(yol, varsayilan):
@@ -428,7 +559,7 @@ def main():
     durum = {"marketfiyati": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []},
              "akakce": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}}
     cikti = {"guncelleme": zaman, "dilim": "sabah" if simdi.hour < 13 else "aksam",
-             "sehirler": {}, "cesitler": {}, "benzerler": {}, "inceleme": [], "online": {}, "eslesmeler": {}, "durum": durum}
+             "sehirler": {}, "cesitler": {}, "benzerler": {}, "inceleme": [], "bulunamadi": {}, "online": {}, "eslesmeler": {}, "durum": durum}
 
     ardisik_hata = 0
     for sehir in sehirler:
@@ -478,6 +609,7 @@ def main():
                     "kullanici_urunu": bool(u.get("kullanici"))})
             else:
                 durum["marketfiyati"]["bulunamadi"] += 1
+                cikti["bulunamadi"].setdefault(u["id"], {})["marketfiyati"] = f"{ad}: uyan urun yok"
             time.sleep(MF_BEKLE)
         print(f"{ad}: {len(sehir_cikti)}/{len(urunler)} urun", flush=True)
 
@@ -520,6 +652,19 @@ def main():
             print(f"akakce {u['id']}: " + ", ".join(f"{k} {v['fiyat']}" for k, v in r.items()), flush=True)
         else:
             durum["akakce"]["bulunamadi"] += 1
+
+    if os.environ.get("MAGAZALAR", "1") == "1":
+        magaza_topla(urunler, cikti, durum, onceki, ak_adres)
+
+    # Kapsama: her urun icin gercek fiyat var mi, yoksa neden yok
+    for u in urunler:
+        var = any(u["id"] in t for t in cikti["sehirler"].values()) or u["id"] in cikti["online"]
+        if not var:
+            cikti["bulunamadi"].setdefault(u["id"], {}).setdefault("marketfiyati", "Market Fiyati'nda uyan urun yok")
+    cikti["kapsama"] = {"toplam": len(urunler),
+                        "gercek_fiyatli": sum(1 for u in urunler if any(u["id"] in t for t in cikti["sehirler"].values())
+                                              or u["id"] in cikti["online"])}
+    print("Kapsama:", cikti["kapsama"], flush=True)
 
     # Onceki olcumu ekle (uygulamadaki yukari/asagi oklar icin) ve gecmisi guncelle.
     def isle(anahtar, tablo, onceki_tablo):
