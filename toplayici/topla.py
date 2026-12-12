@@ -441,8 +441,42 @@ def magaza_eslestir(urun, adresler):
     return adaylar
 
 
+FIRSAT_RE = re.compile(
+    r"((?:sepette|money(?:\s*kart)?\s*ile|kart(?:'?l[ıi])?\s*ile|hafta\s*sonu(?:na)?\s*(?:özel)?|kampanya\s*fiyat[ıi]|"
+    r"2\.?\s*[üu]r[üu]ne?|[0-9]+\s*al\s*[0-9]+\s*öde|üye(?:lere)?\s*özel)[^<>]{0,50}?)"
+    r"(\d{1,3}(?:\.\d{3})*,\d{2})\s*(?:TL|₺)", re.I)
+
+
+def firsat_metinleri(html, fiyat):
+    """Urun sayfasinin ust kismindaki 'Sepette 89,90 TL', 'Money ile ...', 'Kart ile ...' gibi ikinci fiyatlar."""
+    bas = html.find("<h1")
+    if bas < 0:
+        return []
+    metin = re.sub(r"<[^>]+>", " ", html[bas:bas + 25000])
+    metin = re.sub(r"\s+", " ", metin)
+    sonuc, gorulen = [], set()
+    for kosul, f in FIRSAT_RE.findall(metin):
+        deger = tl_sayi(f)
+        if not (0 < deger < fiyat) or deger < fiyat * 0.2 or deger in gorulen:
+            continue
+        gorulen.add(deger)
+        k = kosul.strip().lower()
+        tur = ("sepette" if "sepette" in k else "kart" if ("kart" in k or "money" in k or "üye" in k)
+               else "hafta_sonu" if "hafta" in k else "coklu_alim" if ("al" in k and "öde" in k) or "ürün" in k
+               else "kampanya")
+        sonuc.append({"fiyat": deger, "tur": tur, "kosul": kosul.strip()[:60]})
+    return sonuc[:3]
+
+
 def magaza_sayfasi(html):
-    """Urun sayfasindan fiyat, stok, ad ve (varsa) kart/kampanya fiyati."""
+    """Urun sayfasindan fiyat, stok, ad, (varsa) kart/kampanya fiyati ve diger ikinci fiyatlar."""
+    r = _magaza_sayfasi(html)
+    if r:
+        r["firsatlar"] = firsat_metinleri(html, r["fiyat"])
+    return r
+
+
+def _magaza_sayfasi(html):
     for blok in re.findall(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', html, re.S):
         try:
             v = json.loads(blok)
@@ -494,7 +528,7 @@ def magaza_sayfasi(html):
     return None
 
 
-def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek):
+def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
     for kod, site in MAGAZA_SITELERI.items():
         kaynak = site["ad"].lower()
         d = durum.setdefault(kaynak, {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []})
@@ -549,6 +583,25 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek):
                 v["fiyat"] = round(v["fiyat"] * bizim[1] / onlarin[1], 2)
                 v["farkli_boyut"] = f"{onlarin[1]:g} {onlarin[0]}"
             cikti[site["bolum"]].setdefault(u["id"], {})[kod] = v
+            normal = v.get("paket_fiyati") or r["fiyat"]
+            adaylar = []
+            if r.get("kart_fiyati"):
+                adaylar.append({"fiyat": r["kart_fiyati"], "tur": "kart", "kosul": r.get("kart_kosulu") or "Kart ile"})
+            if r.get("liste_fiyati"):
+                adaylar.append({"fiyat": r["fiyat"], "tur": "indirim", "kosul": f"İndirimli (liste {r['liste_fiyati']:.2f} TL)",
+                                "normal": r["liste_fiyati"]})
+            adaylar += r.get("firsatlar") or []
+            gor = set()
+            for f in adaylar:
+                if f["fiyat"] in gor:
+                    continue
+                gor.add(f["fiyat"])
+                n = f.get("normal") or normal
+                cikti["firsatlar"].append({"urun": u["id"], "market": kod, "kaynak": site["alan"], "url": adres,
+                                           "baslik": r.get("baslik"), "normal_fiyat": n, "firsat_fiyati": f["fiyat"],
+                                           "indirim_yuzde": round((1 - f["fiyat"] / n) * 100) if n else None,
+                                           "tur": f["tur"], "kosul": f["kosul"], "toplandi": zaman,
+                                           "bitis": None, "dogrulama": "sayfadan okundu"})
             print(f"{site['ad']} {u['id']}: {r.get('baslik')} -> {r['fiyat']} TL" +
                   (f" (kart {r['kart_fiyati']})" if r.get("kart_fiyati") else ""), flush=True)
 
@@ -593,7 +646,7 @@ def main():
     durum = {"marketfiyati": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []},
              "akakce": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}}
     cikti = {"guncelleme": zaman, "dilim": "sabah" if simdi.hour < 13 else "aksam",
-             "sehirler": {}, "cesitler": {}, "benzerler": {}, "inceleme": [], "bulunamadi": {}, "site": {}, "online": {}, "eslesmeler": {}, "durum": durum}
+             "sehirler": {}, "cesitler": {}, "benzerler": {}, "inceleme": [], "bulunamadi": {}, "firsatlar": [], "site": {}, "online": {}, "eslesmeler": {}, "durum": durum}
 
     ardisik_hata = 0
     for sehir in sehirler:
@@ -688,7 +741,7 @@ def main():
             durum["akakce"]["bulunamadi"] += 1
 
     if os.environ.get("MAGAZALAR", "1") == "1":
-        magaza_topla(urunler, cikti, durum, onceki, ak_adres)
+        magaza_topla(urunler, cikti, durum, onceki, ak_adres, zaman)
 
     # Kapsama: her urun icin gercek fiyat var mi, yoksa neden yok
     for u in urunler:
