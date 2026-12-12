@@ -1,0 +1,51 @@
+name: Fiyat topla
+
+on:
+  schedule:
+    # GitHub saatleri UTC'dir. Turkiye = UTC+3
+    - cron: "0 5 * * *"    # 08:00 Turkiye
+    - cron: "0 15 * * *"   # 18:00 Turkiye
+  workflow_dispatch:        # Actions sekmesinden "Run workflow" ile elle calistirma
+    inputs:
+      urunler:
+        description: "Yalniz bu urunler (virgulle id, bos = hepsi)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fiyat-topla
+  cancel-in-progress: false
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Fiyatlari topla
+        env:
+          YALNIZ_URUN: ${{ github.event.inputs.urunler }}
+        run: python toplayici/topla.py
+
+      - name: Sonucu kaydet
+        run: |
+          git config user.name "fiyat-botu"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veri/
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"; exit 0
+          fi
+          git commit -m "Fiyatlar: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep 5
+          done
+          exit 1
