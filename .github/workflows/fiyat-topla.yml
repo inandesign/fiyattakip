@@ -44,13 +44,16 @@ jobs:
         run: |
           git config user.name "fiyat-botu"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add veri/
-          if git diff --cached --quiet; then
-            echo "Degisiklik yok"; exit 0
-          fi
-          git commit -m "Fiyatlar: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
           for i in 1 2 3; do
-            git pull --rebase --quiet && git push && exit 0
+            # Yalniz veri/ klasorunu en guncel ana dalin ustune yaz (kod dosyalarina dokunmadan)
+            git fetch -q origin main
+            git reset -q origin/main
+            git add veri/
+            if git diff --cached --quiet; then
+              echo "Degisiklik yok"; exit 0
+            fi
+            git commit -q -m "Fiyatlar: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
+            git push -q origin HEAD:main && exit 0
             sleep 5
           done
           exit 1

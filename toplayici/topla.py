@@ -120,7 +120,7 @@ def puanla(urun, baslik, marka):
     return round(oran + (0.2 if fark == 0 else 0), 3), (fark if fark is not None else 0.5), onlarin
 
 
-def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True):
+def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True, kabul=None):
     son = None
     for i in range(deneme):
         try:
@@ -128,7 +128,7 @@ def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True):
             r = urllib.request.Request(url, data=govde, headers={
                 "User-Agent": UA,
                 "Content-Type": "application/json",
-                "Accept": "application/json" if json_mu else "text/html",
+                "Accept": kabul or ("application/json" if json_mu else "text/html,application/xhtml+xml,*/*;q=0.8"),
                 "Accept-Language": "tr-TR,tr;q=0.9",
             })
             with urllib.request.urlopen(r, timeout=20) as yanit:
@@ -420,7 +420,7 @@ SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
 
 
 def site_haritasi(url, derinlik=0, alt_filtre=None):
-    xml = istek(url, json_mu=False, bekle_hatada=10, deneme=2)
+    xml = istek(url, json_mu=False, bekle_hatada=10, deneme=2, kabul="application/xml,text/xml,*/*")
     loclar = re.findall(r"<loc>\s*([^<]+?)\s*</loc>", xml)
     if "<sitemapindex" in xml and derinlik < 2:
         sonuc = []
@@ -574,6 +574,12 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
             if not r:
                 d["bulunamadi"] += 1
                 cikti["bulunamadi"].setdefault(u["id"], {})[kaynak] = "urun sayfasinda fiyat okunamadi"
+                continue
+            # Sayfadaki urun adi da urune uymali (adres adi yaniltici olabilir)
+            if r.get("baslik") and puanla(dict(u, boyut_kesin=False), r["baslik"], "") is None:
+                d["bulunamadi"] += 1
+                cikti["bulunamadi"].setdefault(u["id"], {})[kaynak] = f"sayfadaki urun uymadi: {r['baslik'][:60]}"
+                print(f"{site['ad']} {u['id']}: sayfa uymadi ({r['baslik'][:60]})", flush=True)
                 continue
             d["basarili"] += 1
             bizim = miktar(u.get("boyut", ""))
