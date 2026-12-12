@@ -13,6 +13,9 @@ for u in sys.argv[1].split(","):
     except Exception as e:
         print("hata", e); continue
     print("boy", len(h), "loc", len(re.findall(r"<loc>", h)), re.findall(r"<loc>\s*([^<]+?)\s*</loc>", h)[:3])
+    for k in [a[7:] for a in sys.argv[2].split(",") if a.startswith("BAGLAM:")]:
+        i = h.find(k)
+        print("BAGLAM", k, re.sub(r"\s+", " ", h[max(0, i - 2500):i + 800]) if i >= 0 else "yok")
     for k in (sys.argv[2].split(",") if len(sys.argv) > 2 else ["price", "Price", "fiyat", "TL", "₺"]):
         print(k, [m for m in re.findall(r'.{70}' + re.escape(k) + r'.{50}', h)][:4])
     print("linkler", sorted(set(re.findall(r'href="([^"]*(?:katalog|brosur|incele)[^"]*)"', h)))[:40])
