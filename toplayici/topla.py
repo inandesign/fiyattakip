@@ -874,6 +874,7 @@ def main():
     yaz(fiyat_yolu, cikti)
     yaz(gecmis_yolu, gecmis)
     yaz(ak_yolu, ak_adres)
+    open("/tmp/topla-yazdi", "w").write("1")  # is akisi yalniz bu isaret varsa kaydeder
 
 
 if __name__ == "__main__":
