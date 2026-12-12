@@ -31,6 +31,7 @@ MF_API = "https://api.marketfiyati.org.tr/api/v2"
 MF_BEKLE = float(os.environ.get("MF_BEKLE", "2"))        # saniye, istekler arasi
 AK_BEKLE = float(os.environ.get("AKAKCE_BEKLE", "45"))   # saniye, akakce istekleri arasi
 GECMIS_UZUNLUK = 60  # her urun-market icin son 60 olcum (30 gun)
+ANORMAL_ORAN = 0.4  # onceki olcume gore %40'tan fazla degisim incelemeye isaretlenir
 
 # Kaynaktaki market adini uygulamadaki market koduna cevirir.
 MARKET_KODU = [
@@ -150,7 +151,8 @@ def mf_fiyatlar(icerik, olcek=None):
             continue
         if kod not in marketler or fiyat < marketler[kod].get("paket_fiyati", marketler[kod]["fiyat"]):
             v = {"fiyat": round(float(fiyat), 2), "sube": d.get("depotName"),
-                 "birim_fiyat": d.get("unitPrice"), "zaman": d.get("indexTime"), "kaynak": "marketfiyati"}
+                 "birim_fiyat": d.get("unitPrice"), "zaman": d.get("indexTime"), "kaynak": "marketfiyati",
+                 "kanal": "market"}
             if olcek:
                 # Paket boyutu farkli: fiyati bizim boyuta gore olcekle (birim fiyat esitligi)
                 v["paket_fiyati"] = v["fiyat"]
@@ -231,7 +233,9 @@ def mf_ara(urun, sehir):
                          "marketler": {k: {"fiyat": v["fiyat"], "birim_fiyat": v["birim_fiyat"]} for k, v in mk.items()}})
         if len(cesitler) >= 8:
             break
+    m_en = miktar(mf_baslik(en_iyi))
     return {"eslesen": en_iyi.get("title"), "mf_id": en_iyi.get("id"), "puan": puan,
+            "miktar": list(m_en) if m_en else None,
             "farkli_boyut": bool(olcek), "marketler": mf_fiyatlar(en_iyi, olcek), "cesitler": cesitler}
 
 
@@ -325,7 +329,7 @@ def akakce_coz(html):
             continue
         f = tl_sayi(fiyatlar[0])
         if f > 0 and (kod not in sonuc or f < sonuc[kod]["fiyat"]):
-            sonuc[kod] = {"fiyat": round(f, 2), "kaynak": "akakce"}
+            sonuc[kod] = {"fiyat": round(f, 2), "kaynak": "akakce", "kanal": "online"}
     # Yedek: sayfadaki yapisal veri (en dusuk fiyat)
     if not sonuc:
         for blok in re.findall(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', html, re.S):
@@ -395,7 +399,7 @@ def main():
     durum = {"marketfiyati": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []},
              "akakce": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}}
     cikti = {"guncelleme": zaman, "dilim": "sabah" if simdi.hour < 13 else "aksam",
-             "sehirler": {}, "cesitler": {}, "benzerler": {}, "online": {}, "eslesmeler": {}, "durum": durum}
+             "sehirler": {}, "cesitler": {}, "benzerler": {}, "inceleme": [], "online": {}, "eslesmeler": {}, "durum": durum}
 
     ardisik_hata = 0
     for sehir in sehirler:
@@ -406,7 +410,7 @@ def main():
                 r = None
                 eski = (onceki.get("sehirler", {}).get(ad, {}) or {}).get(u["id"])
                 if eski:
-                    sehir_cikti[u["id"]] = {k: dict(v, eski=True) for k, v in eski.items()}
+                    sehir_cikti[u["id"]] = {k: dict(v, eski=True, durum="erisilemedi") for k, v in eski.items()}
                 continue
             try:
                 r = mf_ara(u, sehir)
@@ -419,7 +423,7 @@ def main():
                     durum["marketfiyati"]["hatalar"].append(f"{ad}/{u['id']}: {e}"[:200])
                 eski = (onceki.get("sehirler", {}).get(ad, {}) or {}).get(u["id"])
                 if eski:
-                    sehir_cikti[u["id"]] = {k: dict(v, eski=True) for k, v in eski.items()}
+                    sehir_cikti[u["id"]] = {k: dict(v, eski=True, durum="erisilemedi") for k, v in eski.items()}
                 time.sleep(MF_BEKLE)
                 continue
             if r and r["marketler"]:
@@ -436,8 +440,12 @@ def main():
                         cikti["benzerler"].setdefault(ad, {})[u["id"]] = bz
                 except Exception as e:
                     print(f"benzer hatasi {ad}/{u['id']}: {e}"[:200], flush=True)
-                cikti["eslesmeler"].setdefault(u["id"], {"eslesen": r["eslesen"], "mf_id": r["mf_id"],
-                                                         "puan": r["puan"], "farkli_boyut": r["farkli_boyut"]})
+                cikti["eslesmeler"].setdefault(u["id"], {
+                    "eslesen": r["eslesen"], "mf_id": r["mf_id"], "puan": r["puan"],
+                    "guven": "kesin" if (u.get("mf_id") or u.get("barkod")) else ("yuksek" if r["puan"] >= 1.1 and not r["farkli_boyut"] else ("orta" if r["puan"] >= 0.8 else "dusuk")),
+                    "eslesme_turu": "farkli_ambalaj" if r["farkli_boyut"] else "ayni_urun",
+                    "miktar": r.get("miktar"), "barkod": u.get("barkod") or None,
+                    "kullanici_urunu": bool(u.get("kullanici"))})
             else:
                 durum["marketfiyati"]["bulunamadi"] += 1
             time.sleep(MF_BEKLE)
@@ -471,7 +479,7 @@ def main():
                 durum["akakce"]["hatalar"].append(f"{u['id']}: {e}"[:200])
             eski = onceki.get("online", {}).get(u["id"])
             if eski:
-                cikti["online"][u["id"]] = {k: dict(v, eski=True) for k, v in eski.items()}
+                cikti["online"][u["id"]] = {k: dict(v, eski=True, durum="erisilemedi") for k, v in eski.items()}
             continue
         if r:
             durum["akakce"]["basarili"] += 1
@@ -485,13 +493,22 @@ def main():
         for uid, mk in tablo.items():
             for kod, v in mk.items():
                 o = (onceki_tablo.get(uid) or {}).get(kod)
-                if o and not v.get("eski"):
-                    v["onceki"] = o.get("fiyat")
-                if not v.get("eski"):
-                    seri = gecmis.setdefault(anahtar, {}).setdefault(uid, {}).setdefault(kod, [])
-                    if not seri or seri[-1][0] != zaman:
-                        seri.append([zaman, v["fiyat"]])
-                    del seri[:-GECMIS_UZUNLUK]
+                if v.get("eski"):
+                    # Erisilemedi: son bilinen fiyat, ilk gozlem zamaniyla birlikte korunur
+                    v.setdefault("toplandi", (o or {}).get("toplandi"))
+                    continue
+                v["toplandi"] = zaman
+                v["sehir"] = anahtar
+                if o and isinstance(o.get("fiyat"), (int, float)):
+                    v["onceki"] = o["fiyat"]
+                    if o["fiyat"] > 0 and abs(v["fiyat"] - o["fiyat"]) / o["fiyat"] > ANORMAL_ORAN:
+                        v["anormal"] = True
+                        cikti["inceleme"].append({"sehir": anahtar, "urun": uid, "market": kod,
+                                                  "onceki": o["fiyat"], "yeni": v["fiyat"]})
+                seri = gecmis.setdefault(anahtar, {}).setdefault(uid, {}).setdefault(kod, [])
+                if not seri or seri[-1][0] != zaman:
+                    seri.append([zaman, v["fiyat"]])
+                del seri[:-GECMIS_UZUNLUK]
 
     for ad, tablo in cikti["sehirler"].items():
         isle(ad, tablo, onceki.get("sehirler", {}).get(ad, {}))
