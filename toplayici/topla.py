@@ -101,6 +101,9 @@ def puanla(urun, baslik, marka):
     for z in urun.get("zorunlu", []):
         if not any(sade(alt) in metin for alt in z.split("|")):
             return None
+    for h in urun.get("haric", []):
+        if sade(h) in metin:
+            return None
     bizim = miktar(urun.get("boyut", ""))
     fark, onlarin = None, None
     for tur, deger in miktarlar(baslik):
