@@ -1,0 +1,17 @@
+name: Kesif (deneme)
+on:
+  workflow_dispatch:
+    inputs:
+      ara:
+        description: "Aranacak kelimeler (bosluklu)"
+        default: "piu marvis bee-beauty"
+jobs:
+  kesif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python toplayici/kesif.py ${{ github.event.inputs.ara }}
