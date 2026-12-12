@@ -13,6 +13,7 @@ Kaynaklar:
 
 Yalniz Python standart kutuphanesi kullanir; kurulum gerekmez.
 """
+import html as htmlmod
 import json
 import os
 import re
@@ -577,7 +578,7 @@ def _magaza_sayfasi(html):
     # Bizim Toptan: sayfaya gomulu ProductDataLayer {"id","name","price"} (+ oldPrice/specialPrice)
     m = re.search(r'"ProductDataLayer"\s*:\s*\[\{"id":"\d+","name":"([^"]{3,200})","price":([\d.]+)', html)
     if m and float(m.group(2)) > 0:
-        sonuc = {"fiyat": round(float(m.group(2)), 2), "baslik": m.group(1), "stok": None, "barkod": None}
+        sonuc = {"fiyat": round(float(m.group(2)), 2), "baslik": htmlmod.unescape(m.group(1)), "stok": None, "barkod": None}
         eski = re.search(r'"oldPrice":([\d.]+)', html)
         if eski and float(eski.group(1)) > sonuc["fiyat"]:
             sonuc["liste_fiyati"] = float(eski.group(1))
