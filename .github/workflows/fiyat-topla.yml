@@ -8,7 +8,11 @@ on:
   workflow_dispatch:        # Actions sekmesinden "Run workflow" ile elle calistirma
     inputs:
       urunler:
-        description: "Yalniz bu urunler (virgulle id, bos = hepsi)"
+        description: "Deneme: yalniz bu urunler, kaydetmez (virgulle id, bos = hepsi)"
+        required: false
+        default: ""
+      ayikla:
+        description: "Deneme: bulunamayan urunlerin adaylarini yazdir, kaydetmez (1 = evet)"
         required: false
         default: ""
 
@@ -33,6 +37,7 @@ jobs:
       - name: Fiyatlari topla
         env:
           YALNIZ_URUN: ${{ github.event.inputs.urunler }}
+          AYIKLA: ${{ github.event.inputs.ayikla }}
         run: python toplayici/topla.py
 
       - name: Sonucu kaydet

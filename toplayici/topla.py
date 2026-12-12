@@ -71,14 +71,19 @@ BIRIM = {"l": ("ml", 1000), "lt": ("ml", 1000), "litre": ("ml", 1000), "ml": ("m
          "rulo": ("adet", 1), "li": ("adet", 1), "yikama": ("yikama", 1), "yaprak": ("adet", 1)}
 
 
+def miktarlar(s):
+    """'36 Yikama 5.5 Kg' -> [('yikama', 36), ('g', 5500)]."""
+    sonuc = []
+    for m in re.finditer(r"(\d+(?:[.,]\d+)?)\s*(lt|litre|l|ml|kg|gr|g|adet|rulo|li|lu|yikama|yaprak)\b", sade(s)):
+        tur, carpan = BIRIM[m.group(2)]
+        sonuc.append((tur, round(float(m.group(1).replace(",", ".")) * carpan, 1)))
+    return sonuc
+
+
 def miktar(s):
     """'3,2 L' -> ('ml', 3200). Bulamazsa None."""
-    m = re.search(r"(\d+(?:[.,]\d+)?)\s*(lt|litre|l|ml|kg|gr|g|adet|rulo|li|lu|yikama|yaprak)\b", sade(s))
-    if not m:
-        return None
-    sayi = float(m.group(1).replace(",", "."))
-    tur, carpan = BIRIM[m.group(2)]
-    return tur, round(sayi * carpan, 1)
+    m = miktarlar(s)
+    return m[0] if m else None
 
 
 def puanla(urun, baslik, marka):
@@ -91,12 +96,12 @@ def puanla(urun, baslik, marka):
         if sade(z) not in metin:
             return None
     bizim = miktar(urun.get("boyut", ""))
-    onlarin = miktar(baslik)
     boyut_tamam = None
-    if bizim and onlarin and bizim[0] == onlarin[0]:
-        if abs(bizim[1] - onlarin[1]) > max(1, bizim[1] * 0.03):
-            return None
-        boyut_tamam = True
+    for tur, deger in miktarlar(baslik):
+        if bizim and tur == bizim[0]:
+            if abs(bizim[1] - deger) > max(1, bizim[1] * 0.03):
+                return None
+            boyut_tamam = True
     ara = kelimeler(urun["ara"])
     oran = sum(1 for k in ara if k in metin) / max(1, len(ara))
     return round(oran + (0.2 if boyut_tamam else 0), 3)
@@ -147,6 +152,9 @@ def mf_ara(urun, sehir):
             continue
         adaylar.append((p, c))
     if not adaylar:
+        if os.environ.get("AYIKLA"):
+            for c in ((yanit or {}).get("content") or [])[:4]:
+                print(f"  aday {urun['id']}: {c.get('brand')} | {c.get('title')} | {c.get('refinedVolumeOrWeight')}", flush=True)
         return None
     adaylar.sort(key=lambda x: -x[0])
     puan, en_iyi = adaylar[0]
@@ -325,6 +333,9 @@ def main():
     if toplam == 0 and urunler:
         print("Hic fiyat toplanamadi; eski dosyalar korunuyor.", file=sys.stderr)
         sys.exit(1)
+    if yalniz or os.environ.get("AYIKLA"):
+        print("Deneme calismasi: dosyalar degistirilmedi.")
+        return
     yaz(fiyat_yolu, cikti)
     yaz(gecmis_yolu, gecmis)
 
