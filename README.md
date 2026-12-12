@@ -1,2 +1,56 @@
-# fiyattakip
-follow the prices for online marketting
+# Fiyat takip (Akıllı Sepet)
+
+Bu depo, Akıllı Sepet uygulaması için market fiyatlarını **her gün 08:00 ve 18:00'de** (Türkiye saati) otomatik toplar. Uygulama fiyatları buradan okur. Sunucu, ücret ya da şifre gerekmez; işi GitHub'ın ücretsiz "Actions" özelliği yapar.
+
+## Nasıl çalışır
+
+1. GitHub, saat gelince `.github/workflows/fiyat-topla.yml` dosyasındaki işi başlatır.
+2. İş, `urunler.json` içindeki her ürünü `sehirler.json` içindeki her şehir için arar.
+3. Bulunan fiyatlar `veri/fiyatlar.json` dosyasına, geçmiş fiyatlar `veri/gecmis.json` dosyasına yazılır.
+4. Uygulama açılınca bu dosyayı okur; bulunan fiyatlar örnek fiyatların yerine geçer.
+
+Fiyat kaynakları:
+- **Market Fiyatı** (TÜBİTAK, marketfiyati.org.tr): A101, BİM, ŞOK, Migros, CarrefourSA, Tarım Kredi, Hakmar. Şehre yakın şubelerin fiyatı alınır.
+- **akakce.com** (isteğe bağlı): ürüne akakce sayfa adresi yazılırsa Gratis, Watsons, Rossmann, Trendyol, Hepsiburada, Amazon, n11 gibi satıcıların fiyatı da alınır. Siteyi yormamak için ürünler arası 45 saniye beklenir.
+
+## Elle çalıştırmak (ilk deneme için)
+
+1. Depoda üstteki **Actions** sekmesine gir.
+2. Soldan **Fiyat topla**'yı seç.
+3. Sağdaki **Run workflow** düğmesine, sonra yeşil **Run workflow**'a bas.
+4. Birkaç dakika sonra yeşil tik görürsen fiyatlar `veri/fiyatlar.json` dosyasına yazılmıştır. Kırmızı çarpı görürsen GitHub sana e-posta da gönderir; o zaman haber ver.
+
+## Ürün eklemek
+
+1. `urunler.json` dosyasını aç, sağ üstteki kalem simgesine bas.
+2. Son ürünün `}` işaretinden sonra virgül koyup aynı biçimde yeni bir satır ekle, örneğin:
+
+```json
+{"id": "nescafe", "marka": "Nescafé", "ad": "Gold kahve", "boyut": "200 g", "kategori": "Gıda",
+ "ara": "nescafe gold 200 g", "zorunlu": ["gold"], "akakce": "", "barkod": ""}
+```
+
+- `id`: kısa, Türkçe harfsiz, boşluksuz bir ad.
+- `ara`: arama kelimeleri.
+- `zorunlu`: bulunan üründe mutlaka geçmesi gereken kelimeler (yanlış ürünü elemek için). Türkçe harfsiz yaz.
+- `boyut`: paket boyutu. Bulunan ürünün boyutu farklıysa o ürün alınmaz.
+- `barkod`: biliyorsan yaz; en doğru eşleşme barkodla olur.
+- `akakce`: istersen ürünün akakce.com sayfasının adresi.
+
+3. Aşağıdaki **Commit changes** düğmesine bas. Bir sonraki toplamada ürün de taranır.
+
+`veri/fiyatlar.json` içindeki `eslesmeler` bölümü, her ürün için hangi ürünün bulunduğunu gösterir. Yanlış ürün bulunmuşsa `zorunlu` kelimelerini artır.
+
+## Şehir eklemek
+
+`sehirler.json` dosyasına şehrin adını ve merkezinin enlem/boylamını ekle (Google Haritalar'da şehre sağ tıklayınca görünür).
+
+## Saatler
+
+GitHub saatleri UTC ile yazılır: `0 5 * * *` = 08:00, `0 15 * * *` = 18:00 Türkiye. GitHub yoğun saatlerde işi birkaç dakika ile yarım saat geç başlatabilir. Depoda 60 gün hiç değişiklik olmazsa GitHub zamanlanmış işi durdurur; fiyat dosyası her gün değiştiği için bu normalde olmaz.
+
+## Kurallar
+
+- Sitelerin robots kurallarına uyulur, istekler aralıklı yapılır, yalnız kişisel kullanım içindir.
+- Satın alma yapılmaz; uygulama yalnız nereden ne alınacağını gösterir.
+- Bu depoda şifre ya da gizli anahtar yoktur ve olmamalıdır.
