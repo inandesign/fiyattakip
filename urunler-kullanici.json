@@ -1,0 +1,5 @@
+{
+ "_aciklama": "Uygulamada elle eklenen ürünler. Uygulama bunu sunucu üzerinden otomatik doldurur; elle de düzenlenebilir. Biçim urunler.json ile aynı.",
+ "urunler": [
+ ]
+}

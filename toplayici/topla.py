@@ -20,6 +20,7 @@ import sys
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -139,62 +140,159 @@ def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True):
 
 # ---------------- Market Fiyati ----------------
 
-def mf_ara(urun, sehir):
-    konum = {"latitude": sehir["enlem"], "longitude": sehir["boylam"],
-             "distance": sehir.get("mesafe_km", 15)}
-    if urun.get("mf_id"):
-        yanit = istek(f"{MF_API}/searchByIdentity",
-                      {"identity": urun["mf_id"], "identityType": "id", **konum})
-    elif urun.get("barkod"):
-        yanit = istek(f"{MF_API}/searchByIdentity",
-                      {"identity": urun["barkod"], "identityType": "barcode", **konum})
-    else:
-        yanit = istek(f"{MF_API}/search", {"keywords": urun["ara"], "pages": 0, "size": 24, **konum})
-        if not (yanit or {}).get("content"):
-            # Ikinci deneme: yalniz marka + zorunlu kelimeler
-            kisa = " ".join([urun["marka"]] + [z.split("|")[0] for z in urun.get("zorunlu", [])])
-            if sade(kisa) != sade(urun["ara"]):
-                time.sleep(MF_BEKLE)
-                yanit = istek(f"{MF_API}/search", {"keywords": kisa, "pages": 0, "size": 24, **konum})
-    adaylar = []
-    for c in (yanit or {}).get("content", []) or []:
-        baslik = c.get("title", "")
-        if c.get("refinedVolumeOrWeight") and not miktar(baslik):
-            baslik += " " + str(c["refinedVolumeOrWeight"])
-        if urun.get("mf_id") or urun.get("barkod"):
-            p = (1.0, 0, miktar(baslik))
-        else:
-            p = puanla(urun, baslik, c.get("brand"))
-        if p is None or p[0] < 0.5:
-            continue
-        adaylar.append((p, c))
-    if not adaylar:
-        if os.environ.get("AYIKLA"):
-            for c in ((yanit or {}).get("content") or [])[:4]:
-                print(f"  aday {urun['id']}: {c.get('brand')} | {c.get('title')} | {c.get('refinedVolumeOrWeight')}", flush=True)
-        return None
-    # Once ayni boyut, sonra en yakin boyut, sonra en yuksek puan
-    adaylar.sort(key=lambda x: (x[0][1], -x[0][0]))
-    (puan, fark, onlarin), en_iyi = adaylar[0]
-    bizim = miktar(urun.get("boyut", ""))
-    olcek = (bizim[1] / onlarin[1]) if (fark and bizim and onlarin and onlarin[1]) else None
+def mf_fiyatlar(icerik, olcek=None):
+    """Bir Market Fiyati urununun sube fiyatlarindan market basina en dusugu."""
     marketler = {}
-    for d in en_iyi.get("productDepotInfoList", []) or []:
+    for d in icerik.get("productDepotInfoList", []) or []:
         kod = market_kodu(d.get("marketAdi") or d.get("depotName"))
         fiyat = d.get("price")
         if not isinstance(fiyat, (int, float)) or fiyat <= 0:
             continue
-        if kod not in marketler or fiyat < marketler[kod]["fiyat"]:
-            marketler[kod] = {"fiyat": round(float(fiyat), 2), "sube": d.get("depotName"),
-                              "birim_fiyat": d.get("unitPrice"), "zaman": d.get("indexTime"),
-                              "kaynak": "marketfiyati"}
+        if kod not in marketler or fiyat < marketler[kod].get("paket_fiyati", marketler[kod]["fiyat"]):
+            v = {"fiyat": round(float(fiyat), 2), "sube": d.get("depotName"),
+                 "birim_fiyat": d.get("unitPrice"), "zaman": d.get("indexTime"), "kaynak": "marketfiyati"}
             if olcek:
                 # Paket boyutu farkli: fiyati bizim boyuta gore olcekle (birim fiyat esitligi)
-                marketler[kod]["paket_fiyati"] = marketler[kod]["fiyat"]
-                marketler[kod]["fiyat"] = round(float(fiyat) * olcek, 2)
-                marketler[kod]["farkli_boyut"] = en_iyi.get("refinedVolumeOrWeight") or True
+                v["paket_fiyati"] = v["fiyat"]
+                v["fiyat"] = round(float(fiyat) * olcek, 2)
+                v["farkli_boyut"] = icerik.get("refinedVolumeOrWeight") or True
+            marketler[kod] = v
+    return marketler
+
+
+def mf_baslik(c):
+    baslik = c.get("title", "")
+    if c.get("refinedVolumeOrWeight") and not miktar(baslik):
+        baslik += " " + str(c["refinedVolumeOrWeight"])
+    return baslik
+
+
+def mf_ara(urun, sehir):
+    konum = {"latitude": sehir["enlem"], "longitude": sehir["boylam"],
+             "distance": sehir.get("mesafe_km", 15)}
+    icerik = {}
+    sabit = None
+    if urun.get("mf_id") or urun.get("barkod"):
+        tur, kimlik = ("id", urun["mf_id"]) if urun.get("mf_id") else ("barcode", urun["barkod"])
+        y = istek(f"{MF_API}/searchByIdentity", {"identity": kimlik, "identityType": tur, **konum})
+        bulunan = (y or {}).get("content") or []
+        if bulunan:
+            sabit = bulunan[0]
+            icerik[sabit.get("id")] = sabit
+        time.sleep(MF_BEKLE)
+    # Arama: once tam arama, sonra cesitleri yakalamak icin kisa arama (marka + ayirt edici kelimeler)
+    aramalar = [urun.get("ara") or f"{urun['marka']} {urun.get('ad', '')}"]
+    kisa = " ".join([urun["marka"]] + [z.split("|")[0] for z in urun.get("zorunlu", [])])
+    if urun.get("zorunlu") and sade(kisa) != sade(aramalar[0]):
+        aramalar.append(kisa)
+    for i, kelime in enumerate(aramalar):
+        if i:
+            time.sleep(MF_BEKLE)
+        y = istek(f"{MF_API}/search", {"keywords": kelime, "pages": 0, "size": 24, **konum})
+        for c in (y or {}).get("content") or []:
+            icerik.setdefault(c.get("id"), c)
+
+    adaylar, cesit_adaylari = [], []
+    for c in icerik.values():
+        baslik = mf_baslik(c)
+        if sabit is not None and c is sabit:
+            p = (2.0, 0, miktar(baslik))
+        else:
+            p = puanla(urun, baslik, c.get("brand"))
+        if p is not None and p[0] >= 0.5:
+            adaylar.append((p, c))
+        pc = p if p is not None else puanla(dict(urun, boyut_kesin=False), baslik, c.get("brand"))
+        if pc is not None and pc[0] >= 0.5:
+            cesit_adaylari.append((pc, c))
+    if not adaylar:
+        if os.environ.get("AYIKLA"):
+            for c in list(icerik.values())[:4]:
+                print(f"  aday {urun['id']}: {c.get('brand')} | {c.get('title')} | {c.get('refinedVolumeOrWeight')}", flush=True)
+        return None
+    # Once sabitlenmis (mf_id/barkod), sonra ayni boyut, en yakin boyut, en yuksek puan
+    adaylar.sort(key=lambda x: (-(x[0][0] >= 2), x[0][1], -x[0][0]))
+    (puan, fark, onlarin), en_iyi = adaylar[0]
+    bizim = miktar(urun.get("boyut", ""))
+    olcek = (bizim[1] / onlarin[1]) if (fark and bizim and onlarin and onlarin[1]) else None
+
+    # Cesitler: ayni urunun diger boyutlari (en cok 8, boyuta gore sirali)
+    cesitler, gorulen = [], set()
+    for (pc, c) in sorted(cesit_adaylari, key=lambda x: (x[0][2] or ("", 0))[1]):
+        if c.get("id") in gorulen:
+            continue
+        mk = mf_fiyatlar(c)
+        if not mk:
+            continue
+        gorulen.add(c.get("id"))
+        m = miktar(mf_baslik(c))
+        cesitler.append({"baslik": c.get("title"), "mf_id": c.get("id"),
+                         "boyut": c.get("refinedVolumeOrWeight") or (f"{m[1]:g} {m[0]}" if m else None),
+                         "miktar": list(m) if m else None,
+                         "marketler": {k: {"fiyat": v["fiyat"], "birim_fiyat": v["birim_fiyat"]} for k, v in mk.items()}})
+        if len(cesitler) >= 8:
+            break
     return {"eslesen": en_iyi.get("title"), "mf_id": en_iyi.get("id"), "puan": puan,
-            "farkli_boyut": bool(olcek), "marketler": marketler}
+            "farkli_boyut": bool(olcek), "marketler": mf_fiyatlar(en_iyi, olcek), "cesitler": cesitler}
+
+
+BIRIM_ADI = {"ml": "L", "g": "kg", "adet": "adet", "yikama": "yıkama"}
+
+
+def birim_tl(fiyat, m):
+    """Paket fiyatini 1 L / 1 kg / 1 adet / 1 yikama fiyatina cevirir."""
+    if not m or not m[1]:
+        return None
+    bolen = m[1] / 1000 if m[0] in ("ml", "g") else m[1]
+    return round(fiyat / bolen, 2)
+
+
+def mf_benzerler(urun, sehir, kendi_mf_idleri):
+    """Ayni turdeki diger marka/urunler, birim fiyata gore en ucuzdan pahaliya (en cok 8)."""
+    tur = urun.get("tur")
+    if not tur:
+        return []
+    konum = {"latitude": sehir["enlem"], "longitude": sehir["boylam"], "distance": sehir.get("mesafe_km", 15)}
+    y = istek(f"{MF_API}/search", {"keywords": tur, "pages": 0, "size": 30, **konum})
+    bizim = miktar(urun.get("boyut", ""))
+    tur_kel = [k for k in kelimeler(tur) if len(k) > 2 and not k.isdigit() and k not in BIRIM]
+    sonuc = []
+    for c in (y or {}).get("content") or []:
+        if c.get("id") in kendi_mf_idleri:
+            continue
+        baslik = mf_baslik(c)
+        metin = " ".join(kelimeler(baslik))
+        # Turun ana kelimelerinin cogu baslikta gecmeli (yanlis kategoriyi elemek icin)
+        if tur_kel and sum(1 for k in tur_kel if k[:5] in metin) < max(1, len(tur_kel) - len(tur_kel) // 3):
+            continue
+        m = miktar(baslik)
+        if bizim and m and m[0] != bizim[0]:
+            continue
+        mk = mf_fiyatlar(c)
+        if not mk:
+            continue
+        kod, en = min(mk.items(), key=lambda x: x[1]["fiyat"])
+        sonuc.append({"baslik": c.get("title"), "marka": c.get("brand"), "mf_id": c.get("id"),
+                      "boyut": c.get("refinedVolumeOrWeight") or (f"{m[1]:g} {m[0]}" if m else None),
+                      "miktar": list(m) if m else None, "market": kod, "fiyat": en["fiyat"],
+                      "birim_tl": birim_tl(en["fiyat"], m), "birim": BIRIM_ADI.get(m[0]) if m else None,
+                      "market_sayisi": len(mk)})
+    sonuc.sort(key=lambda x: (x["birim_tl"] is None, x["birim_tl"] or 0))
+    return sonuc[:8]
+
+
+def kullanici_urunu(u):
+    """Uygulamadan gelen urunu toplayicinin bicimine tamamlar."""
+    u = dict(u)
+    ad = " ".join(x for x in [u.get("ad"), u.get("cesit")] if x)
+    u.setdefault("ad", ad)
+    if not u.get("boyut") and u.get("miktar"):
+        u["boyut"] = f"{u['miktar']} {u.get('birim') or ''}".strip()
+    u.setdefault("ara", f"{u.get('marka', '')} {ad}".strip())
+    u.setdefault("zorunlu", [])
+    u.setdefault("boyut_kesin", False)
+    u.setdefault("tur", u.get("ad_tur") or (u.get("ad") or ""))
+    u["kullanici"] = True
+    return u
 
 
 # ---------------- akakce ----------------
@@ -243,6 +341,20 @@ def akakce_coz(html):
     return sonuc
 
 
+AKAKCE_LINK = re.compile(r'href="((?:https://www\.akakce\.com)?/[a-z0-9-]+/en-ucuz-[^"]+?,\d+\.html)"')
+
+
+def akakce_bul(urun):
+    """akakce aramasinda urune uyan ilk urun sayfasinin adresi (yoksa "")."""
+    q = urllib.parse.quote_plus(sade(f"{urun['marka']} {urun.get('ad', '')} {urun.get('boyut', '')}"))
+    html = istek(f"https://www.akakce.com/arama/?q={q}", json_mu=False, bekle_hatada=60, deneme=1)
+    for yol in dict.fromkeys(AKAKCE_LINK.findall(html)):
+        ad = yol.rsplit("/", 1)[-1].replace("en-ucuz-", "").split(",")[0].replace("-fiyati", "")
+        if puanla(dict(urun, ara=urun.get("ara") or urun["marka"]), ad.replace("-", " "), "") is not None:
+            return yol if yol.startswith("http") else "https://www.akakce.com" + yol
+    return ""
+
+
 # ---------------- ana akis ----------------
 
 def oku(yol, varsayilan):
@@ -263,6 +375,11 @@ def yaz(yol, veri):
 
 def main():
     urunler = oku(os.path.join(KOK, "urunler.json"), {}).get("urunler", [])
+    bilinen = {u["id"] for u in urunler}
+    for u in oku(os.path.join(KOK, "urunler-kullanici.json"), {}).get("urunler", []):
+        if isinstance(u, dict) and u.get("id") and u.get("marka") and u["id"] not in bilinen:
+            urunler.append(kullanici_urunu(u))
+            bilinen.add(u["id"])
     sehirler = oku(os.path.join(KOK, "sehirler.json"), {}).get("sehirler", [])
     fiyat_yolu = os.path.join(KOK, "veri", "fiyatlar.json")
     gecmis_yolu = os.path.join(KOK, "veri", "gecmis.json")
@@ -277,7 +394,7 @@ def main():
     durum = {"marketfiyati": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []},
              "akakce": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}}
     cikti = {"guncelleme": zaman, "dilim": "sabah" if simdi.hour < 13 else "aksam",
-             "sehirler": {}, "online": {}, "eslesmeler": {}, "durum": durum}
+             "sehirler": {}, "cesitler": {}, "benzerler": {}, "online": {}, "eslesmeler": {}, "durum": durum}
 
     ardisik_hata = 0
     for sehir in sehirler:
@@ -305,9 +422,19 @@ def main():
                 time.sleep(MF_BEKLE)
                 continue
             if r and r["marketler"]:
-                print(f"{ad}/{u['id']}: {r['eslesen']} -> {len(r['marketler'])} market", flush=True)
+                print(f"{ad}/{u['id']}: {r['eslesen']} -> {len(r['marketler'])} market, {len(r['cesitler'])} cesit", flush=True)
                 durum["marketfiyati"]["basarili"] += 1
                 sehir_cikti[u["id"]] = r["marketler"]
+                if r["cesitler"]:
+                    cikti["cesitler"].setdefault(ad, {})[u["id"]] = r["cesitler"]
+                try:
+                    time.sleep(MF_BEKLE)
+                    kendi = {r["mf_id"]} | {c["mf_id"] for c in r["cesitler"]}
+                    bz = mf_benzerler(u, sehir, kendi)
+                    if bz:
+                        cikti["benzerler"].setdefault(ad, {})[u["id"]] = bz
+                except Exception as e:
+                    print(f"benzer hatasi {ad}/{u['id']}: {e}"[:200], flush=True)
                 cikti["eslesmeler"].setdefault(u["id"], {"eslesen": r["eslesen"], "mf_id": r["mf_id"],
                                                          "puan": r["puan"], "farkli_boyut": r["farkli_boyut"]})
             else:
@@ -315,6 +442,21 @@ def main():
             time.sleep(MF_BEKLE)
         print(f"{ad}: {len(sehir_cikti)}/{len(urunler)} urun", flush=True)
 
+    # akakce: adresi bilinmeyen urunler icin aramada bul (her calismada en cok AKAKCE_ARAMA tane), adresi sakla
+    ak_yolu = os.path.join(KOK, "veri", "akakce-adresleri.json")
+    ak_adres = oku(ak_yolu, {})
+    aranacak = [u for u in urunler if not u.get("akakce") and u["id"] not in ak_adres][:int(os.environ.get("AKAKCE_ARAMA", "6"))]
+    for u in aranacak:
+        try:
+            ak_adres[u["id"]] = akakce_bul(u)
+            print(f"akakce adres {u['id']}: {ak_adres[u['id']] or 'bulunamadi'}", flush=True)
+        except Exception as e:
+            print(f"akakce arama hatasi {u['id']}: {e}"[:200], flush=True)
+            break  # hiz siniri olabilir; bu calismada aramayi birak
+        time.sleep(AK_BEKLE)
+    for u in urunler:
+        if not u.get("akakce") and ak_adres.get(u["id"]):
+            u["akakce"] = ak_adres[u["id"]]
     ak_urunler = [u for u in urunler if u.get("akakce", "").startswith("https://www.akakce.com/")]
     for i, u in enumerate(ak_urunler):
         if i:
@@ -333,6 +475,7 @@ def main():
         if r:
             durum["akakce"]["basarili"] += 1
             cikti["online"][u["id"]] = r
+            print(f"akakce {u['id']}: " + ", ".join(f"{k} {v['fiyat']}" for k, v in r.items()), flush=True)
         else:
             durum["akakce"]["bulunamadi"] += 1
 
@@ -364,6 +507,7 @@ def main():
         return
     yaz(fiyat_yolu, cikti)
     yaz(gecmis_yolu, gecmis)
+    yaz(ak_yolu, ak_adres)
 
 
 if __name__ == "__main__":
