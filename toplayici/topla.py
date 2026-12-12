@@ -102,7 +102,7 @@ def puanla(urun, baslik, marka):
     return round(oran + (0.2 if boyut_tamam else 0), 3)
 
 
-def istek(url, veri=None, bekle_hatada=5, deneme=3, json_mu=True):
+def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True):
     son = None
     for i in range(deneme):
         try:
@@ -113,7 +113,7 @@ def istek(url, veri=None, bekle_hatada=5, deneme=3, json_mu=True):
                 "Accept": "application/json" if json_mu else "text/html",
                 "Accept-Language": "tr-TR,tr;q=0.9",
             })
-            with urllib.request.urlopen(r, timeout=25) as yanit:
+            with urllib.request.urlopen(r, timeout=20) as yanit:
                 ham = yanit.read().decode("utf-8", "replace")
                 return json.loads(ham) if json_mu else ham
         except (urllib.error.URLError, TimeoutError, ValueError) as e:
@@ -246,13 +246,23 @@ def main():
     cikti = {"guncelleme": zaman, "dilim": "sabah" if simdi.hour < 13 else "aksam",
              "sehirler": {}, "online": {}, "eslesmeler": {}, "durum": durum}
 
+    ardisik_hata = 0
     for sehir in sehirler:
         ad = sehir["ad"]
         sehir_cikti = cikti["sehirler"].setdefault(ad, {})
         for u in urunler:
+            if ardisik_hata >= 5:  # kaynak calismiyor: bosuna beklemeyelim
+                r = None
+                eski = (onceki.get("sehirler", {}).get(ad, {}) or {}).get(u["id"])
+                if eski:
+                    sehir_cikti[u["id"]] = {k: dict(v, eski=True) for k, v in eski.items()}
+                continue
             try:
                 r = mf_ara(u, sehir)
+                ardisik_hata = 0
             except Exception as e:  # ag hatasi vb.
+                ardisik_hata += 1
+                print(f"HATA {ad}/{u['id']}: {e}"[:300], flush=True)
                 durum["marketfiyati"]["hata"] += 1
                 if len(durum["marketfiyati"]["hatalar"]) < 10:
                     durum["marketfiyati"]["hatalar"].append(f"{ad}/{u['id']}: {e}"[:200])
@@ -262,6 +272,7 @@ def main():
                 time.sleep(MF_BEKLE)
                 continue
             if r and r["marketler"]:
+                print(f"{ad}/{u['id']}: {r['eslesen']} -> {len(r['marketler'])} market", flush=True)
                 durum["marketfiyati"]["basarili"] += 1
                 sehir_cikti[u["id"]] = r["marketler"]
                 cikti["eslesmeler"].setdefault(u["id"], {"eslesen": r["eslesen"], "mf_id": r["mf_id"],
