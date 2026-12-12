@@ -86,25 +86,33 @@ def miktar(s):
     return m[0] if m else None
 
 
+GENEL_KELIME = {"the", "super", "cosmetic", "cosmetics", "men", "baby", "s"}
+
+
 def puanla(urun, baslik, marka):
-    """Aday urunun bizim urune ne kadar uydugunu 0-1 arasi puanlar. Uymazsa None."""
+    """Aday urunun bizim urune uyumu. Uymazsa None, uyarsa (puan, boyut_farki, aday_miktari).
+    boyut_farki: 0 = ayni boyut, >0 = goreli fark (yalniz boyut_kesin false ise kabul edilir)."""
     metin = " " + " ".join(kelimeler(baslik + " " + (marka or ""))) + " "
-    marka_kel = kelimeler(urun["marka"])
-    if not any(" " + k + " " in metin or k in metin.replace(" ", "") for k in marka_kel):
+    marka_kel = [k for k in kelimeler(urun["marka"]) if k not in GENEL_KELIME and len(k) > 1]
+    if marka_kel and not any(k in metin for k in marka_kel):
         return None
     for z in urun.get("zorunlu", []):
-        if sade(z) not in metin:
+        if not any(sade(alt) in metin for alt in z.split("|")):
             return None
     bizim = miktar(urun.get("boyut", ""))
-    boyut_tamam = None
+    fark, onlarin = None, None
     for tur, deger in miktarlar(baslik):
         if bizim and tur == bizim[0]:
-            if abs(bizim[1] - deger) > max(1, bizim[1] * 0.03):
-                return None
-            boyut_tamam = True
+            onlarin = (tur, deger)
+            fark = abs(bizim[1] - deger) / bizim[1] if bizim[1] else 1
+            break
+    if fark is not None and fark <= 0.03:
+        fark = 0
+    if fark and urun.get("boyut_kesin", True):
+        return None
     ara = kelimeler(urun["ara"])
     oran = sum(1 for k in ara if k in metin) / max(1, len(ara))
-    return round(oran + (0.2 if boyut_tamam else 0), 3)
+    return round(oran + (0.2 if fark == 0 else 0), 3), (fark if fark is not None else 0.5), onlarin
 
 
 def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True):
@@ -142,13 +150,22 @@ def mf_ara(urun, sehir):
                       {"identity": urun["barkod"], "identityType": "barcode", **konum})
     else:
         yanit = istek(f"{MF_API}/search", {"keywords": urun["ara"], "pages": 0, "size": 24, **konum})
+        if not (yanit or {}).get("content"):
+            # Ikinci deneme: yalniz marka + zorunlu kelimeler
+            kisa = " ".join([urun["marka"]] + [z.split("|")[0] for z in urun.get("zorunlu", [])])
+            if sade(kisa) != sade(urun["ara"]):
+                time.sleep(MF_BEKLE)
+                yanit = istek(f"{MF_API}/search", {"keywords": kisa, "pages": 0, "size": 24, **konum})
     adaylar = []
     for c in (yanit or {}).get("content", []) or []:
         baslik = c.get("title", "")
         if c.get("refinedVolumeOrWeight") and not miktar(baslik):
             baslik += " " + str(c["refinedVolumeOrWeight"])
-        p = 1.0 if urun.get("mf_id") or urun.get("barkod") else puanla(urun, baslik, c.get("brand"))
-        if p is None or p < 0.5:
+        if urun.get("mf_id") or urun.get("barkod"):
+            p = (1.0, 0, miktar(baslik))
+        else:
+            p = puanla(urun, baslik, c.get("brand"))
+        if p is None or p[0] < 0.5:
             continue
         adaylar.append((p, c))
     if not adaylar:
@@ -156,8 +173,11 @@ def mf_ara(urun, sehir):
             for c in ((yanit or {}).get("content") or [])[:4]:
                 print(f"  aday {urun['id']}: {c.get('brand')} | {c.get('title')} | {c.get('refinedVolumeOrWeight')}", flush=True)
         return None
-    adaylar.sort(key=lambda x: -x[0])
-    puan, en_iyi = adaylar[0]
+    # Once ayni boyut, sonra en yakin boyut, sonra en yuksek puan
+    adaylar.sort(key=lambda x: (x[0][1], -x[0][0]))
+    (puan, fark, onlarin), en_iyi = adaylar[0]
+    bizim = miktar(urun.get("boyut", ""))
+    olcek = (bizim[1] / onlarin[1]) if (fark and bizim and onlarin and onlarin[1]) else None
     marketler = {}
     for d in en_iyi.get("productDepotInfoList", []) or []:
         kod = market_kodu(d.get("marketAdi") or d.get("depotName"))
@@ -168,8 +188,13 @@ def mf_ara(urun, sehir):
             marketler[kod] = {"fiyat": round(float(fiyat), 2), "sube": d.get("depotName"),
                               "birim_fiyat": d.get("unitPrice"), "zaman": d.get("indexTime"),
                               "kaynak": "marketfiyati"}
+            if olcek:
+                # Paket boyutu farkli: fiyati bizim boyuta gore olcekle (birim fiyat esitligi)
+                marketler[kod]["paket_fiyati"] = marketler[kod]["fiyat"]
+                marketler[kod]["fiyat"] = round(float(fiyat) * olcek, 2)
+                marketler[kod]["farkli_boyut"] = en_iyi.get("refinedVolumeOrWeight") or True
     return {"eslesen": en_iyi.get("title"), "mf_id": en_iyi.get("id"), "puan": puan,
-            "marketler": marketler}
+            "farkli_boyut": bool(olcek), "marketler": marketler}
 
 
 # ---------------- akakce ----------------
@@ -284,7 +309,7 @@ def main():
                 durum["marketfiyati"]["basarili"] += 1
                 sehir_cikti[u["id"]] = r["marketler"]
                 cikti["eslesmeler"].setdefault(u["id"], {"eslesen": r["eslesen"], "mf_id": r["mf_id"],
-                                                         "puan": r["puan"]})
+                                                         "puan": r["puan"], "farkli_boyut": r["farkli_boyut"]})
             else:
                 durum["marketfiyati"]["bulunamadi"] += 1
             time.sleep(MF_BEKLE)
@@ -330,10 +355,11 @@ def main():
 
     toplam = sum(durum[k]["basarili"] for k in durum)
     print(json.dumps(durum, ensure_ascii=False, indent=1))
-    if toplam == 0 and urunler:
+    deneme = bool(yalniz or os.environ.get("AYIKLA"))
+    if toplam == 0 and urunler and not deneme:
         print("Hic fiyat toplanamadi; eski dosyalar korunuyor.", file=sys.stderr)
         sys.exit(1)
-    if yalniz or os.environ.get("AYIKLA"):
+    if deneme:
         print("Deneme calismasi: dosyalar degistirilmedi.")
         return
     yaz(fiyat_yolu, cikti)
