@@ -19,5 +19,5 @@ jobs:
           python-version: "3.12"
       - run: python toplayici/kesif.py "${{ github.event.inputs.siteler }}" "${{ github.event.inputs.ara }}"
         if: ${{ !startsWith(github.event.inputs.siteler, 'http') }}
-      - run: python toplayici/kesif2.py "${{ github.event.inputs.siteler }}"
+      - run: python toplayici/kesif2.py "${{ github.event.inputs.siteler }}" "${{ github.event.inputs.ara }}"
         if: ${{ startsWith(github.event.inputs.siteler, 'http') }}

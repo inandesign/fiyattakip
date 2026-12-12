@@ -13,6 +13,6 @@ for u in sys.argv[1].split(","):
     except Exception as e:
         print("hata", e); continue
     print("boy", len(h), "loc", len(re.findall(r"<loc>", h)), re.findall(r"<loc>\s*([^<]+?)\s*</loc>", h)[:3])
-    for k in ["price", "Price", "fiyat", "TL", "₺"]:
+    for k in (sys.argv[2].split(",") if len(sys.argv) > 2 else ["price", "Price", "fiyat", "TL", "₺"]):
         print(k, [m for m in re.findall(r'.{70}' + re.escape(k) + r'.{50}', h)][:4])
     print("robots-ua", re.findall(r'(?is)user-agent:\s*\*(.{0,400})', h)[:1])
