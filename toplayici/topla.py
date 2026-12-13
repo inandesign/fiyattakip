@@ -485,10 +485,15 @@ def coklu_paket(baslik, urun):
     """Baslik coklu paket/set ise ve bizim urun oyle degilse True (or. '3 x 85 ml', '500 ml x 2 adet', 'seti')."""
     bizim = sade(f"{urun.get('ad', '')} {urun.get('boyut', '')}")
     b = sade(baslik).replace("-", " ")
+    b = re.sub(r"\b(\d+) (\d{1,3}) (lt|l|kg|gr|g|ml)\b", r"\1,\2 \3", b)  # adres adinda '1-44-lt' = 1,44 lt
     if COKLU_RE.search(b) and not COKLU_RE.search(bizim):
         return True
     # Iki farkli boyut yaziyorsa (or. '85 ml + 10 ml') paket/hediyeli set
-    return len({m for m in miktarlar(b)}) > 1 and len({m for m in miktarlar(bizim)}) <= 1
+    farkli = []
+    for t, v in miktarlar(b):
+        if t != "yikama" and not any(t == t2 and abs(v - v2) <= 0.03 * max(v, v2) for t2, v2 in farkli):
+            farkli.append((t, v))
+    return len(farkli) > 1 and len(miktarlar(bizim)) <= 1
 
 
 def akakce_bul(urun):
