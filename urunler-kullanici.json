@@ -2,6 +2,7 @@
  "_aciklama": "Uygulamada elle eklenen ürünler. Uygulama bunu sunucu üzerinden otomatik doldurur; elle de düzenlenebilir. Biçim urunler.json ile aynı.",
  "urunler": [
   {"id":"oz_mxm4ydco","marka":"nutella","ad":"Nutella Kakaolu Fındık Kreması","cesit":"","kategori":"Diğer","barkod":"","grp":"","miktar":1,"birim":"adet","boyut":"1 adet","ara":"nutella Nutella Kakaolu Fındık Kreması","tur":"Nutella Kakaolu Fındık Kreması","zorunlu":[],"boyut_kesin":false,"akakce":"","eklenme":"2026-12-13"},
-  {"id":"oz_mxkuvlji","marka":"Benri","ad":"Gözlük ve ekran temizleme mendili","cesit":"","kategori":"Ev ve temizlik","barkod":"","grp":"","miktar":1,"birim":"adet","boyut":"1 adet","ara":"Benri Gözlük ve ekran temizleme mendili","tur":"Gözlük ve ekran temizleme mendili","zorunlu":[],"boyut_kesin":false,"akakce":"","eklenme":"2026-12-13"}
+  {"id":"oz_mxkuvlji","marka":"Benri","ad":"Gözlük ve ekran temizleme mendili","cesit":"","kategori":"Ev ve temizlik","barkod":"","grp":"","miktar":1,"birim":"adet","boyut":"1 adet","ara":"Benri Gözlük ve ekran temizleme mendili","tur":"Gözlük ve ekran temizleme mendili","zorunlu":[],"boyut_kesin":false,"akakce":"","eklenme":"2026-12-13"},
+  {"id":"oz_mxkuws28","marka":"Cire Aseptine","ad":"Vazelin Gül","cesit":"","kategori":"Saç ve kişisel bakım","barkod":"","grp":"","miktar":1,"birim":"adet","boyut":"1 adet","ara":"Cire Aseptine Vazelin Gül","tur":"Vazelin Gül","zorunlu":[],"boyut_kesin":false,"akakce":"","eklenme":"2026-12-13"}
  ]
 }
