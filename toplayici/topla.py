@@ -783,6 +783,11 @@ def main():
     gecmis = oku(gecmis_yolu, {})
     simdi = datetime.now(TR)
     zaman = simdi.strftime("%Y-%m-%dT%H:%M")
+    # Kullanici kurali (13 Ara): gramaj/hacim birebir aranmaz; her boyut toplanir, fiyat bizim boyuta
+    # olceklenir (paket_fiyati + farkli_boyut korunur), karsilastirma birim fiyatla yapilir.
+    if os.environ.get("BOYUT_SERBEST", "1") == "1":
+        for u in urunler:
+            u["boyut_kesin"] = False
     yalniz = set(filter(None, os.environ.get("YALNIZ_URUN", "").split(",")))
     if yalniz:
         urunler = [u for u in urunler if u["id"] in yalniz]
@@ -1074,6 +1079,8 @@ def main():
     print("Kapsama:", cikti["kapsama"], flush=True)
 
     # Onceki olcumu ekle (uygulamadaki yukari/asagi oklar icin) ve gecmisi guncelle.
+    urun_sozluk = {u["id"]: u for u in urunler}
+
     def isle(anahtar, tablo, onceki_tablo):
         for uid, mk in tablo.items():
             for kod, v in mk.items():
@@ -1084,6 +1091,11 @@ def main():
                     continue
                 v["toplandi"] = zaman
                 v["sehir"] = anahtar
+                # Karsilastirma birim fiyata gore (kullanici kurali): fiyat bizim boyuta olceklidir
+                bm = miktar((urun_sozluk.get(uid) or {}).get("boyut", ""))
+                if bm and isinstance(v.get("fiyat"), (int, float)):
+                    v["birim_fiyat"] = birim_tl(v["fiyat"], bm)
+                    v["birim"] = BIRIM_ADI.get(bm[0], bm[0])
                 if o and isinstance(o.get("fiyat"), (int, float)):
                     v["onceki"] = o["fiyat"]
                     if o["fiyat"] > 0 and abs(v["fiyat"] - o["fiyat"]) / o["fiyat"] > ANORMAL_ORAN:
