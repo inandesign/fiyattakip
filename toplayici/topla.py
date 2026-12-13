@@ -448,7 +448,20 @@ def akakce_sayfa(html, urun):
         if f > 0:
             brosur.append({"market": m.group(1).strip(), "kalan": m.group(2).strip(), "fiyat": round(f, 2),
                            "resim": resim.group(1) if resim else None})
-    return {"baslik": baslik, "satici": satici, "brosur": brosur}
+    en_dusuk = None
+    for blok in re.findall(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', html, re.S):
+        try:
+            v = json.loads(blok)
+        except ValueError:
+            continue
+        for o in (v if isinstance(v, list) else [v]):
+            t = (o or {}).get("offers") if isinstance(o, dict) else None
+            if isinstance(t, dict) and (t.get("lowPrice") or t.get("price")):
+                try:
+                    en_dusuk = float(t.get("lowPrice") or t.get("price"))
+                except (TypeError, ValueError):
+                    pass
+    return {"baslik": baslik, "satici": satici, "brosur": brosur, "en_dusuk": en_dusuk}
 
 
 def kalan_gun(metin, bugun):
@@ -472,7 +485,10 @@ def coklu_paket(baslik, urun):
     """Baslik coklu paket/set ise ve bizim urun oyle degilse True (or. '3 x 85 ml', '500 ml x 2 adet', 'seti')."""
     bizim = sade(f"{urun.get('ad', '')} {urun.get('boyut', '')}")
     b = sade(baslik).replace("-", " ")
-    return bool(COKLU_RE.search(b)) and not COKLU_RE.search(bizim)
+    if COKLU_RE.search(b) and not COKLU_RE.search(bizim):
+        return True
+    # Iki farkli boyut yaziyorsa (or. '85 ml + 10 ml') paket/hediyeli set
+    return len({m for m in miktarlar(b)}) > 1 and len({m for m in miktarlar(bizim)}) <= 1
 
 
 def akakce_bul(urun):
@@ -910,7 +926,13 @@ def main():
                 dw["basarili"] += 1
                 cikti["online"].setdefault(u["id"], {})["w"] = {
                     "fiyat": w, "kaynak": "akakce", "kaynak_adi": "akakçe (Watsons satıcı satırı)", "kanal": "online",
-                    "satici": "Watsons", "url": adres, "baslik": r["baslik"], "zaman": zaman}
+                    "satici": "Watsons", "url": adres, "baslik": r["baslik"], "zaman": zaman,
+                    "piyasa_en_dusuk": r["en_dusuk"]}
+                if r["en_dusuk"] and w > 2.5 * r["en_dusuk"]:
+                    # akakce'deki Watsons satiri piyasanin cok ustunde: eski/yanlis olabilir, plana girmesin
+                    cikti["online"][u["id"]]["w"]["supheli"] = True
+                    cikti["inceleme"].append({"sehir": "online", "urun": u["id"], "market": "w", "yeni": w,
+                                              "neden": f"piyasa en dusugu {r['en_dusuk']} TL'nin 2,5 katindan fazla"})
                 print(f"akakce Watsons {u['id']}: {r['baslik']} -> {w} TL", flush=True)
             else:
                 dw["bulunamadi"] += 1
