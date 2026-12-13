@@ -130,7 +130,10 @@ def puanla(urun, baslik, marka):
     boyut_farki: 0 = ayni boyut, >0 = goreli fark (yalniz boyut_kesin false ise kabul edilir)."""
     metin = " " + " ".join(kelimeler(baslik + " " + (marka or ""))) + " "
     marka_kel = [k for k in kelimeler(urun["marka"]) if k not in GENEL_KELIME and len(k) > 1]
-    if marka_kel and not any(k in metin for k in marka_kel):
+    # Marka tam kelime olarak gecmeli ("omo" "domol" icinde sayilmaz)
+    if marka_kel and not any((" " + k + " ") in metin for k in marka_kel):
+        return None
+    if coklu_paket(baslik, urun):  # set / iki boyutlu paket (or. '50 ml + total 50 ml')
         return None
     for z in urun.get("zorunlu", []):
         if not any(sade(alt) in metin for alt in z.split("|")):
@@ -604,6 +607,8 @@ def firsat_metinleri(html, fiyat):
 def magaza_sayfasi(html):
     """Urun sayfasindan fiyat, stok, ad, (varsa) kart/kampanya fiyati ve diger ikinci fiyatlar."""
     r = _magaza_sayfasi(html)
+    if r and r.get("baslik"):
+        r["baslik"] = htmlmod.unescape(htmlmod.unescape(r["baslik"])).strip()
     if r:
         r["firsatlar"] = firsat_metinleri(html, r["fiyat"])
     return r
