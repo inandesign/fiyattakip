@@ -6,7 +6,7 @@ def al(url):
         b = y.read()
         if b[:2] == b"\x1f\x8b": b = gzip.decompress(b)
         return b.decode("utf-8", "replace")
-for u in sys.argv[1].split(","):
+for u in re.split(r",(?=https?://)", sys.argv[1]):
     print("=====", u)
     try:
         h = al(u)
