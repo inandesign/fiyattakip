@@ -85,11 +85,15 @@ def _sayi(x):
     return None
 
 
-def gemini_oku(pdf_bayt, anahtar):
+SON_NESNE = {}  # son Gemini cevabi nesneyse (or. gecerlilik tarihleri) burada kalir
+
+
+def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()):
+    """ekler: ek dosyalar [(mime, bayt)] (or. bir paylasimin diger resimleri)"""
+    parcalar = [{"inline_data": {"mime_type": mime, "data": base64.b64encode(pdf_bayt).decode()}}]
+    parcalar += [{"inline_data": {"mime_type": m, "data": base64.b64encode(b).decode()}} for m, b in ekler]
     govde = json.dumps({
-        "contents": [{"role": "user", "parts": [
-            {"inline_data": {"mime_type": "application/pdf", "data": base64.b64encode(pdf_bayt).decode()}},
-            {"text": TALIMAT}]}],
+        "contents": [{"role": "user", "parts": parcalar + [{"text": talimat or TALIMAT}]}],
         "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
     }).encode()
     son = None
@@ -103,6 +107,8 @@ def gemini_oku(pdf_bayt, anahtar):
                 metin = "".join(p.get("text", "") for p in cevap["candidates"][0]["content"]["parts"])
                 metin = re.sub(r"^```(?:json)?|```$", "", metin.strip()).strip()
                 liste = json.loads(metin)
+                global SON_NESNE
+                SON_NESNE = liste if isinstance(liste, dict) else {}
                 if isinstance(liste, dict):
                     liste = next((v for v in liste.values() if isinstance(v, list)), [])
                 urunler = []
@@ -179,7 +185,9 @@ def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
 KART_RE = re.compile(r"kart|üye|uye|gold|platinum|club|money|clubcard|program", re.I)
 
 
-def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, normal_fiyat):
+def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, normal_fiyat,
+                       kaynak="okatalog.com", etiket="Broşür fiyatı",
+                       dogrulama="broşür resminden yapay zekâ ile okundu, broşürden kontrol et"):
     """Okunan brosur urunlerini takip edilen urunlerle eslestirir; firsat kayitlari dondurur.
     normal_fiyat(uid, kod) -> o marketin bilinen normal fiyati ya da None."""
     cikti = []
@@ -203,17 +211,19 @@ def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, nor
             oran = (olcekli / fiyat) if olcekli else 1
             n = (o["eski_fiyat"] * oran) if o.get("eski_fiyat") else normal_fiyat(u["id"], k["kod"])
             n = round(n, 2) if n else None
-            kosul = "Broşür fiyatı" + (f" ({k['bas'][8:10]}.{k['bas'][5:7]}–{k['bit'][8:10]}.{k['bit'][5:7]})" if k.get("bas") and k.get("bit") else "")
+            kosul = etiket + (f" ({k['bas'][8:10]}.{k['bas'][5:7]}–{k['bit'][8:10]}.{k['bit'][5:7]})" if k.get("bas") and k.get("bit") else "")
             if o.get("kosul"):
                 kosul += f", {o['kosul']}"
+            if k.get("bit") and k["bit"] < bugun:
+                continue
             if p[1]:
-                kosul += f", broşürdeki paket: {o['miktar'] or 'farklı boyut'} = {fiyat:.2f} TL"
+                kosul += f", ilandaki paket: {o['miktar'] or 'farklı boyut'} = {fiyat:.2f} TL"
             hedef = olcekli or fiyat
-            cikti.append({"urun": u["id"], "market": k["kod"], "kaynak": "okatalog.com", "url": k["sayfa"], "pdf": k["pdf"],
+            cikti.append({"urun": u["id"], "market": k["kod"], "kaynak": kaynak, "url": k["sayfa"], "pdf": k["pdf"],
                           "baslik": baslik, "normal_fiyat": n if n and n > hedef else None, "firsat_fiyati": round(hedef, 2),
                           "paket_fiyati": fiyat if p[1] else None, "farkli_boyut": bool(p[1]),
                           "indirim_yuzde": round((1 - hedef / n) * 100) if n and n > hedef else None,
                           "tur": "kart" if KART_RE.search(o.get("kosul") or "") else "katalog", "kosul": kosul, "toplandi": zaman, "baslangic": k.get("bas"), "bitis": k.get("bit"),
                           "katalog": f"{k['magaza']} {k.get('baslik', '')}".strip(),
-                          "dogrulama": "broşür resminden yapay zekâ ile okundu, broşürden kontrol et"})
+                          "dogrulama": dogrulama})
     return cikti

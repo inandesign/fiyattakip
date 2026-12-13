@@ -27,6 +27,7 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import katalog  # noqa: E402
+import sosyal  # noqa: E402
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = timezone(timedelta(hours=3))
@@ -845,6 +846,32 @@ def main():
                 for v in sorted(onb.values(), key=lambda v: (v.get("bit") or "", v.get("magaza") or ""))]
             print(f"okatalog {sehir['ad']}: {len(onb)} brosur saklandi, {len(yeni)} takip edilen urun brosurde", flush=True)
 
+    # Instagram paylasimlari (resmi Meta API). Hesaplar sosyal.json'da; paylasim bir kez Gemini ile okunur.
+    sosyal_yolu = os.path.join(KOK, "veri", "sosyal.json")
+    sosyal_onb = oku(sosyal_yolu, {})
+    if os.environ.get("SOSYAL", "1") == "1":
+        durum["instagram"] = {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}
+        hesaplar = oku(os.path.join(KOK, "sosyal.json"), {}).get("hesaplar", [])
+        sosyal.sosyal_guncelle(sosyal_onb, hesaplar, simdi.strftime("%Y-%m-%d"), durum["instagram"])
+
+        def normal_genel(uid, kod):
+            for kay in ((cikti["sehirler"].get("Düzce") or {}).get(uid), cikti["site"].get(uid), cikti["online"].get(uid)):
+                if kay and kod in kay and not kay[kod].get("farkli_boyut"):
+                    return kay[kod].get("fiyat")
+            return None
+
+        def olcek2(u, p, fiyat):
+            bizim = miktar(u.get("boyut", ""))
+            if p[1] and p[2] and bizim and p[2][1]:
+                return fiyat * bizim[1] / p[2][1]
+            return None
+
+        yeni = katalog.katalog_firsatlari(sosyal_onb, urunler, puanla, olcek2, simdi.strftime("%Y-%m-%d"), zaman, normal_genel,
+                                          kaynak="instagram.com", etiket="Instagram paylaşımı",
+                                          dogrulama="Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et")
+        cikti["firsatlar"] += yeni
+        print(f"Instagram: {len(sosyal_onb)} paylasim saklandi, {len(yeni)} takip edilen urun paylasimlarda", flush=True)
+
     # Yaklasik fiyat: hicbir kaynakta gercek fiyati bulunamayan urunler icin akakce urun sayfasindaki
     # en dusuk-en yuksek piyasa fiyati (yapisal veri). Satici/sube belli degil; "yaklasik" diye ayri tutulur.
     for u in urunler:
@@ -943,6 +970,7 @@ def main():
     yaz(gecmis_yolu, gecmis)
     yaz(ak_yolu, ak_adres)
     yaz(katalog_yolu, katalog_onb)
+    yaz(sosyal_yolu, sosyal_onb)
     open("/tmp/topla-yazdi", "w").write("1")  # is akisi yalniz bu isaret varsa kaydeder
 
 

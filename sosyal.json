@@ -1,0 +1,21 @@
+{
+ "_aciklama": "Instagram'da takip edilen market hesaplari. 'instagram' bos olanlarin hesabi henuz dogrulanmadi; kullanici adini yazarsan bir sonraki turdan itibaren okunur. Hesap profesyonel (isletme/icerik ureticisi) degilse Meta API onu okuyamaz.",
+ "hesaplar": [
+  {"kod": "s",  "magaza": "ŞOK",            "instagram": "sokmarketler",  "kaynak": "sokmarket.com.tr ana sayfa"},
+  {"kod": "m",  "magaza": "Migros",         "instagram": "migros_tr",     "kaynak": "migros.com.tr ana sayfa"},
+  {"kod": "a",  "magaza": "A101",           "instagram": "a101iletisim",  "kaynak": "hypeauditor profili (site 403)"},
+  {"kod": "o",  "magaza": "Özdilekteyim",   "instagram": "ozdilekteyim",  "kaynak": "ozdilekteyim.com ana sayfa"},
+  {"kod": "bt", "magaza": "Bizim Toptan",   "instagram": "bizimtoptan",   "kaynak": "bizimtoptan.com.tr ana sayfa"},
+  {"kod": "k",  "magaza": "Hakmar Express", "instagram": "hakmarexpress", "kaynak": "hakmarexpress.com.tr ana sayfa"},
+  {"kod": "h",  "magaza": "Halkmar",        "instagram": "duzcehalkmar",  "kaynak": "duzcehalkmar.com ana sayfa"},
+  {"kod": "g",  "magaza": "Gratis",         "instagram": "gratistr",      "kaynak": "gratis.com ana sayfa"},
+  {"kod": "b",  "magaza": "BİM",            "instagram": "", "kaynak": "dogrulanmadi"},
+  {"kod": "c",  "magaza": "CarrefourSA",    "instagram": "", "kaynak": "dogrulanmadi (site 403)"},
+  {"kod": "t",  "magaza": "Tarım Kredi Koop", "instagram": "", "kaynak": "dogrulanmadi"},
+  {"kod": "y",  "magaza": "Yunus Market",   "instagram": "", "kaynak": "dogrulanmadi"},
+  {"kod": "d",  "magaza": "Düzpaş",         "instagram": "", "kaynak": "dogrulanmadi"},
+  {"kod": "f",  "magaza": "File",           "instagram": "", "kaynak": "dogrulanmadi"},
+  {"kod": "w",  "magaza": "Watsons",        "instagram": "", "kaynak": "dogrulanmadi (site 403)"},
+  {"kod": "r",  "magaza": "Rossmann",       "instagram": "", "kaynak": "dogrulanmadi"}
+ ]
+}
