@@ -854,7 +854,7 @@ def main():
         if adres and uid in bilinen_u and coklu_paket(ad, bilinen_u[uid]):
             print(f"akakce adres {uid} coklu paket, yeniden aranacak: {ad}", flush=True)
             del ak_adres[uid]
-    aranacak = [u for u in urunler if not u.get("akakce") and u["id"] not in ak_adres][:int(os.environ.get("AKAKCE_ARAMA", "6"))]
+    aranacak = [u for u in urunler if not u.get("akakce") and not ak_adres.get(u["id"])][:int(os.environ.get("AKAKCE_ARAMA", "6"))]
     for u in aranacak:
         try:
             ak_adres[u["id"]] = akakce_bul(u)
