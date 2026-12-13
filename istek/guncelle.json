@@ -1,5 +1,17 @@
 {
- "zaman": null,
- "urunler": [],
- "kaynak": "ilk"
+ "zaman": "2026-12-13T22:45:30.872Z",
+ "urunler": [
+  "kirl5",
+  "fsivi",
+  "perwol",
+  "yumos",
+  "domes",
+  "maylo",
+  "marvis",
+  "glur",
+  "rexcl",
+  "mach3",
+  "dalin"
+ ],
+ "kaynak": "uygulama"
 }
