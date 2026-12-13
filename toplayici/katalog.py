@@ -156,6 +156,8 @@ def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
         if kayit and kayit.get("urunler") is not None:
             kayit.update({x: k[x] for x in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "pdf")})
             continue
+        if not kayit:  # okunamasa da listede bagliantisiyla gorunsun
+            onbellek[k["id"]] = dict(k, urunler=None)
         if not anahtar or yeni >= EN_COK_YENI:
             continue
         yeni += 1
