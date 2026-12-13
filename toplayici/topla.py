@@ -422,7 +422,57 @@ def akakce_coz(html):
     return sonuc
 
 
+def akakce_sayfa(html, urun):
+    """akakce urun sayfasindan (1) 'Piyasa fiyatlari' satici satirlari {satici: fiyat},
+    (2) 'Indirim brosurlerinden fiyatlar' satirlari [{market, fiyat, kalan, resim}], (3) sayfa basligi.
+    Sayfa bizim urunle birebir uymuyorsa (marka/zorunlu/boyut/coklu paket) None."""
+    bas = re.search(r'<meta property="og:title" content="([^"]{3,200})"', html) or re.search(r"<h1[^>]*>([^<]{3,200})</h1>", html)
+    baslik = htmlmod.unescape(bas.group(1)).strip() if bas else ""
+    baslik = re.sub(r"\s*(fiyatlar[ıi]|en ucuz).*$", "", baslik, flags=re.I)
+    if not baslik or coklu_paket(baslik, urun) or puanla(dict(urun, boyut_kesin=True), baslik, "") is None:
+        return None
+    satici = {}
+    blok = re.search(r"Piyasa fiyatlar[ıi].*?</ul>", html, re.S)
+    for ad, fiyat in re.findall(r'alt="([^"]{2,40})"[^>]*/?>\s*</b>\s*([\d.]+(?:,\d{1,2})?)\s*<i>\s*TL\s*</i>', blok.group(0) if blok else ""):
+        f = tl_sayi(fiyat + ("" if "," in fiyat else ",00"))
+        if f > 0:
+            satici[htmlmod.unescape(ad).strip()] = round(f, 2)
+    brosur = []
+    blok = re.search(r"İndirim broşürlerinden fiyatlar.*?</ul>", html, re.S)
+    for parca in re.findall(r"<li>(.*?)</li>", blok.group(0) if blok else "", re.S):
+        m = re.search(r"<i>\s*([^<]{2,40}?)\s*</i>\s*<i>\s*([^<]*?)\s*</i>\s*<span class=\"pt_v8\">\s*([\d.]+(?:,\d{1,2})?)\s*<i>", parca)
+        if not m:
+            continue
+        resim = re.search(r'src="(https://cdn\.akakce\.com/_bro/[^"]+)"', parca)
+        f = tl_sayi(m.group(3) + ("" if "," in m.group(3) else ",00"))
+        if f > 0:
+            brosur.append({"market": m.group(1).strip(), "kalan": m.group(2).strip(), "fiyat": round(f, 2),
+                           "resim": resim.group(1) if resim else None})
+    return {"baslik": baslik, "satici": satici, "brosur": brosur}
+
+
+def kalan_gun(metin, bugun):
+    """'3 hafta kaldı' / '5 gün kaldı' / 'bugün son' -> bitis tarihi (YYYY-AA-GG) ya da None"""
+    m = re.search(r"(\d+)\s*(gün|gun|hafta|ay)", metin or "", re.I)
+    if m:
+        n = int(m.group(1)) * {"gün": 1, "gun": 1, "hafta": 7, "ay": 30}[m.group(2).lower()]
+        return (bugun + timedelta(days=n)).strftime("%Y-%m-%d")
+    if re.search(r"bugün|son gün", metin or "", re.I):
+        return bugun.strftime("%Y-%m-%d")
+    return None
+
+
 AKAKCE_LINK = re.compile(r'href="((?:https://www\.akakce\.com)?/[a-z0-9-]+/en-ucuz-[^"]+?,\d+\.html)"')
+
+
+COKLU_RE = re.compile(r"\b\d+\s*x\s*\d|\bx\s*\d+\s*adet\b|\b\d+\s*adet\b|\bset[i]?\b|\bpaket\b|\bavantaj", re.I)
+
+
+def coklu_paket(baslik, urun):
+    """Baslik coklu paket/set ise ve bizim urun oyle degilse True (or. '3 x 85 ml', '500 ml x 2 adet', 'seti')."""
+    bizim = sade(f"{urun.get('ad', '')} {urun.get('boyut', '')}")
+    b = sade(baslik).replace("-", " ")
+    return bool(COKLU_RE.search(b)) and not COKLU_RE.search(bizim)
 
 
 def akakce_bul(urun):
@@ -432,7 +482,10 @@ def akakce_bul(urun):
     for yol in dict.fromkeys(AKAKCE_LINK.findall(html)):
         ad = yol.rsplit("/", 1)[-1].replace("en-ucuz-", "").split(",")[0].replace("-fiyati", "")
         # Adres icin boyut birebir tutmali (paket/set sayfalarini elemek icin)
-        if puanla(dict(urun, ara=urun.get("ara") or urun["marka"], boyut_kesin=True), ad.replace("-", " "), "") is not None:
+        ad = ad.replace("-", " ")
+        if coklu_paket(ad, urun):
+            continue
+        if puanla(dict(urun, ara=urun.get("ara") or urun["marka"], boyut_kesin=True), ad, "") is not None:
             return yol if yol.startswith("http") else "https://www.akakce.com" + yol
     return ""
 
@@ -773,6 +826,13 @@ def main():
     # akakce: adresi bilinmeyen urunler icin aramada bul (her calismada en cok AKAKCE_ARAMA tane), adresi sakla
     ak_yolu = os.path.join(KOK, "veri", "akakce-adresleri.json")
     ak_adres = oku(ak_yolu, {})
+    # Eski aramalarda bulunan coklu paket/set sayfalarini ele (or. '3 x 85 ml', '500 ml x 2 adet'); yeniden aranir
+    bilinen_u = {u["id"]: u for u in urunler}
+    for uid, adres in list(ak_adres.items()):
+        ad = (adres or "").rsplit("/", 1)[-1].replace("en-ucuz-", "").split(",")[0].replace("-fiyati", "").replace("-", " ")
+        if adres and uid in bilinen_u and coklu_paket(ad, bilinen_u[uid]):
+            print(f"akakce adres {uid} coklu paket, yeniden aranacak: {ad}", flush=True)
+            del ak_adres[uid]
     aranacak = [u for u in urunler if not u.get("akakce") and u["id"] not in ak_adres][:int(os.environ.get("AKAKCE_ARAMA", "6"))]
     for u in aranacak:
         try:
@@ -812,6 +872,62 @@ def main():
 
     if os.environ.get("MAGAZALAR", "1") == "1":
         magaza_topla(urunler, cikti, durum, onceki, ak_adres, zaman)
+
+    # Watsons: sitesi otomatik istemcilere 403 veriyor. Fiyati akakce urun sayfasindaki "Piyasa fiyatlari"
+    # listesinin yalniz Watsons satirindan alinir (sayfa adi bizim urunle birebir uymali). Ayni sayfadaki
+    # "Indirim brosurlerinden fiyatlar" satirlari da brosur firsati olarak yazilir.
+    if os.environ.get("AKAKCE_WATSONS", "1") == "1":
+        durum["akakce_watsons"] = {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}
+        dw = durum["akakce_watsons"]
+        ak_ilk = True
+        for u in urunler:
+            adres = u.get("akakce") or ak_adres.get(u["id"])
+            if not (adres or "").startswith("https://www.akakce.com/"):
+                continue
+            if not ak_ilk:
+                time.sleep(AK_BEKLE)
+            ak_ilk = False
+            try:
+                html = istek(adres, json_mu=False, bekle_hatada=60, deneme=2)
+            except Exception as e:
+                dw["hata"] += 1
+                dw["hatalar"].append(f"{u['id']}: {e}"[:200])
+                eski = (onceki.get("online", {}).get(u["id"]) or {}).get("w")
+                if eski:
+                    cikti["online"].setdefault(u["id"], {})["w"] = dict(eski, eski=True, durum="erisilemedi")
+                if "429" in str(e) or "403" in str(e):
+                    print("akakce hiz siniri/engel: Watsons adimi birakildi", flush=True)
+                    break
+                continue
+            r = akakce_sayfa(html, u)
+            if r is None:
+                dw["bulunamadi"] += 1
+                dw["hatalar"].append(f"{u['id']}: akakce sayfasi urunle birebir uymuyor, adres yeniden aranacak")
+                ak_adres.pop(u["id"], None)  # bir sonraki turda yeniden aranir
+                continue
+            w = next((f for ad, f in r["satici"].items() if market_kodu(ad) == "w"), None)
+            if w:
+                dw["basarili"] += 1
+                cikti["online"].setdefault(u["id"], {})["w"] = {
+                    "fiyat": w, "kaynak": "akakce", "kaynak_adi": "akakçe (Watsons satıcı satırı)", "kanal": "online",
+                    "satici": "Watsons", "url": adres, "baslik": r["baslik"], "zaman": zaman}
+                print(f"akakce Watsons {u['id']}: {r['baslik']} -> {w} TL", flush=True)
+            else:
+                dw["bulunamadi"] += 1
+                cikti["bulunamadi"].setdefault(u["id"], {})["w"] = "akakçe'de Watsons satıcısı yok"
+            for b in r["brosur"]:
+                kod = market_kodu(b["market"])
+                if kod.startswith("x:"):
+                    continue
+                bit = kalan_gun(b["kalan"], simdi)
+                n = (cikti["online"].get(u["id"], {}).get(kod) or cikti["site"].get(u["id"], {}).get(kod) or {}).get("fiyat")
+                cikti["firsatlar"].append({
+                    "urun": u["id"], "market": kod, "kaynak": "akakce.com", "url": adres, "resim": b["resim"],
+                    "baslik": f"{r['baslik']} ({b['market']} broşürü)", "normal_fiyat": n if n and n > b["fiyat"] else None,
+                    "firsat_fiyati": b["fiyat"], "indirim_yuzde": round((1 - b["fiyat"] / n) * 100) if n and n > b["fiyat"] else None,
+                    "tur": "katalog", "kosul": f"Broşür fiyatı ({b['kalan']})", "toplandi": zaman,
+                    "baslangic": None, "bitis": bit, "katalog": f"{b['market']} broşürü (akakçe)",
+                    "dogrulama": "akakçe broşür kaydından okundu, broşür resminden kontrol et"})
 
     # Brosurler (okatalog.com): sehir sayfasindaki market kataloglari, yeni olanlar bir kez Gemini ile okunur
     katalog_yolu = os.path.join(KOK, "veri", "katalog.json")
