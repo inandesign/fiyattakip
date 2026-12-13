@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python toplayici/kesif.py "${{ github.event.inputs.siteler }}" "${{ github.event.inputs.ara }}"
-        if: ${{ !startsWith(github.event.inputs.siteler, 'http') }}
+        if: ${{ !startsWith(github.event.inputs.siteler, 'http') && !startsWith(github.event.inputs.siteler, 'pdf:') && github.event.inputs.siteler != 'gemini' }}
       - run: python toplayici/kesif2.py "${{ github.event.inputs.siteler }}" "${{ github.event.inputs.ara }}"
         if: ${{ startsWith(github.event.inputs.siteler, 'http') }}
       - run: |
@@ -35,3 +35,7 @@ jobs:
             for f in s$i-*.png; do echo "--- OCR $f"; tesseract $f - -l tur --psm 11 2>/dev/null | grep -v '^\s*$' | head -120; done
           done
         if: ${{ startsWith(github.event.inputs.siteler, 'pdf:') }}
+      - run: python toplayici/gemini_test.py
+        if: ${{ github.event.inputs.siteler == 'gemini' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

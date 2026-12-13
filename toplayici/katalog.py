@@ -120,7 +120,11 @@ def gemini_oku(pdf_bayt, anahtar):
                                     "kosul": str(o.get("kosul") or "").strip()[:80], "sayfa": o.get("sayfa")})
                 return urunler, model
             except urllib.error.HTTPError as e:
-                son = f"{model}: HTTP {e.code}"
+                try:
+                    neden = json.loads(e.read().decode("utf-8", "replace")).get("error", {}).get("message", "")[:160]
+                except Exception:
+                    neden = ""
+                son = f"{model}: HTTP {e.code} {neden}"
                 if e.code in (400, 404):
                     break  # bu model yok/desteklemiyor: siradakine gec
                 time.sleep(20 * (deneme + 1))
@@ -132,7 +136,7 @@ def gemini_oku(pdf_bayt, anahtar):
 
 def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
     """onbellek: veri/katalog.json icerigi (pdf id -> kayit). Yeni PDF'leri okur, sureleri gecenleri siler."""
-    anahtar = os.environ.get("GEMINI_API_KEY", "")
+    anahtar = os.environ.get("GEMINI_API_KEY", "").strip().strip('"').strip("'").strip()
     for k in [k for k, v in onbellek.items() if v.get("bit") and v["bit"] < bugun]:
         del onbellek[k]
     try:
