@@ -20,6 +20,9 @@
 // Kontrol: GET /  -> {"durum":"hazir","anahtar":true}  (anahtarin kendisini asla gostermez)
 // Urun takibi: POST /urun {"id","marka","ad","cesit","miktar","birim","kategori","barkod"}
 //              -> {"tamam":true,"id":...}   Silmek icin {"id":..., "sil":true}
+// Simdi guncelle: POST /guncelle {"urunler":["id",...]} (bos/yok = tum urunler)
+//              -> {"tamam":true,"kapsam":"sepet"|"tum","tahmini_dk":..}  30 dk'da en fazla 1 istek (429 + "sonraki")
+//              Depoya istek/guncelle.json yazar; GitHub'daki "Fiyat topla" is akisi bu dosya degisince calisir.
 
 const KATEGORILER = ['Gıda', 'Ev ve temizlik', 'Ağız ve diş bakımı', 'Saç ve kişisel bakım', 'Bebek bakımı', 'Diğer'];
 const BIRIMLER = ['adet', 'g', 'kg', 'ml', 'L', 'rulo'];
@@ -248,14 +251,60 @@ async function urunKaydet(env, girdi) {
   return hata('Ürün listesi şu an güncellenemedi, sonra tekrar dene', 503);
 }
 
+const ISTEK_DOSYASI = 'istek/guncelle.json';
+const GUNCELLE_ARALIK_DK = 30;
+
+async function guncelleIste(env, girdi) {
+  const urunler = (Array.isArray(girdi?.urunler) ? girdi.urunler : [])
+    .map((x) => String(x || '').trim()).filter((x) => /^[a-zA-Z0-9_~.-]{1,60}$/.test(x)).slice(0, 60);
+  const r = await githubIstek(env, ISTEK_DOSYASI);
+  let sha, onceki = null;
+  if (r.ok) {
+    const j = await r.json();
+    sha = j.sha;
+    try { onceki = JSON.parse(b64Oku(j.content)); } catch (e) { onceki = null; }
+  } else if (r.status === 401 || r.status === 403) {
+    return hata('GitHub anahtarı geçersiz ya da yetkisiz', 502);
+  } else if (r.status !== 404) {
+    return hata('GitHub hatası (' + r.status + ')', 502);
+  }
+  const simdi = Date.now();
+  const son = onceki?.zaman ? Date.parse(onceki.zaman) : 0;
+  if (son && simdi - son < GUNCELLE_ARALIK_DK * 60e3) {
+    const sonraki = new Date(son + GUNCELLE_ARALIK_DK * 60e3).toISOString();
+    return yanit({ hata: `Son güncelleme isteği ${Math.ceil((simdi - son) / 60e3)} dk önce yapıldı; ${GUNCELLE_ARALIK_DK} dakikada bir istenebilir.`, sonraki }, 429);
+  }
+  const veri = { zaman: new Date(simdi).toISOString(), urunler, kaynak: 'uygulama' };
+  const p = await githubIstek(env, ISTEK_DOSYASI, {
+    method: 'PUT',
+    body: JSON.stringify({
+      message: 'Fiyat güncelleme isteği' + (urunler.length ? ` (${urunler.length} ürün)` : ' (tüm ürünler)'),
+      content: b64Yaz(JSON.stringify(veri, null, 1) + '\n'),
+      ...(sha ? { sha } : {}),
+    }),
+  });
+  if (!p.ok) return hata('GitHub yazma hatası (' + p.status + ')', 502);
+  return yanit({ tamam: true, kapsam: urunler.length ? 'sepet' : 'tum', urun_sayisi: urunler.length,
+    tahmini_dk: urunler.length ? 15 : 60, zaman: veri.zaman });
+}
+
 export default {
   async fetch(request, env) {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 
     if (request.method === 'GET') {
-      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU) });
+      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU) });
     }
     if (request.method !== 'POST') return hata('Yalnızca POST kabul edilir', 405);
+
+    if (new URL(request.url).pathname.replace(/\/+$/, '') === '/guncelle') {
+      if (!env.GITHUB_TOKEN || !env.ERISIM_KODU) return hata('Sunucuda GITHUB_TOKEN ve ERISIM_KODU ayarlanmalı', 500);
+      if (request.headers.get('X-Erisim-Kodu') !== env.ERISIM_KODU) return hata('Erişim kodu yanlış', 401);
+      if (Number(request.headers.get('Content-Length') || 0) > 4000) return hata('İstek çok büyük', 413);
+      let girdi = {};
+      try { girdi = await request.json(); } catch (e) { girdi = {}; }
+      try { return await guncelleIste(env, girdi); } catch (e) { return hata('GitHub bağlantı hatası', 502); }
+    }
 
     if (new URL(request.url).pathname.replace(/\/+$/, '') === '/urun') {
       if (!env.GITHUB_TOKEN) return hata('Sunucuda GITHUB_TOKEN ayarlanmamış', 500);

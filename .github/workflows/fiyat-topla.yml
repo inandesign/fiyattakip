@@ -5,6 +5,9 @@ on:
     # GitHub saatleri UTC'dir. Turkiye = UTC+3
     - cron: "0 5 * * *"    # 08:00 Turkiye
     - cron: "0 15 * * *"   # 18:00 Turkiye
+  push:                     # Uygulamadaki "Simdi guncelle": sunucu istek/guncelle.json'u yazar
+    branches: [main]
+    paths: ["istek/guncelle.json"]
   workflow_dispatch:        # Actions sekmesinden "Run workflow" ile elle calistirma
     inputs:
       urunler:
@@ -33,6 +36,18 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+
+      - name: Uygulama istegini oku
+        if: ${{ github.event_name == 'push' }}
+        run: |
+          python - <<'PY'
+          import json, os
+          v = json.load(open("istek/guncelle.json"))
+          ids = [str(x) for x in (v.get("urunler") or []) if str(x).replace("_", "").replace("-", "").replace("~", "").replace(".", "").isalnum()][:60]
+          print("Istek:", v.get("zaman"), "urunler:", ids or "tum")
+          if ids:
+              open(os.environ["GITHUB_ENV"], "a").write("SEPET_URUN=" + ",".join(ids) + "\n")
+          PY
 
       - name: Fiyatlari topla
         env:

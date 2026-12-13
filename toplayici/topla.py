@@ -756,6 +756,45 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
 
 # ---------------- ana akis ----------------
 
+def kismi_birlestir(onceki, yeni, idler):
+    """Yalniz 'idler' urunleri toplanan kisa turu onceki tam veriyle birlestirir. Bu urunlerde yeni
+    olcumler eskilerin ustune yazilir (bu turda bakilmayan kaynaklarin kayitlari korunur)."""
+    if not onceki.get("sehirler"):
+        return yeni
+    s = json.loads(json.dumps(onceki))
+
+    def tablo(eski_t, yeni_t):
+        for uid in idler:
+            if uid in yeni_t:
+                birles = dict(eski_t.get(uid) or {})
+                birles.update(yeni_t[uid])
+                eski_t[uid] = birles
+    for ad, t in yeni.get("sehirler", {}).items():
+        tablo(s.setdefault("sehirler", {}).setdefault(ad, {}), t)
+    for bol in ("site", "online"):
+        tablo(s.setdefault(bol, {}), yeni.get(bol, {}))
+    for bol in ("cesitler", "benzerler", "eslesmeler", "baglantilar"):
+        for uid in idler:
+            if uid in (yeni.get(bol) or {}):
+                s.setdefault(bol, {})[uid] = yeni[bol][uid]
+    for uid in idler:
+        if uid in (yeni.get("bulunamadi") or {}):
+            s.setdefault("bulunamadi", {})[uid] = yeni["bulunamadi"][uid]
+        elif uid in (s.get("bulunamadi") or {}) and any(uid in t for t in [yeni.get("site", {}), yeni.get("online", {})] + list(yeni.get("sehirler", {}).values())):
+            del s["bulunamadi"][uid]
+    # Site firsatlari yenilenir; brosur/Instagram/akakce firsatlari (bu turda bakilmadi) korunur
+    korunan = ("okatalog.com", "instagram.com", "akakce.com")
+    s["firsatlar"] = [f for f in s.get("firsatlar", []) if f.get("urun") not in idler or f.get("kaynak") in korunan] + \
+                     [f for f in yeni.get("firsatlar", []) if f.get("kaynak") not in korunan]
+    s["inceleme"] = [x for x in s.get("inceleme", []) if x.get("urun") not in idler] + yeni.get("inceleme", [])
+    s["guncelleme"] = yeni["guncelleme"]
+    s["dilim"] = yeni.get("dilim")
+    s["kismi_guncelleme"] = {"zaman": yeni["guncelleme"], "urunler": sorted(idler), "durum": yeni.get("durum")}
+    hepsi = set(s.get("eslesmeler", {})) | {u for t in s.get("sehirler", {}).values() for u in t} | set(s.get("site", {})) | set(s.get("online", {}))
+    var = {u for t in s.get("sehirler", {}).values() for u in t} | set(s.get("site", {})) | set(s.get("online", {}))
+    s["kapsama"] = {"toplam": (onceki.get("kapsama") or {}).get("toplam", len(hepsi)), "gercek_fiyatli": len(var)}
+    return s
+
 def oku(yol, varsayilan):
     try:
         with open(yol, encoding="utf-8") as f:
@@ -793,6 +832,15 @@ def main():
         for u in urunler:
             u["boyut_kesin"] = False
     yalniz = set(filter(None, os.environ.get("YALNIZ_URUN", "").split(",")))
+    # Uygulamadan "simdi guncelle" (yalniz sepet urunleri): kisa tur, sonuc mevcut veriyle birlestirilir
+    kismi = set(filter(None, os.environ.get("SEPET_URUN", "").split(","))) - {""}
+    if kismi and not yalniz:
+        urunler = [u for u in urunler if u["id"] in kismi]
+        kismi = {u["id"] for u in urunler}
+        for k in ("KATALOG", "SOSYAL", "AKAKCE_WATSONS"):
+            os.environ.setdefault(k, "0")
+        os.environ.setdefault("AKAKCE_ARAMA", "0")
+        print(f"Kismi tur (uygulama istegi): {sorted(kismi)}", flush=True)
     if yalniz:
         urunler = [u for u in urunler if u["id"] in yalniz]
 
@@ -1125,6 +1173,8 @@ def main():
     if deneme:
         print("Deneme calismasi: dosyalar degistirilmedi.")
         return
+    if kismi:
+        cikti = kismi_birlestir(onceki, cikti, kismi)
     yaz(fiyat_yolu, cikti)
     yaz(gecmis_yolu, gecmis)
     yaz(ak_yolu, ak_adres)
