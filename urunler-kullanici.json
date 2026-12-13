@@ -1,5 +1,6 @@
 {
  "_aciklama": "Uygulamada elle eklenen ürünler. Uygulama bunu sunucu üzerinden otomatik doldurur; elle de düzenlenebilir. Biçim urunler.json ile aynı.",
  "urunler": [
+  {"id":"oz_mxm4ydco","marka":"nutella","ad":"Nutella Kakaolu Fındık Kreması","cesit":"","kategori":"Diğer","barkod":"","grp":"","miktar":1,"birim":"adet","boyut":"1 adet","ara":"nutella Nutella Kakaolu Fındık Kreması","tur":"Nutella Kakaolu Fındık Kreması","zorunlu":[],"boyut_kesin":false,"akakce":"","eklenme":"2026-12-13"}
  ]
 }
