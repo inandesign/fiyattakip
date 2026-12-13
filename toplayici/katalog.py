@@ -176,6 +176,9 @@ def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
         time.sleep(4)
 
 
+KART_RE = re.compile(r"kart|üye|uye|gold|platinum|club|money|clubcard|program", re.I)
+
+
 def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, normal_fiyat):
     """Okunan brosur urunlerini takip edilen urunlerle eslestirir; firsat kayitlari dondurur.
     normal_fiyat(uid, kod) -> o marketin bilinen normal fiyati ya da None."""
@@ -210,7 +213,7 @@ def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, nor
                           "baslik": baslik, "normal_fiyat": n if n and n > hedef else None, "firsat_fiyati": round(hedef, 2),
                           "paket_fiyati": fiyat if p[1] else None, "farkli_boyut": bool(p[1]),
                           "indirim_yuzde": round((1 - hedef / n) * 100) if n and n > hedef else None,
-                          "tur": "katalog", "kosul": kosul, "toplandi": zaman, "baslangic": k.get("bas"), "bitis": k.get("bit"),
+                          "tur": "kart" if KART_RE.search(o.get("kosul") or "") else "katalog", "kosul": kosul, "toplandi": zaman, "baslangic": k.get("bas"), "bitis": k.get("bit"),
                           "katalog": f"{k['magaza']} {k.get('baslik', '')}".strip(),
                           "dogrulama": "broşür resminden yapay zekâ ile okundu, broşürden kontrol et"})
     return cikti
