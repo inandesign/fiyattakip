@@ -198,6 +198,9 @@ def mf_fiyatlar(icerik, olcek=None, izinli=None):
                 v["paket_fiyati"] = v["fiyat"]
                 v["fiyat"] = round(float(fiyat) * olcek, 2)
                 v["farkli_boyut"] = icerik.get("refinedVolumeOrWeight") or True
+                pm = miktar(str(icerik.get("refinedVolumeOrWeight") or "")) or miktar(icerik.get("title") or "")
+                if pm:
+                    v["paket_boyut"] = boyut_yaz(pm)
             marketler[kod] = v
     return marketler
 
@@ -726,6 +729,7 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
                 v["paket_fiyati"] = v["fiyat"]
                 v["fiyat"] = round(v["fiyat"] * bizim[1] / onlarin[1], 2)
                 v["farkli_boyut"] = f"{onlarin[1]:g} {onlarin[0]}"
+                v["paket_boyut"] = boyut_yaz(onlarin)
             cikti[site["bolum"]].setdefault(u["id"], {})[kod] = v
             normal = v.get("paket_fiyati") or r["fiyat"]
             adaylar = []
