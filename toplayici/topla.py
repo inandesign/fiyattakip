@@ -674,12 +674,47 @@ def _magaza_sayfasi(html):
     return None
 
 
+def kullanici_siteleri():
+    """siteler-kullanici.json: uygulamanin Ayarlar'indan eklenen siteler (Worker POST /site yazar).
+    Bilinen magazalar gibi okunur: site haritasindaki urun adresleri eslestirilir, fiyat urun sayfasindaki
+    yapisal veriden alinir. Site haritasi robots.txt'den bulunur. Engelleyen siteler durum'da hata olarak gorunur."""
+    sonuc = {}
+    bilinen = {v["alan"] for v in MAGAZA_SITELERI.values()}
+    for x in oku(os.path.join(KOK, "siteler-kullanici.json"), {}).get("siteler", []):
+        if not isinstance(x, dict):
+            continue
+        alan = re.sub(r"^https?://", "", str(x.get("adres") or "")).split("/")[0].lower()
+        kod = str(x.get("kod") or "")
+        if not re.match(r"^[a-z0-9.-]+\.[a-z]{2,}$", alan) or not re.match(r"^x[a-z0-9]{1,12}$", kod) or kod in MAGAZA_SITELERI:
+            continue
+        if any(alan.endswith(b) for b in bilinen):
+            continue
+        sonuc[kod] = {"ad": str(x.get("ad") or alan)[:40], "alan": alan[4:] if alan.startswith("www.") else alan,
+                      "bolum": "site", "haritalar": [], "urun_deseni": r".", "kok": "https://" + alan, "kullanici": True}
+    return sonuc
+
+
+def haritalari_bul(kok):
+    try:
+        rb = istek(kok + "/robots.txt", json_mu=False, deneme=1, kabul="text/plain,*/*")
+        sm = re.findall(r"(?im)^sitemap:\s*(\S+)", rb)
+    except Exception:
+        sm = []
+    return sm[:4] or [kok + "/sitemap.xml"]
+
+
 def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
-    for kod, site in MAGAZA_SITELERI.items():
+    siteler = dict(MAGAZA_SITELERI)
+    siteler.update(kullanici_siteleri())
+    for kod, site in siteler.items():
         kaynak = site["ad"].lower()
         d = durum.setdefault(kaynak, {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []})
+        if site.get("kullanici"):
+            d["kullanici_sitesi"] = site["alan"]
         try:
             adresler = []
+            if site.get("kok"):
+                site["haritalar"] = haritalari_bul(site["kok"])
             for h in site["haritalar"]:
                 adresler += site_haritasi(h, alt_filtre=site.get("alt_filtre"))
             adresler = [a for a in dict.fromkeys(adresler) if re.search(site["urun_deseni"], a)]
