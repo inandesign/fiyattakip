@@ -23,6 +23,8 @@
 // Simdi guncelle: POST /guncelle {"urunler":["id",...]} (bos/yok = tum urunler)
 //              -> {"tamam":true,"kapsam":"sepet"|"tum","tahmini_dk":..}  30 dk'da en fazla 1 istek (429 + "sonraki")
 //              Depoya istek/guncelle.json yazar; GitHub'daki "Fiyat topla" is akisi bu dosya degisince calisir.
+// Kendi siteler: POST /site {"kod":"xyunus","ad":"Yunus","adres":"https://www.yunusonline.com"} (silmek: {"kod","sil":true})
+//              -> siteler-kullanici.json'a yazar; toplayici her turda bu siteleri de okur. ERISIM_KODU zorunlu.
 // Canli arama: POST /ara {"q":"finish quantum","sehir":"Düzce"}
 //              -> {"kaynak":"marketfiyati","sehir","zaman","sonuc":[{"mf_id","baslik","marka","miktar","marketler":{kod:{fiyat,sube,birim_fiyat,zaman}}}]}
 //              Market Fiyatı (TÜBİTAK) aramasıdır: o şehrin yakın şubelerindeki raf fiyatları. Anahtar gerekmez;
@@ -256,6 +258,41 @@ async function urunKaydet(env, girdi) {
   return hata('Ürün listesi şu an güncellenemedi, sonra tekrar dene', 503);
 }
 
+const SITE_DOSYASI = 'siteler-kullanici.json';
+const EN_COK_SITE = 20;
+async function siteKaydet(env, d) {
+  const kod = String(d?.kod || '');
+  if (!/^x[a-z0-9]{1,12}$/.test(kod)) return hata('Geçersiz site kodu', 400);
+  let alan = '';
+  if (!d.sil) {
+    alan = String(d.adres || '').trim().replace(/^https?:\/\//i, '').split('/')[0].toLowerCase();
+    if (!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(alan)) return hata('Geçersiz site adresi', 400);
+  }
+  for (let deneme = 0; deneme < 3; deneme++) {
+    const r = await githubIstek(env, SITE_DOSYASI);
+    let veri = { _aciklama: 'Uygulamanın Ayarlar menüsünden eklenen, fiyatı kontrol edilecek siteler.', siteler: [] }, sha;
+    if (r.ok) {
+      const j = await r.json(); sha = j.sha;
+      try { veri = JSON.parse(b64Oku(j.content)); } catch (e) { return hata('Depodaki site dosyası bozuk', 500); }
+      if (!Array.isArray(veri.siteler)) veri.siteler = [];
+    } else if (r.status === 401 || r.status === 403) return hata('GitHub anahtarı geçersiz ya da yetkisiz', 502);
+    else if (r.status !== 404) return hata('GitHub hatası (' + r.status + ')', 502);
+    const i = veri.siteler.findIndex((x) => x && x.kod === kod);
+    if (d.sil) { if (i < 0) return yanit({ tamam: true, kod, degisiklik: false }); veri.siteler.splice(i, 1); }
+    else {
+      const kayit = { kod, ad: metin(d.ad, 40) || alan, adres: 'https://' + alan, eklenme: new Date().toISOString().slice(0, 10) };
+      if (i >= 0) veri.siteler[i] = Object.assign(veri.siteler[i], kayit, { eklenme: veri.siteler[i].eklenme || kayit.eklenme });
+      else { if (veri.siteler.length >= EN_COK_SITE) return hata('Site listesi dolu (' + EN_COK_SITE + ')', 409); veri.siteler.push(kayit); }
+    }
+    const metinJson = '{\n "_aciklama": ' + JSON.stringify(veri._aciklama || '') + ',\n "siteler": [\n' + veri.siteler.map((x) => '  ' + JSON.stringify(x)).join(',\n') + '\n ]\n}\n';
+    const p = await githubIstek(env, SITE_DOSYASI, { method: 'PUT', body: JSON.stringify({ message: (d.sil ? 'Site çıkar: ' : 'Site ekle: ') + kod, content: b64Yaz(metinJson), ...(sha ? { sha } : {}) }) });
+    if (p.ok) return yanit({ tamam: true, kod, sil: !!d.sil });
+    if (p.status === 409 || p.status === 422) continue;
+    return hata('GitHub yazma hatası (' + p.status + ')', 502);
+  }
+  return hata('Site listesi şu an güncellenemedi, sonra tekrar dene', 503);
+}
+
 const ISTEK_DOSYASI = 'istek/guncelle.json';
 const GUNCELLE_ARALIK_DK = 30;
 
@@ -361,7 +398,7 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 
     if (request.method === 'GET') {
-      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true });
+      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true });
     }
     if (request.method !== 'POST') return hata('Yalnızca POST kabul edilir', 405);
 
@@ -380,6 +417,15 @@ export default {
       let girdi = {};
       try { girdi = await request.json(); } catch (e) { girdi = {}; }
       try { return await guncelleIste(env, girdi); } catch (e) { return hata('GitHub bağlantı hatası', 502); }
+    }
+
+    if (new URL(request.url).pathname.replace(/\/+$/, '') === '/site') {
+      if (!env.GITHUB_TOKEN || !env.ERISIM_KODU) return hata('Sunucuda GITHUB_TOKEN ve ERISIM_KODU ayarlanmalı', 500);
+      if (request.headers.get('X-Erisim-Kodu') !== env.ERISIM_KODU) return hata('Erişim kodu yanlış', 401);
+      if (Number(request.headers.get('Content-Length') || 0) > 2000) return hata('İstek çok büyük', 413);
+      let girdi;
+      try { girdi = await request.json(); } catch (e) { return hata('Geçersiz istek', 400); }
+      try { return await siteKaydet(env, girdi); } catch (e) { return hata('GitHub bağlantı hatası', 502); }
     }
 
     if (new URL(request.url).pathname.replace(/\/+$/, '') === '/urun') {
