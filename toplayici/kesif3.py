@@ -24,6 +24,10 @@ for u in re.split(r",(?=https?://)", sys.argv[1].removeprefix("z:")):
     print("kod", kod, "son", son, "boy", len(h), {k: str(v)[:80] for k, v in iz.items()})
     if kod != 200:
         print(" govde", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))[:300])
+    if "#ham" in u:
+        for satir in re.findall(r".{0,200}(?:ajax|fetch\(|axios|url\s*:|\$\.(?:get|post)|api/|koopa_fiyat2_1a\"|data-url|/urun/).{0,300}", h):
+            print(" JS", re.sub(r"\s+", " ", satir)[:500])
+        print(" scriptler", re.findall(r'<script[^>]+src="([^"]+)"', h)[:30])
     if u.endswith("robots.txt"):
         print(h[:2500]); continue
     locs = re.findall(r"<loc>\s*([^<]+?)\s*</loc>", h)
