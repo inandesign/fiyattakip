@@ -11,7 +11,7 @@
   {"kod": "g",  "magaza": "Gratis",         "instagram": "gratistr",      "kaynak": "gratis.com ana sayfa"},
   {"kod": "b",  "magaza": "BİM",            "instagram": "", "kaynak": "dogrulanmadi"},
   {"kod": "c",  "magaza": "CarrefourSA",    "instagram": "", "kaynak": "dogrulanmadi (site 403)"},
-  {"kod": "t",  "magaza": "Tarım Kredi Koop", "instagram": "", "kaynak": "dogrulanmadi"},
+  {"kod": "t",  "magaza": "Tarım Kredi Koop", "instagram": "koopmarket", "kaynak": "tkkoop.com.tr ana sayfa"},
   {"kod": "y",  "magaza": "Yunus Market",   "instagram": "", "kaynak": "dogrulanmadi"},
   {"kod": "d",  "magaza": "Düzpaş",         "instagram": "", "kaynak": "dogrulanmadi"},
   {"kod": "f",  "magaza": "File",           "instagram": "", "kaynak": "dogrulanmadi"},
