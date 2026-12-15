@@ -898,7 +898,8 @@ def bim_aktuel(urunler, cikti, durum, simdi, zaman):
 
     bugun = simdi.strftime("%Y-%m-%d")
     yeni = katalog.katalog_firsatlari(onb, urunler, puanla, olcek, bugun, zaman, normal, kaynak="bim.com.tr",
-                                      etiket="BİM aktüel", dogrulama="bim.com.tr aktüel ürünler sayfasından okundu")
+                                      etiket="BİM aktüel", dogrulama="bim.com.tr aktüel ürünler sayfasından okundu",
+                                      yaklasan=cikti.setdefault("yaklasan", []))
     for f in yeni:
         f["tur"] = "katalog"  # magazada gecerli fiyat (stoklarla sinirli)
         if not f.get("bitis"):
@@ -966,6 +967,28 @@ def yaz(yol, veri):
     with open(gecici, "w", encoding="utf-8") as f:
         json.dump(veri, f, ensure_ascii=False, indent=1, sort_keys=True)
     os.replace(gecici, yol)
+
+
+BASLANGIC = time.time()
+
+
+def saglik_guncelle(onceki, durum, zaman):
+    """Kaynak basina son basarili / son basarisiz tarama zamanini turlar arasinda tasir (uygulamadaki saglik ekrani icin)."""
+    s = {k: dict(v) for k, v in onceki.items() if isinstance(v, dict)}
+    for ad, d in durum.items():
+        k = s.setdefault(ad, {})
+        k["son_tur"] = zaman
+        k["bulunan"] = d.get("basarili", 0)
+        if d.get("basarili", 0) > 0:
+            k["son_basarili"] = zaman
+            k["ardisik_basarisiz"] = 0
+        sorun = d.get("hata", 0) > 0 or (d.get("basarili", 0) == 0 and d.get("hatalar"))
+        if sorun:
+            k["son_basarisiz"] = zaman
+            k["hata_nedeni"] = (d.get("hatalar") or ["bilinmeyen hata"])[0][:200]
+        if d.get("basarili", 0) == 0:
+            k["ardisik_basarisiz"] = k.get("ardisik_basarisiz", 0) + 1
+    return s
 
 
 def main():
@@ -1196,9 +1219,11 @@ def main():
                     return fiyat * bizim[1] / p[2][1]
                 return None
 
-            yeni = katalog.katalog_firsatlari(onb, urunler, puanla, olcek, bugun, zaman, normal)
-            for f in yeni:
+            gelecek = []
+            yeni = katalog.katalog_firsatlari(onb, urunler, puanla, olcek, bugun, zaman, normal, yaklasan=gelecek)
+            for f in yeni + gelecek:
                 f["sehir"] = sehir["ad"]
+            cikti.setdefault("yaklasan", []).extend(gelecek)
             cikti["firsatlar"] += yeni
             cikti.setdefault("kataloglar", {})[sehir["ad"]] = [
                 {k: v.get(k) for k in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "pdf", "okundu")} | {"urun_sayisi": len(v.get("urunler") or [])}
@@ -1227,7 +1252,8 @@ def main():
 
         yeni = katalog.katalog_firsatlari(sosyal_onb, urunler, puanla, olcek2, simdi.strftime("%Y-%m-%d"), zaman, normal_genel,
                                           kaynak="instagram.com", etiket="Instagram paylaşımı",
-                                          dogrulama="Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et")
+                                          dogrulama="Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
+                                          yaklasan=cikti.setdefault("yaklasan", []))
         cikti["firsatlar"] += yeni
         print(f"Instagram: {len(sosyal_onb)} paylasim saklandi, {len(yeni)} takip edilen urun paylasimlarda", flush=True)
 
@@ -1325,6 +1351,9 @@ def main():
 
     toplam = sum(durum[k]["basarili"] for k in durum)
     print(json.dumps(durum, ensure_ascii=False, indent=1))
+    cikti["saglik"] = saglik_guncelle(onceki.get("saglik") or {}, durum, zaman)
+    cikti["toplama_sn"] = round(time.time() - BASLANGIC)
+    cikti["gemini_cagri"] = katalog.GEMINI_SAYAC.get("cagri", 0)
     deneme = bool(yalniz or os.environ.get("AYIKLA"))
     if toplam == 0 and urunler and not deneme:
         print("Hic fiyat toplanamadi; eski dosyalar korunuyor.", file=sys.stderr)

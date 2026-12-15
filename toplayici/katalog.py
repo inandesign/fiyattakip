@@ -85,6 +85,7 @@ def _sayi(x):
     return None
 
 
+GEMINI_SAYAC = {"cagri": 0}  # bu turda yapilan Gemini istegi (uygulamadaki saglik ekrani icin)
 SON_NESNE = {}  # son Gemini cevabi nesneyse (or. gecerlilik tarihleri) burada kalir
 
 
@@ -100,6 +101,7 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
     for model in MODELLER:
         for deneme in range(2):
             try:
+                GEMINI_SAYAC["cagri"] += 1
                 r = urllib.request.Request(GEMINI_ADRES + model + ":generateContent", data=govde, headers={
                     "Content-Type": "application/json", "x-goog-api-key": anahtar})
                 with urllib.request.urlopen(r, timeout=180) as y:
@@ -187,12 +189,15 @@ KART_RE = re.compile(r"kart|üye|uye|gold|platinum|club|money|clubcard|program",
 
 def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, normal_fiyat,
                        kaynak="okatalog.com", etiket="Broşür fiyatı",
-                       dogrulama="broşür resminden yapay zekâ ile okundu, broşürden kontrol et"):
+                       dogrulama="broşür resminden yapay zekâ ile okundu, broşürden kontrol et", yaklasan=None):
     """Okunan brosur urunlerini takip edilen urunlerle eslestirir; firsat kayitlari dondurur.
-    normal_fiyat(uid, kod) -> o marketin bilinen normal fiyati ya da None."""
+    normal_fiyat(uid, kod) -> o marketin bilinen normal fiyati ya da None.
+    yaklasan listesi verilirse henuz baslamamis (tarihli) brosurlerin kayitlari oraya eklenir;
+    bunlar gecerli firsat sayilmaz, uygulama "su tarihte su fiyat" diye gosterir."""
     cikti = []
     for k in onbellek.values():
-        if not k.get("kod") or not k.get("urunler") or (k.get("bas") and k["bas"] > bugun):
+        gelecek = bool(k.get("bas") and k["bas"] > bugun)
+        if not k.get("kod") or not k.get("urunler") or (gelecek and (yaklasan is None or not k.get("bit"))):
             continue
         for u in urunler:
             en_iyi = None
@@ -219,7 +224,7 @@ def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, nor
             if p[1]:
                 kosul += f", ilandaki paket: {o['miktar'] or 'farklı boyut'} = {fiyat:.2f} TL"
             hedef = olcekli or fiyat
-            cikti.append({"urun": u["id"], "market": k["kod"], "kaynak": kaynak, "url": k["sayfa"], "pdf": k["pdf"],
+            (yaklasan if gelecek else cikti).append({"urun": u["id"], "market": k["kod"], "kaynak": kaynak, "url": k["sayfa"], "pdf": k["pdf"],
                           "baslik": baslik, "normal_fiyat": n if n and n > hedef else None, "firsat_fiyati": round(hedef, 2),
                           "paket_fiyati": fiyat if p[1] else None, "farkli_boyut": bool(p[1]),
                           "indirim_yuzde": round((1 - hedef / n) * 100) if n and n > hedef else None,
