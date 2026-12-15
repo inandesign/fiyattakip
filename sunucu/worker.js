@@ -17,6 +17,10 @@
 //
 // Istek:  POST /  {"foto":"data:image/jpeg;base64,...","barkod":"869..."|null}
 // Yanit:  {"marka","urun","cesit","miktar","birim","kategori","barkod","guven","belirsiz":[]}
+// Fiyat okuma: POST / {"foto":..., "mod":"fiyat"}  raf etiketi, ekran goruntusu (WhatsApp/Instagram), brosur parcasi
+//         -> {"tur":"etiket"|"ekran"|"brosur"|"diger","market","baslangic","bitis","guven",
+//             "urunler":[{"marka","urun","cesit","miktar","birim","fiyat","normal_fiyat","kosul"}]}
+//         Fiyatlar yalniz goruntude yaziliysa doner; uygulama kullanici onayi olmadan kaydetmez.
 // Kontrol: GET /  -> {"durum":"hazir","anahtar":true}  (anahtarin kendisini asla gostermez)
 // Urun takibi: POST /urun {"id","marka","ad","cesit","miktar","birim","kategori","barkod"}
 //              -> {"tamam":true,"id":...}   Silmek icin {"id":..., "sil":true}
@@ -54,6 +58,41 @@ Kurallar:
 - belirsiz: emin olmadığın alanların Türkçe adları (ör. ["miktar", "çeşit"]). Hepsi kesinse boş liste.
 - Ürün görünmüyorsa veya fotoğraf bir ürün değilse tüm alanlar null, kategori "Diğer", guven 0.
 Tahmin uydurma; okuyamadığın bilgiyi null bırak.`;
+
+const TALIMAT_FIYAT = `Bu görüntü Türkiye'de bir marketle ilgili: raf fiyat etiketi, kampanya paylaşımının ekran görüntüsü (WhatsApp, Instagram) ya da broşür parçası olabilir.
+Görüntüde FİYATI YAZILI olan her ürünü çıkar. Sadece şu JSON nesnesini döndür, başka hiçbir şey yazma:
+{"tur": "etiket"|"ekran"|"brosur"|"diger", "market": string|null, "baslangic": "YYYY-AA-GG"|null, "bitis": "YYYY-AA-GG"|null, "guven": number,
+ "urunler": [{"marka": string|null, "urun": string|null, "cesit": string|null, "miktar": number|null, "birim": string|null,
+              "fiyat": number|null, "normal_fiyat": number|null, "kosul": string|null}]}
+Kurallar:
+- tur: tek ürünün raf etiketi ise "etiket", telefon ekran görüntüsü ise "ekran", broşür ise "brosur", hiçbiri değilse "diger".
+- market: görüntüde yazan ya da logosundan açıkça anlaşılan market adı (ör. "Migros", "ŞOK", "Halkmar"); emin değilsen null.
+- baslangic / bitis: kampanyanın geçerlilik tarihleri yazıyorsa. Yıl yazmıyorsa ${new Date().getFullYear()} kabul et. Yoksa null.
+- fiyat: ürünün şu an ödenecek (indirimli/kampanyalı) fiyatı, TL, sayı olarak (ör. 129.9). Kuruş virgülle yazılmış olabilir.
+- normal_fiyat: üstü çizili ya da "eski fiyat" olarak yazılan fiyat; yoksa null.
+- kosul: "3 al 2 öde", "2. ürün %50", "Money kart ile", "1000 TL üzeri" gibi koşul varsa kısa ve aynen yaz; yoksa null.
+- marka, urun, cesit, miktar, birim: ürün tanımadaki gibi. birim yalnızca şunlardan biri: ${BIRIMLER.join(', ')}.
+- guven: 0 ile 1 arası. En fazla 20 ürün.
+Fiyatı okuyamadığın ürünü yazma. Tahmin uydurma; okuyamadığın bilgiyi null bırak.`;
+
+function sayiOku(x) {
+  const n = typeof x === 'number' ? x : parseFloat(String(x ?? '').replace(/[^0-9,.]/g, '').replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.'));
+  return n > 0 && n < 1000000 ? Math.round(n * 100) / 100 : null;
+}
+const tarihOku = (x) => (typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x) ? x : null);
+
+function fiyatDuzenle(ham) {
+  const d = ham && typeof ham === 'object' ? ham : {};
+  const urunler = (Array.isArray(d.urunler) ? d.urunler : []).slice(0, 20).map((u) => {
+    const t = duzenle(u, null);
+    return { marka: t.marka, urun: t.urun, cesit: t.cesit, miktar: t.miktar, birim: t.birim,
+      fiyat: sayiOku(u && u.fiyat), normal_fiyat: sayiOku(u && u.normal_fiyat), kosul: metin(u && u.kosul, 80) };
+  }).filter((u) => u.fiyat != null && (u.marka || u.urun));
+  let guven = Number(d.guven);
+  if (!(guven >= 0 && guven <= 1)) guven = 0;
+  return { tur: ['etiket', 'ekran', 'brosur'].includes(d.tur) ? d.tur : 'diger', market: metin(d.market, 40),
+    baslangic: tarihOku(d.baslangic), bitis: tarihOku(d.bitis), guven: Math.round(guven * 100) / 100, urunler };
+}
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
@@ -123,12 +162,12 @@ function jsonCikar(t) {
   return null;
 }
 
-async function geminiSor(env, mime, veri, barkod) {
+async function geminiSor(env, mime, veri, barkod, talimat) {
   const ilk = metin(env.GEMINI_MODEL, 60);
   const modeller = [...new Set([ilk, ...YEDEK_MODELLER].filter(Boolean))];
   const ek = barkod ? `\nUygulama bu barkodu okudu: ${barkod}. Ambalajla çelişmiyorsa bunu kullan.` : '';
   const govde = JSON.stringify({
-    contents: [{ role: 'user', parts: [{ inline_data: { mime_type: mime, data: veri } }, { text: TALIMAT + ek }] }],
+    contents: [{ role: 'user', parts: [{ inline_data: { mime_type: mime, data: veri } }, { text: (talimat || TALIMAT) + ek }] }],
     generationConfig: { temperature: 0.1, responseMimeType: 'application/json' },
   });
   let sonHata = 'bilinmiyor';
@@ -431,7 +470,7 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 
     if (request.method === 'GET') {
-      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true });
+      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true, fiyatOku: true });
     }
     if (request.method !== 'POST') return hata('Yalnızca POST kabul edilir', 405);
 
@@ -496,10 +535,12 @@ export default {
     let barkod = String(istek?.barkod || '').replace(/\D/g, '');
     if (!/^\d{8,14}$/.test(barkod)) barkod = null;
 
+    const fiyatModu = istek?.mod === 'fiyat';
     try {
-      const s = await geminiSor(env, m[1], m[2], barkod);
+      const s = await geminiSor(env, m[1], m[2], fiyatModu ? null : barkod, fiyatModu ? TALIMAT_FIYAT : null);
       if (s.anahtarHatasi) return hata('Gemini anahtarı geçersiz ya da yetkisiz', 502);
       if (s.hata) return hata(s.hata, 502);
+      if (fiyatModu) return yanit({ ...fiyatDuzenle(s.sonuc), model: s.model });
       return yanit({ ...duzenle(s.sonuc, barkod), model: s.model });
     } catch (e) {
       return hata('Tanıma sırasında bağlantı hatası', 502);
