@@ -28,6 +28,11 @@ for u in re.split(r",(?=https?://)", sys.argv[1].removeprefix("z:")):
         for satir in re.findall(r".{0,200}(?:ajax|fetch\(|axios|url\s*:|\$\.(?:get|post)|api/|koopa_fiyat2_1a\"|data-url|/urun/).{0,300}", h):
             print(" JS", re.sub(r"\s+", " ", satir)[:500])
         print(" scriptler", re.findall(r'<script[^>]+src="([^"]+)"', h)[:30])
+    for x in re.findall(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', h, re.S):
+        if '"Product"' in x or 'OfferCatalog' in x:
+            print(" URUN-LD", re.sub(r"\s+", " ", x)[:1500])
+    for m in list(re.finditer(r"D[üu]zce", h))[:3]:
+        print(" DUZCE", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h[max(0, m.start() - 300):m.end() + 300])))
     if u.endswith("robots.txt"):
         print(h[:2500]); continue
     locs = re.findall(r"<loc>\s*([^<]+?)\s*</loc>", h)
