@@ -18,9 +18,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: python toplayici/kesif.py "${{ github.event.inputs.siteler }}" "${{ github.event.inputs.ara }}"
-        if: ${{ !startsWith(github.event.inputs.siteler, 'http') && !startsWith(github.event.inputs.siteler, 'pdf:') && github.event.inputs.siteler != 'gemini' && github.event.inputs.siteler != 'instagram' }}
+        if: ${{ !startsWith(github.event.inputs.siteler, 'http') && !startsWith(github.event.inputs.siteler, 'z:') && !startsWith(github.event.inputs.siteler, 'pdf:') && github.event.inputs.siteler != 'gemini' && github.event.inputs.siteler != 'instagram' }}
       - run: python toplayici/kesif2.py "${{ github.event.inputs.siteler }}" "${{ github.event.inputs.ara }}"
         if: ${{ startsWith(github.event.inputs.siteler, 'http') }}
+      - run: python toplayici/kesif3.py "${{ github.event.inputs.siteler }}" | cut -c1-3000
+        if: ${{ startsWith(github.event.inputs.siteler, 'z:') }}
       - run: |
           sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-tur >/dev/null
           mkdir -p /tmp/pdf && cd /tmp/pdf

@@ -536,12 +536,18 @@ MAGAZA_SITELERI = {
     "o": {"ad": "Özdilekteyim", "alan": "ozdilekteyim.com", "bolum": "site",
           "haritalar": ["https://www.ozdilekteyim.com/medias2/sitemap.xml"], "alt_filtre": r"product-",
           "urun_deseni": r"ozdilekteyim\.com/(?:market|magaza)/"},
+    # Hakmar Express: tam online market; robots urun sayfalarina izin veriyor (/arama ve /api/ yasak)
+    "k": {"ad": "Hakmar Express", "alan": "hakmarexpress.com.tr", "bolum": "site",
+          "haritalar": ["https://www.hakmarexpress.com.tr/sitemap.xml"],
+          "urun_deseni": r"-\d{6,8}(?:-[0-9a-f]{6})?-p$"},
     "bt": {"ad": "Bizim Toptan", "alan": "bizimtoptan.com.tr", "bolum": "site",
            "haritalar": ["https://www.bizimtoptan.com.tr/common/sitemapxmlbytype?type=Products"],
            "urun_deseni": r"^https://www\.bizimtoptan\.com\.tr/[a-z0-9-]+$"},
 }
-# A101, CarrefourSA, Watsons site haritalari otomatik istemcilere 403 veriyor; BIM'in online katalogu yok.
-# Bunlar icin Market Fiyati (TUBITAK) ve brosurler kullanilir; erisim engeli asilmaya calisilmaz.
+# A101 ("Just a moment" JS sinavi) ve CarrefourSA ("Sorry, you have been blocked") Cloudflare ile sunucu
+# istemcilerini engelliyor (robots.txt A101'de urun sayfalarina izin veriyor); Watsons 403. Engel asilmaya
+# calisilmaz. BIM'in online magazasi yok, yalniz aktuel urunler sayfasi var (bim_aktuel). Tarim Kredi'nin
+# sitesi (tkkoop.com.tr) fiyat yayimlamiyor. Bunlar icin brosur, Instagram ve destekleyici Market Fiyati.
 MARKET_ALANI = {"a": "a101.com.tr", "b": "bim.com.tr", "s": "sokmarket.com.tr", "m": "migros.com.tr",
                 "c": "carrefoursa.com", "t": "tarimkredi.org.tr", "k": "hakmarexpress.com.tr",
                 "g": "gratis.com", "r": "rossmann.com.tr", "o": "ozdilekteyim.com",
@@ -794,6 +800,117 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
                   (f" (kart {r['kart_fiyati']})" if r.get("kart_fiyati") else ""), flush=True)
 
 
+# ---------------- BIM aktuel urunler (bim.com.tr, kendi sitesi) ----------------
+# BIM'in online magazasi yok; kendi sitesinde yalniz aktuel (donemlik) urunler fiyatiyla yayimlaniyor.
+# robots.txt her seye izin veriyor. Sayfadaki her donem sekmesi (or. "12-18 Aralık", "16 Aralık Çarşamba",
+# "01-31 Aralık") ayri bir brosur gibi okunur ve katalog.katalog_firsatlari ile takip edilen urunlere eslenir.
+BIM_AKTUEL = "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx"
+AYLAR = {"ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran": 6, "temmuz": 7,
+         "ağustos": 8, "eylül": 9, "ekim": 10, "kasım": 11, "aralık": 12}
+
+
+def bim_tarihleri(etiket, bugun):
+    """'12-18 Aralık' -> (2026-12-12, 2026-12-18); '28 Kasım - 4 Aralık'; '16 Aralık Çarşamba' -> (2026-12-16, None)."""
+    m = re.search(r"(\d{1,2})\s*([A-Za-zÇĞİÖŞÜçğıöşü]+)?(?:\s*[-–]\s*(\d{1,2}))?\s+([A-Za-zÇĞİÖŞÜçğıöşü]+)", etiket or "")
+    if not m:
+        return None, None
+
+    def tarih(gun, ay_adi):
+        ay = AYLAR.get((ay_adi or "").replace("I", "ı").replace("İ", "i").lower())
+        if not ay:
+            return None
+        yil = bugun.year + (1 if ay < bugun.month - 6 else -1 if ay > bugun.month + 6 else 0)
+        try:
+            return datetime(yil, ay, int(gun)).strftime("%Y-%m-%d")
+        except ValueError:
+            return None
+    bas = tarih(m.group(1), m.group(2)) or tarih(m.group(1), m.group(4))
+    bit = tarih(m.group(3), m.group(4)) if m.group(3) else None
+    return bas, bit
+
+
+def tr_baslik(s):
+    s = (s or "").strip().replace("I", "ı").replace("İ", "i").lower()
+    return " ".join(k[:1].replace("i", "İ").replace("ı", "I").upper() + k[1:] for k in s.split())
+
+
+def bim_urunleri(html):
+    """Aktuel sayfasindaki urun kartlari: marka (subTitle), ad (title), miktar (gramajadet), fiyat."""
+    sonuc = []
+    for blok in re.split(r'<div class="product\b', html)[1:]:
+        ad = re.search(r'<h2 class="title">\s*([^<]+?)\s*</h2>', blok)
+        tam = re.search(r'class="text quantify">\s*([\d.]+),?\s*</div>\s*<div class="kusurArea">\s*<span class="number">\s*(\d+)', blok)
+        if not ad or not tam:
+            continue
+        marka = re.search(r'<h2 class="subTitle">\s*([^<]*?)\s*</h2>', blok)
+        mik = re.search(r'class="gramajadet">\s*•?\s*([^<]*?)\s*</div>', blok)
+        adres = re.search(r'href="(/aktuel-urunler/[^"]+)"', blok)
+        fiyat = float(tam.group(1).replace(".", "") + "." + tam.group(2))
+        if fiyat <= 0:
+            continue
+        sonuc.append({"marka": tr_baslik(htmlmod.unescape(marka.group(1))) if marka else "",
+                      "urun": tr_baslik(htmlmod.unescape(ad.group(1))),
+                      "miktar": htmlmod.unescape(mik.group(1)).strip() if mik else "", "fiyat": fiyat,
+                      "url": "https://www.bim.com.tr" + adres.group(1) if adres else BIM_AKTUEL})
+    return sonuc
+
+
+def bim_aktuel(urunler, cikti, durum, simdi, zaman):
+    d = durum.setdefault("bim.com.tr", {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []})
+    try:
+        ana = istek(BIM_AKTUEL, json_mu=False, bekle_hatada=10, deneme=2)
+    except Exception as e:
+        d["hata"] += 1
+        d["hatalar"].append(f"aktuel sayfasi: {e}"[:200])
+        return
+    sekmeler = {}
+    for anahtar, etiket in re.findall(r'aktuel-urunler\.aspx\?Bim_AktuelTarihKey=(\d+)">\s*<span class="text">([^<]+)</span>', ana, re.I):
+        sekmeler.setdefault(anahtar, etiket.strip())
+    onb = {}
+    for i, (anahtar, etiket) in enumerate(sekmeler.items()):
+        if i:
+            time.sleep(SITE_BEKLE)
+        try:
+            html = istek(f"{BIM_AKTUEL}?Bim_AktuelTarihKey={anahtar}", json_mu=False, bekle_hatada=10, deneme=2)
+        except Exception as e:
+            d["hata"] += 1
+            d["hatalar"].append(f"{etiket}: {e}"[:200])
+            continue
+        liste = bim_urunleri(html)
+        bas, bit = bim_tarihleri(etiket, simdi)
+        onb[anahtar] = {"kod": "b", "magaza": "BİM", "baslik": f"Aktüel {etiket}", "bas": bas, "bit": bit,
+                        "sayfa": f"{BIM_AKTUEL}?Bim_AktuelTarihKey={anahtar}", "pdf": None,
+                        "urunler": [{k: o[k] for k in ("marka", "urun", "miktar", "fiyat")} for o in liste]}
+        print(f"BİM aktüel {etiket}: {len(liste)} ürün", flush=True)
+
+    def normal(uid, kod):
+        for kay in list(cikti["sehirler"].values()):
+            v = (kay.get(uid) or {}).get(kod)
+            if v and not v.get("farkli_boyut"):
+                return v.get("fiyat")
+        return None
+
+    def olcek(u, p, fiyat):
+        bizim = miktar(u.get("boyut", ""))
+        if p[1] and p[2] and bizim and p[2][1]:
+            return fiyat * bizim[1] / p[2][1]
+        return None
+
+    bugun = simdi.strftime("%Y-%m-%d")
+    yeni = katalog.katalog_firsatlari(onb, urunler, puanla, olcek, bugun, zaman, normal, kaynak="bim.com.tr",
+                                      etiket="BİM aktüel", dogrulama="bim.com.tr aktüel ürünler sayfasından okundu")
+    for f in yeni:
+        f["tur"] = "katalog"  # magazada gecerli fiyat (stoklarla sinirli)
+        if not f.get("bitis"):
+            f["kosul"] += ", stoklarla sınırlı"
+    cikti["firsatlar"] += yeni
+    d["basarili"] += len({f["urun"] for f in yeni})
+    cikti["kataloglar_bim"] = [{k: v.get(k) for k in ("magaza", "kod", "baslik", "bas", "bit", "sayfa")} |
+                               {"urun_sayisi": len(v["urunler"])} for v in onb.values()]
+    print(f"BİM aktüel: {len(onb)} dönem, {sum(len(v['urunler']) for v in onb.values())} ürün, "
+          f"{len(yeni)} takip edilen ürünle eşleşti", flush=True)
+
+
 # ---------------- ana akis ----------------
 
 def kismi_birlestir(onceki, yeni, idler):
@@ -990,6 +1107,8 @@ def main():
 
     if os.environ.get("MAGAZALAR", "1") == "1":
         magaza_topla(urunler, cikti, durum, onceki, ak_adres, zaman)
+    if os.environ.get("BIM_AKTUEL", "1") == "1":
+        bim_aktuel(urunler, cikti, durum, simdi, zaman)
 
     # Watsons: sitesi otomatik istemcilere 403 veriyor. Fiyati akakce urun sayfasindaki "Piyasa fiyatlari"
     # listesinin yalniz Watsons satirindan alinir (sayfa adi bizim urunle birebir uymali). Ayni sayfadaki
