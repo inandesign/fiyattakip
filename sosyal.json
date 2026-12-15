@@ -9,6 +9,8 @@
   {"kod": "k",  "magaza": "Hakmar Express", "instagram": "hakmarexpress", "kaynak": "hakmarexpress.com.tr ana sayfa"},
   {"kod": "h",  "magaza": "Halkmar",        "instagram": "duzcehalkmar",  "kaynak": "duzcehalkmar.com ana sayfa"},
   {"kod": "g",  "magaza": "Gratis",         "instagram": "gratistr",      "kaynak": "gratis.com ana sayfa"},
+  {"kod": "zg", "magaza": "Zırhlı Gross",   "instagram": "zirhlimarket", "kaynak": "zirhlitoptanmarket.com sayfa alti"},
+  {"kod": "eg", "magaza": "Ekol Gross",     "instagram": "ekol.gross.duzce", "kaynak": "Instagram profil adi 'EKOL GROSS TOPTAN SATIŞ' (sitede baglanti yok)"},
   {"kod": "b",  "magaza": "BİM",            "instagram": "", "kaynak": "dogrulanmadi"},
   {"kod": "c",  "magaza": "CarrefourSA",    "instagram": "", "kaynak": "dogrulanmadi (site 403)"},
   {"kod": "t",  "magaza": "Tarım Kredi Koop", "instagram": "koopmarket", "kaynak": "tkkoop.com.tr ana sayfa"},
