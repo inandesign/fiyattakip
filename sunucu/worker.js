@@ -25,6 +25,9 @@
 //              Depoya istek/guncelle.json yazar; GitHub'daki "Fiyat topla" is akisi bu dosya degisince calisir.
 // Kendi siteler: POST /site {"kod":"xyunus","ad":"Yunus","adres":"https://www.yunusonline.com"} (silmek: {"kod","sil":true})
 //              -> siteler-kullanici.json'a yazar; toplayici her turda bu siteleri de okur. ERISIM_KODU zorunlu.
+// Asistan:    POST /asistan {"sistem":"...","contents":[...Gemini contents...],"tools":[{functionDeclarations:[...]}]}
+//              -> {"content":{role:"model",parts:[...]}, "model"}  Gemini'ye aracilik eder; anahtar sunucuda kalir.
+//              Araclari (fiyat arama, sepet...) uygulama kendisi calistirir. ERISIM_KODU zorunlu.
 // Canli arama: POST /ara {"q":"finish quantum","sehir":"Düzce"}
 //              -> {"kaynak":"marketfiyati","sehir","zaman","sonuc":[{"mf_id","baslik","marka","miktar","marketler":{kod:{fiyat,sube,birim_fiyat,zaman}}}]}
 //              Market Fiyatı (TÜBİTAK) aramasıdır: o şehrin yakın şubelerindeki raf fiyatları. Anahtar gerekmez;
@@ -154,6 +157,36 @@ async function geminiSor(env, mime, veri, barkod) {
     sonHata = r.status === 429 ? 'Gemini günlük/dakikalık ücretsiz kotası doldu' : 'Gemini hatası (' + r.status + ')';
   }
   return { hata: sonHata };
+}
+
+// ---------------- Asistan (Gemini aracligi) ----------------
+const ASISTAN_EN_BUYUK = 300000;
+async function asistan(env, girdi) {
+  const contents = Array.isArray(girdi?.contents) ? girdi.contents.slice(-40) : [];
+  if (!contents.length) return hata('Mesaj yok', 400);
+  const govde = { contents, generationConfig: { temperature: 0.3, maxOutputTokens: 2048 } };
+  if (typeof girdi.sistem === 'string' && girdi.sistem) govde.systemInstruction = { parts: [{ text: girdi.sistem.slice(0, 12000) }] };
+  if (Array.isArray(girdi.tools) && girdi.tools.length) govde.tools = girdi.tools.slice(0, 2);
+  const ilk = metin(env.GEMINI_MODEL, 60);
+  const modeller = [...new Set([ilk, ...YEDEK_MODELLER].filter(Boolean))];
+  let sonHata = 'bilinmiyor';
+  for (const model of modeller) {
+    const r = await fetch(GEMINI_ADRES + encodeURIComponent(model) + ':generateContent', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY }, body: JSON.stringify(govde),
+    });
+    if (r.ok) {
+      const j = await r.json();
+      const content = j?.candidates?.[0]?.content;
+      if (content && Array.isArray(content.parts) && content.parts.length) return yanit({ content: { role: 'model', parts: content.parts }, model });
+      sonHata = 'model boş cevap verdi' + (j?.candidates?.[0]?.finishReason ? ' (' + j.candidates[0].finishReason + ')' : '');
+      continue;
+    }
+    const t = await r.text();
+    if ((r.status === 400 || r.status === 401 || r.status === 403) && /API_KEY|api key|PERMISSION_DENIED|UNAUTHENTICATED/i.test(t)) return hata('Gemini anahtarı geçersiz ya da yetkisiz', 502);
+    sonHata = r.status === 429 ? 'Gemini ücretsiz kotası doldu, biraz sonra dene' : 'Gemini hatası (' + r.status + ')';
+    if (r.status === 400) break; // istek bicimi hatali: diger modeller de reddeder
+  }
+  return hata(sonHata, 502);
 }
 
 // ---------------- Elle eklenen urunleri fiyat takip listesine yazma ----------------
@@ -398,7 +431,7 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 
     if (request.method === 'GET') {
-      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true });
+      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true });
     }
     if (request.method !== 'POST') return hata('Yalnızca POST kabul edilir', 405);
 
@@ -417,6 +450,15 @@ export default {
       let girdi = {};
       try { girdi = await request.json(); } catch (e) { girdi = {}; }
       try { return await guncelleIste(env, girdi); } catch (e) { return hata('GitHub bağlantı hatası', 502); }
+    }
+
+    if (new URL(request.url).pathname.replace(/\/+$/, '') === '/asistan') {
+      if (!env.GEMINI_API_KEY) return hata('Sunucuda GEMINI_API_KEY ayarlanmamış', 500);
+      if (!env.ERISIM_KODU || request.headers.get('X-Erisim-Kodu') !== env.ERISIM_KODU) return hata('Erişim kodu yanlış', 401);
+      if (Number(request.headers.get('Content-Length') || 0) > ASISTAN_EN_BUYUK) return hata('Konuşma çok uzun', 413);
+      let girdi;
+      try { girdi = await request.json(); } catch (e) { return hata('Geçersiz istek', 400); }
+      try { return await asistan(env, girdi); } catch (e) { return hata('Asistan bağlantı hatası', 502); }
     }
 
     if (new URL(request.url).pathname.replace(/\/+$/, '') === '/site') {
