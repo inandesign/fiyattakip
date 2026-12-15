@@ -1,7 +1,8 @@
 {
  "_aciklama": "Fiyatların toplanacağı şehirler. enlem/boylam şehir merkezi, mesafe_km o çevredeki mağazalar.",
  "sehirler": [
-  {"ad": "Düzce",   "enlem": 40.8438, "boylam": 31.1565, "mesafe_km": 15, "okatalog": "duzce", "duydum": "duzce"},
+  {"ad": "Düzce",   "enlem": 40.8438, "boylam": 31.1565, "mesafe_km": 15, "okatalog": "duzce", "duydum": "duzce",
+             "duydum_marketler": ["duzpas-hipermarket-duzce", "halkmar-duzce"]},
   {"ad": "Ankara",  "enlem": 39.9208, "boylam": 32.8541, "mesafe_km": 15},
   {"ad": "Sivas",   "enlem": 39.7505, "boylam": 37.0150, "mesafe_km": 15},
   {"ad": "Malatya", "enlem": 38.3552, "boylam": 38.3095, "mesafe_km": 15}

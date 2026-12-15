@@ -976,7 +976,9 @@ def duydum_topla(urunler, cikti, durum, simdi, zaman):
             continue
         kataloglar = re.findall(r'href="(https://duydum\.com/[a-z0-9-]+/katalog/[a-z0-9-]+)"', ana)
         # Sehre ozel (yerel) marketlerin sayfalari: en yeni 3 katalogu
-        for m in dict.fromkeys(re.findall(r'href="(https://duydum\.com/[a-z0-9-]*' + re.escape(slug) + r'-aktuel-katalogu-indirimleri)"', ana)):
+        yerel = re.findall(r'href="(https://duydum\.com/[a-z0-9-]*' + re.escape(slug) + r'-aktuel-katalogu-indirimleri)"', ana)
+        yerel += [f"{DUYDUM}/{m}-aktuel-katalogu-indirimleri" for m in sehir.get("duydum_marketler", [])]
+        for m in dict.fromkeys(yerel):
             time.sleep(SITE_BEKLE)
             try:
                 mh = istek(m, json_mu=False, bekle_hatada=10, deneme=1)
