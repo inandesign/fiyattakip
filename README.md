@@ -8,6 +8,7 @@ Bu depo, Akıllı Sepet uygulaması için market fiyatlarını **her gün 08:00 
 2. İş, `urunler.json` içindeki her ürünü `sehirler.json` içindeki her şehir için arar.
 3. Bulunan fiyatlar `veri/fiyatlar.json` dosyasına, geçmiş fiyatlar `veri/gecmis.json` dosyasına yazılır.
 4. Uygulama açılınca bu dosyayı okur; bulunan fiyatlar örnek fiyatların yerine geçer.
+5. Kataloglar sekmesi için yalnız şu an geçerli (ve yakında başlayacak) broşür, BİM aktüel ve Instagram fırsatı ürünleri `veri/katalog-aktif.json` dosyasına yazılır. Süresi biten katalog bu dosyadan silinir ama fiyat geçmişi için `veri/katalog-arsiv/YYYY-AA.json` dosyasına taşınır. Tek günlük BİM aktüeli (bitiş tarihi yazmaz) 7 gün geçerli sayılır.
 
 Fiyat kaynakları:
 - **Market Fiyatı** (TÜBİTAK, marketfiyati.org.tr): A101, BİM, ŞOK, Migros, CarrefourSA, Tarım Kredi, Hakmar. Şehre yakın şubelerin fiyatı alınır.

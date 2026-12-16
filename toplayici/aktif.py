@@ -1,0 +1,103 @@
+"""Aktif katalog dosyasi (uygulamadaki "Kataloglar" sekmesi icin).
+
+Her turda yalniz su an gecerli (ya da yakinda baslayacak) brosur/aktuel/paylasim urunlerini
+veri/katalog-aktif.json'a yazar:
+  - okatalog.com brosurleri (veri/katalog.json, sehre gore)
+  - BIM aktuel urunleri (fiyatlar.json bim_aktuel; BIM sitesi okunamazsa onceki turdakiler korunur)
+  - Instagram paylasimlarindan okunan firsatlar (veri/sosyal.json)
+Suresi biten ya da kaynaktan kalkan katalog bu dosyadan silinir, ama fiyat gecmisi kaybolmasin diye
+once veri/katalog-arsiv/YYYY-MM.json'a (bittigi aya gore) tasinir. Arsiv dosyalari ay bitince degismez.
+"""
+import json, os
+from datetime import datetime, timedelta
+
+SURUM = 1
+ALANLAR = ("kod", "magaza", "baslik", "bas", "bit", "sayfa", "pdf")
+URUN_ALANLARI = ("marka", "urun", "miktar", "fiyat", "eski_fiyat", "kosul")
+BIM_GUN = 7  # tek gunluk BIM aktueli (bitis yazmaz, "stoklarla sinirli") bu kadar gun aktif sayilir
+
+
+def _urunler(liste):
+    out = []
+    for o in liste or []:
+        if not isinstance(o, dict) or not (o.get("fiyat") or 0) > 0 or not (o.get("urun") or o.get("marka")):
+            continue
+        out.append({k: o[k] for k in URUN_ALANLARI if o.get(k) not in (None, "")})
+    return out
+
+
+def _kayit(anahtar, kaynak, sehir, v, ek=None):
+    k = {"id": anahtar, "kaynak": kaynak, "sehir": sehir}
+    k.update({a: v.get(a) for a in ALANLAR if v.get(a) not in (None, "")})
+    k.update(ek or {})
+    k["urunler"] = _urunler(v.get("urunler"))
+    return k
+
+
+def _gecerli(k, bugun):
+    return bool(k.get("kod") and k["urunler"] and (not k.get("bit") or k["bit"] >= bugun))
+
+
+def aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, onceki=None):
+    """Aktif katalog listesini dondurur. onceki: bir onceki katalog-aktif.json (BIM okunamazsa korunur)."""
+    out = []
+    for sehir, onb in (katalog_onb or {}).items():
+        for pid, v in onb.items():
+            out.append(_kayit(f"okatalog:{pid}", "okatalog.com", sehir, v))
+    if bim_aktuel:
+        for v in bim_aktuel:
+            anahtar = (v.get("sayfa") or "").rsplit("=", 1)[-1] or v.get("baslik", "")
+            ek = {}
+            if not v.get("bit") and v.get("bas"):
+                ek = {"bit": (datetime.strptime(v["bas"], "%Y-%m-%d") + timedelta(days=BIM_GUN)).strftime("%Y-%m-%d"),
+                      "bitis_tahmini": True}
+            out.append(_kayit(f"bim:{anahtar}", "bim.com.tr", None, v, ek))
+    else:  # BIM sitesi bu tur okunamadi: onceki turun hala gecerli BIM kayitlarini koru
+        out += [k for k in (onceki or {}).get("kataloglar", []) if k.get("kaynak") == "bim.com.tr"]
+    yerel = {h.get("instagram"): h.get("sehir") for h in hesaplar or [] if h.get("instagram")}
+    for pid, v in (sosyal_onb or {}).items():
+        ek = {"hesap": v.get("hesap"), "bitis_tahmini": True} if v.get("bitis_tahmini") else {"hesap": v.get("hesap")}
+        out.append(_kayit(f"instagram:{pid}", "instagram.com", yerel.get(v.get("hesap")), v, ek))
+    out = [k for k in out if _gecerli(k, bugun)]
+    out.sort(key=lambda k: (k.get("sehir") or "", k.get("bit") or "9999", k.get("magaza") or "", k["id"]))
+    return out
+
+
+def aktif_yaz(kok, katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, zaman):
+    """veri/katalog-aktif.json'u yazar; aktiften dusen kataloglari aylik arsive tasir. (aktif, arsive_giden) sayisi."""
+    yol = os.path.join(kok, "veri", "katalog-aktif.json")
+    try:
+        with open(yol, encoding="utf-8") as f:
+            onceki = json.load(f)
+    except (OSError, ValueError):
+        onceki = {}
+    aktif = aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, onceki)
+    simdiki = {k["id"] for k in aktif}
+    dusen = [k for k in onceki.get("kataloglar", []) if k.get("id") not in simdiki]
+    aylar = {}
+    for k in dusen:
+        ay = (k.get("bit") if k.get("bit") and k["bit"] < bugun else bugun)[:7]
+        aylar.setdefault(ay, []).append(dict(k, arsivlendi=zaman))
+    for ay, liste in aylar.items():
+        ayol = os.path.join(kok, "veri", "katalog-arsiv", f"{ay}.json")
+        try:
+            with open(ayol, encoding="utf-8") as f:
+                arsiv = json.load(f)
+        except (OSError, ValueError):
+            arsiv = {"_aciklama": "Suresi biten katalog/brosur/paylasim urunleri (fiyat gecmisi icin).", "kataloglar": {}}
+        for k in liste:
+            arsiv["kataloglar"][k["id"]] = k
+        _yaz(ayol, arsiv)
+    _yaz(yol, {"surum": SURUM, "guncelleme": zaman, "bugun": bugun,
+               "_aciklama": "Yalniz su an gecerli ve yakinda baslayacak katalog urunleri. sehir bos = tum sehirler. "
+                            "Bitenler veri/katalog-arsiv/ altinda.",
+               "urun_sayisi": sum(len(k["urunler"]) for k in aktif), "kataloglar": aktif})
+    return len(aktif), len(dusen)
+
+
+def _yaz(yol, veri):
+    os.makedirs(os.path.dirname(yol), exist_ok=True)
+    gecici = yol + ".tmp"
+    with open(gecici, "w", encoding="utf-8") as f:
+        json.dump(veri, f, ensure_ascii=False, separators=(",", ":"))
+    os.replace(gecici, yol)
