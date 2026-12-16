@@ -938,6 +938,8 @@ def bim_aktuel(urunler, cikti, durum, simdi, zaman):
     d["basarili"] += len({f["urun"] for f in yeni})
     cikti["kataloglar_bim"] = [{k: v.get(k) for k in ("magaza", "kod", "baslik", "bas", "bit", "sayfa")} |
                                {"urun_sayisi": len(v["urunler"])} for v in onb.values()]
+    # Uygulamadaki "Kataloglar" sekmesi icin tum aktuel urunler (yalniz takip edilenler degil)
+    cikti["bim_aktuel"] = [{k: v.get(k) for k in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "urunler")} for v in onb.values()]
     print(f"BİM aktüel: {len(onb)} dönem, {sum(len(v['urunler']) for v in onb.values())} ürün, "
           f"{len(yeni)} takip edilen ürünle eşleşti", flush=True)
 
