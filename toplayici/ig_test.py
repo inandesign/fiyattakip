@@ -14,6 +14,18 @@ try:
     print("kendi hesap:", sosyal._graph(h, {"fields": "username,name"}, a))
 except Exception as e:
     print("kendi hesap HATA", e)
+# "instagram:ad1,ad2" verilirse yalniz bu aday hesaplar denenir (hesap adi dogrulamak icin)
+adaylar = [x.strip().lstrip("@") for x in os.environ.get("IG_GIRDI", "").partition(":")[2].split(",") if x.strip()]
+for k in adaylar:
+    try:
+        v = sosyal._graph(h, {"fields": f"business_discovery.username({k}){{username,name,followers_count,media_count,biography,website}}"}, a)
+        b = v.get("business_discovery") or {}
+        print("ADAY @" + k, "VAR |", b.get("name"), "| takipci", b.get("followers_count"), "| gonderi", b.get("media_count"),
+              "| site", b.get("website"), "|", (b.get("biography") or "").replace("\n", " ")[:90])
+    except Exception as e:
+        print("ADAY @" + k, "YOK", str(e)[:90])
+if adaylar:
+    sys.exit(0)
 for k in json.load(open(os.path.join(os.path.dirname(__file__), "..", "sosyal.json")))["hesaplar"]:
     if not k.get("instagram"):
         continue
