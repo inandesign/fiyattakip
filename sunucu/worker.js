@@ -13,6 +13,7 @@
 //                   "Contents: Read and write" izni olan GitHub anahtari. Doluysa
 //                   POST /urun elle eklenen urunu fiyat takip listesine yazar.
 //   GITHUB_DEPO     (istege bagli, Text)    Varsayilan: inandesign/fiyattakip
+//   HESAPLAR        (istege bagli, KV baglantisi) Yonetici onayli kullanici hesaplari (/hesap/...).
 //   /urun icin ERISIM_KODU zorunludur (depoya yazma izni herkese acik olmasin).
 //
 // Istek:  POST /  {"foto":"data:image/jpeg;base64,...","barkod":"869..."|null}
@@ -102,7 +103,7 @@ function fiyatDuzenle(ham) {
 const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, X-Erisim-Kodu',
+  'Access-Control-Allow-Headers': 'Content-Type, X-Erisim-Kodu, Authorization',
   'Access-Control-Max-Age': '86400',
 };
 
@@ -214,10 +215,27 @@ async function asistan(env, girdi) {
   const ilk = metin(env.GEMINI_MODEL, 60);
   const modeller = [...new Set([ilk, ...YEDEK_MODELLER].filter(Boolean))];
   let sonHata = 'bilinmiyor';
+  const bas = Date.now();
   for (const model of modeller) {
-    const r = await fetch(GEMINI_ADRES + encodeURIComponent(model) + ':generateContent', {
-      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY }, body: JSON.stringify(govde),
+    if (Date.now() - bas > 50000) break; // uygulama en fazla ~100 sn bekler
+    // Gemini 3 modelleri varsayilan olarak uzun "dusunur"; arac cagiran sohbet icin dusuk tutulur (gecikme).
+    const dusukDusun = /^gemini-3/.test(model);
+    const istek = (dusun) => fetch(GEMINI_ADRES + encodeURIComponent(model) + ':generateContent', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+      body: JSON.stringify(dusun ? { ...govde, generationConfig: { ...govde.generationConfig, thinkingConfig: { thinkingLevel: 'low' } } } : govde),
+      signal: AbortSignal.timeout(45000),
     });
+    let r;
+    try {
+      r = await istek(dusukDusun);
+      if (dusukDusun && r.status === 400) {
+        const t0 = await r.clone().text();
+        if (/thinking/i.test(t0)) r = await istek(false);
+      }
+    } catch (e) {
+      sonHata = e && (e.name === 'TimeoutError' || e.name === 'AbortError') ? 'Gemini 45 sn içinde cevap vermedi' : 'Gemini’ye bağlanılamadı';
+      continue;
+    }
     if (r.ok) {
       const j = await r.json();
       const content = j?.candidates?.[0]?.content;
@@ -547,14 +565,141 @@ async function canliAra(girdi, ctx) {
   return yanit(veri);
 }
 
+// ---------------------------------------------------------------------------
+// Hesaplar (yonetici onayli giris). Cloudflare KV gerekir: Workers KV'de bir alan
+// acip bu Worker'a HESAPLAR adiyla baglayin. Bagli degilse /hesap uclari 503 doner,
+// diger her sey eskisi gibi calisir.
+//   POST /hesap/kayit  {"ad","sifre"}  -> {"durum":"bekliyor"} ya da ilk yonetici icin {"durum":"aktif","rol":"yonetici"}
+//        Henuz yonetici yoksa ve istek dogru X-Erisim-Kodu tasiyorsa hesap yonetici ve aktif olur.
+//   POST /hesap/giris  {"ad","sifre"}  -> {"jeton","ad","id","rol"}  (bekliyor/kapali: 403 + "durum")
+//   POST /hesap/ben    Authorization: Bearer <jeton> -> {"ad","id","rol","durum"}
+//   POST /hesap/liste  (yonetici) -> {"hesaplar":[{"ad","id","rol","durum","olus","onay"}]}
+//   POST /hesap/karar  (yonetici) {"id","karar":"onayla"|"kapat"|"sil"} -> {"tamam":true}
+//   POST /hesap/cikis  -> jetonu siler
+// Sifreler PBKDF2-SHA256 (100000 tur, rastgele tuz) ile saklanir; sifrenin kendisi hicbir yerde tutulmaz.
+// Anahtarlar: h:<ad kucuk harf> -> hesap, j:<jeton> -> {id, ad} (90 gun), d:<ad> -> yanlis deneme sayaci (15 dk).
+const JETON_GUN = 90, DENEME_SINIR = 8;
+const hAd = (ad) => String(ad || '').replace(/\s+/g, ' ').trim();
+const hAnahtar = (ad) => 'h:' + hAd(ad).toLocaleLowerCase('tr');
+const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
+const rastgele = (n) => hex(crypto.getRandomValues(new Uint8Array(n)));
+
+async function sifreOzeti(sifre, tuz) {
+  const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(sifre), 'PBKDF2', false, ['deriveBits']);
+  const b = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: new TextEncoder().encode(tuz), iterations: 100000 }, k, 256);
+  return hex(b);
+}
+function esitMi(a, b) {
+  if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false;
+  let f = 0; for (let i = 0; i < a.length; i++) f |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return f === 0;
+}
+async function hesaplar(kv) {
+  const out = []; let cursor;
+  do {
+    const r = await kv.list({ prefix: 'h:', cursor });
+    for (const k of r.keys) { const h = await kv.get(k.name, 'json'); if (h) out.push(h); }
+    cursor = r.list_complete ? null : r.cursor;
+  } while (cursor);
+  return out;
+}
+async function jetonHesap(env, request) {
+  const m = /^Bearer\s+([a-f0-9]{64})$/i.exec(request.headers.get('Authorization') || '');
+  if (!m) return null;
+  const j = await env.HESAPLAR.get('j:' + m[1], 'json');
+  if (!j) return null;
+  const h = await env.HESAPLAR.get(hAnahtar(j.ad), 'json');
+  if (!h || h.id !== j.id) return null;
+  return { h, jeton: m[1] };
+}
+const hesapOzet = (h) => ({ ad: h.ad, id: h.id, rol: h.rol, durum: h.durum, olus: h.olus, onay: h.onay || null });
+
+async function hesapIstegi(request, env, yol) {
+  const kv = env.HESAPLAR;
+  if (!kv) return hata('Sunucuda hesap deposu (HESAPLAR) bağlı değil', 503);
+  if (Number(request.headers.get('Content-Length') || 0) > 2000) return hata('İstek çok büyük', 413);
+  let g = {};
+  try { g = await request.json(); } catch (e) { g = {}; }
+
+  if (yol === '/hesap/kayit' || yol === '/hesap/giris') {
+    const ad = hAd(g.ad), sifre = typeof g.sifre === 'string' ? g.sifre : '';
+    if (!/^[\p{L}\p{N} ._-]{2,30}$/u.test(ad)) return hata('Kullanıcı adı 2-30 karakter olmalı (harf, rakam, boşluk, . _ -)', 400);
+    if (sifre.length < 6 || sifre.length > 100) return hata('Şifre en az 6 karakter olmalı', 400);
+    const anahtar = hAnahtar(ad);
+
+    if (yol === '/hesap/kayit') {
+      if (await kv.get(anahtar)) return hata('Bu kullanıcı adı alınmış', 409);
+      const hepsi = await hesaplar(kv);
+      const yoneticiVar = hepsi.some((h) => h.rol === 'yonetici' && h.durum === 'aktif');
+      const ilkYonetici = !yoneticiVar && env.ERISIM_KODU && request.headers.get('X-Erisim-Kodu') === env.ERISIM_KODU;
+      const tuz = rastgele(16);
+      const h = { id: 'h' + rastgele(8), ad, ozet: await sifreOzeti(sifre, tuz), tuz, rol: ilkYonetici ? 'yonetici' : 'uye',
+        durum: ilkYonetici ? 'aktif' : 'bekliyor', olus: new Date().toISOString(), onay: ilkYonetici ? 'ilk yönetici' : null };
+      await kv.put(anahtar, JSON.stringify(h));
+      return yanit({ durum: h.durum, rol: h.rol });
+    }
+
+    // giris
+    const dk = 'd:' + anahtar.slice(2);
+    const deneme = Number(await kv.get(dk)) || 0;
+    if (deneme >= DENEME_SINIR) return hata('Çok fazla yanlış deneme. 15 dakika sonra tekrar dene.', 429);
+    const h = await kv.get(anahtar, 'json');
+    if (!h || !esitMi(await sifreOzeti(sifre, h.tuz), h.ozet)) {
+      await kv.put(dk, String(deneme + 1), { expirationTtl: 900 });
+      return hata('Kullanıcı adı ya da şifre yanlış', 401);
+    }
+    if (h.durum !== 'aktif') return yanit({ hata: h.durum === 'bekliyor' ? 'Hesabın yönetici onayı bekliyor' : 'Hesabın kapatılmış', durum: h.durum }, 403);
+    const jeton = rastgele(32);
+    await kv.put('j:' + jeton, JSON.stringify({ id: h.id, ad: h.ad }), { expirationTtl: JETON_GUN * 86400 });
+    return yanit({ jeton, ad: h.ad, id: h.id, rol: h.rol });
+  }
+
+  const oturum = await jetonHesap(env, request);
+  if (!oturum) return hata('Oturum geçersiz, yeniden giriş yap', 401);
+  const ben = oturum.h;
+  if (yol === '/hesap/cikis') { await kv.delete('j:' + oturum.jeton); return yanit({ tamam: true }); }
+  if (ben.durum !== 'aktif') return yanit({ hata: 'Hesabın aktif değil', durum: ben.durum }, 403);
+  if (yol === '/hesap/ben') return yanit(hesapOzet(ben));
+  if (ben.rol !== 'yonetici') return hata('Bu işlem yalnız yönetici içindir', 403);
+
+  if (yol === '/hesap/liste') {
+    const hepsi = (await hesaplar(kv)).map(hesapOzet).sort((a, b) => (a.durum === 'bekliyor' ? 0 : 1) - (b.durum === 'bekliyor' ? 0 : 1) || String(a.olus).localeCompare(String(b.olus)));
+    return yanit({ hesaplar: hepsi });
+  }
+  if (yol === '/hesap/karar') {
+    const hedef = (await hesaplar(kv)).find((h) => h.id === g.id);
+    if (!hedef) return hata('Hesap bulunamadı', 404);
+    if (hedef.id === ben.id) return hata('Kendi hesabını değiştiremezsin', 400);
+    if (g.karar === 'sil') { await kv.delete(hAnahtar(hedef.ad)); return yanit({ tamam: true }); }
+    if (g.karar !== 'onayla' && g.karar !== 'kapat') return hata('Geçersiz karar', 400);
+    hedef.durum = g.karar === 'onayla' ? 'aktif' : 'kapali';
+    hedef.onay = g.karar === 'onayla' ? ben.ad + ' · ' + new Date().toISOString() : null;
+    await kv.put(hAnahtar(hedef.ad), JSON.stringify(hedef));
+    return yanit({ tamam: true, durum: hedef.durum });
+  }
+  return hata('Bilinmeyen hesap işlemi', 404);
+}
+
 export default {
+  // Beklenmeyen her hata CORS basligiyla JSON doner; yoksa uygulama yalniz "Failed to fetch" gorur.
   async fetch(request, env, ctx) {
+    try { return await isle(request, env, ctx); }
+    catch (e) { return hata('Sunucu hatası: ' + String((e && e.message) || e).slice(0, 200), 500); }
+  },
+};
+
+async function isle(request, env, ctx) {
+  {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 
     if (request.method === 'GET') {
-      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true, fiyatOku: true, kesif: true });
+      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true, fiyatOku: true, kesif: true, hesap: !!env.HESAPLAR });
     }
     if (request.method !== 'POST') return hata('Yalnızca POST kabul edilir', 405);
+
+    if (new URL(request.url).pathname.startsWith('/hesap/')) {
+      try { return await hesapIstegi(request, env, new URL(request.url).pathname.replace(/\/+$/, '')); } catch (e) { return hata('Hesap sunucusu hatası', 500); }
+    }
 
     if (new URL(request.url).pathname.replace(/\/+$/, '') === '/ara') {
       if (env.ERISIM_KODU && request.headers.get('X-Erisim-Kodu') !== env.ERISIM_KODU) return hata('Erişim kodu yanlış', 401);
@@ -636,5 +781,5 @@ export default {
     } catch (e) {
       return hata('Tanıma sırasında bağlantı hatası', 502);
     }
-  },
-};
+  }
+}
