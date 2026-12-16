@@ -1839,480 +1839,6 @@
     }
    ]
   },
-  "115203": {
-   "bas": "2026-12-01",
-   "baslik": "İndirim Kataloğu",
-   "bit": "2026-12-15",
-   "id": "115203",
-   "kod": "zg",
-   "magaza": "Zırhlı Gross",
-   "model": "gemini-3.8-flash",
-   "okundu": "2026-12-13T08:21",
-   "pdf": "https://www.okatalog.com/images/katalog/115203/indirim-katalog_a66e004f-d34f-4b83-b832-019c6928c6b9.pdf",
-   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/zirhli-toptan",
-   "slug": "zirhli-toptan",
-   "urunler": [
-    {
-     "eski_fiyat": null,
-     "fiyat": 219.9,
-     "kosul": "",
-     "marka": "MAYLO",
-     "miktar": "32'li",
-     "sayfa": 1,
-     "urun": "TUVALET KAĞIDI"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 139.9,
-     "kosul": "",
-     "marka": "MAYLO",
-     "miktar": "12'li",
-     "sayfa": 2,
-     "urun": "KAĞIT HAVLU"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.9,
-     "kosul": "",
-     "marka": "BİNGO MATİK",
-     "miktar": "10 kg",
-     "sayfa": 3,
-     "urun": "MUTLU YUVAM"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 189.9,
-     "kosul": "",
-     "marka": "BİNGO",
-     "miktar": "3 lt",
-     "sayfa": 4,
-     "urun": "SIVI DETERJAN & GİYSİ ŞAMPUANI ÇEŞİTLERİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 99.9,
-     "kosul": "",
-     "marka": "ASPEROX",
-     "miktar": "2,5 lt",
-     "sayfa": 5,
-     "urun": "YÜZEY TEMİZLEYİCİ ÇEŞİTLERİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 119.9,
-     "kosul": "",
-     "marka": "CLEAR",
-     "miktar": "350 ml",
-     "sayfa": 6,
-     "urun": "ŞAMPUAN ÇEŞİTLERİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 239.9,
-     "kosul": "",
-     "marka": "HEAD & SHOULDERS",
-     "miktar": "800 ml",
-     "sayfa": 7,
-     "urun": "ŞAMPUAN"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 149.9,
-     "kosul": "",
-     "marka": "SENSODYNE",
-     "miktar": "50 ml + 50 ml",
-     "sayfa": 8,
-     "urun": "DİŞ MACUNU TAM KORUMA BEYAZLATICI"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 79.9,
-     "kosul": "",
-     "marka": "NIVEA",
-     "miktar": "200 ml",
-     "sayfa": 9,
-     "urun": "KREM SOFT"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 24.9,
-     "kosul": "",
-     "marka": "KBR",
-     "miktar": "10'lu",
-     "sayfa": 10,
-     "urun": "PİŞİRME KAĞIDI HAZIR KESİLMİŞ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 139.9,
-     "kosul": "",
-     "marka": "KOROPLAST",
-     "miktar": "75 mt",
-     "sayfa": 11,
-     "urun": "STREÇ FİLM KESME BIÇAKLI"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 74.9,
-     "kosul": "",
-     "marka": "KOROPLAST",
-     "miktar": "",
-     "sayfa": 12,
-     "urun": "BUZDOLABI POŞETİ DEV EKONOMİ ÇEŞİTLERİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 39.9,
-     "kosul": "",
-     "marka": "İDEAL",
-     "miktar": "",
-     "sayfa": 13,
-     "urun": "BÜZGÜLÜ ÇÖP TORBASI ÇEŞİTLERİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 499.9,
-     "kosul": "",
-     "marka": "FALERMO",
-     "miktar": "32 cm",
-     "sayfa": 14,
-     "urun": "KROM KAPAKLI BALIK TAVASI 2 MM"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.9,
-     "kosul": "",
-     "marka": "TANQ",
-     "miktar": "",
-     "sayfa": 15,
-     "urun": "ELEKTRİKLİ CEZVE 700 W"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1499.9,
-     "kosul": "",
-     "marka": "ARZUM",
-     "miktar": "",
-     "sayfa": 16,
-     "urun": "SHAKE'N TAKE GO KİŞİSEL BLENDER 550 W AR-1211"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 339.9,
-     "kosul": "",
-     "marka": "BİZCE",
-     "miktar": "4 lt",
-     "sayfa": 17,
-     "urun": "AYÇİÇEK YAĞI"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1699.0,
-     "kosul": "",
-     "marka": "BİZCE",
-     "miktar": "18 lt",
-     "sayfa": 18,
-     "urun": "AYÇİÇEK YAĞI"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 999.0,
-     "kosul": "",
-     "marka": "KOMİLİ",
-     "miktar": "5 lt",
-     "sayfa": 19,
-     "urun": "RİVİERA ZEYTİNYAĞI"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 999.0,
-     "kosul": "",
-     "marka": "YUDUM",
-     "miktar": "5 lt",
-     "sayfa": 20,
-     "urun": "RİVİERA ZEYTİNYAĞI"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 139.95,
-     "kosul": "",
-     "marka": "SANA",
-     "miktar": "6'lı paket",
-     "sayfa": 21,
-     "urun": "LEZZETİM MARGARİN"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 69.9,
-     "kosul": "",
-     "marka": "REKOLTE",
-     "miktar": "1 kg",
-     "sayfa": 22,
-     "urun": "BALDO PİRİNÇ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 22.95,
-     "kosul": "",
-     "marka": "FİLİZ",
-     "miktar": "500 gr",
-     "sayfa": 23,
-     "urun": "MAKARNA ÇEŞİTLERİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 49.9,
-     "kosul": "",
-     "marka": "NOSH",
-     "miktar": "830 gr",
-     "sayfa": 24,
-     "urun": "DOMATES SALÇASI (28 BRİKS)"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 249.9,
-     "kosul": "",
-     "marka": "REKOLTE",
-     "miktar": "1600 gr",
-     "sayfa": 25,
-     "urun": "BİBER SALÇASI TATLI / ACI"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 49.9,
-     "kosul": "",
-     "marka": "REKOLTE",
-     "miktar": "570 gr / 675 gr",
-     "sayfa": 26,
-     "urun": "GARNİTÜR 570 GR / BEZELYE 675 GR"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 159.9,
-     "kosul": "",
-     "marka": "FİDE",
-     "miktar": "4x80 gr",
-     "sayfa": 27,
-     "urun": "TON BALIĞI İRİ PARÇALI"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 59.9,
-     "kosul": "",
-     "marka": "BİZİM MUTFAK",
-     "miktar": "300 gr",
-     "sayfa": 28,
-     "urun": "KREM ŞANTİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 29.9,
-     "kosul": "",
-     "marka": "SOSİ",
-     "miktar": "2 lt",
-     "sayfa": 29,
-     "urun": "BEYAZ SİRKE"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 129.9,
-     "kosul": "",
-     "marka": "DOĞANAY",
-     "miktar": "250 gr",
-     "sayfa": 30,
-     "urun": "%100 NAR EKŞİSİ CAM"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 899.0,
-     "kosul": "",
-     "marka": "APTAMİL",
-     "miktar": "800+250 gr",
-     "sayfa": 31,
-     "urun": "MAMA"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 249.9,
-     "kosul": "",
-     "marka": "SMA",
-     "miktar": "300 gr",
-     "sayfa": 32,
-     "urun": "MAMA OPTIPRO"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 149.9,
-     "kosul": "",
-     "marka": "ÖZÜNALLAR",
-     "miktar": "3x180 gr",
-     "sayfa": 33,
-     "urun": "LABNE"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 179.9,
-     "kosul": "",
-     "marka": "AKÇAOVA",
-     "miktar": "700 gr",
-     "sayfa": 34,
-     "urun": "YUMUŞAKÇA TAM YAĞLI BEYAZ PEYNİR"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.9,
-     "kosul": "",
-     "marka": "SÜTHAN",
-     "miktar": "700 gr",
-     "sayfa": 35,
-     "urun": "TEREYAĞ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 189.0,
-     "kosul": "",
-     "marka": "ÜLKER",
-     "miktar": "950 gr",
-     "sayfa": 36,
-     "urun": "ÇOKOKREM"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 129.0,
-     "kosul": "",
-     "marka": "TORKU",
-     "miktar": "400 gr",
-     "sayfa": 37,
-     "urun": "BANADA"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 89.0,
-     "kosul": "",
-     "marka": "SEYİDOĞLU",
-     "miktar": "500 gr",
-     "sayfa": 38,
-     "urun": "HELVA SADE / KAKAOLU"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 129.9,
-     "kosul": "",
-     "marka": "NESTLE NESFİT",
-     "miktar": "300 gr",
-     "sayfa": 39,
-     "urun": "GRANOLA ÇEŞİTLERİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 64.9,
-     "kosul": "",
-     "marka": "ÜLKER",
-     "miktar": "8x61 gr",
-     "sayfa": 40,
-     "urun": "KREMALI BİSKÜVİ ÇEŞİTLERİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 49.9,
-     "kosul": "",
-     "marka": "ÜLKER",
-     "miktar": "170 gr",
-     "sayfa": 41,
-     "urun": "RULOKAT"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 299.9,
-     "kosul": "",
-     "marka": "ÇAYKUR",
-     "miktar": "1 kg",
-     "sayfa": 42,
-     "urun": "KAMELYA ÇAY"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 149.5,
-     "kosul": "",
-     "marka": "NESCAFE GOLD",
-     "miktar": "250 gr",
-     "sayfa": 43,
-     "urun": "FİLTRE KAHVE"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 22.5,
-     "kosul": "",
-     "marka": "COLA TURKA",
-     "miktar": "330 ml",
-     "sayfa": 44,
-     "urun": "KUTU"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 29.95,
-     "kosul": "",
-     "marka": "SARIYER",
-     "miktar": "1 lt",
-     "sayfa": 45,
-     "urun": "COLA / PORTAKAL"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 79.9,
-     "kosul": "",
-     "marka": "LENDA",
-     "miktar": "1 kg",
-     "sayfa": 46,
-     "urun": "PATATES 9x9 GOLD"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 179.9,
-     "kosul": "",
-     "marka": "FEAST",
-     "miktar": "1,5 kg",
-     "sayfa": 47,
-     "urun": "SOĞAN KROKET HALKA"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 49.9,
-     "kosul": "",
-     "marka": "REKOLTE",
-     "miktar": "270 gr",
-     "sayfa": 48,
-     "urun": "KURABİYE ÇEŞİTLERİ"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 69.95,
-     "kosul": "",
-     "marka": "REKOLTE",
-     "miktar": "1 kg",
-     "sayfa": 49,
-     "urun": "PATLATMALIK MISIR"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 119.9,
-     "kosul": "",
-     "marka": "REKOLTE",
-     "miktar": "5 kg",
-     "sayfa": 50,
-     "urun": "UN"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 349.0,
-     "kosul": "",
-     "marka": "REKOLTE",
-     "miktar": "5 kg",
-     "sayfa": 51,
-     "urun": "TEK SARGILI KÜP ŞEKER"
-    }
-   ]
-  },
   "115220": {
    "bas": "2026-12-01",
    "baslik": "İndirimli Ürünler Kataloğu",
@@ -9132,2319 +8658,6 @@
      "miktar": "30 ml",
      "sayfa": 17,
      "urun": "Flower Feel Edt Çeşitleri"
-    }
-   ]
-  },
-  "115295": {
-   "bas": "2026-12-09",
-   "baslik": "İndirim Kataloğu",
-   "bit": "2026-12-15",
-   "id": "115295",
-   "kod": "s",
-   "magaza": "Şok",
-   "model": "gemini-3.8-flash",
-   "okundu": "2026-12-13T07:56",
-   "pdf": "https://www.okatalog.com/images/katalog/115295/indirim-katalog_e355b3ac-a4cd-4f4c-bdaa-9fc8bcf0b32b.pdf",
-   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/sok",
-   "slug": "sok",
-   "urunler": [
-    {
-     "eski_fiyat": 199.0,
-     "fiyat": 149.0,
-     "kosul": "",
-     "marka": "Dermokil",
-     "miktar": "950 ml",
-     "sayfa": 1,
-     "urun": "Şampuan Çeşitleri"
-    },
-    {
-     "eski_fiyat": 319.0,
-     "fiyat": 249.0,
-     "kosul": "",
-     "marka": "Pantene",
-     "miktar": "300 ml",
-     "sayfa": 1,
-     "urun": "7/24 Saç Bakım Kremi Belirgin Bukleler"
-    },
-    {
-     "eski_fiyat": 299.0,
-     "fiyat": 239.0,
-     "kosul": "",
-     "marka": "Pantene",
-     "miktar": "220 ml",
-     "sayfa": 1,
-     "urun": "Miracle Serum Kesintisiz Nem Takviyesi Saç Kremi"
-    },
-    {
-     "eski_fiyat": 379.0,
-     "fiyat": 299.0,
-     "kosul": "",
-     "marka": "Pantene",
-     "miktar": "90 ml",
-     "sayfa": 1,
-     "urun": "Moleculer Bond Repair Durulanmayan Saç Bakım Kremi"
-    },
-    {
-     "eski_fiyat": 369.0,
-     "fiyat": 299.0,
-     "kosul": "",
-     "marka": "Pantene",
-     "miktar": "100 ml",
-     "sayfa": 1,
-     "urun": "Argan Yağı"
-    },
-    {
-     "eski_fiyat": 249.0,
-     "fiyat": 149.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Figürlü Kulaklık Çeşitleri"
-    },
-    {
-     "eski_fiyat": 64.0,
-     "fiyat": 49.0,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "22.4 g",
-     "sayfa": 1,
-     "urun": "Pastil Çeşitleri Zencefil Zerdeçal Propolis / Karamürver / Okaliptus Nane Mentol"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "Ülker Naturbes",
-     "miktar": "30'lu",
-     "sayfa": 1,
-     "urun": "Daily Omega 3 / Magnezyum / Enerji"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "Ülker Naturbes",
-     "miktar": "20'li",
-     "sayfa": 1,
-     "urun": "C Vitamini Efervesan"
-    },
-    {
-     "eski_fiyat": 499.0,
-     "fiyat": 259.0,
-     "kosul": "",
-     "marka": "Gillette",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Mach 3 Sport Tıraş Makinesi + Yedek Tıraş Bıçağı"
-    },
-    {
-     "eski_fiyat": 299.0,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "Maruderm",
-     "miktar": "400 ml",
-     "sayfa": 1,
-     "urun": "%10 Üre Nemlendirici Vücut Kremi"
-    },
-    {
-     "eski_fiyat": 299.0,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "Maruderm",
-     "miktar": "100 ml",
-     "sayfa": 1,
-     "urun": "Salisilik Asit + Çay Ağacı Yağlı Kil Maskesi"
-    },
-    {
-     "eski_fiyat": 299.0,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "Maruderm",
-     "miktar": "400 ml",
-     "sayfa": 1,
-     "urun": "Makyaj Temizleme Suyu"
-    },
-    {
-     "eski_fiyat": 135.0,
-     "fiyat": 80.9,
-     "kosul": "",
-     "marka": "Whiskas",
-     "miktar": "4x85 g",
-     "sayfa": 1,
-     "urun": "Klasik Öğünler Yaş Kedi Maması"
-    },
-    {
-     "eski_fiyat": 39.9,
-     "fiyat": 23.9,
-     "kosul": "",
-     "marka": "Whiskas",
-     "miktar": "85 g",
-     "sayfa": 1,
-     "urun": "Kedi Maması Çeşitleri"
-    },
-    {
-     "eski_fiyat": 79.9,
-     "fiyat": 47.9,
-     "kosul": "",
-     "marka": "Dreamies",
-     "miktar": "60 g",
-     "sayfa": 1,
-     "urun": "Somonlu / Somonlu Peynirli Ödül Maması"
-    },
-    {
-     "eski_fiyat": 549.0,
-     "fiyat": 329.0,
-     "kosul": "",
-     "marka": "Whiskas",
-     "miktar": "1.4 kg",
-     "sayfa": 1,
-     "urun": "Kedi Maması Sığırlı"
-    },
-    {
-     "eski_fiyat": 129.0,
-     "fiyat": 77.0,
-     "kosul": "",
-     "marka": "Whiskas",
-     "miktar": "300 g",
-     "sayfa": 1,
-     "urun": "Kedi Kuru Biftek ve Havuçlu"
-    },
-    {
-     "eski_fiyat": 175.0,
-     "fiyat": 105.0,
-     "kosul": "",
-     "marka": "Whiskas",
-     "miktar": "400 g",
-     "sayfa": 1,
-     "urun": "Kedi Maması Sığırlı / Tavuklu"
-    },
-    {
-     "eski_fiyat": 124.9,
-     "fiyat": 74.9,
-     "kosul": "",
-     "marka": "Pedigree",
-     "miktar": "200 g",
-     "sayfa": 1,
-     "urun": "Biscrock Ödül Maması"
-    },
-    {
-     "eski_fiyat": 175.0,
-     "fiyat": 105.0,
-     "kosul": "",
-     "marka": "Pedigree",
-     "miktar": "400 g",
-     "sayfa": 1,
-     "urun": "Sığır Etli Köpek Yaş Mama"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "Nature",
-     "miktar": "1.5 Kg",
-     "sayfa": 1,
-     "urun": "Yeni Nesil Toz Deterjan Beyazlar / Renkliler"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 249.0,
-     "kosul": "",
-     "marka": "Omo",
-     "miktar": "1450 ml",
-     "sayfa": 1,
-     "urun": "Express Fresh Beyazlar / Beyaz ve Renkliler"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 69.0,
-     "kosul": "",
-     "marka": "Nazar",
-     "miktar": "750 ml",
-     "sayfa": 1,
-     "urun": "Arap Sabunu Sedalı Çok Amaçlı Sprey"
-    },
-    {
-     "eski_fiyat": 299.0,
-     "fiyat": 150.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Kellogg's",
-     "miktar": "700 g",
-     "sayfa": 1,
-     "urun": "Coco Pops Jumbos"
-    },
-    {
-     "eski_fiyat": 399.0,
-     "fiyat": 279.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Nescafe",
-     "miktar": "200 g",
-     "sayfa": 1,
-     "urun": "Classic Ekonomik Paket"
-    },
-    {
-     "eski_fiyat": 145.0,
-     "fiyat": 100.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Torku",
-     "miktar": "500 g",
-     "sayfa": 1,
-     "urun": "Helva Sade/Kakaolu"
-    },
-    {
-     "eski_fiyat": 122.0,
-     "fiyat": 89.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Ülker",
-     "miktar": "252 g",
-     "sayfa": 1,
-     "urun": "Çikolatalı Gofret 7'li"
-    },
-    {
-     "eski_fiyat": 999.0,
-     "fiyat": 399.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Fairy",
-     "miktar": "50'li",
-     "sayfa": 1,
-     "urun": "Platinum Fresh Bulaşık Makinesi Kapsülü"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 16.5,
-     "kosul": "",
-     "marka": "Mis",
-     "miktar": "200 ml",
-     "sayfa": 2,
-     "urun": "Bisküvi Aromalı Süt"
-    },
-    {
-     "eski_fiyat": 89.9,
-     "fiyat": 65.9,
-     "kosul": "",
-     "marka": "Danette",
-     "miktar": "122 g / 124 g",
-     "sayfa": 2,
-     "urun": "Topper Selection Puding Wafer Mix / Antep Fıstıklı & Baklava Parçaları / Fındık & Brownie"
-    },
-    {
-     "eski_fiyat": 52.5,
-     "fiyat": 44.9,
-     "kosul": "",
-     "marka": "Polonez",
-     "miktar": "150 g",
-     "sayfa": 2,
-     "urun": "Piliç Salam"
-    },
-    {
-     "eski_fiyat": 47.5,
-     "fiyat": 41.9,
-     "kosul": "",
-     "marka": "Dr. Oetker",
-     "miktar": "111 g",
-     "sayfa": 2,
-     "urun": "Bitter Çikolatalı Puding"
-    },
-    {
-     "eski_fiyat": 139.0,
-     "fiyat": 110.0,
-     "kosul": "",
-     "marka": "Dr. Oetker",
-     "miktar": "296 g",
-     "sayfa": 2,
-     "urun": "Haribo Altın Ayıcık Cupcake"
-    },
-    {
-     "eski_fiyat": 59.5,
-     "fiyat": 39.9,
-     "kosul": "",
-     "marka": "Sana",
-     "miktar": "250 g",
-     "sayfa": 2,
-     "urun": "Paket Margarin"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 17.5,
-     "kosul": "",
-     "marka": "Ozmo",
-     "miktar": "40 g",
-     "sayfa": 2,
-     "urun": "Cool Yoğu Kırmızı Meyveli Yoğurt Kremalı Kek"
-    },
-    {
-     "eski_fiyat": 449.0,
-     "fiyat": 329.0,
-     "kosul": "",
-     "marka": "Superfresh",
-     "miktar": "780 g",
-     "sayfa": 2,
-     "urun": "Pizza King 4'lü"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 69.9,
-     "kosul": "",
-     "marka": "Tibers",
-     "miktar": "200 g",
-     "sayfa": 2,
-     "urun": "Sade Pancake"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 89.9,
-     "kosul": "",
-     "marka": "Mehmet Reis",
-     "miktar": "250 g",
-     "sayfa": 2,
-     "urun": "Çıtır Ballı Kurabiye"
-    },
-    {
-     "eski_fiyat": 70.0,
-     "fiyat": 49.0,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "150 g",
-     "sayfa": 2,
-     "urun": "Kekstra Mini Portakallı"
-    },
-    {
-     "eski_fiyat": 225.0,
-     "fiyat": 169.0,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "495 g",
-     "sayfa": 2,
-     "urun": "Mini Tart Kek Çilekli"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 19.5,
-     "kosul": "",
-     "marka": "Bien",
-     "miktar": "50 g",
-     "sayfa": 2,
-     "urun": "Kakao Dolgulu Kruvasan"
-    },
-    {
-     "eski_fiyat": 75.0,
-     "fiyat": 54.9,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "138 g",
-     "sayfa": 2,
-     "urun": "Hanımeller Hindistan Ceviz Çikolatalı"
-    },
-    {
-     "eski_fiyat": 50.5,
-     "fiyat": 42.0,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "35 g",
-     "sayfa": 2,
-     "urun": "Dido Nut Antep Fıstıklı"
-    },
-    {
-     "eski_fiyat": 8.5,
-     "fiyat": 4.95,
-     "kosul": "",
-     "marka": "Yupo",
-     "miktar": "11 g",
-     "sayfa": 2,
-     "urun": "Kral Şakır Meyve Aromalı Lolipop Şeker"
-    },
-    {
-     "eski_fiyat": 60.0,
-     "fiyat": 44.5,
-     "kosul": "",
-     "marka": "Yupo",
-     "miktar": "130 g",
-     "sayfa": 2,
-     "urun": "Dopdolu İçecek Mix"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 24.95,
-     "kosul": "",
-     "marka": "Olala",
-     "miktar": "40 g",
-     "sayfa": 2,
-     "urun": "Select Çikolata Parçacıklı Bar Kek"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 39.95,
-     "kosul": "",
-     "marka": "Eti",
-     "miktar": "175 g",
-     "sayfa": 2,
-     "urun": "Crax Ranch Sos"
-    },
-    {
-     "eski_fiyat": 110.0,
-     "fiyat": 79.9,
-     "kosul": "",
-     "marka": "Doğadan",
-     "miktar": "18'li / 20'li",
-     "sayfa": 2,
-     "urun": "Adaçayı / Rezene / Kış Çayı"
-    },
-    {
-     "eski_fiyat": 115.0,
-     "fiyat": 74.9,
-     "kosul": "",
-     "marka": "Cafe Crown",
-     "miktar": "10'lu",
-     "sayfa": 2,
-     "urun": "Sahlep / Latte Sütlü Köpüklü"
-    },
-    {
-     "eski_fiyat": 12.0,
-     "fiyat": 9.9,
-     "kosul": "",
-     "marka": "Tamöz",
-     "miktar": "250 ml",
-     "sayfa": 2,
-     "urun": "Çilek Aromalı İçecek"
-    },
-    {
-     "eski_fiyat": 91.0,
-     "fiyat": 69.0,
-     "kosul": "",
-     "marka": "Cipso",
-     "miktar": "195 g",
-     "sayfa": 2,
-     "urun": "Tarladan Deniz Tuzlu / Yoğurt ve Mevsim Yeşillikleri Aromalı Patates Cipsi"
-    },
-    {
-     "eski_fiyat": 84.5,
-     "fiyat": 58.0,
-     "kosul": "",
-     "marka": "Ruffles",
-     "miktar": "125 g",
-     "sayfa": 2,
-     "urun": "Parmak Patates Lezzetinde Ketçap Aromalı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 129.0,
-     "kosul": "50 TL ve üzeri alışverişlerde (+30 Win)",
-     "marka": "Nescafe",
-     "miktar": "10'lu",
-     "sayfa": 2,
-     "urun": "3'ü 1 Arada / Sütlü Köpüklü / Fındıklı / 2'si 1 Arada"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 57.5,
-     "kosul": "50 TL ve üzeri alışverişlerde (+20 Win)",
-     "marka": "Ülker",
-     "miktar": "200 g",
-     "sayfa": 2,
-     "urun": "Biskrem Kakaolu Poşet"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 480.0,
-     "kosul": "50 TL ve üzeri alışverişlerde (+150 Win)",
-     "marka": "SMA",
-     "miktar": "300 g",
-     "sayfa": 2,
-     "urun": "Optipro Devam Sütü"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 99.0,
-     "kosul": "50 TL ve üzeri alışverişlerde (+40 Win)",
-     "marka": "Hobby",
-     "miktar": "500 ml",
-     "sayfa": 2,
-     "urun": "Şampuan / Saç Kremi Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1999.0,
-     "kosul": "",
-     "marka": "Kiwi",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Katı Meyve Sıkacağı Kcj-1807"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 2199.0,
-     "kosul": "",
-     "marka": "Arzum",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Lusso El Blender Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1799.0,
-     "kosul": "",
-     "marka": "Arzum",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Ar 1209 Mixxi Lite Mikser"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 375.0,
-     "kosul": "",
-     "marka": "Kiwi",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Türk Kahve Makinesi Kcm-7510"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 699.0,
-     "kosul": "",
-     "marka": "Torima",
-     "miktar": "1.6 L",
-     "sayfa": 3,
-     "urun": "Çok Amaçlı Elektrikli Tencere 1.6 L"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 699.0,
-     "kosul": "",
-     "marka": "Piranha",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Kulak Üstü Bluetooth Kulaklık 2221"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "Forever",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Donut Gece Lambası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1499.0,
-     "kosul": "",
-     "marka": "Torima",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "HT-106 Quartz Isıtıcı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "Ledolet",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "9W Sensörlü Ampul"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 175.0,
-     "kosul": "",
-     "marka": "Ledolet",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "9W Acil Durum Ampul"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 50.0,
-     "kosul": "",
-     "marka": "Sakura",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Filament Led Ampul E14 4W"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 15.0,
-     "kosul": "",
-     "marka": "Orbus",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "GU10 Led Ampul 5W"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 275.0,
-     "kosul": "",
-     "marka": "Nilson",
-     "miktar": "1 m",
-     "sayfa": 3,
-     "urun": "Flash Beyaz 3'lü Priz"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 550.0,
-     "kosul": "",
-     "marka": "Sarar Battaniye",
-     "miktar": "180x220 cm",
-     "sayfa": 4,
-     "urun": "Çift Kişilik Pamuklu Soft Scotch Battaniye"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 499.0,
-     "kosul": "",
-     "marka": "Sarar Battaniye",
-     "miktar": "150x200 cm",
-     "sayfa": 4,
-     "urun": "Tek Kişilik Pamuklu Soft Scotch Battaniye"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 2500.0,
-     "kosul": "",
-     "marka": "Dinarsu",
-     "miktar": "195x215 cm",
-     "sayfa": 4,
-     "urun": "Çift Kişilik Sherpa Yorgan Çift Taraflı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 550.0,
-     "kosul": "",
-     "marka": "Dinarsu",
-     "miktar": "120x170 cm",
-     "sayfa": 4,
-     "urun": "Desenli Tv Battaniyesi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 999.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Ranforce Çift Kişilik Nevresim Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "Timtex",
-     "miktar": "2 L",
-     "sayfa": 4,
-     "urun": "Kılıflı/Baskılı Sıcak Su Torbası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 899.0,
-     "kosul": "",
-     "marka": "Chantale",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kadın Saten Pijama Takımı Toka Hediyeli"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 699.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kadın Kaşkorse Pijama Takımı Fırfırlı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 125.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "2'li",
-     "sayfa": 5,
-     "urun": "Kadın Ribanalı Slip 2'Li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "2'li",
-     "sayfa": 5,
-     "urun": "Kadın Ribanalı Bato Slip 2'Li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 299.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kadın Geyik Figürlü Terlik"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 250.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kadın Gondol Terlik Simli Triko"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "Penti",
-     "miktar": "2'li",
-     "sayfa": 5,
-     "urun": "2'Li Kadın Soket Çorap Kutulu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 350.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kadın Ev Botu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 299.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kadın Terlik Aksesuarlı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 799.0,
-     "kosul": "",
-     "marka": "Bianco Lucci",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kadın Düğmeli Baklava Desenli Triko Kazak"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 799.0,
-     "kosul": "",
-     "marka": "Bianco Lucci",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kadın Kalp Düğmeli Triko Hırka"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kitap Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "Chef House",
-     "miktar": "17 cm",
-     "sayfa": 6,
-     "urun": "Renkli Çerezlik Çeşitleri 17 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "Chef House",
-     "miktar": "13-14 cm",
-     "sayfa": 6,
-     "urun": "Renkli Çerezlik Çeşitleri 13-14 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 125.0,
-     "kosul": "",
-     "marka": "Chef House",
-     "miktar": "22 cm",
-     "sayfa": 6,
-     "urun": "Renkli Çerezlik Çeşitleri 22 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 175.0,
-     "kosul": "",
-     "marka": "LAV",
-     "miktar": "1170 cc",
-     "sayfa": 6,
-     "urun": "Dikdörtgen Kapaklı Cam Saklama Kabı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "LAV",
-     "miktar": "1130 cc",
-     "sayfa": 6,
-     "urun": "Yuvarlak Kapaklı Cam Saklama Kabı Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 225.0,
-     "kosul": "",
-     "marka": "LAV",
-     "miktar": "2370 cc",
-     "sayfa": 6,
-     "urun": "Yuvarlak Kapaklı Cam Saklama Kabı Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 350.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "25 cm",
-     "sayfa": 6,
-     "urun": "Şekilli Kırmızı Çizgili Şeker Tabak Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 250.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 6,
-     "urun": "Şekilli Kırmızı Çizgili Şeker Tabak Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "11 cm",
-     "sayfa": 6,
-     "urun": "Şekilli Kırmızı Çizgili Şeker Tabak Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "My Bottle",
-     "miktar": "500 ml",
-     "sayfa": 6,
-     "urun": "Kılıflı Cam Matara"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1990.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 6,
-     "urun": "Kollu Narenciye Sıkacağı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "Cambu",
-     "miktar": "270 ml",
-     "sayfa": 6,
-     "urun": "Borosilikat Cam Renk Değiştiren Love Kupa 2'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 225.0,
-     "kosul": "+25 Win",
-     "marka": "Cambu",
-     "miktar": "4 Parça",
-     "sayfa": 6,
-     "urun": "Borosilikat Cam Bardak Seti 4 Parça"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 6,
-     "urun": "İpli Pratik El Rondosu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 225.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "30 cm",
-     "sayfa": 6,
-     "urun": "Döner Tabanlı Bambu Pizza & Sunumluk"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 250.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "41x30 cm",
-     "sayfa": 6,
-     "urun": "Kaymaz Tepsi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "Solingen",
-     "miktar": "6'lı",
-     "sayfa": 6,
-     "urun": "Meyve/Sebze Bıçağı 6'lı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "2.2 L",
-     "sayfa": 6,
-     "urun": "Renkli Metal Mısır & Cips Kovası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 6,
-     "urun": "Metal Kapaklı Ekmek Kutusu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "Rooc",
-     "miktar": "8'li",
-     "sayfa": 6,
-     "urun": "Meyve Bıçağı Seti 8'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 125.0,
-     "kosul": "",
-     "marka": "Rooc",
-     "miktar": "2'li",
-     "sayfa": 6,
-     "urun": "Sebze Bıçağı Set 2'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 10999.0,
-     "kosul": "",
-     "marka": "Bezt",
-     "miktar": "24 kg",
-     "sayfa": 7,
-     "urun": "Premium Sports 3in1 Ayarlanabilir Halter, Kettlebell & Dambıl Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 11749.0,
-     "kosul": "",
-     "marka": "Bezt",
-     "miktar": "24 kg",
-     "sayfa": 7,
-     "urun": "2 li Pro Sports Ayarlanabilir Dambıl"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 7449.0,
-     "kosul": "",
-     "marka": "Bezt",
-     "miktar": "",
-     "sayfa": 7,
-     "urun": "Vibe 2 Pro Max Vibration Plate Titreşimli Spor Masaj Aleti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 8949.0,
-     "kosul": "",
-     "marka": "Bezt",
-     "miktar": "20 kg",
-     "sayfa": 7,
-     "urun": "Pro Ayarlanabilir Kettlebell 20 KG"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 849.0,
-     "kosul": "",
-     "marka": "Xiaomi",
-     "miktar": "",
-     "sayfa": 7,
-     "urun": "Mi Smart Scale S200 Fonksiyonlu Bluetooth Akıllı Tartı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1449.0,
-     "kosul": "",
-     "marka": "Xiaomi",
-     "miktar": "",
-     "sayfa": 7,
-     "urun": "S400 Yağ Oranı Kas Kütlesi Ölçer Bluetooth Tartı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 9849.0,
-     "kosul": "",
-     "marka": "Bezt",
-     "miktar": "",
-     "sayfa": 7,
-     "urun": "Bluetoothlu Uygulamalı Koşu Bandı Beyaz / Siyah"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1499.0,
-     "kosul": "",
-     "marka": "Columbia",
-     "miktar": "",
-     "sayfa": 8,
-     "urun": "CSS15-022 Erkek Kol Saati"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1499.0,
-     "kosul": "",
-     "marka": "Columbia",
-     "miktar": "",
-     "sayfa": 8,
-     "urun": "CSS15-026 Erkek Kol Saati"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 2599.0,
-     "kosul": "",
-     "marka": "Columbia",
-     "miktar": "",
-     "sayfa": 8,
-     "urun": "CS522-104 Erkek Kol Saati"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 2249.0,
-     "kosul": "",
-     "marka": "Columbia",
-     "miktar": "",
-     "sayfa": 8,
-     "urun": "CS523-105 Erkek Kol Saati"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 2249.0,
-     "kosul": "",
-     "marka": "Columbia",
-     "miktar": "",
-     "sayfa": 8,
-     "urun": "CSS24-106 Erkek Kol Saati"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 4499.0,
-     "kosul": "",
-     "marka": "Just Cavalli",
-     "miktar": "",
-     "sayfa": 8,
-     "urun": "JC1L382M0055 Kadın Kol Saati (Bileklik Hediyeli)"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 4499.0,
-     "kosul": "",
-     "marka": "Just Cavalli",
-     "miktar": "",
-     "sayfa": 8,
-     "urun": "JC1L382M0065 Kadın Kol Saati (Bileklik Hediyeli)"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 4499.0,
-     "kosul": "",
-     "marka": "Just Cavalli",
-     "miktar": "",
-     "sayfa": 8,
-     "urun": "JC1L382M0085 Kadın Kol Saati (Bileklik Hediyeli)"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 4499.0,
-     "kosul": "",
-     "marka": "Just Cavalli",
-     "miktar": "",
-     "sayfa": 8,
-     "urun": "JC1L390M0055 Kadın Kol Saati"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 2750.0,
-     "kosul": "",
-     "marka": "Power Tuning",
-     "miktar": "",
-     "sayfa": 9,
-     "urun": "Akü Takviye Cihazı ve Dijital Hava Kompresörü"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1990.0,
-     "kosul": "",
-     "marka": "Arzum",
-     "miktar": "",
-     "sayfa": 9,
-     "urun": "Şarjlı Çok Fonksiyonlu Katlanır Oto Süpürgesi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 699.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "1.5 Ton",
-     "sayfa": 9,
-     "urun": "Cırcırlı Akordiyon Kriko"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 799.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 9,
-     "urun": "Analog Basınç Göstergeli Kompresör"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 250.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 9,
-     "urun": "Uçak Tip Dekor Lamba"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 299.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 9,
-     "urun": "Araç İçi Ambiyans Led Aydınlatma 12 Renk"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 9,
-     "urun": "Bel Desteği"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 250.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 9,
-     "urun": "Araç İçi Hava Temizleyici"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "38 cm",
-     "sayfa": 9,
-     "urun": "Direksiyon Kılıfı"
-    },
-    {
-     "eski_fiyat": 92.5,
-     "fiyat": 49.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Ülker",
-     "miktar": "70 g",
-     "sayfa": 9,
-     "urun": "Sütlü Çikolata"
-    },
-    {
-     "eski_fiyat": 185.0,
-     "fiyat": 120.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Eti",
-     "miktar": "665 g",
-     "sayfa": 9,
-     "urun": "Lifalif Yulaf Ezmesi İnce Öğütülmüş"
-    },
-    {
-     "eski_fiyat": 699.0,
-     "fiyat": 449.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Asperox",
-     "miktar": "72'li",
-     "sayfa": 9,
-     "urun": "Sparx Bulaşık Makinesi Kapsülü"
-    },
-    {
-     "eski_fiyat": 299.0,
-     "fiyat": 149.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Duru",
-     "miktar": "650 ml",
-     "sayfa": 9,
-     "urun": "Body Scrub Duş Jeli Çeşitleri"
-    },
-    {
-     "eski_fiyat": 169.0,
-     "fiyat": 99.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Jacobs",
-     "miktar": "10'lu (180 g)",
-     "sayfa": 9,
-     "urun": "Gold 3ü1 Arada Yumuşak / Yoğun"
-    }
-   ]
-  },
-  "115296": {
-   "bas": "2026-12-12",
-   "baslik": "İndirim Kataloğu",
-   "bit": "2026-12-15",
-   "id": "115296",
-   "kod": "s",
-   "magaza": "Şok",
-   "model": "gemini-3.8-flash",
-   "okundu": "2026-12-13T07:57",
-   "pdf": "https://www.okatalog.com/images/katalog/115296/indirim-katalog_45a035e9-595d-4022-8507-25879bba83c0.pdf",
-   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/sok",
-   "slug": "sok",
-   "urunler": [
-    {
-     "eski_fiyat": null,
-     "fiyat": 149.0,
-     "kosul": "",
-     "marka": "Power Tuning",
-     "miktar": "5 L",
-     "sayfa": 1,
-     "urun": "Oto Cam Suyu -21"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 249.0,
-     "kosul": "",
-     "marka": "Power Tuning",
-     "miktar": "3 L",
-     "sayfa": 1,
-     "urun": "Radyatör Antifriz -36"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 250.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "2 L",
-     "sayfa": 1,
-     "urun": "Oto Yıkama Basınçlı Köpük Püskürtücü"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 75.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "2'li",
-     "sayfa": 1,
-     "urun": "Kör Nokta Aynası 2'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "5'li",
-     "sayfa": 1,
-     "urun": "Araç İçi Temizleme Fırçası 5'li Set"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 125.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "5 m x 5 cm",
-     "sayfa": 1,
-     "urun": "Oto Karbon Koruma Bandı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Motosiklet Telefon Tutucu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Araç Çöp Kovası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Lastik Parlatma Temizleme Aplikatörü"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Araç İçi Büyük Temizleme Fırçası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 75.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Kaporta Göçük Düzeltici"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 50.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Fosforlu Otopark Numaratörü"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 499.0,
-     "kosul": "",
-     "marka": "Dust Auto",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Motosiklet Örtü Brandası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 75.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Araç İçi Temizleme Fırçası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Teleskop Dikiz Ayna Sileceği"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 125.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "2'li",
-     "sayfa": 1,
-     "urun": "Oto Koltuk Arası Düzenleyici 2'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 125.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Motosiklet Sele Brandası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 50.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "2'li",
-     "sayfa": 1,
-     "urun": "Dikiz Ayna Yağmur Kaydırıcı Film 2'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 599.0,
-     "kosul": "",
-     "marka": "promats",
-     "miktar": "4 Parça",
-     "sayfa": 1,
-     "urun": "Oto Paspas 4 Parça"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 75.0,
-     "kosul": "",
-     "marka": "Fakir",
-     "miktar": "500 ml",
-     "sayfa": 1,
-     "urun": "Araç Bakım Ürünleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 38899.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "65 GQ 850A 4K Ultra HD 65\" 165 Ekran Uydu Alıcılı Google Smart QLED TV"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 21799.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "50 GQ 750A 4K Ultra HD 50\" 127 Ekran Uydu Alıcılı Google Smart QLED TV"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 26499.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "55 GQ 750 A 4K Ultra HD 55\" 140 Ekran Google Smart QLED TV"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 50999.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "75 GQ 850A 4K Ultra HD 75\" 190 Ekran Uydu Alıcılı Google Smart QLED TV"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 13799.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "KVA 7230 Delisia Coffee Espresso Makinesi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 6799.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "TCM 7061 D İndüksiyonlu Türk Kahve Makinesi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1799.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "TKM 1342 G Tradisia Türk Kahve Makinesi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 2699.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "TM 4454 G Cam Hazneli Çay Makinesi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1699.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "KB422651 Kişisel Blender"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1199.0,
-     "kosul": "",
-     "marka": "Grundig",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "HD 7880 Dokunmatik Saç Kurutma Makinesi"
-    }
-   ]
-  },
-  "115304": {
-   "bas": "2026-12-09",
-   "baslik": "İndirim Kataloğu",
-   "bit": "2026-12-15",
-   "id": "115304",
-   "kod": "bt",
-   "magaza": "Bizim Toptan",
-   "model": "gemini-3.8-flash",
-   "okundu": "2026-12-13T07:58",
-   "pdf": "https://www.okatalog.com/images/katalog/115304/indirim-katalog_c849fe77-86c2-4fd0-afc8-95cad2bdddd6.pdf",
-   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/bizim-toptan",
-   "slug": "bizim-toptan",
-   "urunler": [
-    {
-     "eski_fiyat": null,
-     "fiyat": 16.5,
-     "kosul": "",
-     "marka": "Mis",
-     "miktar": "200 ML",
-     "sayfa": 1,
-     "urun": "Bisküvi Aromalı Süt"
-    },
-    {
-     "eski_fiyat": 89.9,
-     "fiyat": 65.9,
-     "kosul": "",
-     "marka": "Danette",
-     "miktar": "122 G / 124 G",
-     "sayfa": 1,
-     "urun": "Topper Selection Puding Wafer Mix/Antep Fıstıklı&Baklava Parçaları / Fındık&Brownie"
-    },
-    {
-     "eski_fiyat": 52.5,
-     "fiyat": 44.9,
-     "kosul": "",
-     "marka": "Polonez",
-     "miktar": "150 G",
-     "sayfa": 1,
-     "urun": "Piliç Salam"
-    },
-    {
-     "eski_fiyat": 47.5,
-     "fiyat": 41.9,
-     "kosul": "",
-     "marka": "Dr. Oetker",
-     "miktar": "111 G",
-     "sayfa": 1,
-     "urun": "Bitter Çikolatalı Puding"
-    },
-    {
-     "eski_fiyat": 139.0,
-     "fiyat": 110.0,
-     "kosul": "",
-     "marka": "Dr. Oetker",
-     "miktar": "296 G",
-     "sayfa": 1,
-     "urun": "Haribo Altın Ayıcık Cupcake"
-    },
-    {
-     "eski_fiyat": 70.0,
-     "fiyat": 49.95,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "150 G",
-     "sayfa": 1,
-     "urun": "Kekstra Mini Portakallı"
-    },
-    {
-     "eski_fiyat": 225.0,
-     "fiyat": 169.0,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "495 G",
-     "sayfa": 1,
-     "urun": "Mini Tart Kek Çilekli"
-    },
-    {
-     "eski_fiyat": 449.0,
-     "fiyat": 329.0,
-     "kosul": "",
-     "marka": "Superfresh",
-     "miktar": "780 G",
-     "sayfa": 1,
-     "urun": "Pizza King 4'lü"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 89.9,
-     "kosul": "",
-     "marka": "Mehmet Reis",
-     "miktar": "250 G",
-     "sayfa": 1,
-     "urun": "Çıtır Ballı Kurabiye"
-    },
-    {
-     "eski_fiyat": 60.0,
-     "fiyat": 44.5,
-     "kosul": "",
-     "marka": "Yupo",
-     "miktar": "130 G",
-     "sayfa": 1,
-     "urun": "Dopdolu İçecek Mix"
-    },
-    {
-     "eski_fiyat": 8.5,
-     "fiyat": 4.95,
-     "kosul": "",
-     "marka": "Yupo",
-     "miktar": "11 G",
-     "sayfa": 1,
-     "urun": "Kral Şakir Meyve Aromalı Lolipop Şeker"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 19.9,
-     "kosul": "",
-     "marka": "Bien",
-     "miktar": "50 G",
-     "sayfa": 1,
-     "urun": "Kakao Dolgulu Kruvasan"
-    },
-    {
-     "eski_fiyat": 50.0,
-     "fiyat": 42.0,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "35 G",
-     "sayfa": 1,
-     "urun": "Dido Nut Antep Fıstıklı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 24.95,
-     "kosul": "",
-     "marka": "Olala",
-     "miktar": "40 G",
-     "sayfa": 1,
-     "urun": "Select Çikolata Parçacıklı Bar Kek"
-    },
-    {
-     "eski_fiyat": 75.0,
-     "fiyat": 54.95,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "138 G",
-     "sayfa": 1,
-     "urun": "Hanımeller Hindistan Cevizli Çikolatalı"
-    },
-    {
-     "eski_fiyat": 64.95,
-     "fiyat": 49.0,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "22.4 G",
-     "sayfa": 1,
-     "urun": "Pastil Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "30'lu",
-     "sayfa": 1,
-     "urun": "Naturbes Omega3 / Magnezyum / Multivitamin"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "Ülker",
-     "miktar": "20'li",
-     "sayfa": 1,
-     "urun": "Naturbes C Vitamini Efervesan"
-    },
-    {
-     "eski_fiyat": 83.9,
-     "fiyat": 59.9,
-     "kosul": "",
-     "marka": "Cipso",
-     "miktar": "160 G",
-     "sayfa": 1,
-     "urun": "Tarladan Deniz Tuzlu / Yoğurt ve Mevsim Yeşillikleri Aromalı Patates Cipsi"
-    },
-    {
-     "eski_fiyat": 43.0,
-     "fiyat": 38.5,
-     "kosul": "",
-     "marka": "Obaçay",
-     "miktar": "25x2 G",
-     "sayfa": 1,
-     "urun": "Fincan Poşet Çay"
-    },
-    {
-     "eski_fiyat": 75.0,
-     "fiyat": 67.0,
-     "kosul": "",
-     "marka": "Obaçay",
-     "miktar": "48'li 3,2 G",
-     "sayfa": 1,
-     "urun": "Earl Grey Poşet Çay"
-    },
-    {
-     "eski_fiyat": 145.0,
-     "fiyat": 130.0,
-     "kosul": "",
-     "marka": "Obaçay",
-     "miktar": "100'lü 320 G",
-     "sayfa": 1,
-     "urun": "Demlik Poşet Siyah Çay"
-    },
-    {
-     "eski_fiyat": 80.0,
-     "fiyat": 39.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Ülker",
-     "miktar": "60 G",
-     "sayfa": 1,
-     "urun": "Çikolata Çilekli Kare"
-    },
-    {
-     "eski_fiyat": 121.5,
-     "fiyat": 89.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Ülker",
-     "miktar": "7'li 252 G",
-     "sayfa": 1,
-     "urun": "Çikolatalı Gofret"
-    },
-    {
-     "eski_fiyat": 295.0,
-     "fiyat": 150.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Kellogg's",
-     "miktar": "700 G",
-     "sayfa": 1,
-     "urun": "Coco Pops Jumbos"
-    },
-    {
-     "eski_fiyat": 395.0,
-     "fiyat": 279.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Nescafe",
-     "miktar": "200 G",
-     "sayfa": 1,
-     "urun": "Classic Ekonomik Paket"
-    },
-    {
-     "eski_fiyat": 87.0,
-     "fiyat": 75.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Meyve",
-     "miktar": "6x200 ML",
-     "sayfa": 1,
-     "urun": "Dinamik Meyve Suyu Çeşitleri"
-    },
-    {
-     "eski_fiyat": 129.0,
-     "fiyat": 85.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Sleepy",
-     "miktar": "100'lü",
-     "sayfa": 1,
-     "urun": "Yüzey Temizlik Havlusu Limon/Elma"
-    },
-    {
-     "eski_fiyat": 299.0,
-     "fiyat": 159.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Colgate",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Optic White 50 ML + Total 50 ML Diş Macunu"
-    },
-    {
-     "eski_fiyat": 595.0,
-     "fiyat": 449.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Asperox",
-     "miktar": "72'li",
-     "sayfa": 1,
-     "urun": "Sparx Bulaşık Makinesi Tableti"
-    },
-    {
-     "eski_fiyat": 295.0,
-     "fiyat": 159.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Colgate",
-     "miktar": "2+1",
-     "sayfa": 1,
-     "urun": "Twister Diş Fırçası"
-    },
-    {
-     "eski_fiyat": 265.0,
-     "fiyat": 159.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Papia",
-     "miktar": "16'lı",
-     "sayfa": 1,
-     "urun": "Biocare Tuvalet Kağıdı"
-    },
-    {
-     "eski_fiyat": 195.0,
-     "fiyat": 119.0,
-     "kosul": "50 TL ve üzeri alışverişlerde",
-     "marka": "Papia",
-     "miktar": "8'li",
-     "sayfa": 1,
-     "urun": "İnova Kağıt Havlu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1999.0,
-     "kosul": "",
-     "marka": "Kiwi",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Katı Meyve Sıkacağı Kcj-1807"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1799.0,
-     "kosul": "",
-     "marka": "Arzum",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Ar 1209 Mixxi Lite Mikser"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 375.0,
-     "kosul": "",
-     "marka": "Kiwi",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Türk Kahve Makinesi Kcm-7510"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 2199.0,
-     "kosul": "",
-     "marka": "Arzum",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Lusso El Blender Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "Ledolet",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "9W Sensörlü Ampul"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 175.0,
-     "kosul": "",
-     "marka": "Ledolet",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "9W Acil Durum Ampul"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 699.0,
-     "kosul": "",
-     "marka": "Piranha",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Kulak Üstü Bluetooth Kulaklık 2221"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1499.0,
-     "kosul": "",
-     "marka": "Torima",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "HT-106 Quartz Isıtıcı"
-    },
-    {
-     "eski_fiyat": 499.0,
-     "fiyat": 259.0,
-     "kosul": "",
-     "marka": "Gillette",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Mach 3 Sport Tıraş Makinesi + Yedek Tıraş Bıçağı"
-    },
-    {
-     "eski_fiyat": 199.0,
-     "fiyat": 149.0,
-     "kosul": "",
-     "marka": "Dermokil",
-     "miktar": "950 ml",
-     "sayfa": 2,
-     "urun": "Şampuan Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 249.0,
-     "kosul": "",
-     "marka": "Omo",
-     "miktar": "1480 ML",
-     "sayfa": 2,
-     "urun": "Express Fresh Beyazlar / Beyaz ve Renkliler"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 69.0,
-     "kosul": "",
-     "marka": "Nazar",
-     "miktar": "750 ML",
-     "sayfa": 2,
-     "urun": "Arap Sabunu Sodalı Çok Amaçlı Sprey"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 550.0,
-     "kosul": "",
-     "marka": "Sarar Battaniye",
-     "miktar": "180x220 cm",
-     "sayfa": 3,
-     "urun": "Çift Kişilik Pamuklu Soft Scotch Battaniye"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 449.0,
-     "kosul": "",
-     "marka": "Sarar Battaniye",
-     "miktar": "150x200 cm",
-     "sayfa": 3,
-     "urun": "Tek Kişilik Pamuklu Soft Scotch Battaniye"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 2500.0,
-     "kosul": "",
-     "marka": "Dinarsu",
-     "miktar": "195x215 cm",
-     "sayfa": 3,
-     "urun": "Çift Kişilik Sherpa Yorgan Çift Taraflı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 550.0,
-     "kosul": "",
-     "marka": "Dinarsu",
-     "miktar": "120x170 cm",
-     "sayfa": 3,
-     "urun": "Desenli Tv Battaniyesi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 999.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Ranforce Çift Kişilik Nevresim Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "Timtex",
-     "miktar": "2 L",
-     "sayfa": 3,
-     "urun": "Kılıflı/Baskılı Sıcak Su Torbası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 899.0,
-     "kosul": "",
-     "marka": "Chanlale",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Kadın Saten Pijama Takımı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 699.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Kadın Kaşkorse Pijama Takımı Fırfırlı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 299.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "37-40 numara",
-     "sayfa": 4,
-     "urun": "Kadın Geyik Figürlü Terlik"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 250.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "37-40 numara",
-     "sayfa": 4,
-     "urun": "Kadın Gondol Terlik Simli Triko"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 350.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "37-40 numara",
-     "sayfa": 4,
-     "urun": "Kadın Ev Botu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 299.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "37-40 numara",
-     "sayfa": 4,
-     "urun": "Kadın Terlik Aksesuarlı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 799.0,
-     "kosul": "",
-     "marka": "Bianco Lucci",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Kadın Düğmeli Baklava Desenli Triko Kazak"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 799.0,
-     "kosul": "",
-     "marka": "Bianco Lucci",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Kadın Kalp Düğmeli Triko Hırka"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "Penti",
-     "miktar": "2'li",
-     "sayfa": 4,
-     "urun": "Kadın Soket Çorap Kutulu 2'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "Chef House",
-     "miktar": "17 cm",
-     "sayfa": 5,
-     "urun": "Renkli Çerezlik Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "Chef House",
-     "miktar": "13-14 cm",
-     "sayfa": 5,
-     "urun": "Renkli Çerezlik Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 125.0,
-     "kosul": "",
-     "marka": "Chef House",
-     "miktar": "22 cm",
-     "sayfa": 5,
-     "urun": "Renkli Çerezlik Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 175.0,
-     "kosul": "",
-     "marka": "LAV",
-     "miktar": "1180 cc",
-     "sayfa": 5,
-     "urun": "Dikdörtgen Kapaklı Cam Saklama Kabı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "LAV",
-     "miktar": "1130 cc",
-     "sayfa": 5,
-     "urun": "Yuvarlak Kapaklı Cam Saklama Kabı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 225.0,
-     "kosul": "",
-     "marka": "LAV",
-     "miktar": "2370 cc",
-     "sayfa": 5,
-     "urun": "Yuvarlak Kapaklı Cam Saklama Kabı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 350.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "25 cm",
-     "sayfa": 5,
-     "urun": "Şekilli Kırmızı Çizgili Şeker Tabak Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 250.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Şekilli Kırmızı Çizgili Şeker Tabak Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "11 cm",
-     "sayfa": 5,
-     "urun": "Şekilli Kırmızı Çizgili Şeker Tabak Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "My Bottle",
-     "miktar": "500 ml",
-     "sayfa": 5,
-     "urun": "Kılıflı Cam Matara"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1990.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Kollu Narenciye Sıkacağı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "Cambu",
-     "miktar": "270 ml",
-     "sayfa": 5,
-     "urun": "Borosilikat Cam Renk Değiştiren Love Kupa 2'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 225.0,
-     "kosul": "+25 Bizim Kart Para Kazan",
-     "marka": "Cambu",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Borosilikat Cam Bardak Seti 4 Parça"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "İpli Pratik El Rondosu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 225.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "30 cm",
-     "sayfa": 5,
-     "urun": "Döner Tabanlı Bambu Pizza & Sunumluk"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 250.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "43x30 cm",
-     "sayfa": 5,
-     "urun": "Kaymaz Tepsi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 199.0,
-     "kosul": "",
-     "marka": "Solingen",
-     "miktar": "6'lı",
-     "sayfa": 5,
-     "urun": "Meyve / Sebze Bıçağı 6'lı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 100.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "2,2 L",
-     "sayfa": 5,
-     "urun": "Renkli Metal Mısır & Cips Kovası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 5,
-     "urun": "Metal Kapaklı Ekmek Kutusu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 150.0,
-     "kosul": "",
-     "marka": "Rooc",
-     "miktar": "8'li",
-     "sayfa": 5,
-     "urun": "Meyve Bıçağı Seti 8'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 125.0,
-     "kosul": "",
-     "marka": "Rooc",
-     "miktar": "2'li",
-     "sayfa": 5,
-     "urun": "Sebze Bıçağı Set 2'li"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 59.0,
-     "kosul": "+10 Bizim Kart Para Kazan",
-     "marka": "Beyaz Güvercin",
-     "miktar": "150 Yaprak",
-     "sayfa": 6,
-     "urun": "Pratik Mendil"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 185.0,
-     "kosul": "+20 Bizim Kart Para Kazan",
-     "marka": "Begonya",
-     "miktar": "4 L",
-     "sayfa": 6,
-     "urun": "Sıvı Sabun Çeşitleri"
     }
    ]
   },
@@ -18834,6 +16047,1683 @@
      "miktar": "100 g",
      "sayfa": 5,
      "urun": "Classic Kahve"
+    }
+   ]
+  },
+  "115410": {
+   "bas": "2026-12-16",
+   "baslik": "İndirim Kataloğu",
+   "bit": "2027-01-05",
+   "id": "115410",
+   "kod": "s",
+   "magaza": "Şok",
+   "model": "gemini-3.8-flash",
+   "okundu": "2026-12-16T06:33",
+   "pdf": "https://www.okatalog.com/images/katalog/115410/indirim-katalog_edd464df-d178-495b-9e89-3d807256e4bb.pdf",
+   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/sok",
+   "slug": "sok",
+   "urunler": [
+    {
+     "eski_fiyat": null,
+     "fiyat": 450.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "18x21 cm",
+     "sayfa": 1,
+     "urun": "Kurabiye Adam Seramik Sunum Tabağı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 350.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "300 ml",
+     "sayfa": 1,
+     "urun": "Kurabiye Adam Figürlü Kupa"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 399.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "430 ml",
+     "sayfa": 1,
+     "urun": "Ayıcık Figürlü Kupa"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 325.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "400 ml",
+     "sayfa": 1,
+     "urun": "Figürlü Desenli Kupa"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 375.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "410 ml",
+     "sayfa": 1,
+     "urun": "Desenli Kupa Çeşitleri"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 250.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "13 cm",
+     "sayfa": 1,
+     "urun": "Figürlü Gold Kaşık Seti 4'lü"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 250.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "300 ml / 350 ml",
+     "sayfa": 1,
+     "urun": "Figürlü Sıvı Sabunluk"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "3 Parça",
+     "sayfa": 1,
+     "urun": "Silikon Mutfak Seti 3 Parça"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 225.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "15 cm",
+     "sayfa": 1,
+     "urun": "Mango Dekoratif Sunum Tabak"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "42 cm",
+     "sayfa": 1,
+     "urun": "Desenli Tepsi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 599.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "3'lü",
+     "sayfa": 1,
+     "urun": "Akasya Standlı Seramik Çerezlik Seti"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 150.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "3'lü",
+     "sayfa": 1,
+     "urun": "Kurabiye Kalıbı 3'lü"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 1199.0,
+     "kosul": "",
+     "marka": "Kiwi",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "KPM-7412 Patlamış Mısır Makinesi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 50.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "2,2 L",
+     "sayfa": 1,
+     "urun": "Cips & Mısır Kovası"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "4 Parça",
+     "sayfa": 1,
+     "urun": "Desenli Metal Çerezlik Seti 4 Parça"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "2'li",
+     "sayfa": 1,
+     "urun": "Desenli Metal Sunum Tepsi Seti 2'li"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 150.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "3'lü",
+     "sayfa": 1,
+     "urun": "Desenli Metal Kutu Seti 3'lü"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 100.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "19 cm",
+     "sayfa": 1,
+     "urun": "Desenli Metal Çok Amaçlı Kutu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 599.0,
+     "kosul": "",
+     "marka": "Piranha",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "7836 Retro Bluetooth Hoparlör"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 599.0,
+     "kosul": "",
+     "marka": "Piranha",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "9996-9997 Çanta Model Tws Kulaklık"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 799.0,
+     "kosul": "",
+     "marka": "Piranha",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "7862 RGB Bluetooth Parti Hoparlör"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 450.0,
+     "kosul": "",
+     "marka": "Petrix",
+     "miktar": "20 x 20 cm",
+     "sayfa": 1,
+     "urun": "Işıklı Yazı Çizim Panosu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 275.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "8 cm",
+     "sayfa": 2,
+     "urun": "Peluş Kar Küresi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Seramik Ev Figürlü Tealight Mumluk"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "2,1 M",
+     "sayfa": 2,
+     "urun": "Simli Yuvarlak Led Işık Zinciri 10'lu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "Orbus",
+     "miktar": "10 M",
+     "sayfa": 2,
+     "urun": "Peri Led 100'lü"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 450.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Ledli Dekoratif Cam Ağaç"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 399.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Ledli Dekoratif Cam Ev"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Ledli Dekoratif Spiral Ağaç"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 450.0,
+     "kosul": "",
+     "marka": "Forever",
+     "miktar": "10 Led",
+     "sayfa": 2,
+     "urun": "Ahşap Ev Işık Zinciri"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 250.0,
+     "kosul": "",
+     "marka": "Forever",
+     "miktar": "10 Led",
+     "sayfa": 2,
+     "urun": "Kurabiye Adam Işık Zinciri"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 450.0,
+     "kosul": "",
+     "marka": "Forever",
+     "miktar": "20 Led",
+     "sayfa": 2,
+     "urun": "Çam Kozalağı Işık Zinciri"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 250.0,
+     "kosul": "",
+     "marka": "Forever",
+     "miktar": "20 Led",
+     "sayfa": 2,
+     "urun": "Kurşun Asker Işık Zinciri"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "33 cm",
+     "sayfa": 2,
+     "urun": "Kapı Süsü"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "5 cm",
+     "sayfa": 2,
+     "urun": "Top Ağaç Süsü 6'lı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 150.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "5 cm",
+     "sayfa": 2,
+     "urun": "Baklava Desen Top Ağaç Süsü 6'lı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 175.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "4 cm",
+     "sayfa": 2,
+     "urun": "Top Ağaç Süsü 12'li"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "7 cm",
+     "sayfa": 2,
+     "urun": "Yıldız Ağaç Süsü 6'lı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 100.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "18 cm",
+     "sayfa": 2,
+     "urun": "Yıldız Ağaç Tepeliği"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 175.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "24'lü",
+     "sayfa": 2,
+     "urun": "Karma Ağaç Süsü 24'lü"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 100.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "7 cm",
+     "sayfa": 2,
+     "urun": "Şeker Kamışı Figürlü Ağaç Süsü 6'lı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 75.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "50 cm",
+     "sayfa": 2,
+     "urun": "Kokina Çiçeği"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 399.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "25 cm",
+     "sayfa": 2,
+     "urun": "Kurşun Asker"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 399.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "3'lü",
+     "sayfa": 2,
+     "urun": "Kurşun Asker Figürlü Ağaç Süsü 3'lü"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 350.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Atlı Karınca Müzik Kutusu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 399.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "8 cm",
+     "sayfa": 2,
+     "urun": "Ledli Işıklı Kar Küresi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 100.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "2'li",
+     "sayfa": 2,
+     "urun": "Şamdan Mum 2'li"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "2'li",
+     "sayfa": 2,
+     "urun": "Kutulu Baton Mum 2'li"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Kokulu Cam Bardak Mum"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "Shining Star",
+     "miktar": "2 adet",
+     "sayfa": 2,
+     "urun": "Çantalı Mum 2'li"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 150.0,
+     "kosul": "",
+     "marka": "Shining Star",
+     "miktar": "6x13 cm",
+     "sayfa": 2,
+     "urun": "Baton Mum"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 350.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "6'lı",
+     "sayfa": 2,
+     "urun": "Kutulu Mum Seti 6'lı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "Frannita",
+     "miktar": "100 ml",
+     "sayfa": 2,
+     "urun": "Doğal Kurutulmuş Çiçekli Çubuklu Oda Kokusu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 1490.0,
+     "kosul": "",
+     "marka": "Metropol",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Elektronik Emlak Ticaret Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 39.95,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Tombala"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 75.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Lüks Tombala"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "Frog Game",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Kurbağa Denge Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 100.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Basket Atma Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 225.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Yasak Kelimeler"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Kızma Birader"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 250.0,
+     "kosul": "",
+     "marka": "Metropol",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Emlak Ticaret Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 225.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Duvar Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 175.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Süper Dedektif Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 250.0,
+     "kosul": "",
+     "marka": "Magic Words",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Kelime Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 225.0,
+     "kosul": "",
+     "marka": "Link 4",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Link 4 Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 175.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Ben Kimim? Tahmin Etme Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Ben Neyim? Tahmin Etme Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 799.0,
+     "kosul": "",
+     "marka": "Scrabble",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Ahşap Scrabble 2 Oyun 1 Arada"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "1000 Parça",
+     "sayfa": 3,
+     "urun": "1000 Parça Puzzle Kış Temalı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 100.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "50/100 Parça",
+     "sayfa": 3,
+     "urun": "Lisanslı Puzzle"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 75.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "186 parça",
+     "sayfa": 3,
+     "urun": "Blok Kızak"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 150.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "107/123 parça",
+     "sayfa": 3,
+     "urun": "Blok Serisi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 750.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "543 parça",
+     "sayfa": 3,
+     "urun": "Işıklı Fanuslu Blok Ağaç"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 75.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "150 ml",
+     "sayfa": 3,
+     "urun": "Kar Spreyi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "6'lı",
+     "sayfa": 3,
+     "urun": "Pipetli Şişirilebilir Konfeti Paket 6'lı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 75.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "29 cm",
+     "sayfa": 3,
+     "urun": "Konfeti"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 39.95,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Katyon Set"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 150.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Gözlük Çeşitleri"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 50.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "6 cm",
+     "sayfa": 3,
+     "urun": "Sim Süs"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 2500.0,
+     "kosul": "",
+     "marka": "Dinarsu",
+     "miktar": "195x215 cm",
+     "sayfa": 4,
+     "urun": "Çift Kişilik Sherpa Yorgan Çift Taraflı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 499.0,
+     "kosul": "",
+     "marka": "Dinarsu",
+     "miktar": "120x160 cm",
+     "sayfa": 4,
+     "urun": "Desenli Sherpa Tv Battaniyesi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 799.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 4,
+     "urun": "Kadın Pijama Takımı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 799.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 4,
+     "urun": "Erkek Pijama Takımı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 899.0,
+     "kosul": "",
+     "marka": "Pufu Toys",
+     "miktar": "100 cm",
+     "sayfa": 4,
+     "urun": "Şapkalı Pelüş Zürafa"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 499.0,
+     "kosul": "",
+     "marka": "Pufu Toys",
+     "miktar": "45 cm",
+     "sayfa": 4,
+     "urun": "Pelüş Ağaç"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 275.0,
+     "kosul": "",
+     "marka": "Pufu Toys",
+     "miktar": "40 cm",
+     "sayfa": 4,
+     "urun": "Pelüş Şeker"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 350.0,
+     "kosul": "",
+     "marka": "Pufu Toys",
+     "miktar": "35 cm",
+     "sayfa": 4,
+     "urun": "Pelüş Kardan Adam"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "Pufu Toys",
+     "miktar": "35 cm",
+     "sayfa": 4,
+     "urun": "Pelüş Kurabiye Adam"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 999.0,
+     "kosul": "",
+     "marka": "Pufu Toys",
+     "miktar": "60 cm",
+     "sayfa": 4,
+     "urun": "Pelüş Penguen"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "2'li",
+     "sayfa": 4,
+     "urun": "Desenli Kadın Slip 2'li"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 50.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 4,
+     "urun": "Desenli Kadın Havlu Çorap"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 4,
+     "urun": "Simli Geyik/ Şapkalı Kedi Panduf"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 175.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "2 adet 30x50 cm",
+     "sayfa": 4,
+     "urun": "Nakışlı Kurulama Bezi Seti 2'li"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 250.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "140x140 cm",
+     "sayfa": 4,
+     "urun": "Masa Örtüsü"
+    },
+    {
+     "eski_fiyat": 112.5,
+     "fiyat": 99.5,
+     "kosul": "",
+     "marka": "Amigo",
+     "miktar": "1 kg",
+     "sayfa": 5,
+     "urun": "Tuzlu/Tuzsuz Siyah Çekirdek"
+    },
+    {
+     "eski_fiyat": 195.0,
+     "fiyat": 175.0,
+     "kosul": "",
+     "marka": "Amigo",
+     "miktar": "200 g",
+     "sayfa": 5,
+     "urun": "Lüks Kabuksuz Karışık Kuruyemiş"
+    },
+    {
+     "eski_fiyat": 85.0,
+     "fiyat": 74.9,
+     "kosul": "",
+     "marka": "Amigo",
+     "miktar": "200 g",
+     "sayfa": 5,
+     "urun": "Kabak Çekirdeği"
+    },
+    {
+     "eski_fiyat": 129.0,
+     "fiyat": 84.9,
+     "kosul": "",
+     "marka": "Doritos",
+     "miktar": "218 g",
+     "sayfa": 5,
+     "urun": "Nacho/Taco"
+    },
+    {
+     "eski_fiyat": 129.0,
+     "fiyat": 84.9,
+     "kosul": "",
+     "marka": "Lay's",
+     "miktar": "193 g",
+     "sayfa": 5,
+     "urun": "Klasik"
+    },
+    {
+     "eski_fiyat": 129.0,
+     "fiyat": 84.9,
+     "kosul": "",
+     "marka": "Ruffles",
+     "miktar": "193 g",
+     "sayfa": 5,
+     "urun": "Originals"
+    },
+    {
+     "eski_fiyat": 65.0,
+     "fiyat": 54.9,
+     "kosul": "",
+     "marka": "Amigo",
+     "miktar": "400 g",
+     "sayfa": 5,
+     "urun": "Siyah Tuzlu/Tuzsuz Ayçekirdeği"
+    },
+    {
+     "eski_fiyat": 59.0,
+     "fiyat": 54.9,
+     "kosul": "",
+     "marka": "Amigo",
+     "miktar": "200 g",
+     "sayfa": 5,
+     "urun": "Tuzlu Fıstık"
+    },
+    {
+     "eski_fiyat": 72.5,
+     "fiyat": 64.9,
+     "kosul": "",
+     "marka": "Cipso",
+     "miktar": "160 g",
+     "sayfa": 5,
+     "urun": "Yoğurt&Mevsim Yeşillikli/ Ketçap/ Deniz Tuzlu Çerez"
+    },
+    {
+     "eski_fiyat": 120.0,
+     "fiyat": 79.9,
+     "kosul": "",
+     "marka": "Funchos",
+     "miktar": "2x125 g",
+     "sayfa": 5,
+     "urun": "Patates Cipsi Kese Kağıdında"
+    },
+    {
+     "eski_fiyat": 65.0,
+     "fiyat": 49.9,
+     "kosul": "",
+     "marka": "Funchos",
+     "miktar": "2x75 g",
+     "sayfa": 5,
+     "urun": "Popcorn Cipsi Kese Kağıdında"
+    },
+    {
+     "eski_fiyat": 45.0,
+     "fiyat": 29.9,
+     "kosul": "",
+     "marka": "Cerezos",
+     "miktar": "90 g",
+     "sayfa": 5,
+     "urun": "Külah Mısır Çerezi Peynir Aromalı/ Acı Baharat Çeşnili"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 54.95,
+     "kosul": "",
+     "marka": "Tornado",
+     "miktar": "45 g",
+     "sayfa": 5,
+     "urun": "Yer Fıstıklı Kakaolu Protein Bar"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 59.95,
+     "kosul": "",
+     "marka": "Tornado",
+     "miktar": "45 g",
+     "sayfa": 5,
+     "urun": "Bademli Kakaolu Protein Bar"
+    },
+    {
+     "eski_fiyat": 120.0,
+     "fiyat": 99.9,
+     "kosul": "",
+     "marka": "Beypazarı",
+     "miktar": "6x200 ml",
+     "sayfa": 5,
+     "urun": "Gazoz"
+    },
+    {
+     "eski_fiyat": 99.9,
+     "fiyat": 79.9,
+     "kosul": "",
+     "marka": "Hatır",
+     "miktar": "100 g",
+     "sayfa": 5,
+     "urun": "Türk Kahvesi"
+    },
+    {
+     "eski_fiyat": 80.0,
+     "fiyat": 59.9,
+     "kosul": "",
+     "marka": "Nescafe Xpress",
+     "miktar": "250 ml",
+     "sayfa": 5,
+     "urun": "Cafe Choco/ Original/ Vanilya"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 129.0,
+     "kosul": "",
+     "marka": "Patisswiss",
+     "miktar": "130 g",
+     "sayfa": 5,
+     "urun": "Icy Bites Tutti Fruiti"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 169.0,
+     "kosul": "",
+     "marka": "Unichef",
+     "miktar": "2x140 g",
+     "sayfa": 5,
+     "urun": "Cookie Pie"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "Merci",
+     "miktar": "250 g",
+     "sayfa": 5,
+     "urun": "Çikolata"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "Toffifee",
+     "miktar": "125 g",
+     "sayfa": 5,
+     "urun": "Fındıklı Karamelli Çikolata"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 99.0,
+     "kosul": "",
+     "marka": "Werther's Original",
+     "miktar": "100 g",
+     "sayfa": 5,
+     "urun": "Karamel Dolgulu/ Çikolata Dolgulu Yumuşak Şeker"
+    },
+    {
+     "eski_fiyat": 219.0,
+     "fiyat": 159.0,
+     "kosul": "",
+     "marka": "La Bottega Della Torta",
+     "miktar": "400 g",
+     "sayfa": 5,
+     "urun": "Al Kakaolu / Limonlu Kek"
+    },
+    {
+     "eski_fiyat": 149.0,
+     "fiyat": 99.0,
+     "kosul": "",
+     "marka": "Lotus",
+     "miktar": "125 g",
+     "sayfa": 5,
+     "urun": "Karamelize Bisküvi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 169.0,
+     "kosul": "",
+     "marka": "Mia Madre",
+     "miktar": "300 g",
+     "sayfa": 5,
+     "urun": "Tereyağlı Kurabiye"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 89.9,
+     "kosul": "",
+     "marka": "Pastat",
+     "miktar": "120 g",
+     "sayfa": 5,
+     "urun": "Protein Pancake Pufy"
+    },
+    {
+     "eski_fiyat": 89.0,
+     "fiyat": 75.0,
+     "kosul": "",
+     "marka": "Karmen",
+     "miktar": "150 g",
+     "sayfa": 5,
+     "urun": "Hindistan Cevizi Topları Bademli"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 89.95,
+     "kosul": "",
+     "marka": "Şekerci Mustafa",
+     "miktar": "240 g",
+     "sayfa": 5,
+     "urun": "Sade Çekme Helva"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 129.0,
+     "kosul": "",
+     "marka": "Oreo",
+     "miktar": "110 g",
+     "sayfa": 5,
+     "urun": "Crunchies Çikolata Kaplı Bisküvi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 29.95,
+     "kosul": "",
+     "marka": "Bonart",
+     "miktar": "20 g",
+     "sayfa": 5,
+     "urun": "Winx Sürpriz Yumurta"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 45.0,
+     "kosul": "",
+     "marka": "Çizi Çıtır",
+     "miktar": "105 g",
+     "sayfa": 5,
+     "urun": "Extra Meksikan Taco"
+    },
+    {
+     "eski_fiyat": 80.0,
+     "fiyat": 69.95,
+     "kosul": "",
+     "marka": "McVitie's",
+     "miktar": "175 g",
+     "sayfa": 5,
+     "urun": "Saklıköy Granolalı Tart"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 99.0,
+     "kosul": "",
+     "marka": "Eti İçibol",
+     "miktar": "180 g",
+     "sayfa": 5,
+     "urun": "Fındık Üzüm Sütlü Çikolata"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 69.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "247,5 g",
+     "sayfa": 5,
+     "urun": "Petit Beurre Double Kakao"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 69.95,
+     "kosul": "",
+     "marka": "Eti Browni Gold",
+     "miktar": "240 g",
+     "sayfa": 5,
+     "urun": "Mini Hindistan Cevizli"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 399.0,
+     "kosul": "1 Alana 1 Bedava",
+     "marka": "Sultan Etçi",
+     "miktar": "200 g",
+     "sayfa": 6,
+     "urun": "Premium Dana Kangal Sucuk"
+    },
+    {
+     "eski_fiyat": 199.0,
+     "fiyat": 189.0,
+     "kosul": "",
+     "marka": "Anadolu Mutfağı",
+     "miktar": "2,5 kg",
+     "sayfa": 6,
+     "urun": "Baldo Pirinç"
+    },
+    {
+     "eski_fiyat": 75.0,
+     "fiyat": 55.0,
+     "kosul": "",
+     "marka": "Duru",
+     "miktar": "1 kg",
+     "sayfa": 6,
+     "urun": "Pilavlık Bulgur"
+    },
+    {
+     "eski_fiyat": 210.0,
+     "fiyat": 149.0,
+     "kosul": "",
+     "marka": "Banvit",
+     "miktar": "1 kg",
+     "sayfa": 6,
+     "urun": "Piliç Kokteyl Sosis"
+    },
+    {
+     "eski_fiyat": 66.0,
+     "fiyat": 49.9,
+     "kosul": "",
+     "marka": "Polonez",
+     "miktar": "2x60 g",
+     "sayfa": 6,
+     "urun": "Piliç Jambon"
+    },
+    {
+     "eski_fiyat": 84.5,
+     "fiyat": 69.9,
+     "kosul": "",
+     "marka": "Bizim Vatan",
+     "miktar": "670 g",
+     "sayfa": 6,
+     "urun": "Kornişon Turşusu"
+    },
+    {
+     "eski_fiyat": 119.0,
+     "fiyat": 99.0,
+     "kosul": "",
+     "marka": "Bizim Vatan",
+     "miktar": "680 g",
+     "sayfa": 6,
+     "urun": "Közlenmiş Biber"
+    },
+    {
+     "eski_fiyat": 70.0,
+     "fiyat": 59.9,
+     "kosul": "",
+     "marka": "Bizim Vatan",
+     "miktar": "510 g",
+     "sayfa": 6,
+     "urun": "Közlenmiş Patlıcan"
+    },
+    {
+     "eski_fiyat": 199.0,
+     "fiyat": 139.0,
+     "kosul": "",
+     "marka": "SuperFresh",
+     "miktar": "400 g",
+     "sayfa": 6,
+     "urun": "Mantı Kayseri"
+    },
+    {
+     "eski_fiyat": 249.0,
+     "fiyat": 179.0,
+     "kosul": "",
+     "marka": "SuperFresh",
+     "miktar": "250 g",
+     "sayfa": 6,
+     "urun": "Nacho Kroket"
+    },
+    {
+     "eski_fiyat": 699.0,
+     "fiyat": 499.0,
+     "kosul": "",
+     "marka": "Balparmak",
+     "miktar": "850 g",
+     "sayfa": 6,
+     "urun": "Yayla ve Ova Çiçek Balı"
+    },
+    {
+     "eski_fiyat": 175.0,
+     "fiyat": 139.0,
+     "kosul": "",
+     "marka": "Dr. Oetker",
+     "miktar": "378 g",
+     "sayfa": 6,
+     "urun": "Kakao Glazürlü Cupcake"
+    },
+    {
+     "eski_fiyat": 29.5,
+     "fiyat": 25.0,
+     "kosul": "",
+     "marka": "Anadolu Mutfağı",
+     "miktar": "500 g",
+     "sayfa": 6,
+     "urun": "Patlayan Mısır"
+    },
+    {
+     "eski_fiyat": 145.0,
+     "fiyat": 99.0,
+     "kosul": "",
+     "marka": "Zel",
+     "miktar": "200 g",
+     "sayfa": 6,
+     "urun": "Zeytinyağlı Sumaklı Kuru Biber/ Sumaklı Kuru Patlıcan Dolma/ Kuş Üzümlü Yaprak Sarma"
+    },
+    {
+     "eski_fiyat": 124.0,
+     "fiyat": 79.0,
+     "kosul": "",
+     "marka": "Calve",
+     "miktar": "245 g / 240 g / 290 g",
+     "sayfa": 6,
+     "urun": "Ranch Sos / Cheddar Sos / Barbekü Sos"
+    },
+    {
+     "eski_fiyat": 139.0,
+     "fiyat": 99.0,
+     "kosul": "",
+     "marka": "Tat",
+     "miktar": "230 g",
+     "sayfa": 6,
+     "urun": "Hardal"
+    },
+    {
+     "eski_fiyat": 159.0,
+     "fiyat": 99.0,
+     "kosul": "",
+     "marka": "Tat",
+     "miktar": "330 g",
+     "sayfa": 6,
+     "urun": "Mayonez"
+    },
+    {
+     "eski_fiyat": 115.0,
+     "fiyat": 79.0,
+     "kosul": "",
+     "marka": "Tat",
+     "miktar": "330 g",
+     "sayfa": 6,
+     "urun": "Ketçap / Acılı Ketçap"
+    }
+   ]
+  },
+  "115411": {
+   "bas": "2026-12-19",
+   "baslik": "Oyuncak Kataloğu",
+   "bit": "2026-12-22",
+   "id": "115411",
+   "kod": "s",
+   "magaza": "Şok",
+   "model": "gemini-3.8-flash",
+   "okundu": "2026-12-16T06:36",
+   "pdf": "https://www.okatalog.com/images/katalog/115411/oyuncak-katalog_5c8c4722-a764-4964-8607-e36961496910.pdf",
+   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/sok",
+   "slug": "sok",
+   "urunler": [
+    {
+     "eski_fiyat": null,
+     "fiyat": 799.0,
+     "kosul": "",
+     "marka": "Gokidy",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Uzaktan Kumandalı Yarış Arabası"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 129.0,
+     "kosul": "",
+     "marka": "Hot Wheels",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Tekli Araba 1:64"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 999.0,
+     "kosul": "",
+     "marka": "Hot Wheels",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Mega Taşıyıcı Tır"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 999.0,
+     "kosul": "",
+     "marka": "Barbie",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Fındıkkıran Balesi 29 cm Bebek ve Fındıkkıran Figürü"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 899.0,
+     "kosul": "",
+     "marka": "Disney Princess",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Karlar Ülkesi Elsa"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "Polly Pocket",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Anahtarlıklı Figür 9 cm"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 100.0,
+     "kosul": "",
+     "marka": "Toysup",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Sürpriz Dinozor"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Top Çeşitleri 12 cm"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 250.0,
+     "kosul": "",
+     "marka": "Marvel",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Figür 10,5 cm"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 799.0,
+     "kosul": "",
+     "marka": "Flash",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Okey Takımı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 599.0,
+     "kosul": "",
+     "marka": "Platin",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Tavla"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 250.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "54 parça",
+     "sayfa": 1,
+     "urun": "Ahşap Blok Denge Oyunu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "Kuromi by Sanrio",
+     "miktar": "1 adet",
+     "sayfa": 1,
+     "urun": "Sürpriz Figür Paket 5 cm"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "Paw Patrol",
+     "miktar": "1 adet",
+     "sayfa": 1,
+     "urun": "Sürpriz Figür Paket 5 cm"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 150.0,
+     "kosul": "",
+     "marka": "Eğlenceli Dünyam",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "Sürpriz Paket"
+    },
+    {
+     "eski_fiyat": 249.0,
+     "fiyat": 149.0,
+     "kosul": "50 TL ve üzeri alışverişlerde",
+     "marka": "Asperox",
+     "miktar": "650 ml",
+     "sayfa": 1,
+     "urun": "Pembe Güç Leke Çıkarıcı Sprey"
+    },
+    {
+     "eski_fiyat": 100.0,
+     "fiyat": 69.0,
+     "kosul": "50 TL ve üzeri alışverişlerde",
+     "marka": "Ülker Dankek",
+     "miktar": "210 g",
+     "sayfa": 1,
+     "urun": "Magma Mini Çikolatalı / Karamelli"
+    },
+    {
+     "eski_fiyat": 260.0,
+     "fiyat": 159.0,
+     "kosul": "50 TL ve üzeri alışverişlerde",
+     "marka": "Kotex",
+     "miktar": "28'li",
+     "sayfa": 1,
+     "urun": "Natural Gece Mega Avantaj Paket"
+    },
+    {
+     "eski_fiyat": 189.0,
+     "fiyat": 109.0,
+     "kosul": "50 TL ve üzeri alışverişlerde",
+     "marka": "Cif",
+     "miktar": "750 ml",
+     "sayfa": 1,
+     "urun": "Power & Shine Sprey Banyo / Mutfak"
+    },
+    {
+     "eski_fiyat": 179.0,
+     "fiyat": 119.0,
+     "kosul": "50 TL ve üzeri alışverişlerde",
+     "marka": "Asperox Sparx",
+     "miktar": "1200 ml",
+     "sayfa": 1,
+     "urun": "Sıvı Bulaşık Deterjanı Limon / Elma"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "Mr Beast Lab",
+     "miktar": "3 adet",
+     "sayfa": 2,
+     "urun": "3'lü Figür Tüpü"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 350.0,
+     "kosul": "",
+     "marka": "Pilsan",
+     "miktar": "26 parça",
+     "sayfa": 2,
+     "urun": "Çek Çek Tamir Seti"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 699.0,
+     "kosul": "",
+     "marka": "Pilsan",
+     "miktar": "6 parça",
+     "sayfa": 2,
+     "urun": "Arabalı Temizlik Seti"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 450.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Oyuncak Market Arabası"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 399.0,
+     "kosul": "",
+     "marka": "Pu-Fu",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Pelüş Avokadolu Kedi 30 cm"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "Looney Tunes",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Sürpriz Figür Paketi"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "Gokidy",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Çek Bırak Metal Araba 1:32"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "Animal World",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Hayvan Blok Çeşitleri"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 1190.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Kapibara Pelüş Top 40 cm"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 100.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Metal Renk Değiştiren Araçlar 1:64"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 125.0,
+     "kosul": "",
+     "marka": "Polly Pocket",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Polly Pocket ve Arkadaşları"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 599.0,
+     "kosul": "",
+     "marka": "Roza",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Ağlayan Bebek 30 cm"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 175.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Oyuncak Makyaj Seti Donut / Cupcake / Dondurma 11 cm"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 100.0,
+     "kosul": "",
+     "marka": "Hot Wheels",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Monster Trucks Arabalar 1:70"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 150.0,
+     "kosul": "",
+     "marka": "Jurassic World",
+     "miktar": "2'li",
+     "sayfa": 2,
+     "urun": "Sürpriz Paket Mini Dinozor"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "Matchbox",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "İş Araçları"
     }
    ]
   }
