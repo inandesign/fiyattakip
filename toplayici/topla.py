@@ -58,12 +58,13 @@ ANORMAL_ORAN = 0.4  # onceki olcume gore %40'tan fazla degisim incelemeye isaret
 
 # Kaynaktaki market adini uygulamadaki market koduna cevirir.
 MARKET_KODU = [
-    ("a101", "a"), ("bim", "b"), ("sok", "s"), ("migros", "m"),
+    ("a101", "a"), ("bim", "b"), ("sok", "s"), ("migrostoptan", "mgt"), ("migros", "m"),
     ("carrefour", "c"), ("tarim", "t"), ("tkk", "t"), ("hakmar", "k"),
     ("gratis", "g"), ("watsons", "w"), ("rossmann", "r"),
     ("trendyol", "ty"), ("hepsiburada", "hb"), ("amazon", "az"), ("n11", "n1"),
     ("getir", "gt"), ("ozdilek", "o"), ("file", "f"), ("yunus", "y"),
     ("bizim", "bt"), ("halkmar", "h"), ("duzpas", "d"),
+    ("dermoeczan", "de"), ("zirhli", "zg"), ("ekol", "eg"),
 ]
 
 
@@ -536,10 +537,18 @@ MAGAZA_SITELERI = {
     "o": {"ad": "Özdilekteyim", "alan": "ozdilekteyim.com", "bolum": "site",
           "haritalar": ["https://www.ozdilekteyim.com/medias2/sitemap.xml"], "alt_filtre": r"product-",
           "urun_deseni": r"ozdilekteyim\.com/(?:market|magaza)/"},
-    # Hakmar Express: tam online market; robots urun sayfalarina izin veriyor (/arama ve /api/ yasak)
+    # Hakmar Express (Duzce'de magazasi yok; online teslimat kapsami dogrulanmadi): tam online market; robots urun sayfalarina izin veriyor (/arama ve /api/ yasak)
     "k": {"ad": "Hakmar Express", "alan": "hakmarexpress.com.tr", "bolum": "site",
           "haritalar": ["https://www.hakmarexpress.com.tr/sitemap.xml"],
           "urun_deseni": r"-\d{6,8}(?:-[0-9a-f]{6})?-p$"},
+    # Migros Toptan: site haritasi yok (404); urun adresleri kategori sayfalarindan (ItemList) toplanir
+    "mgt": {"ad": "Migros Toptan", "alan": "toptan.migros.com.tr", "bolum": "site", "haritalar": [],
+            "kategori_kok": "https://toptan.migros.com.tr/", "kategori_deseni": r'href="(/[a-z0-9-]+-cs-\d+-\d+)"',
+            "urun_deseni": r"-s?c?p-\d+$"},
+    # Dermoeczanem: dermokozmetik; robots her seye izin veriyor (ajax.php haric)
+    "de": {"ad": "Dermoeczanem", "alan": "dermoeczanem.com", "bolum": "online",
+           "haritalar": ["https://www.dermoeczanem.com/xml/sitemap/product.xml"],
+           "urun_deseni": r"^https://www\.dermoeczanem\.com/[a-z0-9-]+$"},
     "bt": {"ad": "Bizim Toptan", "alan": "bizimtoptan.com.tr", "bolum": "site",
            "haritalar": ["https://www.bizimtoptan.com.tr/common/sitemapxmlbytype?type=Products"],
            "urun_deseni": r"^https://www\.bizimtoptan\.com\.tr/[a-z0-9-]+$"},
@@ -709,6 +718,25 @@ def haritalari_bul(kok):
     return sm[:4] or [kok + "/sitemap.xml"]
 
 
+def kategori_adresleri(site):
+    """Site haritasi olmayan siteler: ana sayfadaki kategori sayfalarindan urun adresleri (her kategorinin ilk sayfasi)."""
+    kok = site["kategori_kok"].rstrip("/")
+    ana = istek(kok + "/", json_mu=False, bekle_hatada=10, deneme=2)
+    kategoriler = list(dict.fromkeys(re.findall(site["kategori_deseni"], ana)))[:120]
+    adresler = re.findall(r'href="(/[a-z0-9-]+-s?c?p-\d+)"', ana)
+    for i, k in enumerate(kategoriler):
+        if i:
+            time.sleep(1.5)
+        try:
+            h = istek(kok + k, json_mu=False, bekle_hatada=10, deneme=1)
+        except Exception as e:
+            print(f"{site['ad']} kategori hatasi {k}: {e}"[:200], flush=True)
+            continue
+        adresler += re.findall(r'"Url"\s*:\s*"(/[a-z0-9-]+-p-\d+)"', h) + re.findall(r'href="(/[a-z0-9-]+-s?c?p-\d+)"', h)
+    print(f"{site['ad']}: {len(kategoriler)} kategori sayfasi okundu", flush=True)
+    return [kok + a.replace("-scp-", "-p-") for a in dict.fromkeys(adresler)]
+
+
 def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
     siteler = dict(MAGAZA_SITELERI)
     siteler.update(kullanici_siteleri())
@@ -721,6 +749,8 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
             adresler = []
             if site.get("kok"):
                 site["haritalar"] = haritalari_bul(site["kok"])
+            if site.get("kategori_kok"):
+                adresler += kategori_adresleri(site)
             for h in site["haritalar"]:
                 adresler += site_haritasi(h, alt_filtre=site.get("alt_filtre"))
             adresler = [a for a in dict.fromkeys(adresler) if re.search(site["urun_deseni"], a)]
@@ -910,6 +940,101 @@ def bim_aktuel(urunler, cikti, durum, simdi, zaman):
                                {"urun_sayisi": len(v["urunler"])} for v in onb.values()]
     print(f"BİM aktüel: {len(onb)} dönem, {sum(len(v['urunler']) for v in onb.values())} ürün, "
           f"{len(yeni)} takip edilen ürünle eşleşti", flush=True)
+
+
+# ---------------- duydum.com katalog fiyat listeleri ----------------
+# duydum.com yerel marketlerin (Duzpas, Halkmar vb.) brosurlerini urun urun yapisal veri (schema.org
+# OfferCatalog) olarak yayimliyor; robots.txt izinli. Yapay zeka gerekmez: urun adi + fiyat + gecerlilik.
+DUYDUM = "https://duydum.com"
+
+
+def duydum_katalog(html):
+    for blok in re.findall(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', html, re.S):
+        if "OfferCatalog" not in blok:
+            continue
+        try:
+            v = json.loads(blok)
+        except ValueError:
+            continue
+        if isinstance(v, dict) and v.get("@type") == "OfferCatalog":
+            return v
+    return None
+
+
+def duydum_topla(urunler, cikti, durum, simdi, zaman):
+    d = durum.setdefault("duydum.com", {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []})
+    bugun = simdi.strftime("%Y-%m-%d")
+    onb = {}
+    for sehir in oku(os.path.join(KOK, "sehirler.json"), {}).get("sehirler", []):
+        slug = sehir.get("duydum")
+        if not slug:
+            continue
+        try:
+            ana = istek(f"{DUYDUM}/{slug}", json_mu=False, bekle_hatada=10, deneme=2)
+        except Exception as e:
+            d["hata"] += 1
+            d["hatalar"].append(f"{slug}: {e}"[:200])
+            continue
+        kataloglar = re.findall(r'href="(https://duydum\.com/[a-z0-9-]+/katalog/[a-z0-9-]+)"', ana)
+        # Sehre ozel (yerel) marketlerin sayfalari: en yeni 3 katalogu
+        yerel = re.findall(r'href="(https://duydum\.com/[a-z0-9-]*' + re.escape(slug) + r'-aktuel-katalogu-indirimleri)"', ana)
+        yerel += [f"{DUYDUM}/{m}-aktuel-katalogu-indirimleri" for m in sehir.get("duydum_marketler", [])]
+        for m in dict.fromkeys(yerel):
+            time.sleep(SITE_BEKLE)
+            try:
+                mh = istek(m, json_mu=False, bekle_hatada=10, deneme=1)
+                kataloglar += re.findall(r'href="(https://duydum\.com/[a-z0-9-]+/katalog/[a-z0-9-]+)"', mh)[:3]
+            except Exception as e:
+                d["hatalar"].append(f"{m}: {e}"[:200])
+        for adres in list(dict.fromkeys(kataloglar))[:20]:
+            time.sleep(SITE_BEKLE)
+            try:
+                k = duydum_katalog(istek(adres, json_mu=False, bekle_hatada=10, deneme=1))
+            except Exception as e:
+                d["hata"] += 1
+                d["hatalar"].append(f"{adres}: {e}"[:200])
+                continue
+            if not k:
+                continue
+            teklifler = [o for o in k.get("itemListElement") or [] if isinstance(o, dict) and o.get("price")]
+            if not teklifler:
+                continue
+            bit = max((o.get("priceValidUntil") or "") for o in teklifler) or None
+            if bit and bit < bugun:
+                continue
+            satici = ((teklifler[0].get("seller") or {}).get("name")) or k.get("name", "").split(" Kataloğu")[0]
+            kod = market_kodu(satici)
+            bas, _ = bim_tarihleri(k.get("name", "").split("—")[-1], simdi)
+            onb[adres] = {"kod": kod, "magaza": satici, "baslik": k.get("name", ""), "bas": bas, "bit": bit,
+                          "sayfa": adres, "pdf": None, "sehir": sehir["ad"],
+                          "urunler": [{"marka": "", "urun": str(o.get("name", "")), "miktar": "", "fiyat": float(o["price"])}
+                                      for o in teklifler]}
+            print(f"duydum {satici} ({sehir['ad']}): {k.get('name')} -> {len(teklifler)} ürün", flush=True)
+
+    def normal(uid, kod):
+        for kay in [cikti["sehirler"].get(v["sehir"]) or {} for v in onb.values()][:1] + [cikti["site"], cikti["online"]]:
+            v = (kay.get(uid) or {}).get(kod)
+            if v and not v.get("farkli_boyut"):
+                return v.get("fiyat")
+        return None
+
+    def olcek(u, p, fiyat):
+        bizim = miktar(u.get("boyut", ""))
+        if p[1] and p[2] and bizim and p[2][1]:
+            return fiyat * bizim[1] / p[2][1]
+        return None
+
+    sehir_of = {v["sayfa"]: v["sehir"] for v in onb.values()}
+    yeni = katalog.katalog_firsatlari(onb, urunler, puanla, olcek, bugun, zaman, normal, kaynak="duydum.com",
+                                      etiket="Broşür fiyatı",
+                                      dogrulama="duydum.com katalog listesinden okundu, broşürden kontrol et")
+    for f in yeni:
+        f["sehir"] = sehir_of.get(f["url"])
+    cikti["firsatlar"] += yeni
+    d["basarili"] += len({f["urun"] for f in yeni})
+    cikti["kataloglar_duydum"] = [{k: v.get(k) for k in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "sehir")} |
+                                  {"urun_sayisi": len(v["urunler"])} for v in onb.values()]
+    print(f"duydum: {len(onb)} geçerli katalog, {len(yeni)} takip edilen ürünle eşleşti", flush=True)
 
 
 # ---------------- ana akis ----------------
@@ -1132,6 +1257,8 @@ def main():
         magaza_topla(urunler, cikti, durum, onceki, ak_adres, zaman)
     if os.environ.get("BIM_AKTUEL", "1") == "1":
         bim_aktuel(urunler, cikti, durum, simdi, zaman)
+    if os.environ.get("DUYDUM", "1") == "1":
+        duydum_topla(urunler, cikti, durum, simdi, zaman)
 
     # Watsons: sitesi otomatik istemcilere 403 veriyor. Fiyati akakce urun sayfasindaki "Piyasa fiyatlari"
     # listesinin yalniz Watsons satirindan alinir (sayfa adi bizim urunle birebir uymali). Ayni sayfadaki
