@@ -883,6 +883,7 @@ def bim_urunleri(html):
                       "urun": tr_baslik(htmlmod.unescape(ad.group(1))),
                       "miktar": htmlmod.unescape(mik.group(1)).strip() if mik else "", "fiyat": fiyat,
                       "url": "https://www.bim.com.tr" + adres.group(1) if adres else BIM_AKTUEL})
+        aktif.marka_duzelt(sonuc[-1])
     return sonuc
 
 

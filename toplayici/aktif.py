@@ -8,7 +8,7 @@ veri/katalog-aktif.json'a yazar:
 Suresi biten ya da kaynaktan kalkan katalog bu dosyadan silinir, ama fiyat gecmisi kaybolmasin diye
 once veri/katalog-arsiv/YYYY-MM.json'a (bittigi aya gore) tasinir. Arsiv dosyalari ay bitince degismez.
 """
-import json, os
+import json, os, re
 from datetime import datetime, timedelta
 
 SURUM = 1
@@ -17,11 +17,26 @@ URUN_ALANLARI = ("marka", "urun", "miktar", "fiyat", "eski_fiyat", "kosul")
 BIM_GUN = 7  # tek gunluk BIM aktueli (bitis yazmaz, "stoklarla sinirli") bu kadar gun aktif sayilir
 
 
+MIKTAR_RE = re.compile(r"^~?\s*\d+([.,]\d+)?\s*(x\s*\d+([.,]\d+)?\s*)?(g|gr|kg|mg|ml|cl|l|lt|litre|adet|li|lı|lu|lü|'li|'lı|cm|yaprak|tablet|kapsül)?\.?$", re.I)
+
+
+def marka_duzelt(o):
+    """Kaynak sayfada marka ile gramaj yer degistirmisse (BIM: marka '130 G', miktar 'Tommis') duzeltir."""
+    marka, miktar = (o.get("marka") or "").strip(), (o.get("miktar") or "").strip()
+    if marka and MIKTAR_RE.match(marka):
+        if miktar and not MIKTAR_RE.match(miktar):
+            o["marka"], o["miktar"] = miktar, marka
+        else:
+            o["marka"], o["miktar"] = "", miktar or marka
+    return o
+
+
 def _urunler(liste):
     out = []
     for o in liste or []:
         if not isinstance(o, dict) or not (o.get("fiyat") or 0) > 0 or not (o.get("urun") or o.get("marka")):
             continue
+        o = marka_duzelt(dict(o))
         out.append({k: o[k] for k in URUN_ALANLARI if o.get(k) not in (None, "")})
     return out
 
