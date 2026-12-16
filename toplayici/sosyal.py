@@ -14,7 +14,10 @@ import katalog
 
 GRAPH = "https://graph.facebook.com/" + os.environ.get("IG_API_SURUM", "v26.0")
 SAKLAMA_GUN = 14
-EN_COK_YENI = int(os.environ.get("SOSYAL_EN_COK", "40"))  # bir turda Gemini'ye gidecek en fazla yeni paylasim
+EN_COK_YENI = int(os.environ.get("SOSYAL_EN_COK", "25"))  # bir turda Gemini'ye gidecek en fazla yeni paylasim
+SURE_DAKIKA = float(os.environ.get("SOSYAL_DAKIKA", "25"))  # Instagram okumasina bir turda ayrilan en fazla sure
+GEMINI_SN = int(os.environ.get("SOSYAL_GEMINI_SN", "120"))  # paylasim basina Gemini zaman asimi (model basina)
+RESIM_EN_COK = int(os.environ.get("SOSYAL_RESIM", "3"))
 FIRSAT_KELIME = re.compile(r"tl|₺|fiyat|indirim|kampanya|fırsat|firsat|aktüel|aktuel|%|kart|money|hafta sonu|bedava|öde|ode", re.I)
 
 TALIMAT = """Bu, bir Türk marketinin Instagram paylaşımı (resim(ler) ve açıklama metni aşağıda).
@@ -84,7 +87,10 @@ def sosyal_guncelle(onbellek, hesaplar, bugun, durum):
     if not gemini:
         durum["hatalar"].append("GEMINI_API_KEY yok: paylasim resimleri okunamaz")
         return
-    yeni = 0
+    # Once tum hesaplarin paylasimlari toplanir, sonra en yeniden eskiye okunur: boylece ilk hesap
+    # tum sureyi yemez. Tur suresi sinirli (SOSYAL_DAKIKA); kalanlar bir sonraki tura kalir.
+    bitis = time.monotonic() + SURE_DAKIKA * 60
+    adaylar = []
     for h in hesaplar:
         if not h.get("instagram"):
             continue
@@ -103,33 +109,43 @@ def sosyal_guncelle(onbellek, hesaplar, bugun, durum):
             aciklama = (p.get("caption") or "")[:2000]
             kayit = {"id": p["id"], "kod": h["kod"], "magaza": h["magaza"], "hesap": h["instagram"], "tarih": tarih,
                      "sayfa": p.get("permalink"), "pdf": None, "baslik": aciklama.split("\n")[0][:100], "urunler": []}
-            # Fiyat izi olmayan paylasimlar (cekilis, tarif, duyuru) Gemini'ye gonderilmez
+            # Fiyat izi olmayan videolar (cekilis, tarif, duyuru) Gemini'ye gonderilmez
             if not FIRSAT_KELIME.search(aciklama) and p.get("media_type") == "VIDEO":
                 onbellek[p["id"]] = kayit
                 continue
-            if yeni >= EN_COK_YENI:
-                continue
-            resimler = _resimler(p)
-            if not resimler:
-                onbellek[p["id"]] = kayit
-                continue
-            yeni += 1
-            try:
-                ek = f"\n\nPaylaşım tarihi: {tarih}\nAçıklama metni:\n{aciklama}"
-                sonuc, model = katalog.gemini_oku(resimler[0][1], gemini, mime=resimler[0][0],
-                                                  talimat=TALIMAT + ek, ekler=resimler[1:])
-                # gemini_oku dizi bekler; nesne donerse ilk dizi alanini (urunler) alir
-                kayit["urunler"] = sonuc
-                kayit["model"] = model
-                meta = katalog.SON_NESNE or {}
-                kayit["bas"] = _tarih(meta.get("gecerlilik_bas")) or tarih
-                kayit["bit"] = _tarih(meta.get("gecerlilik_bit")) or (
-                    datetime.strptime(tarih, "%Y-%m-%d") + timedelta(days=7)).strftime("%Y-%m-%d")
-                kayit["bitis_tahmini"] = not _tarih(meta.get("gecerlilik_bit"))
-                onbellek[p["id"]] = kayit
-                durum["basarili"] += 1
-                print(f"  @{h['instagram']} {tarih}: {len(sonuc)} urun", flush=True)
-            except Exception as e:
-                durum["hata"] += 1
-                durum["hatalar"].append(f"@{h['instagram']} {p['id']}: {e}"[:200])
-            time.sleep(3)
+            adaylar.append((p.get("timestamp") or "", h, p, kayit, aciklama))
+    adaylar.sort(key=lambda a: a[0], reverse=True)
+    yeni = 0
+    for _, h, p, kayit, aciklama in adaylar:
+        if yeni >= EN_COK_YENI or time.monotonic() > bitis:
+            durum["bekleyen"] = durum.get("bekleyen", 0) + 1
+            continue
+        tarih = kayit["tarih"]
+        resimler = _resimler(p, en_cok=RESIM_EN_COK)
+        if not resimler:
+            onbellek[p["id"]] = kayit
+            continue
+        yeni += 1
+        try:
+            ek = f"\n\nPaylaşım tarihi: {tarih}\nAçıklama metni:\n{aciklama}"
+            sonuc, model = katalog.gemini_oku(resimler[0][1], gemini, mime=resimler[0][0],
+                                              talimat=TALIMAT + ek, ekler=resimler[1:],
+                                              zaman_asimi=GEMINI_SN, deneme_sayisi=1)
+            kayit["urunler"] = sonuc
+            kayit["model"] = model
+            meta = katalog.SON_NESNE or {}
+            kayit["bas"] = _tarih(meta.get("gecerlilik_bas")) or tarih
+            kayit["bit"] = _tarih(meta.get("gecerlilik_bit")) or (
+                datetime.strptime(tarih, "%Y-%m-%d") + timedelta(days=7)).strftime("%Y-%m-%d")
+            kayit["bitis_tahmini"] = not _tarih(meta.get("gecerlilik_bit"))
+            onbellek[p["id"]] = kayit
+            durum["basarili"] += 1
+            print(f"  @{h['instagram']} {tarih}: {len(sonuc)} urun", flush=True)
+        except Exception as e:
+            # Okunamayan paylasim onbellege yazilmaz: sonraki turda yeniden denenir
+            durum["hata"] += 1
+            durum["hatalar"].append(f"@{h['instagram']} {p['id']}: {e}"[:200])
+            print(f"  @{h['instagram']} {tarih}: HATA {e}"[:200], flush=True)
+        time.sleep(2)
+    if durum.get("bekleyen"):
+        print(f"Instagram: {durum['bekleyen']} paylasim sure/sinir nedeniyle sonraki tura kaldi", flush=True)
