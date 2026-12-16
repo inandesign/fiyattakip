@@ -1,5 +1,5 @@
 {
- "_aciklama": "Instagram'da takip edilen market hesaplari. 'instagram' bos olanlarin hesabi henuz dogrulanmadi; kullanici adini yazarsan bir sonraki turdan itibaren okunur. Hesap profesyonel (isletme/icerik ureticisi) degilse Meta API onu okuyamaz.",
+ "_aciklama": "Instagram'da takip edilen market hesaplari. 'instagram' bos olanlarin hesabi henuz dogrulanmadi; kullanici adini yazarsan (dogrulama: Kesif is akisi siteler=instagram:ad1,ad2) bir sonraki turdan itibaren okunur. Hesap profesyonel (isletme/icerik ureticisi) degilse Meta API onu okuyamaz.",
  "hesaplar": [
   {"kod": "s",  "magaza": "ŞOK",            "instagram": "sokmarketler",  "kaynak": "sokmarket.com.tr ana sayfa"},
   {"kod": "m",  "magaza": "Migros",         "instagram": "migros_tr",     "kaynak": "migros.com.tr ana sayfa"},
@@ -11,13 +11,13 @@
   {"kod": "g",  "magaza": "Gratis",         "instagram": "gratistr",      "kaynak": "gratis.com ana sayfa"},
   {"kod": "zg", "magaza": "Zırhlı Gross",   "instagram": "zirhlimarket", "kaynak": "zirhlitoptanmarket.com sayfa alti"},
   {"kod": "eg", "magaza": "Ekol Gross",     "instagram": "ekol.gross.duzce", "kaynak": "Instagram profil adi 'EKOL GROSS TOPTAN SATIŞ' (sitede baglanti yok)"},
-  {"kod": "b",  "magaza": "BİM",            "instagram": "", "kaynak": "dogrulanmadi"},
-  {"kod": "c",  "magaza": "CarrefourSA",    "instagram": "", "kaynak": "dogrulanmadi (site 403)"},
+  {"kod": "b",  "magaza": "BİM",            "instagram": "bimturkiye", "kaynak": "Meta API: 'BİM Türkiye', site bim.com.tr, 14 Mn takipci (16 Ara)"},
+  {"kod": "c",  "magaza": "CarrefourSA",    "instagram": "carrefoursa", "kaynak": "Meta API: 'CarrefourSA', site carrefoursa.com (16 Ara)"},
   {"kod": "t",  "magaza": "Tarım Kredi Koop", "instagram": "koopmarket", "kaynak": "tkkoop.com.tr ana sayfa"},
-  {"kod": "y",  "magaza": "Yunus Market",   "instagram": "", "kaynak": "dogrulanmadi"},
-  {"kod": "d",  "magaza": "Düzpaş",         "instagram": "", "kaynak": "dogrulanmadi"},
-  {"kod": "f",  "magaza": "File",           "instagram": "", "kaynak": "dogrulanmadi"},
-  {"kod": "w",  "magaza": "Watsons",        "instagram": "", "kaynak": "dogrulanmadi (site 403)"},
-  {"kod": "r",  "magaza": "Rossmann",       "instagram": "", "kaynak": "dogrulanmadi"}
+  {"kod": "y",  "magaza": "Yunus Market",   "instagram": "yunusmarketler", "kaynak": "Meta API: 'Yunus Marketler Zinciri', site yunusmarket.com.tr (16 Ara)"},
+  {"kod": "d",  "magaza": "Düzpaş",         "instagram": "duzpasmarket", "kaynak": "Meta API: 'Düzpaş Market', 'Düzce'nin Süper Marketi, 11 şube' (16 Ara)"},
+  {"kod": "f",  "magaza": "File",           "instagram": "filemarketleri", "kaynak": "Meta API: 'FİLE', site file.com.tr (16 Ara)"},
+  {"kod": "w",  "magaza": "Watsons",        "instagram": "watsonsturkiye", "kaynak": "Meta API: 'Watsons Türkiye', site watsons.com.tr (16 Ara)"},
+  {"kod": "r",  "magaza": "Rossmann",       "instagram": "rossmannturkiye", "kaynak": "Meta API: 'Rossmann Türkiye' (16 Ara)"}
  ]
 }
