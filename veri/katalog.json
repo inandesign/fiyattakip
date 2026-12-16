@@ -17726,6 +17726,492 @@
      "urun": "İş Araçları"
     }
    ]
+  },
+  "115426": {
+   "bas": "2026-12-16",
+   "baslik": "İndirim Kataloğu",
+   "bit": "2027-01-05",
+   "id": "115426",
+   "kod": "bt",
+   "magaza": "Bizim Toptan",
+   "pdf": "https://www.okatalog.com/images/katalog/115426/indirim-katalog_e19b45c6-35f5-49f0-8541-8a60868a61ba.pdf",
+   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/bizim-toptan",
+   "slug": "bizim-toptan",
+   "urunler": null
+  },
+  "115429": {
+   "bas": "2026-12-16",
+   "baslik": "İndirim Kataloğu",
+   "bit": "2026-12-31",
+   "id": "115429",
+   "kod": "zg",
+   "magaza": "Zırhlı Gross",
+   "model": "gemini-3.5-flash-lite",
+   "okundu": "2026-12-16T20:54",
+   "pdf": "https://www.okatalog.com/images/katalog/115429/indirim-katalog_a5a904ac-ec2c-4a47-82ae-48258747be06.pdf",
+   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/zirhli-toptan",
+   "slug": "zirhli-toptan",
+   "urunler": [
+    {
+     "eski_fiyat": null,
+     "fiyat": 369.9,
+     "kosul": "",
+     "marka": "ÖZÜNALLAR",
+     "miktar": "1 KG",
+     "sayfa": 1,
+     "urun": "DİLİMLİ TOST PEYNİRİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 579.9,
+     "kosul": "",
+     "marka": "VURALLAR",
+     "miktar": "1 KG",
+     "sayfa": 2,
+     "urun": "KARS TEREYAĞI"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 779.9,
+     "kosul": "",
+     "marka": "BEŞLER",
+     "miktar": "KG",
+     "sayfa": 3,
+     "urun": "DANA SUCUK"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 139.9,
+     "kosul": "",
+     "marka": "SEYİDOĞLU",
+     "miktar": "900 GR",
+     "sayfa": 4,
+     "urun": "BOOOL KAKAOLU FINDIK KREMASI"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "TADIBU",
+     "miktar": "330 GR",
+     "sayfa": 5,
+     "urun": "KAKAOLU FINDIK EZMESİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 12.5,
+     "kosul": "",
+     "marka": "ÜLKER",
+     "miktar": "36 GR",
+     "sayfa": 6,
+     "urun": "ÇİKOLATALI GOFRET KLASİK"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 39.9,
+     "kosul": "",
+     "marka": "ÜLKER",
+     "miktar": "120 GR",
+     "sayfa": 7,
+     "urun": "ÇİZİ ÇITIR ÇEŞİTLERİ (PEYNİRLİ & BİFTEK / PEYNİRLİ & SOĞANLI AROMALI ÇEREZ)"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 29.9,
+     "kosul": "",
+     "marka": "ÜLKER",
+     "miktar": "114 GR",
+     "sayfa": 8,
+     "urun": "9 KAT İNCE İNCE ÇEŞİTLERİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 99.9,
+     "kosul": "",
+     "marka": "ÜLKER",
+     "miktar": "800 GR",
+     "sayfa": 9,
+     "urun": "BEBE BİSKÜVİSİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 76.9,
+     "kosul": "",
+     "marka": "REKOLTE",
+     "miktar": "1000 GR",
+     "sayfa": 10,
+     "urun": "MİLFÖY HAMURU"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 149.9,
+     "kosul": "",
+     "marka": "REKOLTE",
+     "miktar": "800 GR",
+     "sayfa": 11,
+     "urun": "TEPSİ BÖREĞİ ÇEŞİTLERİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 249.9,
+     "kosul": "",
+     "marka": "FEAST",
+     "miktar": "2,5 KG",
+     "sayfa": 12,
+     "urun": "GURME PARMAK PATATES 7X7 MM"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 49.9,
+     "kosul": "",
+     "marka": "ÖNCÜ",
+     "miktar": "700 GR",
+     "sayfa": 13,
+     "urun": "KETÇAP"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 295.0,
+     "kosul": "",
+     "marka": "DOĞUŞ",
+     "miktar": "1 KG",
+     "sayfa": 14,
+     "urun": "SİYAH ÇAY"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 39.9,
+     "kosul": "",
+     "marka": "ÇAMLICA",
+     "miktar": "1,5 LT",
+     "sayfa": 15,
+     "urun": "GAZOZ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 195.0,
+     "kosul": "",
+     "marka": "JACOBS",
+     "miktar": "150 GR",
+     "sayfa": 16,
+     "urun": "MONARCH POŞET"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 45.0,
+     "kosul": "",
+     "marka": "SIRMA",
+     "miktar": "200 ML 6'LI",
+     "sayfa": 17,
+     "urun": "MADEN SUYU"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 349.0,
+     "kosul": "",
+     "marka": "REKOLTE",
+     "miktar": "5 KG",
+     "sayfa": 18,
+     "urun": "TEK SARGILI KÜP ŞEKER"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 29.9,
+     "kosul": "",
+     "marka": "SÖKE",
+     "miktar": "1 KG",
+     "sayfa": 19,
+     "urun": "UN"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 29.9,
+     "kosul": "",
+     "marka": "ÇİÇEK",
+     "miktar": "2 LT",
+     "sayfa": 20,
+     "urun": "BEYAZ SİRKE"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 99.95,
+     "kosul": "",
+     "marka": "OLEA",
+     "miktar": "1 LT",
+     "sayfa": 21,
+     "urun": "FAMİLYA AYÇİÇEK YAĞI"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 999.0,
+     "kosul": "",
+     "marka": "KIRLANGIÇ",
+     "miktar": "5 LT",
+     "sayfa": 22,
+     "urun": "ZEYTİNYAĞI RİVİERA"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.9,
+     "kosul": "",
+     "marka": "KOMİLİ",
+     "miktar": "1 LT",
+     "sayfa": 23,
+     "urun": "SIZMA ZEYTİNYAĞI"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 149.95,
+     "kosul": "",
+     "marka": "KIVAM",
+     "miktar": "5 KG",
+     "sayfa": 24,
+     "urun": "PİLAVLIK BULGUR"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 79.95,
+     "kosul": "",
+     "marka": "PASTAVİLLA",
+     "miktar": "400 GR",
+     "sayfa": 25,
+     "urun": "MAKARNA TAGLIATELLE"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 499.95,
+     "kosul": "",
+     "marka": "HIPP",
+     "miktar": "500 GR",
+     "sayfa": 26,
+     "urun": "2 ORGANİK DEVAM SÜTÜ ÇEŞİTLERİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 49.9,
+     "kosul": "",
+     "marka": "REKOLTE",
+     "miktar": "830 GR",
+     "sayfa": 27,
+     "urun": "DOMATES SALÇASI 28-30 BRİKS"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 249.9,
+     "kosul": "",
+     "marka": "NOSH",
+     "miktar": "4300 GR",
+     "sayfa": 28,
+     "urun": "DOMATES SALÇASI TENEKE 28 BRİKS"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 49.9,
+     "kosul": "",
+     "marka": "REKOLTE",
+     "miktar": "570 GR / 675 GR",
+     "sayfa": 29,
+     "urun": "GARNİTÜR / BEZELYE"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 59.9,
+     "kosul": "",
+     "marka": "REKOLTE",
+     "miktar": "680 GR",
+     "sayfa": 30,
+     "urun": "SALATALIK TURŞUSU NO:2"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 69.9,
+     "kosul": "",
+     "marka": "KOROPLAST",
+     "miktar": "20'Lİ",
+     "sayfa": 31,
+     "urun": "HAZIR KESİLMİŞ PİŞİRME KAĞIDI DEV EKO DOĞAL"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 53.9,
+     "kosul": "",
+     "marka": "KOROPLAST",
+     "miktar": "16'LI",
+     "sayfa": 32,
+     "urun": "PİŞİRME KAĞIDI / HAZIR KESİLMİŞ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 129.9,
+     "kosul": "",
+     "marka": "KOROPLAST",
+     "miktar": "10 YAPRAKLI",
+     "sayfa": 33,
+     "urun": "SAR PİŞİR"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 49.9,
+     "kosul": "",
+     "marka": "KOROPLAST",
+     "miktar": "8'Lİ",
+     "sayfa": 34,
+     "urun": "FIRIN TORBASI"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 25.9,
+     "kosul": "",
+     "marka": "KOROPLAST",
+     "miktar": "",
+     "sayfa": 35,
+     "urun": "BUZDOLABI POŞETİ TEKLİ ÇEŞİTLERİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 59.9,
+     "kosul": "",
+     "marka": "KOROPLAST",
+     "miktar": "40'LI",
+     "sayfa": 36,
+     "urun": "ÇÖP TORBASI ORTA BOY"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 59.9,
+     "kosul": "",
+     "marka": "KOROPLAST",
+     "miktar": "30'LU",
+     "sayfa": 37,
+     "urun": "ÇÖP TORBASI GÜÇLÜ KÜÇÜK + MANDARİN KÜÇÜK"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 99.9,
+     "kosul": "",
+     "marka": "STAR",
+     "miktar": "",
+     "sayfa": 38,
+     "urun": "TOMBALA"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 799.9,
+     "kosul": "",
+     "marka": "STAR",
+     "miktar": "",
+     "sayfa": 39,
+     "urun": "FLASH PLASTİK OKEY"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 599.9,
+     "kosul": "",
+     "marka": "STAR",
+     "miktar": "",
+     "sayfa": 40,
+     "urun": "PLATİN TAVLA SİYAH MERMER"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 119.9,
+     "kosul": "",
+     "marka": "AQUA",
+     "miktar": "16'LI",
+     "sayfa": 41,
+     "urun": "BAMBU TUVALET KAĞIDI"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 69.9,
+     "kosul": "",
+     "marka": "AQUA",
+     "miktar": "6'LI",
+     "sayfa": 42,
+     "urun": "BAMBU KAĞIT HAVLU"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 269.9,
+     "kosul": "",
+     "marka": "PEROS",
+     "miktar": "7 KG",
+     "sayfa": 43,
+     "urun": "MATİK ÇEŞİTLERİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 119.9,
+     "kosul": "",
+     "marka": "PORÇÖZ",
+     "miktar": "2X750 ML",
+     "sayfa": 44,
+     "urun": "2'Lİ SET BANYO 750 ML + MUTFAK 750 ML"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 35.9,
+     "kosul": "",
+     "marka": "KORUMA",
+     "miktar": "750 ML",
+     "sayfa": 45,
+     "urun": "HYPO ÇAMAŞIR SUYU ULTRA ÇEŞİTLERİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 69.9,
+     "kosul": "",
+     "marka": "SOLO",
+     "miktar": "100'LÜ",
+     "sayfa": 46,
+     "urun": "YÜZEY TEMİZLİK HAVLUSU ÇEŞİTLERİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 99.9,
+     "kosul": "",
+     "marka": "GLISS",
+     "miktar": "400 ML",
+     "sayfa": 47,
+     "urun": "ŞAMPUAN ÇEŞİTLERİ"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 165.0,
+     "kosul": "",
+     "marka": "URBAN CARE",
+     "miktar": "700 ML",
+     "sayfa": 48,
+     "urun": "ŞAMPUAN BİOTİN & KERATİN ŞEFFAF"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 129.9,
+     "kosul": "",
+     "marka": "SENSODYNE",
+     "miktar": "75 ML",
+     "sayfa": 49,
+     "urun": "DİŞ MACUNU TAM KORUMA + DİŞ FIRÇASI"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 59.9,
+     "kosul": "",
+     "marka": "ORAL-B",
+     "miktar": "50 ML",
+     "sayfa": 50,
+     "urun": "MÜKEMMEL KORUMA DİŞ ETİ VE HASSASİYET"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 74.9,
+     "kosul": "",
+     "marka": "FA",
+     "miktar": "",
+     "sayfa": 51,
+     "urun": "DEODORANT VE ROLL-ON ÇEŞİTLERİ"
+    }
+   ]
   }
  }
 }

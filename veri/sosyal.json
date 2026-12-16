@@ -1,1 +1,711 @@
-{}
+{
+ "17887908381629355": {
+  "bas": "2026-12-16",
+  "baslik": "Yılbaşı ışıltısını bu kez tırnaklarına taşı! 💅✨",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "rossmannturkiye",
+  "id": "17887908381629355",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhBF22QAbmy/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "17898239370617903": {
+  "bas": "2026-12-16",
+  "baslik": "Yeni lezzet SuperFresh Nacho Kroket!",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "17898239370617903",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBCs6QorGp/",
+  "tarih": "2026-12-16",
+  "urunler": [
+   {
+    "eski_fiyat": 249.0,
+    "fiyat": 179.0,
+    "kosul": "",
+    "marka": "SuperFresh",
+    "miktar": "250 g",
+    "sayfa": null,
+    "urun": "Nacho Kroket Cheddar Peynirli Soslu"
+   }
+  ]
+ },
+ "17898265434616253": {
+  "bas": "2026-12-16",
+  "baslik": "17 - 20 Aralık tarihleri arasında ucuzun da ucuzu meyve ve sebzeler A101’lerde ve A101 Kapıda’da!",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "17898265434616253",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBBRnfKL7o/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "17921955420564849": {
+  "baslik": "Toprağa özen, sofrana lezzet! 🌱 ",
+  "hesap": "migros_tr",
+  "id": "17921955420564849",
+  "kod": "m",
+  "magaza": "Migros",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhA4cuMERkT/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "17931556068445407": {
+  "bas": "2026-12-16",
+  "baslik": "Duş keyfini ikiye katla!",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "17931556068445407",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBJF3EoHCZ/",
+  "tarih": "2026-12-16",
+  "urunler": [
+   {
+    "eski_fiyat": 289.0,
+    "fiyat": 159.0,
+    "kosul": "",
+    "marka": "L'Oréal Paris Elseve",
+    "miktar": "300 ml + 175 ml",
+    "sayfa": null,
+    "urun": "Şampuan + Saç Kremi"
+   }
+  ]
+ },
+ "17936348763162709": {
+  "bas": "2026-12-16",
+  "baslik": "2027’ye kaç hediye ile giriyoruz? 🎁🎄​",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "rossmannturkiye",
+  "id": "17936348763162709",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.8-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBMnFkES6i/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "17957942046347119": {
+  "baslik": "Alışverişe ara verdik 👉🏻 Akşam yemeği konusunu ele alıyoruz✨",
+  "hesap": "filemarketleri",
+  "id": "17957942046347119",
+  "kod": "f",
+  "magaza": "File",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg-JrOnonic/",
+  "tarih": "2026-12-15",
+  "urunler": []
+ },
+ "17993664324064929": {
+  "baslik": "Havalar soğudu, kış geldii ❄️ Biz de mevsime özel önerilerimizle geldik✨",
+  "hesap": "filemarketleri",
+  "id": "17993664324064929",
+  "kod": "f",
+  "magaza": "File",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dgz1dHdIyPv/",
+  "tarih": "2026-12-11",
+  "urunler": []
+ },
+ "18003310850822206": {
+  "bas": "2026-12-17",
+  "baslik": "17 - 20 Aralık tarihleri arasında ucuzun da ucuzu meyveler A101’lerde ve A101 Kapıda’da!",
+  "bit": "2026-12-20",
+  "bitis_tahmini": false,
+  "hesap": "a101iletisim",
+  "id": "18003310850822206",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBA72pqbpG/",
+  "tarih": "2026-12-16",
+  "urunler": [
+   {
+    "eski_fiyat": 65.9,
+    "fiyat": 59.5,
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Balkabağı Çeşitleri"
+   },
+   {
+    "eski_fiyat": 79.5,
+    "fiyat": 69.5,
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Granny Smith Elma"
+   },
+   {
+    "eski_fiyat": 44.9,
+    "fiyat": 34.9,
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Greyfurt"
+   }
+  ]
+ },
+ "18006667914051981": {
+  "bas": "2026-12-16",
+  "baslik": "Tırnaklarına pratik bir yılbaşı ruhu katmaya ne dersin? 💅🎄​",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18006667914051981",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhA7rEDk64P/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18028490513951928": {
+  "bas": "2026-12-16",
+  "baslik": "Kokunla İz Bırak!",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "18028490513951928",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBBW50iN1A/",
+  "tarih": "2026-12-16",
+  "urunler": [
+   {
+    "eski_fiyat": 399.0,
+    "fiyat": 269.0,
+    "kosul": "",
+    "marka": "Loris",
+    "miktar": "100 ml",
+    "sayfa": null,
+    "urun": "VIP EDP Erkek Parfüm"
+   },
+   {
+    "eski_fiyat": 299.0,
+    "fiyat": 199.0,
+    "kosul": "ADET",
+    "marka": "By Loris",
+    "miktar": "250 ml",
+    "sayfa": null,
+    "urun": "Vücut Spreyi Çeşitleri"
+   },
+   {
+    "eski_fiyat": 399.0,
+    "fiyat": 269.0,
+    "kosul": "",
+    "marka": "Loris",
+    "miktar": "70 ml",
+    "sayfa": null,
+    "urun": "Gıza EDP Kadın Parfüm"
+   }
+  ]
+ },
+ "18082187213447661": {
+  "baslik": "17 - 20 Aralık tarihleri arasında ucuzun da ucuzu meyveler A101’lerde ve A101 Kapıda’da!",
+  "hesap": "a101iletisim",
+  "id": "18082187213447661",
+  "kod": "a",
+  "magaza": "A101",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhA_1MXo96N/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18098601188269788": {
+  "bas": "2026-12-16",
+  "baslik": "Çanakkale’den sofralarınıza yepyeni bir lezzet! 🐟💚",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "koopmarket",
+  "id": "18098601188269788",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhA82ZSKywk/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18101720516659234": {
+  "baslik": "Kokunla İz Bırak!",
+  "hesap": "sokmarketler",
+  "id": "18101720516659234",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhBAfVsosYG/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18102896384440524": {
+  "baslik": "Kusursuz fırçası ile kirpiklerinizde gün boyu etkileyici kıvrımlar!",
+  "hesap": "sokmarketler",
+  "id": "18102896384440524",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhA6ifTIu3P/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18102898667217807": {
+  "baslik": "Lezzethane Yağlı Gevrek tüm BİM mağazalarında!",
+  "hesap": "bimturkiye",
+  "id": "18102898667217807",
+  "kod": "b",
+  "magaza": "BİM",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhAYQT8BeGx/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18103790372410121": {
+  "baslik": "Sakin bir güne uyandın, önce FİLE'ye uğrayıp eksikleri alıyorsun sonra aklından çıkmayan o kruvasan ",
+  "hesap": "filemarketleri",
+  "id": "18103790372410121",
+  "kod": "f",
+  "magaza": "File",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg9onSUONZ2/",
+  "tarih": "2026-12-15",
+  "urunler": []
+ },
+ "18105548012074806": {
+  "baslik": "Rengarenk yeni yıl süslerinden eğlenceli masa oyunlarına, yenilenen taze kuruyemiş reyonundan en sev",
+  "hesap": "migros_tr",
+  "id": "18105548012074806",
+  "kod": "m",
+  "magaza": "Migros",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg7pygKiur7/",
+  "tarih": "2026-12-14",
+  "urunler": []
+ },
+ "18107722502544041": {
+  "bas": "2026-12-16",
+  "baslik": "#KozmetikÜrünleri alışverişinizi ister ŞOK’tan ister Cepte ŞOK’tan yapın, her alışverişte paranızı a",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "18107722502544041",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhA8lLoCBZo/",
+  "tarih": "2026-12-16",
+  "urunler": [
+   {
+    "eski_fiyat": 549.0,
+    "fiyat": 299.0,
+    "kosul": "",
+    "marka": "Flormar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Stay Perfect Concealar Fair/Light"
+   },
+   {
+    "eski_fiyat": 549.0,
+    "fiyat": 299.0,
+    "kosul": "",
+    "marka": "Flormar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "BB Krem Fair/Light"
+   },
+   {
+    "eski_fiyat": 639.0,
+    "fiyat": 349.0,
+    "kosul": "",
+    "marka": "Flormar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Carefull Volume Mascara"
+   }
+  ]
+ },
+ "18108397175420615": {
+  "bas": "2026-12-17",
+  "baslik": "KOOP’ta Perşembe Fırsatı! 📢",
+  "bit": "2026-12-17",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "18108397175420615",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhA-8Tlv5TL/",
+  "tarih": "2026-12-16",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 699.0,
+    "kosul": "",
+    "marka": "Tarım Kredi",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Dana Isıl İşlem Görmüş Sucuk"
+   }
+  ]
+ },
+ "18113770727634039": {
+  "bas": "2026-12-16",
+  "baslik": "Yeni favori kokunu keşfetmenin tam zamanı! 💜",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "watsonsturkiye",
+  "id": "18113770727634039",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhA--UFiIcA/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18113951249526697": {
+  "baslik": "Takvim değişir, hesaplı alışverişin adresi değişmez! 🧡",
+  "hesap": "zirhlimarket",
+  "id": "18113951249526697",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhAK6H9IBs8/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18115328288265682": {
+  "baslik": "Beaulis Oops! I'm Glowing koleksiyonumuzdaki ürünlerden senin favorin hangisi? Yorumlarda buluşalım!",
+  "hesap": "gratistr",
+  "id": "18115328288265682",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhAxjhuBdSk/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18116263352263056": {
+  "bas": "2020-12-17",
+  "baslik": "Aldın Aldın! | Hermes Birkin Kadın Çantası 17 Aralık tarihinden itibaren A101 Ekstra’da!",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "18116263352263056",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBIIbbqeT8/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18119488847166358": {
+  "bas": "2026-12-17",
+  "baslik": "17 - 20 Aralık tarihleri arasında ucuzun da ucuzu Mudurnu 30’lu Yumurta ve Poşetli Bütün Piliç A101’",
+  "bit": "2026-12-20",
+  "bitis_tahmini": false,
+  "hesap": "a101iletisim",
+  "id": "18119488847166358",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhBADsZog4G/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18121627934333832": {
+  "bas": "2026-12-16",
+  "baslik": "17 - 20 Aralık tarihleri arasında ucuzun da ucuzu meyveler A101’lerde ve A101 Kapıda’da!",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "18121627934333832",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBBEETqxdm/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18124709404979466": {
+  "bas": "2026-12-16",
+  "baslik": "Bu çıtırtı bahane yazdırır!",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "18124709404979466",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBFgypoEYF/",
+  "tarih": "2026-12-16",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 45.0,
+    "kosul": "",
+    "marka": "Ülker Çizi",
+    "miktar": "105 g",
+    "sayfa": null,
+    "urun": "Çıtır Extra Mexican Taco Aromalı Çerez"
+   }
+  ]
+ },
+ "18129281305897448": {
+  "baslik": "Fuat’ın önünde boş bir mağaza. Masada ise dolu dolu bir plan. 📐📋",
+  "hesap": "zirhlimarket",
+  "id": "18129281305897448",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg5KCSqoTX8/",
+  "tarih": "2026-12-13",
+  "urunler": []
+ },
+ "18129963406931374": {
+  "baslik": "Çantanda taşıyabileceğin minik detay! 💗",
+  "hesap": "sokmarketler",
+  "id": "18129963406931374",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhBJrT3oVse/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18134844395493215": {
+  "baslik": "Müsaitseniz pancar ve vişne ile kış salatası yapıyoruzz🤭💛",
+  "hesap": "filemarketleri",
+  "id": "18134844395493215",
+  "kod": "f",
+  "magaza": "File",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg7eka7Mvzc/",
+  "tarih": "2026-12-14",
+  "urunler": []
+ },
+ "18134903377865042": {
+  "bas": "2026-12-17",
+  "baslik": "KOOP Market’te Kasa Arkası Fırsatları sizi bekliyor! 🛒",
+  "bit": "2026-12-23",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "18134903377865042",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhA9jhoB6I4/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18136513717755207": {
+  "baslik": "Pırasaya bir şans daha verdiren tarif! 🌿🧡",
+  "hesap": "migros_tr",
+  "id": "18136513717755207",
+  "kod": "m",
+  "magaza": "Migros",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg-OZIBtbeD/",
+  "tarih": "2026-12-15",
+  "urunler": []
+ },
+ "18139975558732390": {
+  "baslik": "Raflar kuruluyor, kablolar çekiliyor; Kurtköy yavaş yavaş şekilleniyor. 🛠️",
+  "hesap": "zirhlimarket",
+  "id": "18139975558732390",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg7kb5woDvL/",
+  "tarih": "2026-12-14",
+  "urunler": []
+ },
+ "18149301778515805": {
+  "baslik": "Aralık ayının favorisi olmaya aday yepyeni ürünler Watsons’ta! 💙 Bu ay keşfetmen gerekenler listesin",
+  "hesap": "watsonsturkiye",
+  "id": "18149301778515805",
+  "kod": "w",
+  "magaza": "Watsons",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhAxLOVhPxW/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18150719716602203": {
+  "bas": "2026-12-16",
+  "baslik": "Tatlı bir mola zamanı!",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "sokmarketler",
+  "id": "18150719716602203",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBDHmlIdKX/",
+  "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18165368524502310": {
+  "bas": "2026-12-23",
+  "baslik": "Tatlı lezzetinde protein bar!",
+  "bit": "2026-12-29",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "18165368524502310",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBIQOjIgAb/",
+  "tarih": "2026-12-16",
+  "urunler": [
+   {
+    "eski_fiyat": 119.0,
+    "fiyat": 79.9,
+    "kosul": "",
+    "marka": "Trubar",
+    "miktar": "50 g",
+    "sayfa": null,
+    "urun": "Yer Fıstıklı / Hindistan Cevizli Protein Bar"
+   }
+  ]
+ },
+ "18236332657334330": {
+  "baslik": "​Siz açılışına tanıklık ettiniz. Peki ya öncesine? 👀",
+  "hesap": "zirhlimarket",
+  "id": "18236332657334330",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg2y0KsIhWG/",
+  "tarih": "2026-12-12",
+  "urunler": []
+ },
+ "18368881555220348": {
+  "bas": "2026-12-17",
+  "baslik": "Patili dostunuzun çok seveceği ürünler A101 Pati’de! 🐾💜",
+  "bit": "2026-12-23",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "18368881555220348",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhBHrnGKVRH/",
+  "tarih": "2026-12-16",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 4199.0,
+    "kosul": "",
+    "marka": "Royal Canin",
+    "miktar": "10 kg",
+    "sayfa": null,
+    "urun": "Kitten Yavru Kedi Maması"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 999.0,
+    "kosul": "",
+    "marka": "Royal Canin",
+    "miktar": "2 kg",
+    "sayfa": null,
+    "urun": "Sterilised37 Kısırlaştırılmış Kedi Maması"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 1899.0,
+    "kosul": "",
+    "marka": "Royal Canin",
+    "miktar": "4 kg",
+    "sayfa": null,
+    "urun": "Fit 32 Kedi Maması"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 49.0,
+    "kosul": "",
+    "marka": "Royal Canin",
+    "miktar": "85 g",
+    "sayfa": null,
+    "urun": "Instinctive Kedi Yaş Maması"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 1599.0,
+    "kosul": "",
+    "marka": "Royal Canin",
+    "miktar": "4 kg",
+    "sayfa": null,
+    "urun": "Mini Adult Küçük Irk Kuru Köpek Maması"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 49.0,
+    "kosul": "",
+    "marka": "Royal Canin",
+    "miktar": "85 g",
+    "sayfa": null,
+    "urun": "Hair and Skin Care Tüy ve Deri Sağlığı Kedi Yaş Maması"
+   }
+  ]
+ },
+ "18441202072194444": {
+  "baslik": "Fuat’ın merakı bu kez sıcaklığı düşürdü. 🌡️",
+  "hesap": "zirhlimarket",
+  "id": "18441202072194444",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg-HF3yIlhz/",
+  "tarih": "2026-12-15",
+  "urunler": []
+ },
+ "18456292522134086": {
+  "baslik": "Bir sandviç düşünün, yumuşacık brioche ekmeğin arasına favori malzemeleriniz koyulmuş ve güzelce piş",
+  "hesap": "filemarketleri",
+  "id": "18456292522134086",
+  "kod": "f",
+  "magaza": "File",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dg4sp_7NT-R/",
+  "tarih": "2026-12-13",
+  "urunler": []
+ }
+}
