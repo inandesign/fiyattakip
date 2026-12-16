@@ -2,9 +2,11 @@ name: Fiyat topla
 
 on:
   schedule:
-    # GitHub saatleri UTC'dir. Turkiye = UTC+3
-    - cron: "0 5 * * *"    # 08:00 Turkiye
-    - cron: "0 15 * * *"   # 18:00 Turkiye
+    # GitHub saatleri UTC'dir. Turkiye = UTC+3.
+    # GitHub zamanlanmis isleri saat basinda 30-90 dk gec baslatiyor ve tam tur ~1 saat suruyor;
+    # veri 08:00 / 18:00'de hazir olsun diye tur yaklasik 2 saat once, saat basi disinda baslar.
+    - cron: "47 2 * * *"   # 05:47 Turkiye -> veri ~07:30-08:00
+    - cron: "47 12 * * *"  # 15:47 Turkiye -> veri ~17:30-18:00
   push:                     # Uygulamadaki "Simdi guncelle": sunucu istek/guncelle.json'u yazar
     branches: [main]
     paths: ["istek/guncelle.json"]
