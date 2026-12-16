@@ -89,7 +89,7 @@ GEMINI_SAYAC = {"cagri": 0}  # bu turda yapilan Gemini istegi (uygulamadaki sagl
 SON_NESNE = {}  # son Gemini cevabi nesneyse (or. gecerlilik tarihleri) burada kalir
 
 
-def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()):
+def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=(), zaman_asimi=180, deneme_sayisi=2):
     """ekler: ek dosyalar [(mime, bayt)] (or. bir paylasimin diger resimleri)"""
     parcalar = [{"inline_data": {"mime_type": mime, "data": base64.b64encode(pdf_bayt).decode()}}]
     parcalar += [{"inline_data": {"mime_type": m, "data": base64.b64encode(b).decode()}} for m, b in ekler]
@@ -99,12 +99,12 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
     }).encode()
     son = None
     for model in MODELLER:
-        for deneme in range(2):
+        for deneme in range(deneme_sayisi):
             try:
                 GEMINI_SAYAC["cagri"] += 1
                 r = urllib.request.Request(GEMINI_ADRES + model + ":generateContent", data=govde, headers={
                     "Content-Type": "application/json", "x-goog-api-key": anahtar})
-                with urllib.request.urlopen(r, timeout=180) as y:
+                with urllib.request.urlopen(r, timeout=zaman_asimi) as y:
                     cevap = json.loads(y.read().decode("utf-8"))
                 metin = "".join(p.get("text", "") for p in cevap["candidates"][0]["content"]["parts"])
                 metin = re.sub(r"^```(?:json)?|```$", "", metin.strip()).strip()
