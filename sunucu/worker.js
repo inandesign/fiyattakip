@@ -32,7 +32,12 @@
 // Asistan:    POST /asistan {"sistem":"...","contents":[...Gemini contents...],"tools":[{functionDeclarations:[...]}]}
 //              -> {"content":{role:"model",parts:[...]}, "model"}  Gemini'ye aracilik eder; anahtar sunucuda kalir.
 //              Araclari (fiyat arama, sepet...) uygulama kendisi calistirir. ERISIM_KODU zorunlu.
-// Canli arama: POST /ara {"q":"finish quantum","sehir":"Düzce"}
+// Market kesfi: POST /kesif {"sehir":"Kayseri"}
+//              -> {"sehir","konum":[lat,lon]|null,"adaylar":[{"ad","adres","neden","dogrulama":{"durum":"online_satis"|"site_var"|"ulasilamadi",
+//                   "baslik","sehir_geciyor","sepet_izi","fiyat_izi","site_haritasi"}}],"kaynaklar":[{"baslik","adres"}]}
+//              Gemini Google aramasıyla o şehrin online satış yapan yerel marketlerini bulur, sonra her siteyi
+//              sunucu kendisi açıp kontrol eder. Hiçbir şeyi kaydetmez; ekleme kullanıcı onayıyla /site ile yapılır. ERISIM_KODU zorunlu.
+// Canli arama: POST /ara {"q":"finish quantum","sehir":"Düzce"}  (baska sehir icin "konum":[lat,lon] de verilebilir)
 //              -> {"kaynak":"marketfiyati","sehir","zaman","sonuc":[{"mf_id","baslik","marka","miktar","marketler":{kod:{fiyat,sube,birim_fiyat,zaman}}}]}
 //              Market Fiyatı (TÜBİTAK) aramasıdır: o şehrin yakın şubelerindeki raf fiyatları. Anahtar gerekmez;
 //              ERISIM_KODU tanımlıysa onu ister. Sonuçlar 20 dk önbellekte tutulur.
@@ -365,6 +370,82 @@ async function siteKaydet(env, d) {
   return hata('Site listesi şu an güncellenemedi, sonra tekrar dene', 503);
 }
 
+// ---------------- Sehirdeki yerel online marketleri bulma ----------------
+const ULUSAL_ZINCIR = /a101|bim\.com|bim\b|sokmarket|migros|carrefour|hakmar|tarimkredi|tkkoop|file\.com|trendyol|hepsiburada|amazon|n11|getir|yemeksepeti|istegelsin|cimri|akakce|aktuel|katalog|brosur|sikayetvar|google|facebook|instagram|wikipedia|youtube/i;
+const KESIF_TALIMAT = (sehir) => `Türkiye'nin ${sehir} ilinde kurulmuş, yalnız o ilde ya da o bölgede şubesi olan YEREL süpermarket ve market zincirlerini Google'da ara.
+Yalnız kendi web sitesinden ya da kendi uygulamasından ONLİNE SİPARİŞ alanları (sepet, eve teslim) listele.
+A101, BİM, ŞOK, Migros, CarrefourSA, Hakmar, Tarım Kredi, File gibi ulusal zincirleri, Getir/Trendyol/Yemeksepeti gibi aracı platformları, broşür ve haber sitelerini LİSTELEME.
+Alan adını yalnız arama sonuçlarında gördüysen yaz; tahmin etme, uydurma. Emin değilsen o marketi yazma.
+Ayrıca ${sehir} il merkezinin yaklaşık enlem ve boylamını yaz.
+Yalnız şu JSON'u döndür, başka metin yazma:
+{"konum":[enlem,boylam],"marketler":[{"ad":"Market adı","adres":"https://alanadi.com.tr","neden":"online sipariş aldığını gösteren kısa kanıt"}]}`;
+
+async function siteYokla(adres, sehir) {
+  const sonuc = { durum: 'ulasilamadi' };
+  const al = async (u, ms) => {
+    const c = new AbortController(); const t = setTimeout(() => c.abort(), ms);
+    try { return await fetch(u, { redirect: 'follow', signal: c.signal, headers: { 'User-Agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36', 'Accept-Language': 'tr-TR,tr' } }); }
+    finally { clearTimeout(t); }
+  };
+  try {
+    const r = await al(adres, 8000);
+    sonuc.http = r.status; sonuc.son_adres = r.url;
+    if (!r.ok) { sonuc.neden = 'site ' + r.status + ' döndü'; return sonuc; }
+    const html = (await r.text()).slice(0, 600000);
+    const kucuk = html.toLocaleLowerCase('tr');
+    const bas = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(html);
+    sonuc.baslik = bas ? bas[1].replace(/\s+/g, ' ').trim().slice(0, 100) : '';
+    sonuc.sepet_izi = /sepete ekle|sepetim|sepete git|add[-_ ]?to[-_ ]?cart|\/sepet|\/cart|woocommerce|ikas|ticimax|ideasoft|t-soft|shopify/.test(kucuk);
+    sonuc.fiyat_izi = /\d[\d.]*,\d{2}\s*(tl|₺)|₺\s*\d|"price"\s*:/.test(kucuk);
+    sonuc.sehir_geciyor = kucuk.includes(String(sehir).toLocaleLowerCase('tr'));
+    sonuc.durum = sonuc.sepet_izi && sonuc.fiyat_izi ? 'online_satis' : 'site_var';
+    if (sonuc.durum === 'site_var') sonuc.neden = 'sayfada sepet ya da fiyat izi yok';
+  } catch (e) { sonuc.neden = e && e.name === 'AbortError' ? 'zaman aşımı (site sunucu bölgemizi engelliyor olabilir)' : 'bağlanılamadı'; return sonuc; }
+  try {
+    const kok = new URL(sonuc.son_adres || adres).origin;
+    const rb = await al(kok + '/robots.txt', 5000);
+    if (rb.ok) sonuc.site_haritasi = /^\s*sitemap\s*:/im.test(await rb.text());
+  } catch (e) { /* onemsiz */ }
+  return sonuc;
+}
+
+async function marketKesfet(env, girdi) {
+  const sehir = metin(girdi?.sehir, 30);
+  if (!sehir || !/^[\p{L} .'-]+$/u.test(sehir)) return hata('Şehir adı geçersiz', 400);
+  const ilk = metin(env.GEMINI_MODEL, 60);
+  const modeller = [...new Set([ilk, ...YEDEK_MODELLER].filter(Boolean))];
+  let j = null, sonHata = 'bilinmiyor';
+  for (const model of modeller) {
+    const r = await fetch(GEMINI_ADRES + encodeURIComponent(model) + ':generateContent', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
+      body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: KESIF_TALIMAT(sehir) }] }], tools: [{ google_search: {} }], generationConfig: { temperature: 0.1 } }),
+    });
+    if (r.ok) { j = await r.json(); break; }
+    const t = await r.text();
+    if ((r.status === 400 || r.status === 401 || r.status === 403) && /API_KEY|api key|PERMISSION_DENIED|UNAUTHENTICATED/i.test(t)) return hata('Gemini anahtarı geçersiz ya da yetkisiz', 502);
+    sonHata = r.status === 429 ? 'Gemini ücretsiz kotası doldu, biraz sonra dene' : 'Gemini hatası (' + r.status + ')';
+  }
+  if (!j) return hata(sonHata, 502);
+  const aday = j?.candidates?.[0];
+  const yazi = (aday?.content?.parts || []).filter((p) => typeof p.text === 'string' && !p.thought).map((p) => p.text).join('');
+  const veri = jsonCikar(yazi) || {};
+  const kaynaklar = (aday?.groundingMetadata?.groundingChunks || []).map((c) => c && c.web).filter(Boolean)
+    .map((w) => ({ baslik: metin(w.title, 80), adres: String(w.uri || '').slice(0, 300) })).slice(0, 10);
+  let konum = Array.isArray(veri.konum) ? veri.konum.map(Number) : null;
+  if (!konum || !(konum[0] > 35.8 && konum[0] < 42.2 && konum[1] > 25.6 && konum[1] < 44.9)) konum = null;
+  const gor = new Set();
+  const adaylar = [];
+  for (const m of Array.isArray(veri.marketler) ? veri.marketler : []) {
+    const alan = String(m?.adres || '').trim().replace(/^https?:\/\//i, '').split('/')[0].toLowerCase().replace(/^www\./, '');
+    if (!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(alan) || ULUSAL_ZINCIR.test(alan) || gor.has(alan)) continue;
+    gor.add(alan);
+    adaylar.push({ ad: metin(m.ad, 40) || alan, adres: 'https://' + alan, neden: metin(m.neden, 160) });
+    if (adaylar.length >= 6) break;
+  }
+  await Promise.all(adaylar.map(async (a) => { a.dogrulama = await siteYokla(a.adres, sehir); }));
+  return yanit({ sehir, konum, adaylar, kaynaklar, not: 'Adaylar Google aramasından; dogrulama alanı sunucunun siteyi kendisi açarak baktığı sonuçtur.' });
+}
+
 const ISTEK_DOSYASI = 'istek/guncelle.json';
 const GUNCELLE_ARALIK_DK = 30;
 
@@ -425,27 +506,28 @@ async function mfIstek(yol, govde) {
   if (!r.ok) throw new Error('Market Fiyatı ' + r.status);
   return r.json();
 }
-async function subeler(sehir) {
-  const o = SUBE_ONBELLEK.get(sehir);
+async function subeler(sehir, lat, lon) {
+  const o = SUBE_ONBELLEK.get(sehir + lat + ',' + lon);
   if (o && Date.now() - o.t < 6 * 3600e3) return o.ids;
-  const [lat, lon] = SEHIR_KONUM[sehir];
   const y = await mfIstek('/nearest', { latitude: lat, longitude: lon, distance: 15 });
   const liste = Array.isArray(y) ? y : (y && y.content) || [];
   const ids = liste.filter((d) => d && d.id).map((d) => d.id);
-  SUBE_ONBELLEK.set(sehir, { t: Date.now(), ids });
+  SUBE_ONBELLEK.set(sehir + lat + ',' + lon, { t: Date.now(), ids });
   return ids;
 }
 async function canliAra(girdi, ctx) {
   const q = metin(girdi?.q, 80);
   if (!q || q.length < 2) return hata('En az 2 harf yaz', 400);
-  const sehir = SEHIR_KONUM[girdi?.sehir] ? girdi.sehir : 'Düzce';
-  const anahtar = new Request('https://onbellek.local/ara?s=' + encodeURIComponent(sehir) + '&q=' + encodeURIComponent(sadeMetin(q)));
+  const k = Array.isArray(girdi?.konum) ? girdi.konum.map(Number) : null;
+  const ozel = k && k[0] > 35.8 && k[0] < 42.2 && k[1] > 25.6 && k[1] < 44.9 ? [Math.round(k[0] * 1e4) / 1e4, Math.round(k[1] * 1e4) / 1e4] : null;
+  const sehir = ozel ? (metin(girdi?.sehir, 30) || 'konum') : SEHIR_KONUM[girdi?.sehir] ? girdi.sehir : 'Düzce';
+  const [lat, lon] = ozel || SEHIR_KONUM[sehir];
+  const anahtar = new Request('https://onbellek.local/ara?s=' + encodeURIComponent(sehir + lat + ',' + lon) + '&q=' + encodeURIComponent(sadeMetin(q)));
   const onb = await caches.default.match(anahtar);
   if (onb) { const j = await onb.json(); return yanit({ ...j, onbellek: true }); }
-  const depolar = await subeler(sehir);
+  const depolar = await subeler(sehir, lat, lon);
   if (!depolar.length) return hata(sehir + ' çevresinde Market Fiyatı şubesi bulunamadı', 502);
   const izinli = new Set(depolar);
-  const [lat, lon] = SEHIR_KONUM[sehir];
   const y = await mfIstek('/search', { keywords: q, pages: 0, size: 30, latitude: lat, longitude: lon, distance: 15, depots: depolar });
   const sonuc = [];
   for (const c of (y && y.content) || []) {
@@ -470,7 +552,7 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 
     if (request.method === 'GET') {
-      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true, fiyatOku: true });
+      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true, fiyatOku: true, kesif: true });
     }
     if (request.method !== 'POST') return hata('Yalnızca POST kabul edilir', 405);
 
@@ -498,6 +580,15 @@ export default {
       let girdi;
       try { girdi = await request.json(); } catch (e) { return hata('Geçersiz istek', 400); }
       try { return await asistan(env, girdi); } catch (e) { return hata('Asistan bağlantı hatası', 502); }
+    }
+
+    if (new URL(request.url).pathname.replace(/\/+$/, '') === '/kesif') {
+      if (!env.GEMINI_API_KEY) return hata('Sunucuda GEMINI_API_KEY ayarlanmamış', 500);
+      if (!env.ERISIM_KODU || request.headers.get('X-Erisim-Kodu') !== env.ERISIM_KODU) return hata('Erişim kodu yanlış', 401);
+      if (Number(request.headers.get('Content-Length') || 0) > 1000) return hata('İstek çok büyük', 413);
+      let girdi;
+      try { girdi = await request.json(); } catch (e) { return hata('Geçersiz istek', 400); }
+      try { return await marketKesfet(env, girdi); } catch (e) { return hata('Keşif bağlantı hatası', 502); }
     }
 
     if (new URL(request.url).pathname.replace(/\/+$/, '') === '/site') {
