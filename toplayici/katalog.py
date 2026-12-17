@@ -89,6 +89,13 @@ GEMINI_SAYAC = {"cagri": 0}  # bu turda yapilan Gemini istegi (uygulamadaki sagl
 SON_NESNE = {}  # son Gemini cevabi nesneyse (or. gecerlilik tarihleri) burada kalir
 
 
+class GeciciHata(RuntimeError):
+    """Gemini tum modellerde gecici yogunluk/kota (503/429) dondurdu; kayit sonraki turda yeniden denenir."""
+
+
+GECICI_KODLAR = (429, 500, 503)
+
+
 def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=(), zaman_asimi=180, deneme_sayisi=2):
     """ekler: ek dosyalar [(mime, bayt)] (or. bir paylasimin diger resimleri)"""
     parcalar = [{"inline_data": {"mime_type": mime, "data": base64.b64encode(pdf_bayt).decode()}}]
@@ -97,7 +104,7 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
         "contents": [{"role": "user", "parts": parcalar + [{"text": talimat or TALIMAT}]}],
         "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
     }).encode()
-    son = None
+    son, gecici = None, True
     for model in MODELLER:
         for deneme in range(deneme_sayisi):
             try:
@@ -133,12 +140,17 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
                 except Exception:
                     neden = ""
                 son = f"{model}: HTTP {e.code} {neden}"
+                if e.code not in GECICI_KODLAR and e.code != 404:
+                    gecici = False
                 if e.code in (400, 404):
                     break  # bu model yok/desteklemiyor: siradakine gec
                 time.sleep(20 * (deneme + 1))
             except Exception as e:  # zaman asimi, bozuk JSON
                 son = f"{model}: {type(e).__name__} {str(e)[:120]}"
+                gecici = False
                 time.sleep(5)
+    if gecici and son:
+        raise GeciciHata(f"Gemini şu an yoğun (geçici, Google kaynaklı); bir sonraki turda yeniden denenecek. [{son[:90]}]")
     raise RuntimeError(son)
 
 
@@ -156,7 +168,7 @@ def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
     print(f"okatalog {sehir_slug}: {len(liste)} brosur", flush=True)
     if not anahtar:
         durum["hatalar"].append("GEMINI_API_KEY yok: brosurler okunmadi")
-    yeni = 0
+    yeni, tekrar = 0, []
     for k in liste:
         if k["bit"] and k["bit"] < bugun:
             continue
@@ -169,19 +181,39 @@ def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
         if not anahtar or yeni >= EN_COK_YENI:
             continue
         yeni += 1
-        try:
-            pdf = _al(k["pdf"], "application/pdf", ikili=True, zaman_asimi=90)
-            if len(pdf) > EN_BUYUK_PDF or not pdf.startswith(b"%PDF"):
-                raise RuntimeError(f"PDF degil ya da cok buyuk ({len(pdf)} bayt)")
-            urunler, model = gemini_oku(pdf, anahtar)
-            onbellek[k["id"]] = dict(k, urunler=urunler, model=model, okundu=datetime.now().strftime("%Y-%m-%dT%H:%M"))
-            durum["basarili"] += 1
-            print(f"  {k['magaza']} {k['baslik']} ({k['bas']}-{k['bit']}): {len(urunler)} urun okundu [{model}]", flush=True)
-        except Exception as e:
-            durum["hata"] += 1
-            durum["hatalar"].append(f"{k['magaza']} {k['id']}: {e}"[:200])
-            print(f"  {k['magaza']} {k['id']} okunamadi: {e}", flush=True)
+        if not _oku_kaydet(onbellek, k, anahtar, durum, son_deneme=False):
+            tekrar.append(k)
         time.sleep(4)
+    # Gemini yogunluk (503) yuzunden okunamayanlar: biraz bekleyip turun sonunda bir kez daha
+    if tekrar:
+        print(f"  {len(tekrar)} brosur Gemini yogunlugu nedeniyle 90 sn sonra yeniden denenecek", flush=True)
+        time.sleep(90)
+        for k in tekrar:
+            _oku_kaydet(onbellek, k, anahtar, durum, son_deneme=True)
+            time.sleep(4)
+
+
+def _oku_kaydet(onbellek, k, anahtar, durum, son_deneme):
+    """Brosuru okur ve onbellege yazar. Gecici Gemini hatasinda ilk denemede False dondurur (hata sayilmaz)."""
+    try:
+        pdf = _al(k["pdf"], "application/pdf", ikili=True, zaman_asimi=90)
+        if len(pdf) > EN_BUYUK_PDF or not pdf.startswith(b"%PDF"):
+            raise RuntimeError(f"PDF degil ya da cok buyuk ({len(pdf)} bayt)")
+        urunler, model = gemini_oku(pdf, anahtar)
+        onbellek[k["id"]] = dict(k, urunler=urunler, model=model, okundu=datetime.now().strftime("%Y-%m-%dT%H:%M"))
+        durum["basarili"] += 1
+        print(f"  {k['magaza']} {k['baslik']} ({k['bas']}-{k['bit']}): {len(urunler)} urun okundu [{model}]", flush=True)
+    except GeciciHata as e:
+        if not son_deneme:
+            return False
+        durum["hata"] += 1
+        durum["hatalar"].append(f"{k['magaza']} {k['id']}: {e}"[:200])
+        print(f"  {k['magaza']} {k['id']} okunamadi: {e}", flush=True)
+    except Exception as e:
+        durum["hata"] += 1
+        durum["hatalar"].append(f"{k['magaza']} {k['id']}: {e}"[:200])
+        print(f"  {k['magaza']} {k['id']} okunamadi: {e}", flush=True)
+    return True
 
 
 KART_RE = re.compile(r"kart|üye|uye|gold|platinum|club|money|clubcard|program", re.I)
