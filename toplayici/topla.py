@@ -28,6 +28,7 @@ from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import katalog  # noqa: E402
 import sosyal  # noqa: E402
+import aktif  # noqa: E402
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = timezone(timedelta(hours=3))
@@ -882,6 +883,7 @@ def bim_urunleri(html):
                       "urun": tr_baslik(htmlmod.unescape(ad.group(1))),
                       "miktar": htmlmod.unescape(mik.group(1)).strip() if mik else "", "fiyat": fiyat,
                       "url": "https://www.bim.com.tr" + adres.group(1) if adres else BIM_AKTUEL})
+        aktif.marka_duzelt(sonuc[-1])
     return sonuc
 
 
@@ -1497,6 +1499,14 @@ def main():
     yaz(ak_yolu, ak_adres)
     yaz(katalog_yolu, katalog_onb)
     yaz(sosyal_yolu, sosyal_onb)
+    # Kataloglar sekmesi: yalniz aktif katalog urunleri; bitenler aylik arsive
+    try:
+        n_aktif, n_dusen = aktif.aktif_yaz(KOK, katalog_onb, cikti.get("bim_aktuel"), sosyal_onb,
+                                           oku(os.path.join(KOK, "sosyal.json"), {}).get("hesaplar", []),
+                                           simdi.strftime("%Y-%m-%d"), zaman)
+        print(f"Aktif katalog: {n_aktif} katalog, {n_dusen} katalog arsive tasindi", flush=True)
+    except Exception as e:  # aktif dosya yazilamasa da fiyatlar kaydedilsin
+        print(f"Aktif katalog yazilamadi: {e}", file=sys.stderr)
     open("/tmp/topla-yazdi", "w").write("1")  # is akisi yalniz bu isaret varsa kaydeder
 
 
