@@ -74,7 +74,9 @@ jobs:
             # Yalniz veri/ klasorunu en guncel ana dalin ustune yaz (kod dosyalarina dokunmadan)
             git fetch -q origin main
             git reset -q origin/main
-            git add veri/
+            # --ignore-removal: tur eski kodla basladiysa, bu arada main'e eklenen veri dosyalarini silmesin
+            # (17 Ara: PR #14 tur sirasinda birlesti, tur katalog-aktif.json'u sildi)
+            git add --ignore-removal veri/
             if git diff --cached --quiet; then
               echo "Degisiklik yok"; exit 0
             fi
