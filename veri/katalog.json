@@ -3603,849 +3603,6 @@
     }
    ]
   },
-  "115238": {
-   "bas": "2026-12-11",
-   "baslik": "Aktüel Ürünler Kataloğu",
-   "bit": "2026-12-17",
-   "id": "115238",
-   "kod": "b",
-   "magaza": "BİM",
-   "model": "gemini-3.8-flash",
-   "okundu": "2026-12-13T08:28",
-   "pdf": "https://www.okatalog.com/images/katalog/115238/aktuel-urunler_fcf7f5df-0fd5-4084-b2ba-27fbe907a363.pdf",
-   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/bim",
-   "slug": "bim",
-   "urunler": [
-    {
-     "eski_fiyat": null,
-     "fiyat": 1149.0,
-     "kosul": "",
-     "marka": "Wexta",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "PP Küçük Boy Valiz ~55x36x25 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1299.0,
-     "kosul": "",
-     "marka": "Wexta",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "PP Orta Boy Valiz ~65x43x28 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 1499.0,
-     "kosul": "",
-     "marka": "Wexta",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "PP Büyük Boy Valiz ~75x50x32 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 299.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Sütyen Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 189.0,
-     "kosul": "",
-     "marka": "DAGi",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Saten İp Askılı Atlet"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 219.0,
-     "kosul": "",
-     "marka": "DAGi",
-     "miktar": "3'lü",
-     "sayfa": 1,
-     "urun": "Büyük Beden Bato Külot"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 349.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Oduncu Gömlek Erkek"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 999.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Welsoft Çift Kişilik Yorgan ~195x215cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 499.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Tam Fermuarlı Polar"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 739.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Peluş Mont"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 329.0,
-     "kosul": "",
-     "marka": "Kiğılı Dynamic",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Bisiklet Yaka Tshirt"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 349.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Büyük Beden Bisiklet Yaka Tshirt"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 149.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Erkek Atlet"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 139.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Erkek Boxer"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "GHOSS",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Triko Yelek Kadın"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 549.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Kadife Takım Kadın"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 479.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Pijama Takımı Kadın"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 479.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Pijama Takımı Erkek"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 159.0,
-     "kosul": "",
-     "marka": "Casilli",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Figürlü Çocuk Çorap Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 79.0,
-     "kosul": "",
-     "marka": "BOLERO",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Şönil Çorap Çeşitleri Kadın"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 119.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "3'lü",
-     "sayfa": 1,
-     "urun": "Soket Çorap Çeşitleri Kadın"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 239.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Havuz Tabanlı Terlik Kadın"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 239.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "Havuz Tabanlı Terlik Erkek"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 169.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 1,
-     "urun": "PVC Masa Örtüsü ~140x180 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 155.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "5'li",
-     "sayfa": 2,
-     "urun": "Tığ Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 79.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Mini Ultra Keskin Makas"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 75.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Kesim Bıçağı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 39.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Çift Uçlu Cımbız"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 175.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Punch İğne"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 179.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "3'lü",
-     "sayfa": 2,
-     "urun": "Punch İğne Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 145.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Plastik Çıtçıt Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 69.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Puf İğnedenlik"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 35.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "15'li",
-     "sayfa": 2,
-     "urun": "Metal Çıtçıt Set"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 29.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Tığ Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 29.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Misinalı Şiş Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 69.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "5'li",
-     "sayfa": 2,
-     "urun": "Dikiş Makinesi İğne Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 35.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Dikiş Sökme ve İlik Açma Aparatı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 49.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "2'li",
-     "sayfa": 2,
-     "urun": "İşaret Kalemi"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 49.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Yuvarlak Cırt Bant"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 39.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Dikiş Makası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 39.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Terzi Makası"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 45.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "3'lü",
-     "sayfa": 2,
-     "urun": "Örgü İlmek Ayracı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 29.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "15'li",
-     "sayfa": 2,
-     "urun": "Örgü Ayracı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 37.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "100'lü",
-     "sayfa": 2,
-     "urun": "Klasik Toplu İğne"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 32.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Şiş Koruyucu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 39.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Şiş Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 25.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Perde Düğmesi Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 19.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Dikiş İğnesi Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 25.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "İğne Seti Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 19.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 2,
-     "urun": "Mezura ~1,5 m"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 75.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Kadife Mandal Toka Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 349.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "3'lü",
-     "sayfa": 3,
-     "urun": "Ahşap Kapaklı Erzak Saklama Kabı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 45.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "10'lu",
-     "sayfa": 3,
-     "urun": "Desenli Sufle Kabı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 89.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "1700 ml",
-     "sayfa": 3,
-     "urun": "Erzak Saklama Kabı ~1700 ml"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 75.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "1000 ml",
-     "sayfa": 3,
-     "urun": "Erzak Saklama Kabı ~1000 ml"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 379.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Ahşap Tabanlı Kek Fanusu ~29x29x14 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 65.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Çırpıcı ~34 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 65.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "4.5 L",
-     "sayfa": 3,
-     "urun": "Süzgeçli Badya ~4,5 L"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 89.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "4 L",
-     "sayfa": 3,
-     "urun": "Çok Amaçlı Kapaklı Saklama Kutusu ~4 L"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 209.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "20 L",
-     "sayfa": 3,
-     "urun": "Çok Amaçlı Kapaklı Saklama Kutusu ~20 L"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 99.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "10 L",
-     "sayfa": 3,
-     "urun": "Ortadan Açılır Kapaklı Çöp Kovası ~10 L"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 99.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "10 L",
-     "sayfa": 3,
-     "urun": "Şeffaf Su Kovası ~10 L"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 219.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "2 Katlı Çekmeceli Organizer"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 319.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "14 L",
-     "sayfa": 3,
-     "urun": "Pedallı Temizlik Seti ~14 L"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 189.0,
-     "kosul": "",
-     "marka": "Okyanus Home",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Askılı Sıvı Sabunluk"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 125.0,
-     "kosul": "",
-     "marka": "Okyanus Home",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Dolap İçi Raf"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 37.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Tek Fiyat Fırça Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 75.0,
-     "kosul": "",
-     "marka": "Okyanus Home",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Derin Organizer"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 49.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Tek Fiyat Mandal Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 17.0,
-     "kosul": "",
-     "marka": "Happy Life",
-     "miktar": "",
-     "sayfa": 3,
-     "urun": "Telefon Tutucu"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 75.0,
-     "kosul": "",
-     "marka": "Kütahya Porselen",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Tek Fiyat Porselen Tabak Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 579.0,
-     "kosul": "",
-     "marka": "chef's",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Karnıyarık Tencere ~26 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "chef's",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Emaye Kapaklı Emaye Tencere ~12 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "chef's",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Emaye Tabak / Kase Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 399.0,
-     "kosul": "",
-     "marka": "ENGLISH HOME",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Alüminyum Döküm Kek Kalıbı Çeşitleri"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 499.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Rendeli Çelik Karıştırma Kabı ~24 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 139.0,
-     "kosul": "",
-     "marka": "Solingen",
-     "miktar": "3'lü",
-     "sayfa": 4,
-     "urun": "Simli Meyve Bıçağı"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 119.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Çelik Süzgeç ~17 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 109.0,
-     "kosul": "",
-     "marka": "Benante",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Desenli Dikdörtgen Servis Tabağı ~20x15,5 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 159.0,
-     "kosul": "",
-     "marka": "Benante",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Desenli Kayık Servis Tabağı ~29x15 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 119.0,
-     "kosul": "",
-     "marka": "Benante",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Desenli Kayık Servis Tabağı ~25x13 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 59.0,
-     "kosul": "",
-     "marka": "LAV",
-     "miktar": "380 cc",
-     "sayfa": 4,
-     "urun": "Duo Saklama Kabı ~380 cc"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 229.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "6'lı",
-     "sayfa": 4,
-     "urun": "Kupa Seti ~200 ml"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 249.0,
-     "kosul": "",
-     "marka": "Glass in love",
-     "miktar": "440 ml",
-     "sayfa": 4,
-     "urun": "Yıldız Figürlü Cam Borosilikat Kupa ~440 ml"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 649.0,
-     "kosul": "",
-     "marka": "",
-     "miktar": "7 parça",
-     "sayfa": 4,
-     "urun": "Standlı Bambu Kapaklı Cam Baharatlık Seti"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 109.0,
-     "kosul": "",
-     "marka": "Paşabahçe",
-     "miktar": "2'li",
-     "sayfa": 4,
-     "urun": "Invitation Oval Servis Tabağı ~17 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 89.0,
-     "kosul": "",
-     "marka": "Paşabahçe",
-     "miktar": "",
-     "sayfa": 4,
-     "urun": "Invitation Oval Servis Tabağı ~29 cm"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 89.0,
-     "kosul": "",
-     "marka": "Paşabahçe",
-     "miktar": "1580 cc",
-     "sayfa": 4,
-     "urun": "Iconic Kase ~1580 cc"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 119.0,
-     "kosul": "",
-     "marka": "Paşabahçe",
-     "miktar": "4'lü",
-     "sayfa": 4,
-     "urun": "Rain Kase ~185 cc"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 149.0,
-     "kosul": "",
-     "marka": "Paşabahçe",
-     "miktar": "2'li",
-     "sayfa": 4,
-     "urun": "Rain Kupa ~300 cc"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 99.0,
-     "kosul": "",
-     "marka": "Paşabahçe",
-     "miktar": "3'lü",
-     "sayfa": 4,
-     "urun": "Rain Meşrubat Bardağı ~350 cc"
-    },
-    {
-     "eski_fiyat": null,
-     "fiyat": 89.0,
-     "kosul": "",
-     "marka": "Paşabahçe",
-     "miktar": "3'lü",
-     "sayfa": 4,
-     "urun": "Rain Su Bardağı ~250 cc"
-    }
-   ]
-  },
   "115277": {
    "bas": "2026-12-13",
    "baslik": "Elektronik Ürünler ve Oyuncak Kataloğu",
@@ -16322,6 +15479,303 @@
      "urun": "KONSANTRE YUMUŞATICI ANTİ STRES AROMATERAPİ"
     }
    ]
+  },
+  "115447": {
+   "bas": "2026-12-17",
+   "baslik": "Aktüel Ürünler Kataloğu",
+   "bit": "2026-12-23",
+   "id": "115447",
+   "kod": "k",
+   "magaza": "Hakmar",
+   "model": "gemini-3.8-flash",
+   "okundu": "2026-12-18T04:25",
+   "pdf": "https://www.okatalog.com/images/katalog/115447/aktuel-urunler_2bc75df7-885d-44ef-8bc2-4e0470a77577.pdf",
+   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/hakmar",
+   "slug": "hakmar",
+   "urunler": [
+    {
+     "eski_fiyat": null,
+     "fiyat": 179.0,
+     "kosul": "",
+     "marka": "Güral Porselen",
+     "miktar": "25 cm",
+     "sayfa": 1,
+     "urun": "Suce Servis Tabağı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 139.0,
+     "kosul": "",
+     "marka": "Güral Porselen",
+     "miktar": "19 cm",
+     "sayfa": 1,
+     "urun": "Suce Çukur Tabağı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 139.0,
+     "kosul": "",
+     "marka": "Güral Porselen",
+     "miktar": "19 cm",
+     "sayfa": 1,
+     "urun": "Suce Düz Tabak"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 139.0,
+     "kosul": "",
+     "marka": "Güral Porselen",
+     "miktar": "14 cm",
+     "sayfa": 1,
+     "urun": "Suce Kase"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "Güral Porselen",
+     "miktar": "19 cm",
+     "sayfa": 1,
+     "urun": "Joker Kase"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 249.0,
+     "kosul": "",
+     "marka": "Güral Porselen",
+     "miktar": "23 cm",
+     "sayfa": 1,
+     "urun": "Joker Kase"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 139.0,
+     "kosul": "",
+     "marka": "Güral Porselen",
+     "miktar": "15 cm",
+     "sayfa": 1,
+     "urun": "Suce Kayık Tabak"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 179.0,
+     "kosul": "",
+     "marka": "Güral Porselen",
+     "miktar": "19 cm",
+     "sayfa": 1,
+     "urun": "Suce Kayık Tabak"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 149.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "8 cm",
+     "sayfa": 1,
+     "urun": "Oyuncak Pelüş Top Zıplayan"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "1:38 ölçek",
+     "sayfa": 1,
+     "urun": "Lisanslı Metal Araba Çeşitleri Çek Bırak"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 1199.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "195x215 cm",
+     "sayfa": 2,
+     "urun": "Nano Soft Microfiber Yorgan"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 249.0,
+     "kosul": "",
+     "marka": "Tutku",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Erkek Termal Fanila"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 549.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Erkek Sweat"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Kadın Kışlık Pantolon"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 549.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Kadın Alt Eşofman Düz / Lastikli Paça"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 549.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Erkek Alt Eşofman"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 229.0,
+     "kosul": "",
+     "marka": "Tutku",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Erkek Termal Tayt"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 209.0,
+     "kosul": "",
+     "marka": "Tutku",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Kadın Termal Tayt"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 95.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "36-39 numara",
+     "sayfa": 2,
+     "urun": "Kadın Örme Patik"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 49.95,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Bebek Patik"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 379.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "29 cm",
+     "sayfa": 2,
+     "urun": "Oyuncak Bebek Renkli Saçlı"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 199.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Oyuncak Evcil Hayvanlar & Taşıma Bavulu"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 49.95,
+     "kosul": "",
+     "marka": "Pilsan",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Oyuncak Çek-Bırak Mini Arabalar"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 299.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Oyuncak Köpek - Tavşan Pilli"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 229.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Oyuncak Dinozorlu Beyblade"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 279.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "40-135 parça",
+     "sayfa": 2,
+     "urun": "Blok Çiçekler"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 99.9,
+     "kosul": "",
+     "marka": "",
+     "miktar": "10'lu",
+     "sayfa": 2,
+     "urun": "Oyuncak Araba Mini"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 99.9,
+     "kosul": "",
+     "marka": "Uçar Oyuncak",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Oyuncak Kart Oyunları"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 179.0,
+     "kosul": "",
+     "marka": "",
+     "miktar": "28x12x17 cm",
+     "sayfa": 2,
+     "urun": "Oyuncak Motosiklet"
+    },
+    {
+     "eski_fiyat": null,
+     "fiyat": 129.0,
+     "kosul": "",
+     "marka": "King Toys",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Oyuncak Çantalı Güzellik Set"
+    }
+   ]
+  },
+  "115450": {
+   "bas": "2026-12-18",
+   "baslik": "İndirim Kataloğu",
+   "bit": "2026-12-31",
+   "id": "115450",
+   "kod": "t",
+   "magaza": "Koop Market",
+   "pdf": "https://www.okatalog.com/images/katalog/115450/indirim-katalog_45ad2787-7a56-4df8-8bd9-97fb7c646cce.pdf",
+   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/tarim-kredi-market",
+   "slug": "tarim-kredi-market",
+   "urunler": null
   }
  }
 }
