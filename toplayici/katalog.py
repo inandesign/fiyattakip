@@ -27,7 +27,10 @@ TALIMAT = """Bu bir Türk market broşürü (indirim kataloğu). Broşürdeki HE
 Yalnız JSON dizi döndür. Her öğe:
 {"marka": "...", "urun": "marka hariç ürün adı ve çeşidi", "miktar": "500 ml / 1 kg / 3x100 g / 12 adet gibi, yoksa boş",
  "fiyat": sayı (TL, broşürde yazan satış fiyatı), "eski_fiyat": sayı ya da null (üstü çizili/önceki fiyat varsa),
- "kosul": "kart ile, 2 al 1 öde, kg fiyatı gibi koşul varsa kısa yazı, yoksa boş", "sayfa": sayfa numarası}
+ "kosul": "kart ile, 2 al 1 öde, kg fiyatı gibi koşul varsa kısa yazı, yoksa boş", "sayfa": sayfa numarası,
+ "cesit": "aroma/renk/tür gibi çeşit (ör. çilekli, beyaz, light), yoksa boş", "adet": paketteki adet sayısı (ör. 3x100 g -> 3, 12'li -> 12) ya da null,
+ "kategori": "Gıda | İçecek | Temizlik | Kişisel bakım | Kozmetik | Bebek | Ev ve mutfak | Giyim | Elektronik | Diğer",
+ "aciklama": "broşürde yazan kısa ek bilgi (ör. dondurulmuş, yerli üretim, %20 fazla, garantili), en çok 60 harf, yoksa boş"}
 Kurallar: Fiyatı okunamayan ya da emin olmadığın ürünü YAZMA. Kuruşları doğru oku (ör. 129,50 -> 129.5).
 Tahmin yürütme, broşürde yazmayan bilgiyi ekleme."""
 
@@ -85,6 +88,32 @@ def _sayi(x):
     return None
 
 
+KATEGORILER = ("Gıda", "İçecek", "Temizlik", "Kişisel bakım", "Kozmetik", "Bebek", "Ev ve mutfak", "Giyim", "Elektronik", "Diğer")
+
+
+def urun_ekleri(o):
+    """Gemini'nin okudugu ek ayrintilar (cesit, adet, kategori, aciklama); bos/gecersiz olanlar yazilmaz."""
+    ek = {}
+    cesit = str(o.get("cesit") or "").strip()[:40]
+    if cesit:
+        ek["cesit"] = cesit
+    try:
+        adet = int(float(str(o.get("adet") or 0).replace(",", ".")))
+    except ValueError:
+        adet = 0
+    if 1 < adet <= 500:
+        ek["adet"] = adet
+    kucuk = lambda t: t.replace("İ", "i").replace("I", "ı").lower().strip()
+    kat = kucuk(str(o.get("kategori") or ""))
+    kat = next((k for k in KATEGORILER if kucuk(k) == kat or kucuk(k).split()[0] == kat.split()[0]), None) if kat else None
+    if kat:
+        ek["kategori"] = kat
+    aciklama = str(o.get("aciklama") or "").strip()[:60]
+    if aciklama:
+        ek["aciklama"] = aciklama
+    return ek
+
+
 GEMINI_SAYAC = {"cagri": 0}  # bu turda yapilan Gemini istegi (uygulamadaki saglik ekrani icin)
 SON_NESNE = {}  # son Gemini cevabi nesneyse (or. gecerlilik tarihleri) burada kalir
 
@@ -129,10 +158,11 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
                     if not f or not ad or f > 100000:
                         continue
                     e = _sayi(o.get("eski_fiyat"))
+                    ek = urun_ekleri(o)
                     urunler.append({"marka": str(o.get("marka") or "").strip()[:60], "urun": ad[:160],
                                     "miktar": str(o.get("miktar") or "").strip()[:40], "fiyat": round(f, 2),
                                     "eski_fiyat": round(e, 2) if e and e > f else None,
-                                    "kosul": str(o.get("kosul") or "").strip()[:80], "sayfa": o.get("sayfa")})
+                                    "kosul": str(o.get("kosul") or "").strip()[:80], "sayfa": o.get("sayfa"), **ek})
                 return urunler, model
             except urllib.error.HTTPError as e:
                 try:

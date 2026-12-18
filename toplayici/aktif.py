@@ -13,7 +13,7 @@ from datetime import datetime, timedelta
 
 SURUM = 1
 ALANLAR = ("kod", "magaza", "baslik", "bas", "bit", "sayfa", "pdf")
-URUN_ALANLARI = ("marka", "urun", "miktar", "fiyat", "eski_fiyat", "kosul", "sayfa", "url")  # sayfa: brosur sayfa no, url: urun sayfasi
+URUN_ALANLARI = ("marka", "urun", "miktar", "fiyat", "eski_fiyat", "kosul", "sayfa", "url", "cesit", "adet", "kategori", "aciklama")  # sayfa: brosur sayfa no, url: urun sayfasi
 BIM_GUN = 7  # tek gunluk BIM aktueli (bitis yazmaz, "stoklarla sinirli") bu kadar gun aktif sayilir
 
 
