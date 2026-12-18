@@ -24,7 +24,10 @@ TALIMAT = """Bu, bir Türk marketinin Instagram paylaşımı (resim(ler) ve aç�
 Paylaşımda fiyatı AÇIKÇA yazan her ürünü çıkar. Yalnız JSON nesne döndür:
 {"gecerlilik_bas": "YYYY-AA-GG ya da null", "gecerlilik_bit": "YYYY-AA-GG ya da null",
  "urunler": [{"marka": "...", "urun": "marka hariç ürün adı ve çeşidi", "miktar": "500 ml / 1 kg / 12 adet gibi, yoksa boş",
-   "fiyat": sayı (TL), "eski_fiyat": sayı ya da null, "kosul": "kart ile, uygulamaya özel, 2 al 1 öde gibi, yoksa boş"}]}
+   "fiyat": sayı (TL), "eski_fiyat": sayı ya da null, "kosul": "kart ile, uygulamaya özel, 2 al 1 öde gibi, yoksa boş",
+   "cesit": "aroma/renk/tür, yoksa boş", "adet": paketteki adet ya da null,
+   "kategori": "Gıda | İçecek | Temizlik | Kişisel bakım | Kozmetik | Bebek | Ev ve mutfak | Giyim | Elektronik | Diğer",
+   "aciklama": "paylaşımda yazan kısa ek bilgi, en çok 60 harf, yoksa boş"}]}
 Kurallar: Fiyatı okunamayan ya da emin olmadığın ürünü YAZMA. Fiyat yoksa (yalnız duyuru, çekiliş, tarif) urunler boş dizi olsun.
 Yıl yazmıyorsa paylaşım tarihindeki yılı kullan. Tahmin yürütme."""
 
