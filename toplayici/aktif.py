@@ -13,7 +13,7 @@ from datetime import datetime, timedelta
 
 SURUM = 1
 ALANLAR = ("kod", "magaza", "baslik", "bas", "bit", "sayfa", "pdf")
-URUN_ALANLARI = ("marka", "urun", "miktar", "fiyat", "eski_fiyat", "kosul")
+URUN_ALANLARI = ("marka", "urun", "miktar", "fiyat", "eski_fiyat", "kosul", "sayfa", "url")  # sayfa: brosur sayfa no, url: urun sayfasi
 BIM_GUN = 7  # tek gunluk BIM aktueli (bitis yazmaz, "stoklarla sinirli") bu kadar gun aktif sayilir
 
 
@@ -37,6 +37,10 @@ def _urunler(liste):
         if not isinstance(o, dict) or not (o.get("fiyat") or 0) > 0 or not (o.get("urun") or o.get("marka")):
             continue
         o = marka_duzelt(dict(o))
+        if not isinstance(o.get("sayfa"), int) or o["sayfa"] <= 0:
+            o.pop("sayfa", None)
+        if not str(o.get("url") or "").startswith("https://"):
+            o.pop("url", None)
         out.append({k: o[k] for k in URUN_ALANLARI if o.get(k) not in (None, "")})
     return out
 

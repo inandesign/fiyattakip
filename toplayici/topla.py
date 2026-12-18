@@ -912,7 +912,7 @@ def bim_aktuel(urunler, cikti, durum, simdi, zaman):
         bas, bit = bim_tarihleri(etiket, simdi)
         onb[anahtar] = {"kod": "b", "magaza": "BİM", "baslik": f"Aktüel {etiket}", "bas": bas, "bit": bit,
                         "sayfa": f"{BIM_AKTUEL}?Bim_AktuelTarihKey={anahtar}", "pdf": None,
-                        "urunler": [{k: o[k] for k in ("marka", "urun", "miktar", "fiyat")} for o in liste]}
+                        "urunler": [{k: o[k] for k in ("marka", "urun", "miktar", "fiyat", "url") if o.get(k) not in (None, "")} for o in liste]}
         print(f"BİM aktüel {etiket}: {len(liste)} ürün", flush=True)
 
     def normal(uid, kod):
