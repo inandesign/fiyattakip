@@ -65,7 +65,7 @@ MARKET_KODU = [
     ("trendyol", "ty"), ("hepsiburada", "hb"), ("amazon", "az"), ("n11", "n1"),
     ("getir", "gt"), ("ozdilek", "o"), ("file", "f"), ("yunus", "y"),
     ("bizim", "bt"), ("halkmar", "h"), ("duzpas", "d"),
-    ("dermoeczan", "de"), ("zirhli", "zg"), ("ekol", "eg"),
+    ("dermoeczan", "de"), ("zirhli", "zg"), ("ekol", "eg"), ("yiltas", "yt"), ("ozkurus", "oz"),
 ]
 
 
@@ -553,6 +553,11 @@ MAGAZA_SITELERI = {
     "bt": {"ad": "Bizim Toptan", "alan": "bizimtoptan.com.tr", "bolum": "site",
            "haritalar": ["https://www.bizimtoptan.com.tr/common/sitemapxmlbytype?type=Products"],
            "urun_deseni": r"^https://www\.bizimtoptan\.com\.tr/[a-z0-9-]+$"},
+    # Yiltas (Bolu + Duzce D-100 magazasi; yapi market + supermarket bolumu): IdeaSoft altyapili online
+    # magaza, robots her seye izin veriyor. Fiyat urun sayfasindaki pageParams'tan (salePrice, KDV dahil).
+    "yt": {"ad": "Yıltaş", "alan": "yiltas.com", "bolum": "site",
+           "haritalar": ["https://www.yiltas.com/sitemap.xml"], "alt_filtre": r"sitemap_product_",
+           "urun_deseni": r"^https://www\.yiltas\.com/urun/"},
 }
 # A101 ("Just a moment" JS sinavi) ve CarrefourSA ("Sorry, you have been blocked") Cloudflare ile sunucu
 # istemcilerini engelliyor (robots.txt A101'de urun sayfalarina izin veriyor); Watsons 403. Engel asilmaya
@@ -561,7 +566,7 @@ MAGAZA_SITELERI = {
 MARKET_ALANI = {"a": "a101.com.tr", "b": "bim.com.tr", "s": "sokmarket.com.tr", "m": "migros.com.tr",
                 "c": "carrefoursa.com", "t": "tarimkredi.org.tr", "k": "hakmarexpress.com.tr",
                 "g": "gratis.com", "r": "rossmann.com.tr", "o": "ozdilekteyim.com",
-                "bt": "bizimtoptan.com.tr", "y": "yunusonline.com"}
+                "bt": "bizimtoptan.com.tr", "y": "yunusonline.com", "yt": "yiltas.com"}
 SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
 
 
@@ -585,7 +590,7 @@ def magaza_eslestir(urun, adresler):
     adaylar = []
     for adres in adresler:
         ad = adres.rstrip("/").rsplit("/", 1)[-1]
-        ad = re.sub(r"-p-?\d+$|\.html$", "", ad).replace("-", " ")
+        ad = re.sub(r"-p-?\d+$|\.html$|-\d{9,}[a-z0-9]*$", "", ad).replace("-", " ")
         p = puanla(urun, ad, "")
         if p is not None and p[0] >= 0.6:
             adaylar.append((p[1], -p[0], adres))
@@ -682,6 +687,17 @@ def _magaza_sayfasi(html):
         if eski and float(eski.group(1)) > sonuc["fiyat"]:
             sonuc["liste_fiyati"] = float(eski.group(1))
         return sonuc
+    # IdeaSoft (Yiltas): pageParams = {product: {fullName, discountWithCurrency, priceWithCurrency, quantity, salePrice, tax}}
+    m = re.search(r'pageParams\s*=\s*\{product:\s*\{(.{0,1500}?)\}\};', html, re.S)
+    if m:
+        ic = m.group(1)
+        satis = re.search(r'salePrice:\s*([\d.]+)', ic)
+        if satis and float(satis.group(1)) > 0:
+            ad = re.search(r'fullName:\s*"([^"]{3,200})"', ic)
+            adet = re.search(r'quantity:\s*(-?[\d.]+)', ic)
+            sonuc = {"fiyat": round(float(satis.group(1)), 2), "baslik": ad.group(1) if ad else None,
+                     "stok": (float(adet.group(1)) > 0) if adet else None, "barkod": None}
+            return sonuc
     # Genel: sayfadaki yapisal veride ilk TRY fiyati (Migros)
     m = re.search(r'"price"\s*:\s*"?([\d.]+)"?\s*,\s*"priceCurrency"\s*:\s*"TRY"', html)
     if m and float(m.group(1)) > 0:

@@ -18,6 +18,8 @@
   {"kod": "d",  "magaza": "Düzpaş",         "sehir": "Düzce", "instagram": "duzpasmarket", "kaynak": "Meta API: 'Düzpaş Market', 'Düzce'nin Süper Marketi, 11 şube' (16 Ara)"},
   {"kod": "f",  "magaza": "File",           "instagram": "filemarketleri", "kaynak": "Meta API: 'FİLE', site file.com.tr (16 Ara)"},
   {"kod": "w",  "magaza": "Watsons",        "instagram": "watsonsturkiye", "kaynak": "Meta API: 'Watsons Türkiye', site watsons.com.tr (16 Ara)"},
-  {"kod": "r",  "magaza": "Rossmann",       "instagram": "rossmannturkiye", "kaynak": "Meta API: 'Rossmann Türkiye' (16 Ara)"}
+  {"kod": "r",  "magaza": "Rossmann",       "instagram": "rossmannturkiye", "kaynak": "Meta API: 'Rossmann Türkiye' (16 Ara)"},
+  {"kod": "oz", "magaza": "Özkuruşlar",     "sehir": "Düzce", "instagram": "ozkuruslargida", "kaynak": "Meta API: 'Özkuruşlar', 168 B takipçi; Düzce mağazası açılış videosu (18 Ara)"},
+  {"kod": "yt", "magaza": "Yıltaş",         "sehir": "Düzce", "instagram": "yiltascom", "kaynak": "Meta API: 'Yıltaş Mağazacılık', site yiltas.com (Bolu + Düzce mağazası) (18 Ara)"}
  ]
 }
