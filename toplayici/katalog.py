@@ -264,8 +264,8 @@ def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, nor
         for u in urunler:
             en_iyi = None
             for o in k["urunler"]:
-                baslik = f"{o['marka']} {o['urun']} {o['miktar']}".strip()
-                p = puanla(u, baslik, o["marka"])
+                baslik = " ".join(str(o.get(a) or "").strip() for a in ("marka", "urun", "miktar")).strip()
+                p = puanla(u, baslik, o.get("marka") or "")
                 if not p or p[0] < 0.5:
                     continue
                 if en_iyi is None or (p[0], -p[1]) > (en_iyi[0][0], -en_iyi[0][1]):
@@ -284,7 +284,7 @@ def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, nor
             if k.get("bit") and k["bit"] < bugun:
                 continue
             if p[1]:
-                kosul += f", ilandaki paket: {o['miktar'] or 'farklı boyut'} = {fiyat:.2f} TL"
+                kosul += f", ilandaki paket: {o.get('miktar') or 'farklı boyut'} = {fiyat:.2f} TL"
             hedef = olcekli or fiyat
             (yaklasan if gelecek else cikti).append({"urun": u["id"], "market": k["kod"], "kaynak": kaynak, "url": k["sayfa"], "pdf": k["pdf"],
                           "baslik": baslik, "normal_fiyat": n if n and n > hedef else None, "firsat_fiyati": round(hedef, 2),
