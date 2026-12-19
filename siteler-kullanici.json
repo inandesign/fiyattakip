@@ -1,0 +1,6 @@
+{
+ "_aciklama": "Uygulamanın Ayarlar menüsünden eklenen, fiyatı kontrol edilecek siteler.",
+ "siteler": [
+  {"kod":"xamazon","ad":"Amazon","adres":"https://amazon.com.tr","eklenme":"2026-12-19"}
+ ]
+}
