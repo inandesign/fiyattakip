@@ -1,4 +1,19 @@
 {
+ "17880973479582603": {
+  "bas": "2026-12-15",
+  "baslik": "Bol çikolatalı, bol fındıklı, mutluluk dolu bir dilime ne dersiniz? 🍫",
+  "bit": "2026-12-21",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "17880973479582603",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhK7stlTaYk/",
+  "tarih": "2026-12-20",
+  "urunler": []
+ },
  "17885894847630824": {
   "baslik": "​Fuat depoda yolunu buldu. Mağazaya geri döndüğünde ise gözü rafların düzenine takıldı. 👀",
   "hesap": "zirhlimarket",
@@ -651,6 +666,141 @@
   "tarih": "2026-12-16",
   "urunler": []
  },
+ "17923838832554132": {
+  "bas": "2026-12-01",
+  "baslik": "Yeni yıl heyecanını alışverişine taşıyan ürünler Rossmann’da! ♥️🎄",
+  "bit": "2027-01-03",
+  "bitis_tahmini": false,
+  "hesap": "rossmannturkiye",
+  "id": "17923838832554132",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhK2nsSFGhO/",
+  "tarih": "2026-12-20",
+  "urunler": [
+   {
+    "adet": 2,
+    "eski_fiyat": 949.0,
+    "fiyat": 799.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "Rossmann Card ile",
+    "marka": "KPM",
+    "miktar": "2 Parça",
+    "sayfa": null,
+    "urun": "Porselen Kupa ve Kaşık Seti"
+   },
+   {
+    "adet": 21,
+    "eski_fiyat": 389.0,
+    "fiyat": 329.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "Rossmann Card ile",
+    "marka": "KPM",
+    "miktar": "21 Parça",
+    "sayfa": null,
+    "urun": "Cupcake Seti"
+   },
+   {
+    "eski_fiyat": 999.0,
+    "fiyat": 849.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "Rossmann Card ile",
+    "marka": "KPM",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Ledli Yılbaşı Manzarası 17 cm"
+   },
+   {
+    "eski_fiyat": 229.0,
+    "fiyat": 159.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "Rossmann Card ile",
+    "marka": "Kiwoo",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Kitap Kutu"
+   },
+   {
+    "adet": 3,
+    "eski_fiyat": 99.0,
+    "fiyat": 75.0,
+    "kategori": "Diğer",
+    "kosul": "Rossmann Card ile",
+    "marka": "4NIO",
+    "miktar": "3'lü",
+    "sayfa": null,
+    "urun": "İnce Defter"
+   },
+   {
+    "adet": 3,
+    "eski_fiyat": 110.0,
+    "fiyat": 79.0,
+    "kategori": "Diğer",
+    "kosul": "Rossmann Card ile",
+    "marka": "Kiwoo",
+    "miktar": "3'lü",
+    "sayfa": null,
+    "urun": "Mini PVC Defter"
+   },
+   {
+    "eski_fiyat": 699.0,
+    "fiyat": 549.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "Rossmann Card ile",
+    "marka": "KPM",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Yılbaşı Kapaklı Kupa"
+   },
+   {
+    "adet": 8,
+    "cesit": "Beyaz",
+    "eski_fiyat": 195.0,
+    "fiyat": 120.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "Rossmann Card ile",
+    "marka": "Rubin Licht",
+    "miktar": "8'li",
+    "sayfa": null,
+    "urun": "Çubuk Mum 175x21 cm"
+   },
+   {
+    "cesit": "Şampanya",
+    "eski_fiyat": 165.0,
+    "fiyat": 115.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "Rossmann Card ile",
+    "marka": "Rubin Licht",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Silindir Mum 150x70 cm"
+   },
+   {
+    "cesit": "Bordo",
+    "eski_fiyat": 149.0,
+    "fiyat": 55.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "Rossmann Card ile",
+    "marka": "Rubin Licht",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Silindir Mum 120x60 cm"
+   },
+   {
+    "adet": 20,
+    "eski_fiyat": 149.0,
+    "fiyat": 89.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "Rossmann Card ile",
+    "marka": "Alouette",
+    "miktar": "20'li",
+    "sayfa": null,
+    "urun": "Yılbaşı Peçete"
+   }
+  ]
+ },
  "17927446032221830": {
   "bas": "2026-12-09",
   "baslik": "💳 Bizim Kart’la Çok Al Kazan!",
@@ -867,6 +1017,17 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhI0U72CEtk/",
   "tarih": "2026-12-19",
+  "urunler": []
+ },
+ "17972589174226325": {
+  "baslik": "Yeni yıl sofrasında Berrak var! ",
+  "hesap": "migros_tr",
+  "id": "17972589174226325",
+  "kod": "m",
+  "magaza": "Migros",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhLGh00NsXw/",
+  "tarih": "2026-12-20",
   "urunler": []
  },
  "17973418281218389": {
@@ -1624,6 +1785,17 @@
   "tarih": "2026-12-16",
   "urunler": []
  },
+ "18102728093680606": {
+  "baslik": "Antrenmanını bölmeden besin değerlerini karşılaştırmak mı? 🏋️‍♀️💪 Sepetindeki ürünlerin protein oran",
+  "hesap": "migros_tr",
+  "id": "18102728093680606",
+  "kod": "m",
+  "magaza": "Migros",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhKa7uhtEKE/",
+  "tarih": "2026-12-20",
+  "urunler": []
+ },
  "18102896384440524": {
   "baslik": "Kusursuz fırçası ile kirpiklerinizde gün boyu etkileyici kıvrımlar!",
   "hesap": "sokmarketler",
@@ -2221,6 +2393,77 @@
    }
   ]
  },
+ "18107322506397151": {
+  "bas": "2026-12-16",
+  "baslik": "Sofraya lezzet katan soslar indirimli fiyata Bizim Toptan’da!",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "bizimtoptan",
+  "id": "18107322506397151",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhK9f1EBaiN/",
+  "tarih": "2026-12-20",
+  "urunler": [
+   {
+    "cesit": "Ranch",
+    "eski_fiyat": 124.0,
+    "fiyat": 79.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Calve",
+    "miktar": "245 G",
+    "sayfa": null,
+    "urun": "Ranch Sos"
+   },
+   {
+    "cesit": "Cheddar",
+    "eski_fiyat": 124.0,
+    "fiyat": 79.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Calve",
+    "miktar": "240 G",
+    "sayfa": null,
+    "urun": "Cheddar Sos"
+   },
+   {
+    "cesit": "Barbekü",
+    "eski_fiyat": 124.0,
+    "fiyat": 79.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Calve",
+    "miktar": "290 G",
+    "sayfa": null,
+    "urun": "Barbekü Sos"
+   },
+   {
+    "cesit": "Klasik",
+    "eski_fiyat": 115.0,
+    "fiyat": 79.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Tat",
+    "miktar": "300 G",
+    "sayfa": null,
+    "urun": "Ketçap"
+   },
+   {
+    "cesit": "Acılı",
+    "eski_fiyat": 115.0,
+    "fiyat": 79.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Tat",
+    "miktar": "300 G",
+    "sayfa": null,
+    "urun": "Acılı Ketçap"
+   }
+  ]
+ },
  "18107722502544041": {
   "bas": "2026-12-16",
   "baslik": "#KozmetikÜrünleri alışverişinizi ister ŞOK’tan ister Cepte ŞOK’tan yapın, her alışverişte paranızı a",
@@ -2362,6 +2605,21 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhA40KQFKwx/",
   "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18113344370211515": {
+  "bas": "2026-12-20",
+  "baslik": "Dantelin romantik dokusu, 12 rengin sınırsız yaratıcılığıyla buluşuyor! LYKD Far Paleti, özel ambala",
+  "bit": "2026-12-27",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18113344370211515",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhLEUKbiREO/",
+  "tarih": "2026-12-20",
   "urunler": []
  },
  "18113748962248114": {
@@ -2523,6 +2781,21 @@
     "urun": "Aralık'ta Ellerinle Parla Paket Bakım (Yenileyici El Bakımı, Spa Manikür, Kalıcı Oje Uygulama El, Nailart Tek Tırnak Klasik)"
    }
   ]
+ },
+ "18119142416613515": {
+  "bas": "2026-12-20",
+  "baslik": "Yeni yıla tatlı kokularla hazırlanmanın keyfi başka! 🍒 ​",
+  "bit": "2026-12-27",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18119142416613515",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhLHwwkAqjj/",
+  "tarih": "2026-12-20",
+  "urunler": []
  },
  "18119488847166358": {
   "bas": "2026-12-17",
@@ -3132,6 +3405,47 @@
   "tarih": "2026-12-18",
   "urunler": []
  },
+ "18143320208491547": {
+  "bas": "2026-12-20",
+  "baslik": "Usta şeflerin imza lezzetlerindeki o gizli detayı açıklıyoruz! Detaylarda saklı etkili ipuçları için",
+  "bit": "2026-12-27",
+  "bitis_tahmini": true,
+  "hesap": "bizimtoptan",
+  "id": "18143320208491547",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhK2qYoNglx/",
+  "tarih": "2026-12-20",
+  "urunler": []
+ },
+ "18144333175628076": {
+  "baslik": "Watsons İyilik Hareketi ile daha sürdürülebilir bir gelecek için attığımız adımları, Boğaziçi Üniver",
+  "hesap": "watsonsturkiye",
+  "id": "18144333175628076",
+  "kod": "w",
+  "magaza": "Watsons",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhLEVPuhnMO/",
+  "tarih": "2026-12-20",
+  "urunler": []
+ },
+ "18147778468623328": {
+  "bas": "2026-12-20",
+  "baslik": "Yumuşacık eller için çantanda minik bir bakım arkadaşı olsun. 💁‍♀️🥥 ​",
+  "bit": "2026-12-27",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18147778468623328",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.8-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhLA4k0jrlI/",
+  "tarih": "2026-12-20",
+  "urunler": []
+ },
  "18149301778515805": {
   "baslik": "Aralık ayının favorisi olmaya aday yepyeni ürünler Watsons’ta! 💙 Bu ay keşfetmen gerekenler listesin",
   "hesap": "watsonsturkiye",
@@ -3173,6 +3487,32 @@
   "tarih": "2026-12-16",
   "urunler": []
  },
+ "18159495175485166": {
+  "baslik": "Bugün hangi renk modundasın? 🎀💗 ​",
+  "hesap": "gratistr",
+  "id": "18159495175485166",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhK6HEbhzzD/",
+  "tarih": "2026-12-20",
+  "urunler": []
+ },
+ "18164156998513287": {
+  "bas": "2026-12-20",
+  "baslik": "Daha dengeli ve ışıltılı bir cilt görünümü için kendine bakım molası ver! 💁‍♀️✨​",
+  "bit": "2026-12-27",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18164156998513287",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhK6lt2AMtZ/",
+  "tarih": "2026-12-20",
+  "urunler": []
+ },
  "18165368524502310": {
   "bas": "2026-12-23",
   "baslik": "Tatlı lezzetinde protein bar!",
@@ -3208,6 +3548,33 @@
   "sayfa": "https://www.instagram.com/reel/DhF7hcfj_sL/",
   "tarih": "2026-12-18",
   "urunler": []
+ },
+ "18173789878472554": {
+  "bas": "2026-12-20",
+  "baslik": "🧈 Sıcacık ekmeklere, mis gibi pilavlara ve birbirinden lezzetli tariflere eşlik eden Aktek Tereyağı ",
+  "bit": "2026-12-27",
+  "bitis_tahmini": true,
+  "hesap": "hakmarexpress",
+  "id": "18173789878472554",
+  "kod": "k",
+  "magaza": "Hakmar Express",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhK2uM0nm7U/",
+  "tarih": "2026-12-20",
+  "urunler": [
+   {
+    "aciklama": "%82 süt yağı, tuz eklenmemiştir",
+    "eski_fiyat": null,
+    "fiyat": 469.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Aktek",
+    "miktar": "1000 g",
+    "sayfa": null,
+    "urun": "Tereyağı"
+   }
+  ]
  },
  "18175310026478319": {
   "bas": "2026-12-17",
@@ -3329,6 +3696,35 @@
   "sayfa": "https://www.instagram.com/reel/Dg2y0KsIhWG/",
   "tarih": "2026-12-12",
   "urunler": []
+ },
+ "18239100640323678": {
+  "bas": "2026-12-21",
+  "baslik": "KOOP’ta Pazartesi Fırsatı! 📢",
+  "bit": "2026-12-21",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "18239100640323678",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhLEn3Azj0j/",
+  "tarih": "2026-12-20",
+  "urunler": [
+   {
+    "aciklama": "100'lü",
+    "adet": 100,
+    "cesit": "Kiraz Çiçekleri, Beyaz Sabun, Mavi Lotus",
+    "eski_fiyat": null,
+    "fiyat": 85.0,
+    "kategori": "Temizlik",
+    "kosul": "",
+    "marka": "Mr. Oxy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Yüzey Temizlik Havlusu"
+   }
+  ]
  },
  "18251754820314989": {
   "bas": "2026-12-19",
@@ -4011,6 +4407,21 @@
     "urun": "Hair and Skin Care Tüy ve Deri Sağlığı Kedi Yaş Maması"
    }
   ]
+ },
+ "18392630323227035": {
+  "bas": "2026-12-20",
+  "baslik": "Ayın ürünüyle kaşlarında hem bakım hem kusursuz görünüm! 💁‍♀️​",
+  "bit": "2026-12-27",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18392630323227035",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhK9fV5T7LR/",
+  "tarih": "2026-12-20",
+  "urunler": []
  },
  "18408928522202683": {
   "bas": "2026-12-18",
