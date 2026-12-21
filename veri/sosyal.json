@@ -55,6 +55,34 @@
   "tarih": "2026-12-16",
   "urunler": []
  },
+ "17890154070628373": {
+  "bas": "2026-12-22",
+  "baslik": "KOOP’ta Salı Fırsatı! 📢",
+  "bit": "2026-12-22",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "17890154070628373",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhNtZExz9lK/",
+  "tarih": "2026-12-21",
+  "urunler": [
+   {
+    "aciklama": "22 Aralık tarihinde geçerlidir.",
+    "cesit": "Donuk",
+    "eski_fiyat": null,
+    "fiyat": 89.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Bakpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Bütün Piliç Donuk"
+   }
+  ]
+ },
  "17891822721625318": {
   "bas": "2026-12-16",
   "baslik": "Günlük koşturmada ufak bir mola, büyük bir etki. ✨",
@@ -892,6 +920,17 @@
    }
   ]
  },
+ "17930711097205204": {
+  "baslik": "Mis Süt ile en uzun gecede çocuklara mis gibi uykular!",
+  "hesap": "sokmarketler",
+  "id": "17930711097205204",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNUBpLoPlW/",
+  "tarih": "2026-12-21",
+  "urunler": []
+ },
  "17931556068445407": {
   "bas": "2026-12-16",
   "baslik": "Duş keyfini ikiye katla!",
@@ -1113,6 +1152,32 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhA2O9NzbQr/",
   "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "17980882425188624": {
+  "baslik": "Yeni yıl sofralarında atıştırmalıklara da yer açın! 🎄",
+  "hesap": "carrefoursa",
+  "id": "17980882425188624",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNOL7hkjoT/",
+  "tarih": "2026-12-21",
+  "urunler": []
+ },
+ "17982262361932172": {
+  "bas": "2026-12-01",
+  "baslik": "Gratis Beauty'de yaptıracağın cilt bakımının sonunda seni bir sürpriz bekliyor! 🧖‍♀️ ​",
+  "bit": "2026-12-31",
+  "bitis_tahmini": false,
+  "hesap": "gratistr",
+  "id": "17982262361932172",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhNvI49mS_J/",
+  "tarih": "2026-12-21",
   "urunler": []
  },
  "17984128698157173": {
@@ -1359,6 +1424,21 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhA7rEDk64P/",
   "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18006706104037947": {
+  "bas": "2026-12-21",
+  "baslik": "21 Aralık’ın en uzun gecesinde biraz yavaşla, kendine zaman ayır. 🌙✨ Sevdiğin içeceğini hazırla, bat",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "rossmannturkiye",
+  "id": "18006706104037947",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhNpIammUjY/",
+  "tarih": "2026-12-21",
   "urunler": []
  },
  "18016012487771206": {
@@ -1757,6 +1837,21 @@
   "tarih": "2026-12-20",
   "urunler": []
  },
+ "18091619075713591": {
+  "bas": "2026-12-21",
+  "baslik": "Işıltılı detaylar, enerjik renkler ve dikkat çekici ambalajlar… Beaulis Oops! I'm Glowing Koleksiyon",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18091619075713591",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhNu4ECklWC/",
+  "tarih": "2026-12-21",
+  "urunler": []
+ },
  "18098601188269788": {
   "bas": "2026-12-16",
   "baslik": "Çanakkale’den sofralarınıza yepyeni bir lezzet! 🐟💚",
@@ -1796,6 +1891,21 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhBAfVsosYG/",
   "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18102003116673260": {
+  "bas": "2026-12-21",
+  "baslik": "📍MUĞLA RECAİ GÜRELİ CADDE MAĞAZAMIZ YENİLENDİ! 🛍️📣 ​",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18102003116673260",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNu-xHhUvc/",
+  "tarih": "2026-12-21",
   "urunler": []
  },
  "18102728093680606": {
@@ -2590,6 +2700,32 @@
    }
   ]
  },
+ "18109077455354186": {
+  "bas": "2026-12-22",
+  "baslik": "Aknaz Peynir çeşitleri 109 TL adet fiyatıyla 22 Aralık'tan itibaren tüm BİM mağazalarında!",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18109077455354186",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNtDgKhGT3/",
+  "tarih": "2026-12-21",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 109.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Aknaz",
+    "miktar": "200 g",
+    "sayfa": null,
+    "urun": "Peynir Çeşitleri"
+   }
+  ]
+ },
  "18110656175641141": {
   "bas": "2026-12-19",
   "baslik": "Gün boyu düzenli görünen kaşlar için makyaj rutinine sabitleyici bir dokunuş ekle! 💁‍♀️​",
@@ -2633,6 +2769,17 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhLLM3rxChW/",
   "tarih": "2026-12-20",
+  "urunler": []
+ },
+ "18112360040372325": {
+  "baslik": "Cilt temizliğinde ilk adım çok önemli! 🫧 ",
+  "hesap": "watsonsturkiye",
+  "id": "18112360040372325",
+  "kod": "w",
+  "magaza": "Watsons",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNNsbThn56/",
+  "tarih": "2026-12-21",
   "urunler": []
  },
  "18113344370211515": {
@@ -3259,6 +3406,21 @@
    }
   ]
  },
+ "18128865643906128": {
+  "bas": "2026-12-21",
+  "baslik": "Kore güzelliğinden cilt bakım rutinine yepyeni bir keşif! 💙",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "watsonsturkiye",
+  "id": "18128865643906128",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhNBi1AtLGF/",
+  "tarih": "2026-12-21",
+  "urunler": []
+ },
  "18129281305897448": {
   "baslik": "Fuat’ın önünde boş bir mağaza. Masada ise dolu dolu bir plan. 📐📋",
   "hesap": "zirhlimarket",
@@ -3306,6 +3468,46 @@
   "sayfa": "https://www.instagram.com/reel/DhGHRJ5tlcU/",
   "tarih": "2026-12-18",
   "urunler": []
+ },
+ "18133853516482366": {
+  "bas": "2026-12-21",
+  "baslik": "Yepyeni ürünler BİM Mobil Uygulamasında!",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18133853516482366",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhNnIR6trKD/",
+  "tarih": "2026-12-21",
+  "urunler": [
+   {
+    "aciklama": "512GB, 2 Yıl Apple Türkiye Garantili",
+    "cesit": "Beyaz",
+    "eski_fiyat": null,
+    "fiyat": 54999.0,
+    "kategori": "Elektronik",
+    "kosul": "uygulamaya özel",
+    "marka": "Apple",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "İphone 13"
+   },
+   {
+    "aciklama": "512GB, 2 Yıl Apple Türkiye Garantili",
+    "cesit": "Siyah",
+    "eski_fiyat": null,
+    "fiyat": 54999.0,
+    "kategori": "Elektronik",
+    "kosul": "uygulamaya özel",
+    "marka": "Apple",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "İphone 13"
+   }
+  ]
  },
  "18134844395493215": {
   "baslik": "Müsaitseniz pancar ve vişne ile kış salatası yapıyoruzz🤭💛",
@@ -3383,6 +3585,66 @@
   "tarih": "2026-12-15",
   "urunler": []
  },
+ "18137511634682803": {
+  "bas": "2026-12-22",
+  "baslik": "Natura Love Ağaç Mum 95 TL adet, Natura Ağaç Mum 149 TL TL adet fiyatıyla 22 Aralık'tan itibaren tüm",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18137511634682803",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNt6LLvLAU/",
+  "tarih": "2026-12-21",
+  "urunler": [
+   {
+    "cesit": "Gold / Gümüş",
+    "eski_fiyat": null,
+    "fiyat": 95.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Natura Love",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Ağaç Mum"
+   },
+   {
+    "cesit": "Kozalak",
+    "eski_fiyat": null,
+    "fiyat": 149.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Natura Love",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Ağaç Mum"
+   }
+  ]
+ },
+ "18137555032765462": {
+  "baslik": "Fuat rafları gördü, depoya girdi, mağazanın nasıl işlediğini adım adım öğrendi. Ama genel merkeze ge",
+  "hesap": "zirhlimarket",
+  "id": "18137555032765462",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNsnXiIzp8/",
+  "tarih": "2026-12-21",
+  "urunler": []
+ },
+ "18138214777806567": {
+  "baslik": "rom&nd’in yeni Juicy Flash Lip Oil'leri ile ışıl ışıl, pürüzsüz ve dolgun dudak görünümüne merhaba d",
+  "hesap": "gratistr",
+  "id": "18138214777806567",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNqnRququs/",
+  "tarih": "2026-12-21",
+  "urunler": []
+ },
  "18139975558732390": {
   "baslik": "Raflar kuruluyor, kablolar çekiliyor; Kurtköy yavaş yavaş şekilleniyor. 🛠️",
   "hesap": "zirhlimarket",
@@ -3446,6 +3708,21 @@
   "tarih": "2026-12-20",
   "urunler": []
  },
+ "18145600471622945": {
+  "bas": "2026-12-21",
+  "baslik": "Pürüzsüz bir ten makyajının tamamlayıcısı: Note Pure Guard Compact Powder! 🤍​",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18145600471622945",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhNmqTZpBJJ/",
+  "tarih": "2026-12-21",
+  "urunler": []
+ },
  "18147778468623328": {
   "bas": "2026-12-20",
   "baslik": "Yumuşacık eller için çantanda minik bir bakım arkadaşı olsun. 💁‍♀️🥥 ​",
@@ -3459,6 +3736,21 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhLA4k0jrlI/",
   "tarih": "2026-12-20",
+  "urunler": []
+ },
+ "18148944940591142": {
+  "bas": "2026-12-21",
+  "baslik": "Kestane soymakla uğraşmadan şipşak mis gibi bir kestaneli pilav yapıyoruz! 🌰🍚",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "migros_tr",
+  "id": "18148944940591142",
+  "kod": "m",
+  "magaza": "Migros",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNtNppt0g0/",
+  "tarih": "2026-12-21",
   "urunler": []
  },
  "18149301778515805": {
@@ -3500,6 +3792,17 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhA0aESCk5g/",
   "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18157516972550208": {
+  "baslik": "ŞOK mutfağının konuğu cevapladı. Kaliteli zeytinyağı nasıl anlaşılır? 🫒✨",
+  "hesap": "sokmarketler",
+  "id": "18157516972550208",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNMz5eoB_Q/",
+  "tarih": "2026-12-21",
   "urunler": []
  },
  "18159495175485166": {
@@ -3618,43 +3921,6 @@
    }
   ]
  },
- "18178099372504277": {
-  "bas": "2026-12-18",
-  "baslik": "Makyaj favorilerinde WOW fiyatları yakalamak için son gün! ⚡",
-  "bit": "2026-12-20",
-  "bitis_tahmini": false,
-  "hesap": "watsonsturkiye",
-  "id": "18178099372504277",
-  "kod": "w",
-  "magaza": "Watsons",
-  "model": "gemini-3.5-flash-lite",
-  "pdf": null,
-  "sayfa": "https://www.instagram.com/p/DhKPDb3AG1k/",
-  "tarih": "2026-12-20",
-  "urunler": [
-   {
-    "cesit": "Black",
-    "eski_fiyat": null,
-    "fiyat": 654.9,
-    "kategori": "Kozmetik",
-    "kosul": "",
-    "marka": "L'Oréal Paris",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Telescopic Gold Black Maskara"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 449.9,
-    "kategori": "Kozmetik",
-    "kosul": "",
-    "marka": "Flormar",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Volume Up Mascara"
-   }
-  ]
- },
  "18179252203456303": {
   "bas": "2026-12-16",
   "baslik": "Mat tonlar mı, ışıltılı renkler mi? ✨",
@@ -3714,6 +3980,33 @@
   "sayfa": "https://www.instagram.com/reel/DhA0G3Jhq2G/",
   "tarih": "2026-12-16",
   "urunler": []
+ },
+ "18215491393317981": {
+  "bas": "2026-12-21",
+  "baslik": "Sofralarımızın vazgeçilmezlerinden biri, geleneksel lezzetiyle damaklarda iz bırakan MİS Tereyağı (1",
+  "bit": "2026-12-31",
+  "bitis_tahmini": false,
+  "hesap": "bizimtoptan",
+  "id": "18215491393317981",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhNugPSMToN/",
+  "tarih": "2026-12-21",
+  "urunler": [
+   {
+    "cesit": "Tuzsuz",
+    "eski_fiyat": null,
+    "fiyat": 469.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Mis",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Tereyağı"
+   }
+  ]
  },
  "18215522311368207": {
   "bas": "2026-12-16",
@@ -3790,117 +4083,6 @@
     "miktar": "",
     "sayfa": null,
     "urun": "Yüzey Temizlik Havlusu"
-   }
-  ]
- },
- "18246860179316510": {
-  "bas": "2026-12-18",
-  "baslik": "EFSANE %50 İNDİRİM İÇİN SON SAATLER! 💁‍♀️🛍️✨ ​",
-  "bit": "2026-12-20",
-  "bitis_tahmini": false,
-  "hesap": "gratistr",
-  "id": "18246860179316510",
-  "kod": "g",
-  "magaza": "Gratis",
-  "model": "gemini-3.8-flash",
-  "pdf": null,
-  "sayfa": "https://www.instagram.com/p/DhLTxJklKQf/",
-  "tarih": "2026-12-20",
-  "urunler": [
-   {
-    "cesit": "203",
-    "eski_fiyat": 129.0,
-    "fiyat": 64.5,
-    "kategori": "Kozmetik",
-    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
-    "marka": "Emily",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Long Lasting Dudak Kalemi"
-   },
-   {
-    "eski_fiyat": 959.0,
-    "fiyat": 479.5,
-    "kategori": "Kozmetik",
-    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
-    "marka": "L'Oréal Paris",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Infaillible 3-Second Makyaj Sabitleme Spreyi"
-   },
-   {
-    "cesit": "130 Porcelain",
-    "eski_fiyat": 179.0,
-    "fiyat": 89.5,
-    "kategori": "Kozmetik",
-    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
-    "marka": "Beaulis",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Close It Likit Kapatıcı"
-   },
-   {
-    "eski_fiyat": 40.0,
-    "fiyat": 20.0,
-    "kategori": "Kişisel bakım",
-    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
-    "marka": "Bee Beauty",
-    "miktar": "1 adet",
-    "sayfa": null,
-    "urun": "Niasinamid + Çinko PCA Serum Kağıt Yüz Maskesi"
-   },
-   {
-    "cesit": "Original",
-    "eski_fiyat": 224.0,
-    "fiyat": 112.0,
-    "kategori": "Kişisel bakım",
-    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
-    "marka": "Vaseline",
-    "miktar": "100 ml",
-    "sayfa": null,
-    "urun": "Nemlendirici Jel Original"
-   },
-   {
-    "eski_fiyat": 377.5,
-    "fiyat": 188.5,
-    "kategori": "Kişisel bakım",
-    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
-    "marka": "Garnier",
-    "miktar": "400 ml",
-    "sayfa": null,
-    "urun": "Micellar Kusursuz Makyaj Temizleme Suyu"
-   },
-   {
-    "eski_fiyat": 443.0,
-    "fiyat": 221.5,
-    "kategori": "Kişisel bakım",
-    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
-    "marka": "Bioxcin",
-    "miktar": "300 ml",
-    "sayfa": null,
-    "urun": "Forte Saç Dökülmesine Karşı Bitkisel Şampuan Tüm Saç Tipleri"
-   },
-   {
-    "cesit": "Orman Meyveli",
-    "eski_fiyat": 169.0,
-    "fiyat": 84.5,
-    "kategori": "Kişisel bakım",
-    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
-    "marka": "Bee Beauty",
-    "miktar": "400 ml",
-    "sayfa": null,
-    "urun": "Orman Meyveli Sirke ve Saç Toniği"
-   },
-   {
-    "cesit": "Ultra Strong",
-    "eski_fiyat": 299.0,
-    "fiyat": 149.5,
-    "kategori": "Kişisel bakım",
-    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
-    "marka": "Morfose",
-    "miktar": "300 ml",
-    "sayfa": null,
-    "urun": "Ultra Strong Saç Spreyi"
    }
   ]
  },
@@ -4106,6 +4288,17 @@
    }
   ]
  },
+ "18366572092222957": {
+  "baslik": "Harras markalı ürünlerimizin içinde ne olduğu kadar ne olmadığı da önemli. Daha sade ve daha iyi içe",
+  "hesap": "filemarketleri",
+  "id": "18366572092222957",
+  "kod": "f",
+  "magaza": "File",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhNaIcysjaa/",
+  "tarih": "2026-12-21",
+  "urunler": []
+ },
  "18368881555220348": {
   "bas": "2026-12-17",
   "baslik": "Patili dostunuzun çok seveceği ürünler A101 Pati’de! 🐾💜",
@@ -4237,6 +4430,21 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/Dg4sp_7NT-R/",
   "tarih": "2026-12-13",
+  "urunler": []
+ },
+ "18492326044113407": {
+  "bas": "2026-12-21",
+  "baslik": "Makyajında iddialı dokunuşlara yer aç! ❤️​",
+  "bit": "2026-12-28",
+  "bitis_tahmini": true,
+  "hesap": "rossmannturkiye",
+  "id": "18492326044113407",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhNucr2CuJD/",
+  "tarih": "2026-12-21",
   "urunler": []
  },
  "18498848290106188": {
