@@ -1,7 +1,6 @@
 {
  "_aciklama": "Uygulamanın Ayarlar menüsünden eklenen, fiyatı kontrol edilecek siteler.",
  "siteler": [
-  {"kod":"xamazon","ad":"Amazon","adres":"https://amazon.com.tr","eklenme":"2026-12-19"},
   {"kod":"xzirhli","ad":"Zirhli","adres":"https://www.zirhlitoptanmarket.com","eklenme":"2026-12-22"}
  ]
 }
