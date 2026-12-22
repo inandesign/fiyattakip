@@ -83,6 +83,17 @@
   "tarih": "2026-12-16",
   "urunler": []
  },
+ "17895719601621148": {
+  "baslik": "Yeni Migroskop çıktı! 🎉",
+  "hesap": "migros_tr",
+  "id": "17895719601621148",
+  "kod": "m",
+  "magaza": "Migros",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhP8K1UtFDQ/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "17898239370617903": {
   "bas": "2026-12-16",
   "baslik": "Yeni lezzet SuperFresh Nacho Kroket!",
@@ -176,6 +187,88 @@
   "sayfa": "https://www.instagram.com/p/DhNVjDBNF1P/",
   "tarih": "2026-12-21",
   "urunler": []
+ },
+ "17913848079599165": {
+  "bas": "2026-12-23",
+  "baslik": "Haftanın Fırsatları ŞOK’ta! 💛",
+  "bit": "2026-12-29",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "17913848079599165",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQJv7hosXh/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "cesit": "Çeşitleri",
+    "eski_fiyat": 119.0,
+    "fiyat": 79.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "ADET",
+    "marka": "Palmolive",
+    "miktar": "500 ml",
+    "sayfa": null,
+    "urun": "Elixir Duş Jeli Çeşitleri"
+   },
+   {
+    "cesit": "Çeşitleri",
+    "eski_fiyat": 119.0,
+    "fiyat": 79.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "ADET",
+    "marka": "Duru",
+    "miktar": "450 ml",
+    "sayfa": null,
+    "urun": "Duş Jeli Çeşitleri"
+   },
+   {
+    "cesit": "Gül Suyu",
+    "eski_fiyat": 195.0,
+    "fiyat": 97.5,
+    "kategori": "Kozmetik",
+    "kosul": "",
+    "marka": "Nivea",
+    "miktar": "150 ml",
+    "sayfa": null,
+    "urun": "Gül Suyu İçeren Yüz Temizleme Köpüğü"
+   },
+   {
+    "cesit": "Aqua Rose",
+    "eski_fiyat": 285.0,
+    "fiyat": 142.0,
+    "kategori": "Kozmetik",
+    "kosul": "",
+    "marka": "Nivea",
+    "miktar": "400 ml",
+    "sayfa": null,
+    "urun": "Aqua Rose Makyaj Temizleyici"
+   },
+   {
+    "cesit": "Milk Therapy",
+    "eski_fiyat": 290.0,
+    "fiyat": 199.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "",
+    "marka": "Morfose",
+    "miktar": "200 ml",
+    "sayfa": null,
+    "urun": "Milk Therapy Saç Köpüğü"
+   },
+   {
+    "cesit": "Milk Therapy",
+    "eski_fiyat": 49.9,
+    "fiyat": 29.9,
+    "kategori": "Kişisel bakım",
+    "kosul": "",
+    "marka": "Morfose",
+    "miktar": "25 ml",
+    "sayfa": null,
+    "urun": "Milk Therapy Saç Maskesi"
+   }
+  ]
  },
  "17916900273569005": {
   "bas": "2026-12-19",
@@ -289,6 +382,46 @@
   "sayfa": "https://www.instagram.com/p/DhItRWIEWmR/",
   "tarih": "2026-12-19",
   "urunler": []
+ },
+ "17919420549584228": {
+  "bas": "2026-12-23",
+  "baslik": "#Giyim alışverişinizi ister ŞOK’tan ister Cepte ŞOK’tan yapın, her alışverişte paranızı artırın. 🤩",
+  "bit": "2026-12-29",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "17919420549584228",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQVfqDCHe-/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "aciklama": "TOKA HEDİYELİ, S-M/L-XL BEDEN",
+    "cesit": "Bordo",
+    "eski_fiyat": null,
+    "fiyat": 899.0,
+    "kategori": "Giyim",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "KADIN SATEN PİJAMA TAKIMI"
+   },
+   {
+    "aciklama": "S-M/L-XL BEDEN",
+    "cesit": "Lacivert",
+    "eski_fiyat": null,
+    "fiyat": 799.0,
+    "kategori": "Giyim",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "KADIN PİJAMA TAKIMI"
+   }
+  ]
  },
  "17919836622472996": {
   "bas": "2026-12-19",
@@ -736,6 +869,21 @@
   "tarih": "2026-12-16",
   "urunler": []
  },
+ "17922320562264850": {
+  "bas": "2026-12-22",
+  "baslik": "Günlük ped seçiminde konforunu ve ihtiyacını ön planda tut! 💗​",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "rossmannturkiye",
+  "id": "17922320562264850",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQN6P9iOx9/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "17922944151546171": {
   "bas": "2026-12-20",
   "baslik": "Bu oyunda kazanan belli: Parlak dudaklar! 💋",
@@ -886,6 +1034,56 @@
    }
   ]
  },
+ "17925951009531144": {
+  "bas": "2026-12-06",
+  "baslik": "6 Aralık’tan itibaren mağazalarımızda.",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "17925951009531144",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQJFZIGDsJ/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "aciklama": "Görüntü İşlemcisi: 9. Nesil Alpha 7 AI 4K İşlemci",
+    "cesit": "65QNED7EB3C",
+    "eski_fiyat": null,
+    "fiyat": 46900.0,
+    "kategori": "Elektronik",
+    "kosul": "",
+    "marka": "LG",
+    "miktar": "65 inç",
+    "sayfa": null,
+    "urun": "AI QNED Mini LED 4K Smart TV"
+   },
+   {
+    "cesit": "S20A",
+    "eski_fiyat": null,
+    "fiyat": 4250.0,
+    "kategori": "Elektronik",
+    "kosul": "",
+    "marka": "LG",
+    "miktar": "50W",
+    "sayfa": null,
+    "urun": "Soundbar"
+   },
+   {
+    "aciklama": "Hoparlör: 4/3 W, Pil Kapasitesi: 2400 Mah",
+    "eski_fiyat": null,
+    "fiyat": 999.0,
+    "kategori": "Elektronik",
+    "kosul": "",
+    "marka": "Decolove",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Ay Işığı Feneri Bluetooth Speaker"
+   }
+  ]
+ },
  "17927446032221830": {
   "bas": "2026-12-09",
   "baslik": "💳 Bizim Kart’la Çok Al Kazan!",
@@ -1012,6 +1210,17 @@
   "tarih": "2026-12-16",
   "urunler": []
  },
+ "17956050258056131": {
+  "baslik": "Kore güzelliğini, güzellik danışmanımız Merve’nin önerileriyle keşfet! 💚",
+  "hesap": "watsonsturkiye",
+  "id": "17956050258056131",
+  "kod": "w",
+  "magaza": "Watsons",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQN56FhZuI/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "17957942046347119": {
   "baslik": "Alışverişe ara verdik 👉🏻 Akşam yemeği konusunu ele alıyoruz✨",
   "hesap": "filemarketleri",
@@ -1088,6 +1297,17 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhI0U72CEtk/",
   "tarih": "2026-12-19",
+  "urunler": []
+ },
+ "17969397963248317": {
+  "baslik": "Valory Güneşli’de bugün açılan mağazamızda bizimle beraber sakin sakin bir tur atmanızı istedik 🌞",
+  "hesap": "filemarketleri",
+  "id": "17969397963248317",
+  "kod": "f",
+  "magaza": "File",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQCyJIhPop/",
+  "tarih": "2026-12-22",
   "urunler": []
  },
  "17972589174226325": {
@@ -1879,6 +2099,21 @@
    }
   ]
  },
+ "17998096839114906": {
+  "bas": "2026-12-22",
+  "baslik": "📍İSTANBUL KAĞITHANE AXIS AVM MAĞAZAMIZ AÇILDI! 🛍️📣 ​",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "17998096839114906",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQKTiVz6YV/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "17999192766078813": {
   "bas": "2026-12-19",
   "baslik": "🚨ROSS SPOT🚨​",
@@ -2053,6 +2288,17 @@
     "urun": "2 Seans Bakım Paketi (Spa Manikür, Spa Pedikür, Kalıcı Oje El, Kalıcı Oje Ayak, Kuru Manikür)"
    }
   ]
+ },
+ "18004368435074645": {
+  "baslik": "Yeni favorini bulmaya hazır mısın? 💁‍♀️​",
+  "hesap": "gratistr",
+  "id": "18004368435074645",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQGKemg1w2/",
+  "tarih": "2026-12-22",
+  "urunler": []
  },
  "18006667914051981": {
   "bas": "2026-12-16",
@@ -2294,6 +2540,17 @@
   "tarih": "2026-12-18",
   "urunler": []
  },
+ "18033640601699008": {
+  "baslik": "Kelimelere bile gerek yok, sadece emojilerle derdini anlat! 🥦🚫🌾💪💸 Migros’un yeni yapay zeka asistanı",
+  "hesap": "migros_tr",
+  "id": "18033640601699008",
+  "kod": "m",
+  "magaza": "Migros",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQK1j8N5B9/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "18034023530693125": {
   "bas": "2026-12-01",
   "baslik": "Gratis Beauty'de yaptıracağın cilt bakımının sonunda seni bir sürpriz bekliyor! 🧖‍♀️ ​",
@@ -2307,6 +2564,21 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhA7cGzCgtg/",
   "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18037589351858225": {
+  "bas": "2026-12-22",
+  "baslik": "Tek paletle birbirinden farklı göz makyajları! ✨",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "watsonsturkiye",
+  "id": "18037589351858225",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQU2nFhfxZ/",
+  "tarih": "2026-12-22",
   "urunler": []
  },
  "18040050461672657": {
@@ -2434,6 +2706,28 @@
   "tarih": "2026-12-19",
   "urunler": []
  },
+ "18076675550786796": {
+  "baslik": "Ceviz kabukları bu kez yeni yıl ağacını süslemek için sahnede! 🎄​",
+  "hesap": "carrefoursa",
+  "id": "18076675550786796",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQOUihETpa/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
+ "18077593976496309": {
+  "baslik": "Bakım rutininde pratiklik arayanlara! E vitamini ve Aloe Vera içeren Vi-Vet Yüz İçin Tüy Dökücü Krem",
+  "hesap": "gratistr",
+  "id": "18077593976496309",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQGi2GK891/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "18080505308477134": {
   "bas": "2026-12-19",
   "baslik": "Her zevke hitap eden özel kokularla yeni yılın favorisini bul. Senin seçimin hangisi? Yorumlarda pay",
@@ -2474,6 +2768,44 @@
   "sayfa": "https://www.instagram.com/reel/DhA_1MXo96N/",
   "tarih": "2026-12-16",
   "urunler": []
+ },
+ "18082813988446560": {
+  "bas": "2026-12-23",
+  "baslik": "#EvTekstil alışverişinizi ister ŞOK’tan ister Cepte ŞOK’tan yapın, her alışverişte paranızı artırın.",
+  "bit": "2026-12-29",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "18082813988446560",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQUGDOiB0Z/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "aciklama": "Ekstra yumuşak doku",
+    "eski_fiyat": null,
+    "fiyat": 499.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Dinarsu",
+    "miktar": "120x160 cm",
+    "sayfa": null,
+    "urun": "Desenli Sherpa TV Battaniyesi"
+   },
+   {
+    "aciklama": "Ekstra yumuşak doku",
+    "eski_fiyat": null,
+    "fiyat": 550.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Dinarsu",
+    "miktar": "120x170 cm",
+    "sayfa": null,
+    "urun": "Desenli Sherpa TV Battaniyesi"
+   }
+  ]
  },
  "18083466035435199": {
   "bas": "2026-12-15",
@@ -2568,6 +2900,100 @@
   "sayfa": "https://www.instagram.com/p/DhNu4ECklWC/",
   "tarih": "2026-12-21",
   "urunler": []
+ },
+ "18097805123206407": {
+  "bas": "2026-12-17",
+  "baslik": "Aldın Aldın! | Aldın Aldın ürünleri 17 Aralık’tan itibaren A101’lerde ve A101 Kapıda’da!",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "18097805123206407",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQOO-WKOKg/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "cesit": "Fındıklı Karamelli",
+    "eski_fiyat": null,
+    "fiyat": 329.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Chocodans",
+    "miktar": "375 g",
+    "sayfa": null,
+    "urun": "Fındıklı Karamelli Çikolata"
+   },
+   {
+    "cesit": "Bütün Fındıklı",
+    "eski_fiyat": null,
+    "fiyat": 399.0,
+    "kategori": "Gıda",
+    "kosul": "Sınırlı Sayıda Sınırlı Mağazalarda",
+    "marka": "Şölen",
+    "miktar": "333 g",
+    "sayfa": null,
+    "urun": "Tual Bütün Fındıklı Krema Dolgulu Sütlü Çikolata"
+   },
+   {
+    "cesit": "Sürpriz",
+    "eski_fiyat": null,
+    "fiyat": 175.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Ozmo",
+    "miktar": "67 g",
+    "sayfa": null,
+    "urun": "Biblo Sürpriz Sütlü Çikolata"
+   },
+   {
+    "cesit": "Sütlü Fıstıklı",
+    "eski_fiyat": null,
+    "fiyat": 359.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Kahve Dünyası",
+    "miktar": "250 g",
+    "sayfa": null,
+    "urun": "Gofrik Mini Sütlü Fıstıklı Gofret"
+   },
+   {
+    "cesit": "Bütün Fındıklı",
+    "eski_fiyat": null,
+    "fiyat": 299.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Kahve Dünyası",
+    "miktar": "200 g",
+    "sayfa": null,
+    "urun": "Nello Bütün Fındıklı Sütlü Çikolata"
+   },
+   {
+    "cesit": "Fındıklı Krema Dolgulu",
+    "eski_fiyat": null,
+    "fiyat": 249.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şölen",
+    "miktar": "164 g",
+    "sayfa": null,
+    "urun": "Mojee Fındıklı Krema Dolgulu Sütlü Çikolata"
+   },
+   {
+    "aciklama": "Sütlü, Bitter, Antep Fıstıklı, Latteli",
+    "cesit": "Sütlü, Bitter, Antep Fıstıklı, Latteli",
+    "eski_fiyat": null,
+    "fiyat": 289.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Kahve Dünyası",
+    "miktar": "250 g",
+    "sayfa": null,
+    "urun": "Lavi Çikolata"
+   }
+  ]
  },
  "18098601188269788": {
   "bas": "2026-12-16",
@@ -3464,6 +3890,17 @@
    }
   ]
  },
+ "18107769656386293": {
+  "baslik": "Old Spice Captain Stick Deodorant, parfüm kalitesindeki kalıcı kokusu ve 48 saat ferahlık sunan form",
+  "hesap": "gratistr",
+  "id": "18107769656386293",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQUyoeQa1F/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "18108846665020519": {
   "bas": "2026-12-17",
   "baslik": "Aldın Aldın! | Aldın Aldın ürünleri 17 Aralık’tan itibaren A101’lerde ve A101 Kapıda’da!",
@@ -3656,6 +4093,56 @@
    }
   ]
  },
+ "18111562328526974": {
+  "bas": "2026-12-22",
+  "baslik": "Haftanın fırsatları Hakmar Express’te! 🛒",
+  "bit": "2026-12-28",
+  "bitis_tahmini": false,
+  "hesap": "hakmarexpress",
+  "id": "18111562328526974",
+  "kod": "k",
+  "magaza": "Hakmar Express",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQUzbyCfqx/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "aciklama": "Markalar bölgelere göre değişiklik göstermektedir.",
+    "cesit": "Yumuşak / Natürel Sızma",
+    "eski_fiyat": 359.0,
+    "fiyat": 259.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Komili / Kristal",
+    "miktar": "1 L",
+    "sayfa": null,
+    "urun": "Zeytinyağı Sızma / Natürel Sızma"
+   },
+   {
+    "cesit": "Riviera",
+    "eski_fiyat": 279.0,
+    "fiyat": 219.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Komili",
+    "miktar": "1 L",
+    "sayfa": null,
+    "urun": "Zeytinyağı Riviera Yemeklik"
+   },
+   {
+    "cesit": "Fermente",
+    "eski_fiyat": 379.0,
+    "fiyat": 299.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Beşler",
+    "miktar": "400 g",
+    "sayfa": null,
+    "urun": "Dana Kasap Sucuk Fermente"
+   }
+  ]
+ },
  "18111629771324118": {
   "bas": "2026-12-16",
   "baslik": "Kahve keyfiniz yarım kalmasın! ",
@@ -3685,6 +4172,57 @@
   "sayfa": "https://www.instagram.com/reel/DhLLM3rxChW/",
   "tarih": "2026-12-20",
   "urunler": []
+ },
+ "18112113080200716": {
+  "bas": "2026-12-06",
+  "baslik": "6 Aralık’tan itibaren mağazalarımızda.",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18112113080200716",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQJPc8JZCH/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "aciklama": "Led Rengi: Beyaz • 19,5x10x29 cm",
+    "cesit": "Ayı",
+    "eski_fiyat": null,
+    "fiyat": 999.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "DECOLOVE",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Dekoratif Figürlü Işık"
+   },
+   {
+    "aciklama": "LED Sonsuz Ayna Özellikli • Kablo Uzunluk: 200cm",
+    "eski_fiyat": null,
+    "fiyat": 699.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "DECOLOVE",
+    "miktar": "1 Adet",
+    "sayfa": null,
+    "urun": "Dekoratif Figürlü LED Işık"
+   },
+   {
+    "aciklama": "Led Rengi: Sıcak Sarı • Uzunluk: 200 cm",
+    "adet": 10,
+    "eski_fiyat": null,
+    "fiyat": 599.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "DECOLOVE",
+    "miktar": "1 Adet",
+    "sayfa": null,
+    "urun": "Figürlü Led Işık Zinciri 10'lu"
+   }
+  ]
  },
  "18112360040372325": {
   "baslik": "Cilt temizliğinde ilk adım çok önemli! 🫧 ",
@@ -4512,6 +5050,21 @@
   "tarih": "2026-12-16",
   "urunler": []
  },
+ "18131220859902790": {
+  "bas": "2026-12-22",
+  "baslik": "Yeni yıl kombinlerine şık bir dokunuş eklemeye ne dersin? 🎀​",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18131220859902790",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQJ5j7DblO/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "18132841490307255": {
   "baslik": "Unfilter Beauty’nin ilk reklam filmi yayında! 💖🎬",
   "hesap": "watsonsturkiye",
@@ -4777,6 +5330,124 @@
   "tarih": "2026-12-21",
   "urunler": []
  },
+ "18142784953650387": {
+  "bas": "2026-12-07",
+  "baslik": "Wildfare Kuruyemiş Ürünlerinde Efsane Fiyatlarla Güzeliz! 💁‍♀️🥜🛍️ ​",
+  "bit": "2026-12-30",
+  "bitis_tahmini": false,
+  "hesap": "gratistr",
+  "id": "18142784953650387",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQT_WcFIUH/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "cesit": "Barbekü Aroması Soslu",
+    "eski_fiyat": 20.0,
+    "fiyat": 8.0,
+    "kategori": "Gıda",
+    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
+    "marka": "Wildfare",
+    "miktar": "30 gr",
+    "sayfa": null,
+    "urun": "Barbekü Aroması Soslu Kavrulmuş Mısır"
+   },
+   {
+    "cesit": "Tuzlu",
+    "eski_fiyat": 40.0,
+    "fiyat": 16.0,
+    "kategori": "Gıda",
+    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
+    "marka": "Wildfare",
+    "miktar": "40 gr",
+    "sayfa": null,
+    "urun": "Kavrulmuş Tuzlu Kabak Çekirdeği"
+   },
+   {
+    "eski_fiyat": 80.0,
+    "fiyat": 32.0,
+    "kategori": "Gıda",
+    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
+    "marka": "Wildfare",
+    "miktar": "40 gr",
+    "sayfa": null,
+    "urun": "Kavrulmuş Badem"
+   },
+   {
+    "cesit": "Sarı Leblebi",
+    "eski_fiyat": 30.0,
+    "fiyat": 12.0,
+    "kategori": "Gıda",
+    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
+    "marka": "Wildfare",
+    "miktar": "40 gr",
+    "sayfa": null,
+    "urun": "Kavrulmuş Sarı Leblebi"
+   },
+   {
+    "cesit": "Çiğ",
+    "eski_fiyat": 80.0,
+    "fiyat": 32.0,
+    "kategori": "Gıda",
+    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
+    "marka": "Wildfare",
+    "miktar": "40 gr",
+    "sayfa": null,
+    "urun": "Çiğ Karışık Kuruyemiş"
+   },
+   {
+    "cesit": "Kavrulmuş",
+    "eski_fiyat": 110.0,
+    "fiyat": 44.0,
+    "kategori": "Gıda",
+    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
+    "marka": "Wildfare",
+    "miktar": "40 gr",
+    "sayfa": null,
+    "urun": "Kavrulmuş Fındık"
+   },
+   {
+    "cesit": "Kavrulmuş",
+    "eski_fiyat": 150.0,
+    "fiyat": 60.0,
+    "kategori": "Gıda",
+    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
+    "marka": "Wildfare",
+    "miktar": "40 gr",
+    "sayfa": null,
+    "urun": "Kavrulmuş Antep Fıstığı"
+   },
+   {
+    "cesit": "Kavrulmuş Karışık",
+    "eski_fiyat": 100.0,
+    "fiyat": 40.0,
+    "kategori": "Gıda",
+    "kosul": "Gold ve Platinum Gratis Kartlılara Özel",
+    "marka": "Wildfare",
+    "miktar": "40 gr",
+    "sayfa": null,
+    "urun": "Kavrulmuş Karışık Kuruyemiş"
+   }
+  ]
+ },
+ "18142852333634274": {
+  "bas": "2026-12-22",
+  "baslik": "Renklerin en tatlı hali makyaj çantanda! 💕 ​",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18142852333634274",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQTkn7lD1x/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "18143320208491547": {
   "bas": "2026-12-20",
   "baslik": "Usta şeflerin imza lezzetlerindeki o gizli detayı açıklıyoruz! Detaylarda saklı etkili ipuçları için",
@@ -4832,6 +5503,83 @@
   "sayfa": "https://www.instagram.com/p/DhNmqTZpBJJ/",
   "tarih": "2026-12-21",
   "urunler": []
+ },
+ "18145609687628482": {
+  "bas": "2026-12-23",
+  "baslik": "#Morfose ürün alışverişinizi ister ŞOK’tan ister Cepte ŞOK’tan yapın, her alışverişte paranızı artır",
+  "bit": "2026-12-29",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "18145609687628482",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQLzUooTZ_/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "aciklama": "Haftanın Ürünü",
+    "cesit": "Ultra Strong",
+    "eski_fiyat": 290.0,
+    "fiyat": 179.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "",
+    "marka": "Morfose",
+    "miktar": "250 ml",
+    "sayfa": null,
+    "urun": "Saç Spreyi"
+   }
+  ]
+ },
+ "18147222916715338": {
+  "bas": "2026-12-22",
+  "baslik": "Dana kıyma 829,95 TL/KG, dana kuşbaşı 899,95 TL/KG, dana döş sarma 859,95 TL/KG, dana biftek 989,95 ",
+  "bit": "2026-12-28",
+  "bitis_tahmini": false,
+  "hesap": "carrefoursa",
+  "id": "18147222916715338",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQKZrTwetc/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "aciklama": "Stok: 200.000 Kg",
+    "eski_fiyat": null,
+    "fiyat": 829.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "CarrefourSA",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Dana Kıyma"
+   },
+   {
+    "aciklama": "Stok: 200.000 Kg",
+    "eski_fiyat": null,
+    "fiyat": 899.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "CarrefourSA",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Dana Kuşbaşı"
+   },
+   {
+    "aciklama": "Stok: 200.000 Kg",
+    "eski_fiyat": 899.9,
+    "fiyat": 859.9,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "CarrefourSA",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Dana Döş Sarma"
+   }
+  ]
  },
  "18147778468623328": {
   "bas": "2026-12-20",
@@ -5390,6 +6138,17 @@
    }
   ]
  },
+ "18175039597475653": {
+  "baslik": "Bir miyav uzağında. 😺 Mamasından en sevdiği oyuncağa, patili dostunun favorileri A101 Pati’de. 🐾",
+  "hesap": "a101iletisim",
+  "id": "18175039597475653",
+  "kod": "a",
+  "magaza": "A101",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQAdWyIl-g/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "18175310026478319": {
   "bas": "2026-12-17",
   "baslik": "Teddy / Paws Çoraplı Kupa Seti 339 TL, Fırın Kabı Çeşitleri 399 TL, Royal Red Bardak Seti 4’lü 499 T",
@@ -5498,6 +6257,61 @@
   "sayfa": "https://www.instagram.com/p/DhIjd7YD8VH/",
   "tarih": "2026-12-19",
   "urunler": []
+ },
+ "18192109192418364": {
+  "bas": "2026-12-06",
+  "baslik": "6 Aralık’tan itibaren mağazalarımızda.",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18192109192418364",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQJKvrHsAk/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "aciklama": "8 farklı ışık modu",
+    "adet": 50,
+    "cesit": "50 Led",
+    "eski_fiyat": null,
+    "fiyat": 599.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "House Pratik",
+    "miktar": "10 Metre",
+    "sayfa": null,
+    "urun": "Renkli Led Işık Zinciri"
+   },
+   {
+    "aciklama": "8 aydınlatma modu, USB bağlantı",
+    "adet": 12,
+    "cesit": "12 Led Küre",
+    "eski_fiyat": null,
+    "fiyat": 599.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "House Pratik",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Led Işık Zinciri"
+   },
+   {
+    "aciklama": "150 LED, 3xAA 1.5V Pil ile çalışır",
+    "adet": 150,
+    "cesit": "Sıcak Sarı",
+    "eski_fiyat": null,
+    "fiyat": 399.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Decolove",
+    "miktar": "210 cm",
+    "sayfa": null,
+    "urun": "Havai Fişek Dekoratif Işık Şeridi"
+   }
+  ]
  },
  "18212941282325821": {
   "bas": "2026-12-16",
@@ -5640,6 +6454,21 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhNv4PqoWRY/",
   "tarih": "2026-12-21",
+  "urunler": []
+ },
+ "18363994063169786": {
+  "bas": "2026-12-22",
+  "baslik": "FİLE öneriyor 👉🏻Düdüklü tencerede lokum gibi dana gerdan işte böyle yapılıyor👩🏻‍🍳",
+  "bit": "2026-12-29",
+  "bitis_tahmini": true,
+  "hesap": "filemarketleri",
+  "id": "18363994063169786",
+  "kod": "f",
+  "magaza": "File",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhQOxywBy6Z/",
+  "tarih": "2026-12-22",
   "urunler": []
  },
  "18364142881168886": {
@@ -5914,6 +6743,21 @@
   "tarih": "2026-12-20",
   "urunler": []
  },
+ "18402826699164524": {
+  "bas": "2026-11-26",
+  "baslik": "URBAN CARE Markalı Ürünlerde 2 Ürün Alımına URBAN CARE Bez Çanta HEDİYE! 💁‍♀️🛍️ ",
+  "bit": "2026-12-31",
+  "bitis_tahmini": false,
+  "hesap": "gratistr",
+  "id": "18402826699164524",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQFhSXFO8G/",
+  "tarih": "2026-12-22",
+  "urunler": []
+ },
  "18420621601090869": {
   "bas": "2026-12-20",
   "baslik": "Zarif bir dokunuşla güzelliğini tamamlayacak, özel anlarına eşlik edecek bir kokuya ne dersin? 🌹​",
@@ -6081,6 +6925,166 @@
   "sayfa": "https://www.instagram.com/reel/DhKxP1KIKF_/",
   "tarih": "2026-12-20",
   "urunler": []
+ },
+ "18658808812009887": {
+  "bas": "2026-12-22",
+  "baslik": "SALI–ÇARŞAMBA FIRSATLARI HALKMAR’DA! 🛒",
+  "bit": "2026-12-23",
+  "bitis_tahmini": false,
+  "hesap": "duzcehalkmar",
+  "id": "18658808812009887",
+  "kod": "h",
+  "magaza": "Halkmar",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhQOlabBsOp/",
+  "tarih": "2026-12-22",
+  "urunler": [
+   {
+    "eski_fiyat": 139.99,
+    "fiyat": 119.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Bütün Tavuk"
+   },
+   {
+    "eski_fiyat": 124.99,
+    "fiyat": 99.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Baget"
+   },
+   {
+    "eski_fiyat": 214.99,
+    "fiyat": 129.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Pirzola"
+   },
+   {
+    "eski_fiyat": 199.99,
+    "fiyat": 124.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "İncik Sarma"
+   },
+   {
+    "eski_fiyat": 309.99,
+    "fiyat": 239.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "But Izgara"
+   },
+   {
+    "eski_fiyat": 144.99,
+    "fiyat": 99.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Kelebek"
+   },
+   {
+    "cesit": "Finike",
+    "eski_fiyat": 59.99,
+    "fiyat": 44.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Portakal"
+   },
+   {
+    "eski_fiyat": 89.99,
+    "fiyat": 59.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Ispanak"
+   },
+   {
+    "cesit": "Kırmızı",
+    "eski_fiyat": 89.99,
+    "fiyat": 69.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Elma"
+   },
+   {
+    "eski_fiyat": 59.99,
+    "fiyat": 49.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Ayva"
+   },
+   {
+    "cesit": "Golden",
+    "eski_fiyat": 89.99,
+    "fiyat": 69.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Elma"
+   },
+   {
+    "eski_fiyat": 34.99,
+    "fiyat": 29.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Limon"
+   },
+   {
+    "eski_fiyat": 79.99,
+    "fiyat": 59.99,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Pırasa"
+   },
+   {
+    "cesit": "File",
+    "eski_fiyat": 24.95,
+    "fiyat": 14.95,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Limon"
+   }
+  ]
  },
  "18662314204009574": {
   "bas": "2026-12-22",
