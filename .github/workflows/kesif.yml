@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python toplayici/kesif.py "${{ github.event.inputs.siteler }}" "${{ github.event.inputs.ara }}"
-        if: ${{ !startsWith(github.event.inputs.siteler, 'http') && !startsWith(github.event.inputs.siteler, 'z:') && !startsWith(github.event.inputs.siteler, 'pdf:') && github.event.inputs.siteler != 'gemini' && !startsWith(github.event.inputs.siteler, 'instagram') }}
+        if: ${{ !startsWith(github.event.inputs.siteler, 'http') && !startsWith(github.event.inputs.siteler, 'z:') && !startsWith(github.event.inputs.siteler, 'pdf:') && !startsWith(github.event.inputs.siteler, 'akakce:') && github.event.inputs.siteler != 'gemini' && !startsWith(github.event.inputs.siteler, 'instagram') }}
       - run: python toplayici/kesif2.py "${{ github.event.inputs.siteler }}" "${{ github.event.inputs.ara }}"
         if: ${{ startsWith(github.event.inputs.siteler, 'http') }}
       - run: python toplayici/kesif3.py "${{ github.event.inputs.siteler }}" | cut -c1-3000
@@ -47,3 +47,7 @@ jobs:
           IG_GIRDI: ${{ github.event.inputs.siteler }}
           IG_ERISIM_ANAHTARI: ${{ secrets.IG_ERISIM_ANAHTARI }}
           IG_HESAP_ID: ${{ secrets.IG_HESAP_ID }}
+      - run: python toplayici/kesif_akakce.py "${SITELER#akakce:}"
+        if: ${{ startsWith(github.event.inputs.siteler, 'akakce:') }}
+        env:
+          SITELER: ${{ github.event.inputs.siteler }}
