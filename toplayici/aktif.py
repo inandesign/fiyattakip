@@ -5,6 +5,7 @@ veri/katalog-aktif.json'a yazar:
   - okatalog.com brosurleri (veri/katalog.json, sehre gore)
   - BIM aktuel urunleri (fiyatlar.json bim_aktuel; BIM sitesi okunamazsa onceki turdakiler korunur)
   - Instagram paylasimlarindan okunan firsatlar (veri/sosyal.json)
+  - Tarim Kredi kampanya sayfasi ve akakce brosurleri (topla.py brosur_siteleri_topla; "ekler")
 Suresi biten ya da kaynaktan kalkan katalog bu dosyadan silinir, ama fiyat gecmisi kaybolmasin diye
 once veri/katalog-arsiv/YYYY-MM.json'a (bittigi aya gore) tasinir. Arsiv dosyalari ay bitince degismez.
 """
@@ -12,7 +13,7 @@ import json, os, re
 from datetime import datetime, timedelta
 
 SURUM = 1
-ALANLAR = ("kod", "magaza", "baslik", "bas", "bit", "sayfa", "pdf")
+ALANLAR = ("kod", "magaza", "baslik", "bas", "bit", "sayfa", "pdf", "okundu")
 URUN_ALANLARI = ("marka", "urun", "miktar", "fiyat", "eski_fiyat", "kosul", "sayfa", "url", "cesit", "adet", "kategori", "aciklama")  # sayfa: brosur sayfa no, url: urun sayfasi
 BIM_GUN = 7  # tek gunluk BIM aktueli (bitis yazmaz, "stoklarla sinirli") bu kadar gun aktif sayilir
 
@@ -57,8 +58,26 @@ def _gecerli(k, bugun):
     return bool(k.get("kod") and k["urunler"] and (not k.get("bit") or k["bit"] >= bugun))
 
 
-def aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, onceki=None):
-    """Aktif katalog listesini dondurur. onceki: bir onceki katalog-aktif.json (BIM okunamazsa korunur)."""
+def _kelimeler(o):
+    t = f"{o.get('marka') or ''} {o.get('urun') or ''}".replace("İ", "i").replace("I", "ı").lower()
+    return {w for w in re.findall(r"\w{3,}", t) if w not in ("çeşitleri", "çeşit")}
+
+
+def tekrarlari_at(kataloglar, kod, asil):
+    """Ayni kampanya hem marketin kendi sitesinden (asil) hem brosur resminden okunduysa, resimden gelen
+    kopya urunler (ayni fiyat + adin en az yarisi ayni) atilir; yalniz brosurde olanlar kalir."""
+    site = [(o["fiyat"], _kelimeler(o)) for k in kataloglar if k["kaynak"] == asil for o in k["urunler"]]
+    if not site:
+        return
+    for k in kataloglar:
+        if k.get("kod") == kod and k["kaynak"] == "okatalog.com":
+            k["urunler"] = [o for o in k["urunler"] if not any(
+                abs(f - o["fiyat"]) < 0.01 and 2 * len(_kelimeler(o) & w) >= len(_kelimeler(o)) for f, w in site)]
+
+
+def aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, onceki=None, ekler=None):
+    """Aktif katalog listesini dondurur. onceki: bir onceki katalog-aktif.json (BIM okunamazsa korunur).
+    ekler: {kaynak: [katalog kayitlari]}; bir kaynak None ise bu tur okunamadi, onceki kayitlari korunur."""
     out = []
     for sehir, onb in (katalog_onb or {}).items():
         for pid, v in onb.items():
@@ -77,12 +96,18 @@ def aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, oncek
     for pid, v in (sosyal_onb or {}).items():
         ek = {"hesap": v.get("hesap"), "bitis_tahmini": True} if v.get("bitis_tahmini") else {"hesap": v.get("hesap")}
         out.append(_kayit(f"instagram:{pid}", "instagram.com", yerel.get(v.get("hesap")), v, ek))
+    for kaynak, liste in (ekler or {}).items():
+        if liste is None:
+            out += [k for k in (onceki or {}).get("kataloglar", []) if k.get("kaynak") == kaynak]
+        else:
+            out += [_kayit(v["id"], kaynak, v.get("sehir"), v) for v in liste]
+    tekrarlari_at(out, "t", "tkkoop.com.tr")
     out = [k for k in out if _gecerli(k, bugun)]
     out.sort(key=lambda k: (k.get("sehir") or "", k.get("bit") or "9999", k.get("magaza") or "", k["id"]))
     return out
 
 
-def aktif_yaz(kok, katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, zaman):
+def aktif_yaz(kok, katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, zaman, ekler=None):
     """veri/katalog-aktif.json'u yazar; aktiften dusen kataloglari aylik arsive tasir. (aktif, arsive_giden) sayisi."""
     yol = os.path.join(kok, "veri", "katalog-aktif.json")
     try:
@@ -90,7 +115,7 @@ def aktif_yaz(kok, katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, zaman):
             onceki = json.load(f)
     except (OSError, ValueError):
         onceki = {}
-    aktif = aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, onceki)
+    aktif = aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, onceki, ekler)
     simdiki = {k["id"] for k in aktif}
     dusen = [k for k in onceki.get("kataloglar", []) if k.get("id") not in simdiki]
     aylar = {}
