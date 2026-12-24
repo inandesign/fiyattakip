@@ -21,7 +21,7 @@ SLUG_KODU = {"a101": "a", "bim": "b", "sok": "s", "migros": "m", "carrefoursa": 
              "tarim-kredi-market": "t", "hakmar": "k", "hakmar-express": "k", "halkmar": "h", "duzpas-hipermarket": "d",
              "yunus-market": "y", "file-market": "f", "bizim-toptan": "bt", "makbul": "mb", "zirhli-toptan": "zg",
              "zirhli-gross": "zg", "sec-market": "sc", "gratis": "g", "watsons": "w", "rossmann": "r",
-             "anil-hipermarket": "n", "ozdilek": "o"}
+             "anil-hipermarket": "n", "ozdilek": "o", "eve-kozmetik": "ev"}
 
 TALIMAT = """Bu bir Türk market broşürü (indirim kataloğu). Broşürdeki HER ürünü fiyatıyla birlikte çıkar.
 Yalnız JSON dizi döndür. Her öğe:

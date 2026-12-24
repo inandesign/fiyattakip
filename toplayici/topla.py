@@ -29,6 +29,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import katalog  # noqa: E402
 import sosyal  # noqa: E402
 import aktif  # noqa: E402
+import brosur_siteleri as bs  # noqa: E402
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = timezone(timedelta(hours=3))
@@ -562,7 +563,8 @@ MAGAZA_SITELERI = {
 # A101 ("Just a moment" JS sinavi) ve CarrefourSA ("Sorry, you have been blocked") Cloudflare ile sunucu
 # istemcilerini engelliyor (robots.txt A101'de urun sayfalarina izin veriyor); Watsons 403. Engel asilmaya
 # calisilmaz. BIM'in online magazasi yok, yalniz aktuel urunler sayfasi var (bim_aktuel). Tarim Kredi'nin
-# sitesi (tkkoop.com.tr) fiyat yayimlamiyor. Bunlar icin brosur, Instagram ve destekleyici Market Fiyati.
+# sitesinde yalniz haftalik kampanya sayfasi fiyatli (brosur_siteleri_topla). Bunlar icin brosur, Instagram ve
+# destekleyici Market Fiyati.
 MARKET_ALANI = {"a": "a101.com.tr", "b": "bim.com.tr", "s": "sokmarket.com.tr", "m": "migros.com.tr",
                 "c": "carrefoursa.com", "t": "tarimkredi.org.tr", "k": "hakmarexpress.com.tr",
                 "g": "gratis.com", "r": "rossmann.com.tr", "o": "ozdilekteyim.com",
@@ -1057,6 +1059,161 @@ def duydum_topla(urunler, cikti, durum, simdi, zaman):
     print(f"duydum: {len(onb)} geçerli katalog, {len(yeni)} takip edilen ürünle eşleşti", flush=True)
 
 
+# ---------------- Tarim Kredi kampanya sayfasi + akakce brosurleri ----------------
+# Ikisi de urun adini ve fiyati yazi olarak yayimliyor (robots.txt izinli); Gemini gerekmez. akakce yalniz baska
+# kaynaktan okunamayan marketler icin (sehirler.json "akakce_brosur"). Sonuc {kaynak: [katalog]} olarak doner ve
+# veri/katalog-aktif.json'a yazilir; None = bu tur okunamadi, onceki kayitlar korunur.
+AK_BROSUR_BEKLE = float(os.environ.get("AK_BROSUR_BEKLE", "15"))
+AK_BROSUR_EN_COK = int(os.environ.get("AK_BROSUR_EN_COK", "15"))  # bir turda acilacak en cok brosur sayfasi
+AK_BROSUR_YENILE = 2  # gun: brosure sonradan urun eklenebildigi icin bu kadar gunde bir yeniden okunur
+
+
+def tkkoop_kataloglari(sozluk, onceki_kataloglar, simdi, zaman, d):
+    ana = istek(bs.TKKOOP, json_mu=False, bekle_hatada=10, deneme=2)
+    # Adreste ondalik ayraci kaybolan miktarlar urun sayfasindan bir kez okunur, sonraki turlarda onceki kayittan gelir
+    bilinen = {o["url"]: o.get("miktar") for k in onceki_kataloglar if k.get("kaynak") == "tkkoop.com.tr"
+               for o in k.get("urunler", []) if o.get("url") and o.get("miktar")}
+    liste = []
+    for adres in bs.tkkoop_kampanyalar(ana):
+        time.sleep(SITE_BEKLE)
+        html = istek(adres, json_mu=False, bekle_hatada=10, deneme=2)
+        baslik = bs.tkkoop_baslik(html)
+        bas, bit = bim_tarihleri(baslik, simdi)
+        urunler = bs.tkkoop_urunleri(html, sozluk, tr_baslik)
+        for o in urunler:
+            if o.pop("miktar_kesin"):
+                continue
+            o["miktar"] = bilinen.get(o["url"], "")
+            if not o["miktar"]:
+                time.sleep(SITE_BEKLE)
+                try:
+                    o["miktar"] = bs.tkkoop_sayfa_miktari(istek(o["url"], json_mu=False, bekle_hatada=5, deneme=1))
+                except Exception as e:
+                    d["hatalar"].append(f"{o['url']}: {e}"[:200])
+        print(f"Tarım Kredi {baslik}: {len(urunler)} ürün ({bas} - {bit})", flush=True)
+        if urunler:
+            liste.append({"id": "tkkoop:" + adres.rsplit("/", 1)[-1] + ":" + (bas or ""), "kod": "t", "magaza": "Tarım Kredi Koop",
+                          "baslik": baslik, "bas": bas, "bit": bit, "sayfa": adres, "pdf": None, "okundu": zaman, "urunler": urunler})
+    if not liste:
+        raise RuntimeError("kampanya sayfasında fiyatlı ürün bulunamadı (sayfa yapısı değişmiş olabilir)")
+    return liste
+
+
+def akakce_brosurleri(sozluk, sehirler, onceki_kataloglar, simdi, zaman, d):
+    onceki = {}
+    for k in onceki_kataloglar:
+        if k.get("kaynak") == "akakce.com":
+            onceki.setdefault(k["id"].split(":")[1], k)
+    bugun, sinir = simdi.strftime("%Y-%m-%d"), (simdi - timedelta(days=AK_BROSUR_YENILE)).strftime("%Y-%m-%dT%H:%M")
+    hedef = {}  # market -> sehirler (ayni market iki sehirde istense de bir kez okunur)
+    for sehir in sehirler:
+        for m in sehir.get("akakce_brosur", []):
+            hedef.setdefault(m, []).append(sehir["ad"])
+    liste, acilan, engel = [], 0, False
+
+    def ekle(kayit, bid, market):
+        for ad in hedef[market]:
+            liste.append(dict(kayit, id=f"akakce:{bid}:{ad}", sehir=ad))
+
+    def oku_sayfa(adres):
+        time.sleep(AK_BROSUR_BEKLE)
+        return istek(adres, json_mu=False, bekle_hatada=30, deneme=1)
+
+    for market in hedef:
+        kod, magaza = bs.AKAKCE_MARKET[market]
+        eskiler = {b: k for b, k in onceki.items() if k.get("kod") == kod}
+        brosurler = None
+        if not engel:
+            try:
+                brosurler = bs.akakce_listesi(oku_sayfa(f"{bs.AKAKCE}/brosurler/{market}"), market)
+            except Exception as e:
+                engel = "403" in str(e) or "429" in str(e)
+                d["hata"] += 1
+                d["hatalar"].append(f"{market}: {e}"[:200])
+        if brosurler is None:  # liste okunamadi: bu marketin onceki brosurleri kalsin
+            for bid, k in eskiler.items():
+                ekle(k, bid, market)
+            continue
+        for b in brosurler:
+            if (b["bit"] and b["bit"] < bugun) or b["baslik"].startswith("5M"):  # 5M Migros yalniz buyuk magazalar
+                continue
+            eski, urunler, okundu = eskiler.get(b["id"]), None, zaman
+            if eski and (eski.get("okundu") or "") > sinir:
+                urunler, okundu = eski["urunler"], eski["okundu"]
+            elif not engel and acilan < AK_BROSUR_EN_COK:
+                acilan += 1
+                try:
+                    urunler = bs.akakce_urunleri(oku_sayfa(b["sayfa"]), sozluk)
+                    if urunler is None:
+                        raise RuntimeError("broşür verisi bulunamadı (sayfa yapısı değişmiş olabilir)")
+                    print(f"akakçe {magaza} {b['baslik']} ({b['bas']} - {b['bit']}): {len(urunler)} ürün", flush=True)
+                except Exception as e:
+                    engel = "403" in str(e) or "429" in str(e)
+                    d["hata"] += 1
+                    d["hatalar"].append(f"{b['id']}: {e}"[:200])
+            if urunler is None and eski:
+                urunler, okundu = eski["urunler"], eski.get("okundu")
+            if urunler:
+                ekle({"kod": kod, "magaza": magaza, "baslik": b["baslik"], "bas": b["bas"], "bit": b["bit"],
+                      "sayfa": b["sayfa"], "pdf": None, "okundu": okundu, "urunler": urunler}, b["id"], market)
+    if engel:
+        print("akakçe engeli/hız sınırı: kalan broşürler sonraki tura bırakıldı", flush=True)
+    return liste
+
+
+def brosur_siteleri_topla(urunler, cikti, durum, sehirler, simdi, zaman):
+    onceki = oku(os.path.join(KOK, "veri", "katalog-aktif.json"), {}).get("kataloglar", [])
+    markalar = [u.get("marka") for u in urunler]
+    for s in oku(os.path.join(KOK, "veri", "katalog.json"), {}).values():
+        markalar += [o.get("marka") for v in s.values() for o in v.get("urunler") or []]
+    sozluk = bs.marka_sozlugu(filter(None, markalar))
+    ekler, bugun = {}, simdi.strftime("%Y-%m-%d")
+
+    def olcek(u, p, fiyat):
+        bizim = miktar(u.get("boyut", ""))
+        if p[1] and p[2] and bizim and p[2][1]:
+            return fiyat * bizim[1] / p[2][1]
+        return None
+
+    kaynaklar = [
+        ("tkkoop.com.tr", "TKKOOP", lambda d: tkkoop_kataloglari(sozluk, onceki, simdi, zaman, d),
+         "Tarım Kredi kampanyası", "tkkoop.com.tr kampanya sayfasından okundu"),
+        ("akakce.com", "AKAKCE_BROSUR", lambda d: akakce_brosurleri(sozluk, sehirler, onceki, simdi, zaman, d),
+         "Broşür fiyatı", "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et")]
+    for kaynak, anahtar, topla_fn, etiket, dogrulama in kaynaklar:
+        ekler[kaynak] = None
+        if os.environ.get(anahtar, "1") != "1":
+            continue
+        d = durum["akakce_brosur" if kaynak == "akakce.com" else kaynak] = {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}
+        try:
+            liste = ekler[kaynak] = topla_fn(d)
+        except Exception as e:
+            d["hata"] += 1
+            d["hatalar"].append(str(e)[:200])
+            print(f"{kaynak} okunamadi: {e}"[:200], flush=True)
+            liste = [k for k in onceki if k.get("kaynak") == kaynak]
+        eslesen = 0
+        liste = [{"pdf": None, **k} for k in liste]  # onceki dosyadan gelen kayitlarda bos alanlar yazili degil
+        for sehir in {k.get("sehir") for k in liste}:
+            def normal(uid, kod, ad=sehir or "Düzce"):
+                for kay in ((cikti["sehirler"].get(ad) or {}).get(uid), cikti["site"].get(uid), cikti["online"].get(uid)):
+                    if kay and kod in kay and not kay[kod].get("farkli_boyut"):
+                        return kay[kod].get("fiyat")
+                return None
+
+            gelecek = []
+            yeni = katalog.katalog_firsatlari({k["id"]: k for k in liste if k.get("sehir") == sehir}, urunler, puanla, olcek, bugun,
+                                              zaman, normal, kaynak=kaynak, etiket=etiket, dogrulama=dogrulama, yaklasan=gelecek)
+            for f in yeni + gelecek:
+                f["sehir"] = sehir
+            cikti["firsatlar"] += yeni
+            cikti.setdefault("yaklasan", []).extend(gelecek)
+            eslesen += len(yeni)
+        d["basarili"] += len({f["urun"] for f in cikti["firsatlar"] if f["kaynak"] == kaynak})
+        print(f"{kaynak}: {len(liste)} katalog, {sum(len(k['urunler']) for k in liste)} ürün, {eslesen} takip edilen ürünle eşleşti", flush=True)
+    return ekler
+
+
 # ---------------- ana akis ----------------
 
 def kismi_birlestir(onceki, yeni, idler):
@@ -1162,7 +1319,7 @@ def main():
     if kismi and not yalniz:
         urunler = [u for u in urunler if u["id"] in kismi]
         kismi = {u["id"] for u in urunler}
-        for k in ("KATALOG", "SOSYAL", "AKAKCE_WATSONS"):
+        for k in ("KATALOG", "SOSYAL", "AKAKCE_WATSONS", "AKAKCE_BROSUR"):
             os.environ.setdefault(k, "0")
         os.environ.setdefault("AKAKCE_ARAMA", "0")
         print(f"Kismi tur (uygulama istegi): {sorted(kismi)}", flush=True)
@@ -1279,6 +1436,7 @@ def main():
         bim_aktuel(urunler, cikti, durum, simdi, zaman)
     if os.environ.get("DUYDUM", "1") == "1":
         duydum_topla(urunler, cikti, durum, simdi, zaman)
+    brosur_ekleri = brosur_siteleri_topla(urunler, cikti, durum, sehirler, simdi, zaman)
 
     # Watsons: sitesi otomatik istemcilere 403 veriyor. Fiyati akakce urun sayfasindaki "Piyasa fiyatlari"
     # listesinin yalniz Watsons satirindan alinir (sayfa adi bizim urunle birebir uymali). Ayni sayfadaki
@@ -1371,6 +1529,9 @@ def main():
             for f in yeni + gelecek:
                 f["sehir"] = sehir["ad"]
             cikti.setdefault("yaklasan", []).extend(gelecek)
+            # Tarim Kredi kampanyasi kendi sitesinden okunduysa ayni urunun resimden okunan kopyasi yazilmaz
+            tk_site = {f["urun"] for f in cikti["firsatlar"] if f["kaynak"] == "tkkoop.com.tr"}
+            yeni = [f for f in yeni if not (f["market"] == "t" and f["urun"] in tk_site)]
             cikti["firsatlar"] += yeni
             cikti.setdefault("kataloglar", {})[sehir["ad"]] = [
                 {k: v.get(k) for k in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "pdf", "okundu")} | {"urun_sayisi": len(v.get("urunler") or [])}
@@ -1519,7 +1680,7 @@ def main():
     try:
         n_aktif, n_dusen = aktif.aktif_yaz(KOK, katalog_onb, cikti.get("bim_aktuel"), sosyal_onb,
                                            oku(os.path.join(KOK, "sosyal.json"), {}).get("hesaplar", []),
-                                           simdi.strftime("%Y-%m-%d"), zaman)
+                                           simdi.strftime("%Y-%m-%d"), zaman, brosur_ekleri)
         print(f"Aktif katalog: {n_aktif} katalog, {n_dusen} katalog arsive tasindi", flush=True)
     except Exception as e:  # aktif dosya yazilamasa da fiyatlar kaydedilsin
         print(f"Aktif katalog yazilamadi: {e}", file=sys.stderr)
