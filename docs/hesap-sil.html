@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akıllı Sepet: Hesap ve veri silme</title><link rel="stylesheet" href="stil.css"></head>
+<body><header><a href="./">Akıllı Sepet</a></header><main>
+<h1>Akıllı Sepet hesabını sil</h1>
+<p>Bu sayfa, Akıllı Sepet (geliştirici: inandesign) uygulamasındaki sunucu hesabınızı uygulamayı yüklemeden silmenizi sağlar.</p>
+<h2>Ne silinir</h2>
+<ul>
+<li>Kullanıcı adınız ve şifre özetiniz</li>
+<li>Tüm açık oturumlarınız (giriş anahtarları)</li>
+</ul>
+<p>Silme hemen gerçekleşir ve geri alınamaz. Hiçbir hesap verisi saklanmaz. Sepet, stok ve sohbet verileriniz zaten yalnızca telefonunuzda tutulur; onları silmek için uygulamada <em>Kullanıcı menüsü &gt; Kullanıcıyı sil</em> seçeneğini kullanın ya da uygulamayı kaldırın.</p>
+<p>Uygulamanın içinden silmek için: <em>Kullanıcı menüsü &gt; Hesap &gt; Hesabımı sil</em>.</p>
+<form id="f">
+<label for="ad">Kullanıcı adı</label><input id="ad" autocomplete="username" required>
+<label for="sifre">Şifre</label><input id="sifre" type="password" autocomplete="current-password" required>
+<button id="b" type="submit">Hesabımı kalıcı olarak sil</button>
+<div id="s" class="s"></div>
+</form>
+<p class="t" style="margin-top:16px">Şifrenizi unuttuysanız <a href="https://github.com/inandesign/fiyattakip/issues">GitHub üzerinden</a> kullanıcı adınızla silme talebi bırakın; yönetici hesabı 7 gün içinde siler.</p>
+<script>
+const SUNUCU = 'https://akilli-sepet-tanima.inan-ersoy.workers.dev/hesap/sil';
+document.getElementById('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const b = document.getElementById('b'), s = document.getElementById('s');
+  if (!confirm('Hesabınız kalıcı olarak silinecek. Emin misiniz?')) return;
+  b.disabled = true; s.className = 's'; s.textContent = '';
+  try {
+    const r = await fetch(SUNUCU, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ad: document.getElementById('ad').value, sifre: document.getElementById('sifre').value }) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok) { s.className = 's ok'; s.textContent = 'Hesabınız silindi.'; document.getElementById('f').reset(); }
+    else { s.className = 's hata'; s.textContent = j.hata || ('Silinemedi (' + r.status + ')'); }
+  } catch (x) { s.className = 's hata'; s.textContent = 'Sunucuya ulaşılamadı. Daha sonra tekrar deneyin.'; }
+  b.disabled = false;
+});
+</script>
+</main></body></html>
