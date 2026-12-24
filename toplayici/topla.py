@@ -168,7 +168,7 @@ def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True, kabul=None):
             govde = json.dumps(veri).encode() if veri is not None else None
             r = urllib.request.Request(url, data=govde, headers={
                 "User-Agent": UA,
-                "Content-Type": "application/json",
+                **({"Content-Type": "application/json"} if govde else {}),  # govdesiz GET'te hatali baslik: tkkoop.com.tr reddediyor
                 "Accept": kabul or ("application/json" if json_mu else "text/html,application/xhtml+xml,*/*;q=0.8"),
                 "Accept-Language": "tr-TR,tr;q=0.9",
             })

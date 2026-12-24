@@ -13,6 +13,8 @@ Bu depo, Akıllı Sepet uygulaması için market fiyatlarını **her gün 08:00 
 Fiyat kaynakları:
 - **Market Fiyatı** (TÜBİTAK, marketfiyati.org.tr): A101, BİM, ŞOK, Migros, CarrefourSA, Tarım Kredi, Hakmar. Şehre yakın şubelerin fiyatı alınır.
 - **akakce.com** (isteğe bağlı): ürüne akakce sayfa adresi yazılırsa Gratis, Watsons, Rossmann, Trendyol, Hepsiburada, Amazon, n11 gibi satıcıların fiyatı da alınır. Siteyi yormamak için ürünler arası 45 saniye beklenir.
+- **tkkoop.com.tr haftalık kampanyalar**: Tarım Kredi Koop Market'in kendi kampanya sayfasındaki tüm ürünler. Fiyatlar yazı olduğu için yapay zekâ kotası harcamaz.
+- **akakce.com broşürleri**: başka kaynaktan okunamayan marketlerin broşür ürünleri. Hangi marketlerin okunacağı `sehirler.json` içinde şehrin `akakce_brosur` listesindedir (şu an Düzce: Migros, Yunus Market, File, Hakmar). Yeni broşür bir kez okunur, 2 günde bir tazelenir. Denemek için: Actions > **Kesif** > siteler = `brosur` (yalnız yazdırır, kaydetmez).
 
 ## Elle çalıştırmak (ilk deneme için)
 
