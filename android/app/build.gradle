@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Surum: Play'e her yuklemede versionCode artmali. Is akisi SURUM_KODU / SURUM_ADI ile gecersiz kilabilir.
+def surumKodu = (System.getenv('SURUM_KODU') ?: '100') as Integer
+def surumAdi = System.getenv('SURUM_ADI') ?: '1.0.0'
+
+android {
+    namespace 'com.akillisepet.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.akillisepet.app'
+        minSdk 24
+        targetSdk 36
+        versionCode surumKodu
+        versionName surumAdi
+    }
+
+    signingConfigs {
+        yukleme {
+            def ks = System.getenv('ANDROID_KEYSTORE_PATH')
+            if (ks) {
+                storeFile file(ks)
+                storePassword System.getenv('ANDROID_KEYSTORE_PASS')
+                keyAlias System.getenv('ANDROID_KEY_ALIAS') ?: 'akillisepet'
+                keyPassword System.getenv('ANDROID_KEY_PASS') ?: System.getenv('ANDROID_KEYSTORE_PASS')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (System.getenv('ANDROID_KEYSTORE_PATH')) signingConfig signingConfigs.yukleme
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+    }
+}

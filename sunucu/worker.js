@@ -576,6 +576,8 @@ async function canliAra(girdi, ctx) {
 //   POST /hesap/liste  (yonetici) -> {"hesaplar":[{"ad","id","rol","durum","olus","onay"}]}
 //   POST /hesap/karar  (yonetici) {"id","karar":"onayla"|"kapat"|"sil"} -> {"tamam":true}
 //   POST /hesap/cikis  -> jetonu siler
+//   POST /hesap/sil    {"ad","sifre"} -> hesabi ve tum oturumlarini kalici olarak siler (bekleyen hesaplar da).
+//        Uygulamadaki "Hesabimi sil" ve web'deki hesap silme sayfasi bunu kullanir (Google Play sarti).
 // Sifreler PBKDF2-SHA256 (100000 tur, rastgele tuz) ile saklanir; sifrenin kendisi hicbir yerde tutulmaz.
 // Anahtarlar: h:<ad kucuk harf> -> hesap, j:<jeton> -> {id, ad} (90 gun), d:<ad> -> yanlis deneme sayaci (15 dk).
 const JETON_GUN = 90, DENEME_SINIR = 8;
@@ -621,7 +623,7 @@ async function hesapIstegi(request, env, yol) {
   let g = {};
   try { g = await request.json(); } catch (e) { g = {}; }
 
-  if (yol === '/hesap/kayit' || yol === '/hesap/giris') {
+  if (yol === '/hesap/kayit' || yol === '/hesap/giris' || yol === '/hesap/sil') {
     const ad = hAd(g.ad), sifre = typeof g.sifre === 'string' ? g.sifre : '';
     if (!/^[\p{L}\p{N} ._-]{2,30}$/u.test(ad)) return hata('Kullanıcı adı 2-30 karakter olmalı (harf, rakam, boşluk, . _ -)', 400);
     if (sifre.length < 6 || sifre.length > 100) return hata('Şifre en az 6 karakter olmalı', 400);
@@ -639,7 +641,7 @@ async function hesapIstegi(request, env, yol) {
       return yanit({ durum: h.durum, rol: h.rol });
     }
 
-    // giris
+    // giris ve silme: once sifre dogrulanir
     const dk = 'd:' + anahtar.slice(2);
     const deneme = Number(await kv.get(dk)) || 0;
     if (deneme >= DENEME_SINIR) return hata('Çok fazla yanlış deneme. 15 dakika sonra tekrar dene.', 429);
@@ -647,6 +649,17 @@ async function hesapIstegi(request, env, yol) {
     if (!h || !esitMi(await sifreOzeti(sifre, h.tuz), h.ozet)) {
       await kv.put(dk, String(deneme + 1), { expirationTtl: 900 });
       return hata('Kullanıcı adı ya da şifre yanlış', 401);
+    }
+    if (yol === '/hesap/sil') {
+      await kv.delete(anahtar);
+      let cursor;
+      do {
+        const r = await kv.list({ prefix: 'j:', cursor });
+        for (const k of r.keys) { const j = await kv.get(k.name, 'json'); if (j && j.id === h.id) await kv.delete(k.name); }
+        cursor = r.list_complete ? null : r.cursor;
+      } while (cursor);
+      await kv.delete(dk);
+      return yanit({ tamam: true, silindi: h.ad });
     }
     if (h.durum !== 'aktif') return yanit({ hata: h.durum === 'bekliyor' ? 'Hesabın yönetici onayı bekliyor' : 'Hesabın kapatılmış', durum: h.durum }, 403);
     const jeton = rastgele(32);

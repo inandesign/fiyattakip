@@ -1,0 +1,72 @@
+# Akilli Sepet Android derlemesi: Play icin .aab, telefona dogrudan kurmak icin .apk.
+# Yalniz elle calisir (Actions > Android derle > Run workflow); kendiliginden derleme yapmaz.
+# Imza icin depo sirlari (Settings > Secrets and variables > Actions):
+#   ANDROID_KEYSTORE_B64  : akillisepet.jks dosyasinin base64 hali
+#   ANDROID_KEYSTORE_PASS : anahtar deposu sifresi
+# Sirlar yoksa imzasiz derlenir (Play kabul etmez, yalniz deneme icin).
+name: Android derle
+
+on:
+  workflow_dispatch:
+    inputs:
+      surum_kodu:
+        description: "versionCode (her Play yuklemesinde bir oncekinden buyuk olmali)"
+        required: true
+        default: "100"
+      surum_adi:
+        description: "versionName (orn. 1.0.0)"
+        required: true
+        default: "1.0.0"
+
+permissions:
+  contents: read
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.14.3"
+
+      - name: Web uygulamasini hazirla
+        run: bash android/hazirla.sh
+
+      - name: Imza anahtarini coz
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/yukleme.jks"
+            echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/yukleme.jks" >> "$GITHUB_ENV"
+          else
+            echo "::warning::ANDROID_KEYSTORE_B64 sirri yok; imzasiz derleniyor."
+          fi
+
+      - name: Derle (AAB + APK)
+        env:
+          ANDROID_KEYSTORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+          SURUM_KODU: ${{ inputs.surum_kodu }}
+          SURUM_ADI: ${{ inputs.surum_adi }}
+        run: gradle -p android --no-daemon bundleRelease assembleRelease
+
+      - name: Ciktilari topla
+        run: |
+          mkdir -p cikti
+          cp android/app/build/outputs/bundle/release/*.aab "cikti/akilli-sepet-${{ inputs.surum_adi }}.aab"
+          cp android/app/build/outputs/apk/release/*.apk "cikti/akilli-sepet-${{ inputs.surum_adi }}.apk"
+          ls -la cikti
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: akilli-sepet-${{ inputs.surum_adi }}
+          path: cikti/
+          retention-days: 30
