@@ -6,7 +6,7 @@ kataloglar silinir. Anahtar (GEMINI_API_KEY) GitHub Secrets'tan gelir; yoksa bu
 kaynak atlanir. Okunan fiyatlar "katalog resminden yapay zeka ile okundu" etiketiyle
 firsat olarak yazilir, kullanici brosurden dogrulayabilsin diye sayfa adresi eklenir.
 """
-import base64, html as htmlmod, json, os, re, time, urllib.request, urllib.error
+import base64, html as htmlmod, io, json, os, re, time, urllib.request, urllib.error
 from datetime import datetime
 
 OKATALOG = "https://www.okatalog.com"
@@ -15,6 +15,8 @@ GEMINI_ADRES = "https://generativelanguage.googleapis.com/v1beta/models/"
 MODELLER = [m for m in [os.environ.get("GEMINI_MODEL", "")] if m] + ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
 EN_COK_YENI = int(os.environ.get("KATALOG_EN_COK", "25"))  # bir turda okunacak en fazla yeni PDF
 EN_BUYUK_PDF = 18 * 1024 * 1024
+DILIM = 12  # uzun brosur Gemini'ye bu kadar sayfalik parcalarla gonderilir
+BROSUR_DAKIKA = 12  # bir brosure bir turda ayrilan en fazla sure; kalan sayfalar sonraki turda okunur
 
 # okatalog magaza adi (sayfa adresindeki) -> uygulamadaki market kodu
 SLUG_KODU = {"a101": "a", "bim": "b", "sok": "s", "migros": "m", "carrefoursa": "c", "carrefoursa-super": "c",
@@ -115,6 +117,7 @@ def urun_ekleri(o):
 
 
 GEMINI_SAYAC = {"cagri": 0}  # bu turda yapilan Gemini istegi (uygulamadaki saglik ekrani icin)
+SON_OKUMA = {"yarim": False}  # son Gemini cevabi yarida kesildi mi (yalniz yarim_olur=True iken)
 SON_NESNE = {}  # son Gemini cevabi nesneyse (or. gecerlilik tarihleri) burada kalir
 
 
@@ -125,8 +128,22 @@ class GeciciHata(RuntimeError):
 GECICI_KODLAR = (429, 500, 503)
 
 
-def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=(), zaman_asimi=180, deneme_sayisi=2):
-    """ekler: ek dosyalar [(mime, bayt)] (or. bir paylasimin diger resimleri)"""
+def _tam_nesneler(metin):
+    """Yarida kesilmis ya da bir yeri bozuk JSON dizisinden saglam {...} ogelerini cikarir."""
+    out = []
+    for parca in re.findall(r"\{[^{}]*\}", metin):
+        try:
+            out.append(json.loads(parca))
+        except ValueError:
+            continue
+    return out
+
+
+def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=(), zaman_asimi=180, deneme_sayisi=2,
+               yarim_olur=False, ilk_model=None):
+    """ekler: ek dosyalar [(mime, bayt)] (or. bir paylasimin diger resimleri)
+    yarim_olur: cevap yarida kesilirse saglam ogeler dondurulur ve SON_OKUMA["yarim"] True olur.
+    ilk_model: once bu model denenir (uzun brosurde az once cevap veren model)."""
     parcalar = [{"inline_data": {"mime_type": mime, "data": base64.b64encode(pdf_bayt).decode()}}]
     parcalar += [{"inline_data": {"mime_type": m, "data": base64.b64encode(b).decode()}} for m, b in ekler]
     govde = json.dumps({
@@ -134,7 +151,7 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
         "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
     }).encode()
     son, gecici = None, True
-    for model in MODELLER:
+    for model in sorted(MODELLER, key=lambda m: m != ilk_model):
         for deneme in range(deneme_sayisi):
             try:
                 GEMINI_SAYAC["cagri"] += 1
@@ -144,7 +161,14 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
                     cevap = json.loads(y.read().decode("utf-8"))
                 metin = "".join(p.get("text", "") for p in cevap["candidates"][0]["content"]["parts"])
                 metin = re.sub(r"^```(?:json)?|```$", "", metin.strip()).strip()
-                liste = json.loads(metin)
+                SON_OKUMA["yarim"] = False
+                try:
+                    liste = json.loads(metin)
+                except ValueError:
+                    liste = _tam_nesneler(metin) if yarim_olur else []
+                    if not liste:
+                        raise
+                    SON_OKUMA["yarim"] = True
                 global SON_NESNE
                 SON_NESNE = liste if isinstance(liste, dict) else {}
                 if isinstance(liste, dict):
@@ -174,14 +198,77 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
                     gecici = False
                 if e.code in (400, 404):
                     break  # bu model yok/desteklemiyor: siradakine gec
+                print(f"  {son}", flush=True)
                 time.sleep(20 * (deneme + 1))
             except Exception as e:  # zaman asimi, bozuk JSON
                 son = f"{model}: {type(e).__name__} {str(e)[:120]}"
                 gecici = False
+                print(f"  {son}", flush=True)
                 time.sleep(5)
     if gecici and son:
         raise GeciciHata(f"Gemini şu an yoğun (geçici, Google kaynaklı); bir sonraki turda yeniden denenecek. [{son[:90]}]")
     raise RuntimeError(son)
+
+
+def _sayfa(o):
+    return o["sayfa"] if isinstance(o.get("sayfa"), int) else 0
+
+
+def _pdf_dilimi(pdf, bas):
+    """PDF'in bas. sayfasindan baslayan en cok DILIM sayfalik parcasi: (bayt, parcadaki sayfa, toplam sayfa).
+    pypdf yoksa ya da PDF bolunemiyorsa None (brosur tek seferde okunur)."""
+    try:
+        from pypdf import PdfReader, PdfWriter
+        okur = PdfReader(io.BytesIO(pdf))
+        toplam = len(okur.pages)
+        if bas == 1 and toplam <= DILIM:
+            return pdf, toplam, toplam
+        yazar = PdfWriter()
+        for s in okur.pages[bas - 1:bas - 1 + DILIM]:
+            yazar.add_page(s)
+        cikti = io.BytesIO()
+        yazar.write(cikti)
+        return cikti.getvalue(), len(yazar.pages), toplam
+    except Exception as e:
+        print(f"  PDF bolunemedi, tek seferde okunacak: {type(e).__name__} {str(e)[:80]}", flush=True)
+        return None
+
+
+def brosur_oku(pdf, anahtar, onceki=(), bas=1):
+    """Brosurun tamamini okur: (urunler, model, kalan). Uzun brosur tek istekte okutulunca Gemini sayfa atliyor ya da
+    cevap yarida kesiliyor; bu yuzden DILIM sayfalik parcalar halinde okunur. kalan: okunamayan ilk sayfa ya da None
+    (sonraki tur oradan surer). onceki/bas: daha once okunan urunler ve devam edilecek sayfa."""
+    urunler, model, basladi = list(onceki), None, time.time()
+    while True:
+        if time.time() - basladi > BROSUR_DAKIKA * 60:
+            return urunler, model, bas
+        t0 = time.time()
+        dilim = _pdf_dilimi(pdf, bas)
+        if dilim is None:
+            urunler, model = gemini_oku(pdf, anahtar, yarim_olur=True)
+            return urunler, model, None
+        parca, adet, toplam = dilim
+        try:
+            yeni, model = gemini_oku(parca, anahtar, yarim_olur=True, ilk_model=model)
+        except RuntimeError as e:
+            if not urunler:
+                raise
+            print(f"  {bas}. sayfadan sonrasi okunamadi: {e}", flush=True)
+            return urunler, model, bas
+        print(f"  sayfa {bas}-{bas + adet - 1}/{toplam}: {len(yeni)} urun, {time.time() - t0:.0f} sn [{model}]", flush=True)
+        for o in yeni:  # parcadaki sayfa no -> brosurdeki sayfa no (basili numara yazildiysa zaten dogrudur)
+            n = _sayfa(o)
+            o["sayfa"] = n + bas - 1 if 1 <= n <= adet else n if bas <= n < bas + adet else None
+        son = max(map(_sayfa, yeni), default=0)
+        if SON_OKUMA["yarim"] and son > bas:  # son sayfa eksik kalmis olabilir: o sayfadan devam edilir
+            urunler += [o for o in yeni if _sayfa(o) < son]
+            bas = son
+            continue
+        urunler += yeni
+        bas += adet
+        if bas > toplam:
+            return urunler, model, None
+        time.sleep(4)
 
 
 def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
@@ -202,8 +289,13 @@ def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
     for k in liste:
         if k["bit"] and k["bit"] < bugun:
             continue
+        # Marketin kendi sitesindeki ayni katalog zaten okunduysa kopyasi okunmaz (bkz. market_kataloglari.py)
+        if any(v.get("kaynak") and v.get("urunler") and (v["kod"], v["bas"], v["bit"]) == (k["kod"], k["bas"], k["bit"])
+               for v in onbellek.values()):
+            onbellek.pop(k["id"], None)
+            continue
         kayit = onbellek.get(k["id"])
-        if kayit and kayit.get("urunler") is not None:
+        if kayit and kayit.get("urunler") is not None and not kayit.get("kalan"):
             kayit.update({x: k[x] for x in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "pdf")})
             continue
         if not kayit:  # okunamasa da listede bagliantisiyla gorunsun
@@ -229,9 +321,14 @@ def _oku_kaydet(onbellek, k, anahtar, durum, son_deneme):
         pdf = _al(k["pdf"], "application/pdf", ikili=True, zaman_asimi=90)
         if len(pdf) > EN_BUYUK_PDF or not pdf.startswith(b"%PDF"):
             raise RuntimeError(f"PDF degil ya da cok buyuk ({len(pdf)} bayt)")
-        urunler, model = gemini_oku(pdf, anahtar)
-        onbellek[k["id"]] = dict(k, urunler=urunler, model=model, okundu=datetime.now().strftime("%Y-%m-%dT%H:%M"))
+        eski = onbellek.get(k["id"]) or {}
+        eski = eski if eski.get("kalan") and eski.get("pdf") == k["pdf"] else {}  # yarim kalan okuma surdurulur
+        urunler, model, kalan = brosur_oku(pdf, anahtar, eski.get("urunler") or (), eski.get("kalan") or 1)
+        onbellek[k["id"]] = dict(k, urunler=urunler, model=model or eski.get("model"),
+                                 okundu=datetime.now().strftime("%Y-%m-%dT%H:%M"), **({"kalan": kalan} if kalan else {}))
         durum["basarili"] += 1
+        if kalan:
+            durum["hatalar"].append(f"{k['magaza']} {k['id']}: {kalan}. sayfadan sonrası bir sonraki turda okunacak")
         print(f"  {k['magaza']} {k['baslik']} ({k['bas']}-{k['bit']}): {len(urunler)} urun okundu [{model}]", flush=True)
     except GeciciHata as e:
         if not son_deneme:
@@ -286,7 +383,7 @@ def katalog_firsatlari(onbellek, urunler, puanla, birim_fiyat, bugun, zaman, nor
             if p[1]:
                 kosul += f", ilandaki paket: {o.get('miktar') or 'farklı boyut'} = {fiyat:.2f} TL"
             hedef = olcekli or fiyat
-            (yaklasan if gelecek else cikti).append({"urun": u["id"], "market": k["kod"], "kaynak": kaynak, "url": k["sayfa"], "pdf": k["pdf"],
+            (yaklasan if gelecek else cikti).append({"urun": u["id"], "market": k["kod"], "kaynak": k.get("kaynak") or kaynak, "url": k["sayfa"], "pdf": k["pdf"],
                           "baslik": baslik, "normal_fiyat": n if n and n > hedef else None, "firsat_fiyati": round(hedef, 2),
                           "paket_fiyati": fiyat if p[1] else None, "farkli_boyut": bool(p[1]),
                           "indirim_yuzde": round((1 - hedef / n) * 100) if n and n > hedef else None,

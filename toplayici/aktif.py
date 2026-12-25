@@ -2,7 +2,7 @@
 
 Her turda yalniz su an gecerli (ya da yakinda baslayacak) brosur/aktuel/paylasim urunlerini
 veri/katalog-aktif.json'a yazar:
-  - okatalog.com brosurleri (veri/katalog.json, sehre gore)
+  - okatalog.com brosurleri ve marketin kendi sitesindeki kataloglar (veri/katalog.json, sehre gore)
   - BIM aktuel urunleri (fiyatlar.json bim_aktuel; BIM sitesi okunamazsa onceki turdakiler korunur)
   - Instagram paylasimlarindan okunan firsatlar (veri/sosyal.json)
   - Tarim Kredi kampanya sayfasi ve akakce brosurleri (topla.py brosur_siteleri_topla; "ekler")
@@ -81,7 +81,7 @@ def aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, oncek
     out = []
     for sehir, onb in (katalog_onb or {}).items():
         for pid, v in onb.items():
-            out.append(_kayit(f"okatalog:{pid}", "okatalog.com", sehir, v))
+            out.append(_kayit(pid if v.get("kaynak") else f"okatalog:{pid}", v.get("kaynak") or "okatalog.com", sehir, v))
     if bim_aktuel:
         for v in bim_aktuel:
             anahtar = (v.get("sayfa") or "").rsplit("=", 1)[-1] or v.get("baslik", "")
