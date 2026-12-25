@@ -53,7 +53,7 @@ jobs:
           SITELER: ${{ github.event.inputs.siteler }}
       - run: python toplayici/brosur_test.py
         if: ${{ github.event.inputs.siteler == 'brosur' }}
-      - run: python toplayici/katalog_test.py
+      - run: pip install -q pypdf==7.4.2 && python toplayici/katalog_test.py
         if: ${{ github.event.inputs.siteler == 'zirhli' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

@@ -51,6 +51,10 @@ jobs:
               open(os.environ["GITHUB_ENV"], "a").write("SEPET_URUN=" + ",".join(ids) + "\n")
           PY
 
+      # Uzun brosur PDF'lerini parcalara bolmek icin; kurulamazsa brosurler tek seferde okunur
+      - name: PDF araci
+        run: pip install -q pypdf==7.4.2 || true
+
       - name: Fiyatlari topla
         env:
           YALNIZ_URUN: ${{ github.event.inputs.urunler }}

@@ -6,7 +6,7 @@ kataloglar silinir. Anahtar (GEMINI_API_KEY) GitHub Secrets'tan gelir; yoksa bu
 kaynak atlanir. Okunan fiyatlar "katalog resminden yapay zeka ile okundu" etiketiyle
 firsat olarak yazilir, kullanici brosurden dogrulayabilsin diye sayfa adresi eklenir.
 """
-import base64, html as htmlmod, json, os, re, time, urllib.request, urllib.error
+import base64, html as htmlmod, io, json, os, re, time, urllib.request, urllib.error
 from datetime import datetime
 
 OKATALOG = "https://www.okatalog.com"
@@ -15,6 +15,7 @@ GEMINI_ADRES = "https://generativelanguage.googleapis.com/v1beta/models/"
 MODELLER = [m for m in [os.environ.get("GEMINI_MODEL", "")] if m] + ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
 EN_COK_YENI = int(os.environ.get("KATALOG_EN_COK", "25"))  # bir turda okunacak en fazla yeni PDF
 EN_BUYUK_PDF = 18 * 1024 * 1024
+DILIM = 12  # uzun brosur Gemini'ye bu kadar sayfalik parcalarla gonderilir
 
 # okatalog magaza adi (sayfa adresindeki) -> uygulamadaki market kodu
 SLUG_KODU = {"a101": "a", "bim": "b", "sok": "s", "migros": "m", "carrefoursa": "c", "carrefoursa-super": "c",
@@ -209,36 +210,57 @@ def _sayfa(o):
     return o["sayfa"] if isinstance(o.get("sayfa"), int) else 0
 
 
-def brosur_oku(pdf, anahtar, onceki=(), bas=1, en_cok_tur=4):
-    """Brosurun tamamini okur: (urunler, model, kalan). Uzun brosurde Gemini'nin cevabi yarida kesilebilir ya da
-    son sayfalar atlanabilir; bu durumda kalinan sayfadan devam istenir. kalan: okunamayan ilk sayfa ya da None
+def _pdf_dilimi(pdf, bas):
+    """PDF'in bas. sayfasindan baslayan en cok DILIM sayfalik parcasi: (bayt, parcadaki sayfa, toplam sayfa).
+    pypdf yoksa ya da PDF bolunemiyorsa None (brosur tek seferde okunur)."""
+    try:
+        from pypdf import PdfReader, PdfWriter
+        okur = PdfReader(io.BytesIO(pdf))
+        toplam = len(okur.pages)
+        if bas == 1 and toplam <= DILIM:
+            return pdf, toplam, toplam
+        yazar = PdfWriter()
+        for s in okur.pages[bas - 1:bas - 1 + DILIM]:
+            yazar.add_page(s)
+        cikti = io.BytesIO()
+        yazar.write(cikti)
+        return cikti.getvalue(), len(yazar.pages), toplam
+    except Exception as e:
+        print(f"  PDF bolunemedi, tek seferde okunacak: {type(e).__name__} {str(e)[:80]}", flush=True)
+        return None
+
+
+def brosur_oku(pdf, anahtar, onceki=(), bas=1):
+    """Brosurun tamamini okur: (urunler, model, kalan). Uzun brosur tek istekte okutulunca Gemini sayfa atliyor ya da
+    cevap yarida kesiliyor; bu yuzden DILIM sayfalik parcalar halinde okunur. kalan: okunamayan ilk sayfa ya da None
     (sonraki tur oradan surer). onceki/bas: daha once okunan urunler ve devam edilecek sayfa."""
-    toplam = len(re.findall(rb"/Type\s*/Page(?![a-zA-Z])", pdf))  # sikistirilmis PDF'te 0 olabilir: bilinmiyor
     urunler, model = list(onceki), None
-    for _ in range(en_cok_tur):
-        talimat = TALIMAT
-        if bas > 1:
-            talimat += (f"\nBu broşürün ilk {bas - 1} sayfası daha önce okundu. Yalnız {bas}. sayfadan sona kadar olan "
-                        "ürünleri yaz; sayfa numaralarını dosyanın başından say.")
+    while True:
+        dilim = _pdf_dilimi(pdf, bas)
+        if dilim is None:
+            urunler, model = gemini_oku(pdf, anahtar, yarim_olur=True)
+            return urunler, model, None
+        parca, adet, toplam = dilim
         try:
-            yeni, model = gemini_oku(pdf, anahtar, talimat=talimat, yarim_olur=True)
-        except RuntimeError:
+            yeni, model = gemini_oku(parca, anahtar, yarim_olur=True)
+        except RuntimeError as e:
             if not urunler:
                 raise
+            print(f"  {bas}. sayfadan sonrasi okunamadi: {e}", flush=True)
             return urunler, model, bas
-        yarim = SON_OKUMA["yarim"]
-        if bas > 1:
-            yeni = [o for o in yeni if _sayfa(o) >= bas]
+        for o in yeni:  # parcadaki sayfa no -> brosurdeki sayfa no (basili numara yazildiysa zaten dogrudur)
+            n = _sayfa(o)
+            o["sayfa"] = n + bas - 1 if 1 <= n <= adet else n if bas <= n < bas + adet else None
         son = max(map(_sayfa, yeni), default=0)
-        if yarim and son > bas:  # son sayfa eksik kalmis olabilir: o sayfa bastan okunur
+        if SON_OKUMA["yarim"] and son > bas:  # son sayfa eksik kalmis olabilir: o sayfadan devam edilir
             urunler += [o for o in yeni if _sayfa(o) < son]
             bas = son
             continue
         urunler += yeni
-        if not yeni or not son or son + 2 >= toplam:  # son iki sayfa cogu zaman kapak/kunye
+        bas += adet
+        if bas > toplam:
             return urunler, model, None
-        bas = son + 1
-    return urunler, model, bas
+        time.sleep(4)
 
 
 def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
