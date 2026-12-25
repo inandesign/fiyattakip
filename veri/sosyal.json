@@ -264,6 +264,21 @@
    }
   ]
  },
+ "17914561392321137": {
+  "bas": "2026-12-25",
+  "baslik": "İstikamet Hogwarts, ilk durak Watsons! 🪄",
+  "bit": "2027-01-01",
+  "bitis_tahmini": true,
+  "hesap": "watsonsturkiye",
+  "id": "17914561392321137",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhYD-qagCQn/",
+  "tarih": "2026-12-25",
+  "urunler": []
+ },
  "17914875792605694": {
   "bas": "2026-12-24",
   "baslik": "KOOP Market’te Kasa Arkası Fırsatları sizi bekliyor! 🛒",
@@ -750,6 +765,17 @@
    }
   ]
  },
+ "17921340375510671": {
+  "baslik": "Batiste Kuru Şampuan ile saçlarını anında tazele. 🌸​",
+  "hesap": "gratistr",
+  "id": "17921340375510671",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhX3r1Vw95K/",
+  "tarih": "2026-12-25",
+  "urunler": []
+ },
  "17921955420564849": {
   "baslik": "Toprağa özen, sofrana lezzet! 🌱 ",
   "hesap": "migros_tr",
@@ -1020,6 +1046,52 @@
     "miktar": "300 ml + 175 ml",
     "sayfa": null,
     "urun": "Şampuan + Saç Kremi"
+   }
+  ]
+ },
+ "17931692184196335": {
+  "bas": "2026-12-25",
+  "baslik": "Seçili ürünler indirimli fiyatlarıyla 25-31 Aralık tarihleri arasında mağazalarımızda sizleri bekliy",
+  "bit": "2026-12-31",
+  "bitis_tahmini": false,
+  "hesap": "bimturkiye",
+  "id": "17931692184196335",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhYEOMul7dK/",
+  "tarih": "2026-12-25",
+  "urunler": [
+   {
+    "eski_fiyat": 39.0,
+    "fiyat": 29.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Portakal"
+   },
+   {
+    "eski_fiyat": 35.0,
+    "fiyat": 29.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Sıkmalık Portakal"
+   },
+   {
+    "eski_fiyat": 35.0,
+    "fiyat": 29.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Mandalina"
    }
   ]
  },
@@ -1768,6 +1840,32 @@
   "sayfa": "https://www.instagram.com/reel/DhVNshmj9VP/",
   "tarih": "2026-12-24",
   "urunler": []
+ },
+ "17984558453924683": {
+  "bas": "2026-12-25",
+  "baslik": "Seçili ürünler indirimli fiyatlarıyla 25-31 Aralık tarihleri arasında mağazalarımızda sizleri bekliy",
+  "bit": "2026-12-31",
+  "bitis_tahmini": false,
+  "hesap": "bimturkiye",
+  "id": "17984558453924683",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhYEUhPNUWh/",
+  "tarih": "2026-12-25",
+  "urunler": [
+   {
+    "eski_fiyat": 124.0,
+    "fiyat": 109.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "İthal Muz"
+   }
+  ]
  },
  "17985325110140839": {
   "baslik": "Bursa Karacabey’de iyi tarım uygulamalarıyla yetiştirilen, tek tek elle hasat edilen taze brokoliler",
@@ -4372,6 +4470,28 @@
    }
   ]
  },
+ "18056609252604034": {
+  "baslik": "24 - 27 Aralık tarihleri arasında ucuzun da ucuzu meyveler A101’lerde ve A101 Kapıda’da!",
+  "hesap": "a101iletisim",
+  "id": "18056609252604034",
+  "kod": "a",
+  "magaza": "A101",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhXVv4-KBaA/",
+  "tarih": "2026-12-25",
+  "urunler": []
+ },
+ "18058009166816589": {
+  "baslik": "Boş bir mağazayla tanışmıştı. Sonra rafların arasında dolaştı, depoda yolunu kaybetti, sorularının p",
+  "hesap": "zirhlimarket",
+  "id": "18058009166816589",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhX4Lgwogx2/",
+  "tarih": "2026-12-25",
+  "urunler": []
+ },
  "18060153617811785": {
   "bas": "2026-12-16",
   "baslik": "16-31 Aralık 2026 tarihleri arasında Bizim Toptan’da kaçırılmayacak indirimler sizi bekliyor!",
@@ -4913,6 +5033,33 @@
   "sayfa": "https://www.instagram.com/reel/DhK2qTrBFhA/",
   "tarih": "2026-12-20",
   "urunler": []
+ },
+ "18090523355326104": {
+  "bas": "2026-12-25",
+  "baslik": "Seçili ürünler indirimli fiyatlarıyla 25-31 Aralık tarihleri arasında mağazalarımızda sizleri bekliy",
+  "bit": "2026-12-31",
+  "bitis_tahmini": false,
+  "hesap": "bimturkiye",
+  "id": "18090523355326104",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhYERkwhHUd/",
+  "tarih": "2026-12-25",
+  "urunler": [
+   {
+    "aciklama": "%15 indirim",
+    "eski_fiyat": 350.0,
+    "fiyat": 295.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Kestane"
+   }
+  ]
  },
  "18091149485320180": {
   "bas": "2026-12-23",
@@ -5818,6 +5965,36 @@
   "tarih": "2026-12-23",
   "urunler": []
  },
+ "18112551791365121": {
+  "bas": "2026-12-26",
+  "baslik": "🎄💙 Yeni Yıl Coşkusu Zekeriyaköy Gurme CarrefourSA ’da Devam Ediyor!",
+  "bit": "2026-12-27",
+  "bitis_tahmini": false,
+  "hesap": "carrefoursa",
+  "id": "18112551791365121",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhYDnf2K65d/",
+  "tarih": "2026-12-25",
+  "urunler": []
+ },
+ "18112572052981454": {
+  "bas": "2026-12-25",
+  "baslik": "Bu ürünleri gören herkes ŞOK’ta! 🤩",
+  "bit": "2027-01-01",
+  "bitis_tahmini": true,
+  "hesap": "sokmarketler",
+  "id": "18112572052981454",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhYD7RjoPsx/",
+  "tarih": "2026-12-25",
+  "urunler": []
+ },
  "18113344370211515": {
   "bas": "2026-12-20",
   "baslik": "Dantelin romantik dokusu, 12 rengin sınırsız yaratıcılığıyla buluşuyor! LYKD Far Paleti, özel ambala",
@@ -5940,6 +6117,17 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhAxjhuBdSk/",
   "tarih": "2026-12-16",
+  "urunler": []
+ },
+ "18115523582340152": {
+  "baslik": "Biz biraz farklılık yaptık ve yumuşacık bun ekmeğinin içerisine kavurma koyduk 🤭",
+  "hesap": "filemarketleri",
+  "id": "18115523582340152",
+  "kod": "f",
+  "magaza": "File",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhX679Hhovz/",
+  "tarih": "2026-12-25",
   "urunler": []
  },
  "18116379944126350": {
@@ -6304,6 +6492,17 @@
    }
   ]
  },
+ "18121114376030952": {
+  "baslik": "Dost ailesi bir arada! ❤️",
+  "hesap": "bimturkiye",
+  "id": "18121114376030952",
+  "kod": "b",
+  "magaza": "BİM",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhXYfthhJLA/",
+  "tarih": "2026-12-25",
+  "urunler": []
+ },
  "18121329497275979": {
   "baslik": "Patron başka bir şey kastetmiş olabilir. Biz böyle anladık. 😂",
   "hesap": "ozkuruslargida",
@@ -6434,6 +6633,17 @@
     "urun": "Kütük Mum"
    }
   ]
+ },
+ "18123297346791409": {
+  "baslik": "Sizi FİLE’ye yeni gelen dışı çıtır krep kırığı kaplı, içi akışkan tahinli trüf çikolata ile tanıştır",
+  "hesap": "filemarketleri",
+  "id": "18123297346791409",
+  "kod": "f",
+  "magaza": "File",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhXXoGFpQag/",
+  "tarih": "2026-12-25",
+  "urunler": []
  },
  "18123554252082986": {
   "bas": "2026-12-25",
@@ -8173,6 +8383,32 @@
   "tarih": "2026-12-23",
   "urunler": []
  },
+ "18154969201561971": {
+  "bas": "2026-12-25",
+  "baslik": "Sevdiklerine tatlı bir sürpriz yapmaya ne dersin? 🎁 ​",
+  "bit": "2027-01-01",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18154969201561971",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhYDiIKlIVb/",
+  "tarih": "2026-12-25",
+  "urunler": []
+ },
+ "18155397184545199": {
+  "baslik": "Banyo rutininde küçük bir dokunuş, pürüzsüz bir bakım deneyimi! 🚿​",
+  "hesap": "gratistr",
+  "id": "18155397184545199",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhX3gL6I7LX/",
+  "tarih": "2026-12-25",
+  "urunler": []
+ },
  "18156201286480774": {
   "baslik": "Yemeğin yanına Heinz yakışır!",
   "hesap": "sokmarketler",
@@ -9230,6 +9466,54 @@
   "sayfa": "https://www.instagram.com/reel/DhVJyuGnFFE/",
   "tarih": "2026-12-24",
   "urunler": []
+ },
+ "18183701689447849": {
+  "bas": "2026-12-25",
+  "baslik": "Hafta sonuna özel fırsatlar Hakmar Express’te! 🛒",
+  "bit": "2026-12-27",
+  "bitis_tahmini": false,
+  "hesap": "hakmarexpress",
+  "id": "18183701689447849",
+  "kod": "k",
+  "magaza": "Hakmar Express",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhYDOGWlcSC/",
+  "tarih": "2026-12-25",
+  "urunler": [
+   {
+    "cesit": "Taze",
+    "eski_fiyat": 29.95,
+    "fiyat": 24.95,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Limon"
+   },
+   {
+    "eski_fiyat": 59.95,
+    "fiyat": 49.95,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Havuç"
+   },
+   {
+    "cesit": "Yerli",
+    "eski_fiyat": 99.95,
+    "fiyat": 89.95,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Muz"
+   }
+  ]
  },
  "18184170718449425": {
   "bas": "2026-12-19",
@@ -10789,6 +11073,32 @@
    }
   ]
  },
+ "18399223744227882": {
+  "bas": "2026-12-25",
+  "baslik": "Seçili ürünler indirimli fiyatlarıyla 25-31 Aralık tarihleri arasında mağazalarımızda sizleri bekliy",
+  "bit": "2026-12-31",
+  "bitis_tahmini": false,
+  "hesap": "bimturkiye",
+  "id": "18399223744227882",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhYEYevBeJy/",
+  "tarih": "2026-12-25",
+  "urunler": [
+   {
+    "eski_fiyat": 125.0,
+    "fiyat": 99.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Ananas"
+   }
+  ]
+ },
  "18401647456166647": {
   "bas": "2026-12-23",
   "baslik": "Yılbaşı ışıltısına biraz da Unfilter Beauty dokunuşu! ✨🎄",
@@ -11353,6 +11663,33 @@
   "tarih": "2026-12-24",
   "urunler": []
  },
+ "18479348983191981": {
+  "bas": "2026-12-23",
+  "baslik": "Kellogg’s Special K ile güne lezzetli bir merhaba deyin!",
+  "bit": "2026-12-29",
+  "bitis_tahmini": false,
+  "hesap": "bizimtoptan",
+  "id": "18479348983191981",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhYDO61wd16/",
+  "tarih": "2026-12-25",
+  "urunler": [
+   {
+    "cesit": "Sade",
+    "eski_fiyat": 195.0,
+    "fiyat": 149.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Kellogg's",
+    "miktar": "420 G",
+    "sayfa": null,
+    "urun": "Special K Sade"
+   }
+  ]
+ },
  "18492326044113407": {
   "bas": "2026-12-21",
   "baslik": "Makyajında iddialı dokunuşlara yer aç! ❤️​",
@@ -11677,6 +12014,21 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhTBgaVCljZ/",
   "tarih": "2026-12-23",
+  "urunler": []
+ },
+ "18658985215008594": {
+  "bas": "2026-12-25",
+  "baslik": "Evinde temizliğin her alanında Benri dokunuşuna yer aç! 🧼 ​",
+  "bit": "2027-01-01",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18658985215008594",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/p/DhYDzYGDWJO/",
+  "tarih": "2026-12-25",
   "urunler": []
  },
  "18662314204009574": {
