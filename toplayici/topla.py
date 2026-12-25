@@ -27,6 +27,7 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import katalog  # noqa: E402
+import market_kataloglari  # noqa: E402
 import sosyal  # noqa: E402
 import aktif  # noqa: E402
 import brosur_siteleri as bs  # noqa: E402
@@ -1243,7 +1244,7 @@ def kismi_birlestir(onceki, yeni, idler):
         elif uid in (s.get("bulunamadi") or {}) and any(uid in t for t in [yeni.get("site", {}), yeni.get("online", {})] + list(yeni.get("sehirler", {}).values())):
             del s["bulunamadi"][uid]
     # Site firsatlari yenilenir; brosur/Instagram/akakce firsatlari (bu turda bakilmadi) korunur
-    korunan = ("okatalog.com", "instagram.com", "akakce.com")
+    korunan = ("okatalog.com", "zirhlitoptanmarket.com", "instagram.com", "akakce.com")
     s["firsatlar"] = [f for f in s.get("firsatlar", []) if f.get("urun") not in idler or f.get("kaynak") in korunan] + \
                      [f for f in yeni.get("firsatlar", []) if f.get("kaynak") not in korunan]
     s["inceleme"] = [x for x in s.get("inceleme", []) if x.get("urun") not in idler] + yeni.get("inceleme", [])
@@ -1510,6 +1511,9 @@ def main():
             if not sehir.get("okatalog"):
                 continue
             onb = katalog_onb.setdefault(sehir["ad"], {})
+            if sehir.get("zirhli_kataloglar"):  # once marketin kendi sitesi: okatalog'daki ayni katalog tekrar okunmaz
+                durum["zirhlitoptanmarket.com"] = {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}
+                market_kataloglari.zirhli_guncelle(onb, bugun, durum["zirhlitoptanmarket.com"])
             katalog.katalog_guncelle(onb, sehir["okatalog"], bugun, durum["okatalog"])
 
             def normal(uid, kod, ad=sehir["ad"]):
