@@ -16,6 +16,7 @@ MODELLER = [m for m in [os.environ.get("GEMINI_MODEL", "")] if m] + ["gemini-3.8
 EN_COK_YENI = int(os.environ.get("KATALOG_EN_COK", "25"))  # bir turda okunacak en fazla yeni PDF
 EN_BUYUK_PDF = 18 * 1024 * 1024
 DILIM = 12  # uzun brosur Gemini'ye bu kadar sayfalik parcalarla gonderilir
+BROSUR_DAKIKA = 12  # bir brosure bir turda ayrilan en fazla sure; kalan sayfalar sonraki turda okunur
 
 # okatalog magaza adi (sayfa adresindeki) -> uygulamadaki market kodu
 SLUG_KODU = {"a101": "a", "bim": "b", "sok": "s", "migros": "m", "carrefoursa": "c", "carrefoursa-super": "c",
@@ -139,9 +140,10 @@ def _tam_nesneler(metin):
 
 
 def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=(), zaman_asimi=180, deneme_sayisi=2,
-               yarim_olur=False):
+               yarim_olur=False, ilk_model=None):
     """ekler: ek dosyalar [(mime, bayt)] (or. bir paylasimin diger resimleri)
-    yarim_olur: cevap yarida kesilirse saglam ogeler dondurulur ve SON_OKUMA["yarim"] True olur."""
+    yarim_olur: cevap yarida kesilirse saglam ogeler dondurulur ve SON_OKUMA["yarim"] True olur.
+    ilk_model: once bu model denenir (uzun brosurde az once cevap veren model)."""
     parcalar = [{"inline_data": {"mime_type": mime, "data": base64.b64encode(pdf_bayt).decode()}}]
     parcalar += [{"inline_data": {"mime_type": m, "data": base64.b64encode(b).decode()}} for m, b in ekler]
     govde = json.dumps({
@@ -149,7 +151,7 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
         "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
     }).encode()
     son, gecici = None, True
-    for model in MODELLER:
+    for model in sorted(MODELLER, key=lambda m: m != ilk_model):
         for deneme in range(deneme_sayisi):
             try:
                 GEMINI_SAYAC["cagri"] += 1
@@ -196,10 +198,12 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
                     gecici = False
                 if e.code in (400, 404):
                     break  # bu model yok/desteklemiyor: siradakine gec
+                print(f"  {son}", flush=True)
                 time.sleep(20 * (deneme + 1))
             except Exception as e:  # zaman asimi, bozuk JSON
                 son = f"{model}: {type(e).__name__} {str(e)[:120]}"
                 gecici = False
+                print(f"  {son}", flush=True)
                 time.sleep(5)
     if gecici and son:
         raise GeciciHata(f"Gemini şu an yoğun (geçici, Google kaynaklı); bir sonraki turda yeniden denenecek. [{son[:90]}]")
@@ -234,20 +238,24 @@ def brosur_oku(pdf, anahtar, onceki=(), bas=1):
     """Brosurun tamamini okur: (urunler, model, kalan). Uzun brosur tek istekte okutulunca Gemini sayfa atliyor ya da
     cevap yarida kesiliyor; bu yuzden DILIM sayfalik parcalar halinde okunur. kalan: okunamayan ilk sayfa ya da None
     (sonraki tur oradan surer). onceki/bas: daha once okunan urunler ve devam edilecek sayfa."""
-    urunler, model = list(onceki), None
+    urunler, model, basladi = list(onceki), None, time.time()
     while True:
+        if time.time() - basladi > BROSUR_DAKIKA * 60:
+            return urunler, model, bas
+        t0 = time.time()
         dilim = _pdf_dilimi(pdf, bas)
         if dilim is None:
             urunler, model = gemini_oku(pdf, anahtar, yarim_olur=True)
             return urunler, model, None
         parca, adet, toplam = dilim
         try:
-            yeni, model = gemini_oku(parca, anahtar, yarim_olur=True)
+            yeni, model = gemini_oku(parca, anahtar, yarim_olur=True, ilk_model=model)
         except RuntimeError as e:
             if not urunler:
                 raise
             print(f"  {bas}. sayfadan sonrasi okunamadi: {e}", flush=True)
             return urunler, model, bas
+        print(f"  sayfa {bas}-{bas + adet - 1}/{toplam}: {len(yeni)} urun, {time.time() - t0:.0f} sn [{model}]", flush=True)
         for o in yeni:  # parcadaki sayfa no -> brosurdeki sayfa no (basili numara yazildiysa zaten dogrudur)
             n = _sayfa(o)
             o["sayfa"] = n + bas - 1 if 1 <= n <= adet else n if bas <= n < bas + adet else None
