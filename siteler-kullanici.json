@@ -1,6 +1,7 @@
 {
  "_aciklama": "Uygulamanın Ayarlar menüsünden eklenen, fiyatı kontrol edilecek siteler.",
  "siteler": [
-  {"kod":"xzirhli","ad":"Zirhli","adres":"https://www.zirhlitoptanmarket.com","eklenme":"2026-12-22"}
+  {"kod":"xzirhli","ad":"Zirhli","adres":"https://www.zirhlitoptanmarket.com","eklenme":"2026-12-22"},
+  {"kod":"xmigrostopt","ad":"Migros toptan","adres":"https://toptan.migros.com.tr","eklenme":"2026-12-26"}
  ]
 }
