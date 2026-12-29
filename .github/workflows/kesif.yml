@@ -45,6 +45,7 @@ jobs:
         if: ${{ startsWith(github.event.inputs.siteler, 'instagram') }}
         env:
           IG_GIRDI: ${{ github.event.inputs.siteler }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           IG_ERISIM_ANAHTARI: ${{ secrets.IG_ERISIM_ANAHTARI }}
           IG_HESAP_ID: ${{ secrets.IG_HESAP_ID }}
       - run: python toplayici/kesif_sayfa.py "${SITELER#sayfa:}"

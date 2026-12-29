@@ -18,6 +18,8 @@ EN_COK_YENI = int(os.environ.get("SOSYAL_EN_COK", "25"))  # bir turda Gemini'ye 
 SURE_DAKIKA = float(os.environ.get("SOSYAL_DAKIKA", "25"))  # Instagram okumasina bir turda ayrilan en fazla sure
 GEMINI_SN = int(os.environ.get("SOSYAL_GEMINI_SN", "120"))  # paylasim basina Gemini zaman asimi (model basina)
 RESIM_EN_COK = int(os.environ.get("SOSYAL_RESIM", "3"))
+RESIM_YEREL = 12  # yerel marketler butun brosurunu coklu paylasimin resimlerine koyuyor: hepsi okunur
+RESIM_DILIM = 3   # Gemini'ye bir istekte giden resim sayisi
 FIRSAT_KELIME = re.compile(r"tl|₺|fiyat|indirim|kampanya|fırsat|firsat|aktüel|aktuel|%|kart|money|hafta sonu|bedava|öde|ode", re.I)
 
 TALIMAT = """Bu, bir Türk marketinin Instagram paylaşımı (resim(ler) ve açıklama metni aşağıda).
@@ -72,6 +74,38 @@ def _resimler(p, en_cok=4):
     return sonuc
 
 
+def _resim_sayisi(p):
+    return len((p.get("children") or {}).get("data") or []) or 1
+
+
+def _eksik_okunmus(kayit, h, p, bugun):
+    """Yerel marketin hala gecerli paylasiminin yalniz ilk resimleri mi okunmus?"""
+    return bool(h.get("sehir") and kayit.get("model") and (kayit.get("bit") or "") >= bugun
+                and min(_resim_sayisi(p), RESIM_YEREL) > kayit.get("resim", RESIM_EN_COK))
+
+
+def _paylasim_oku(resimler, talimat, anahtar):
+    """Resimleri RESIM_DILIM'lik parcalarla okur: (urunler, model, gecerlilik bilgisi, okunan resim sayisi)"""
+    urunler, model, meta, okunan = [], None, {}, 0
+    for i in range(0, len(resimler), RESIM_DILIM):
+        parca = resimler[i:i + RESIM_DILIM]
+        try:
+            yeni, model = katalog.gemini_oku(parca[0][1], anahtar, mime=parca[0][0], talimat=talimat, ekler=parca[1:],
+                                             zaman_asimi=GEMINI_SN, deneme_sayisi=1, ilk_model=model)
+        except Exception as e:
+            if not okunan:
+                raise
+            print(f"  {i + 1}. resimden sonrasi okunamadi, sonraki turda denenecek: {e}"[:200], flush=True)
+            break
+        for k in ("gecerlilik_bas", "gecerlilik_bit"):
+            meta[k] = meta.get(k) or _tarih((katalog.SON_NESNE or {}).get(k))
+        gorulen = {(u["marka"], u["urun"], u["miktar"], u["fiyat"]) for u in urunler}
+        urunler += [u for u in yeni if (u["marka"], u["urun"], u["miktar"], u["fiyat"]) not in gorulen]
+        okunan += len(parca)
+        time.sleep(2)
+    return urunler, model, meta, okunan
+
+
 def _tarih(s):
     return s if isinstance(s, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", s) else None
 
@@ -119,7 +153,7 @@ def sosyal_guncelle(onbellek, hesaplar, bugun, durum):
             continue
         for p in liste:
             tarih = (p.get("timestamp") or "")[:10]
-            if p["id"] in onbellek or tarih < sinir:
+            if tarih < sinir or (p["id"] in onbellek and not _eksik_okunmus(onbellek[p["id"]], h, p, bugun)):
                 continue
             aciklama = (p.get("caption") or "")[:2000]
             kayit = {"id": p["id"], "kod": h["kod"], "magaza": h["magaza"], "hesap": h["instagram"], "tarih": tarih,
@@ -136,26 +170,24 @@ def sosyal_guncelle(onbellek, hesaplar, bugun, durum):
             durum["bekleyen"] = durum.get("bekleyen", 0) + 1
             continue
         tarih = kayit["tarih"]
-        resimler = _resimler(p, en_cok=RESIM_EN_COK)
+        resimler = _resimler(p, en_cok=RESIM_YEREL if h.get("sehir") else RESIM_EN_COK)
         if not resimler:
-            onbellek[p["id"]] = kayit
+            onbellek.setdefault(p["id"], kayit)
             continue
         yeni += 1
         try:
             ek = f"\n\nPaylaşım tarihi: {tarih}\nAçıklama metni:\n{aciklama}"
-            sonuc, model = katalog.gemini_oku(resimler[0][1], gemini, mime=resimler[0][0],
-                                              talimat=TALIMAT + ek, ekler=resimler[1:],
-                                              zaman_asimi=GEMINI_SN, deneme_sayisi=1)
+            sonuc, model, meta, okunan = _paylasim_oku(resimler, TALIMAT + ek, gemini)
             kayit["urunler"] = sonuc
             kayit["model"] = model
-            meta = katalog.SON_NESNE or {}
+            kayit["resim"] = okunan
             kayit["bas"] = _tarih(meta.get("gecerlilik_bas")) or tarih
             kayit["bit"] = _tarih(meta.get("gecerlilik_bit")) or (
                 datetime.strptime(tarih, "%Y-%m-%d") + timedelta(days=7)).strftime("%Y-%m-%d")
             kayit["bitis_tahmini"] = not _tarih(meta.get("gecerlilik_bit"))
             onbellek[p["id"]] = kayit
             durum["basarili"] += 1
-            print(f"  @{h['instagram']} {tarih}: {len(sonuc)} urun", flush=True)
+            print(f"  @{h['instagram']} {tarih}: {len(sonuc)} urun ({okunan}/{_resim_sayisi(p)} resim)", flush=True)
         except Exception as e:
             # Okunamayan paylasim onbellege yazilmaz: sonraki turda yeniden denenir
             durum["hata"] += 1
