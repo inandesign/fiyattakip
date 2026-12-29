@@ -13,6 +13,7 @@ Kaynaklar:
 
 Yalniz Python standart kutuphanesi kullanir; kurulum gerekmez.
 """
+import gzip
 import html as htmlmod
 import json
 import os
@@ -174,7 +175,10 @@ def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True, kabul=None):
                 "Accept-Language": "tr-TR,tr;q=0.9",
             })
             with urllib.request.urlopen(r, timeout=20) as yanit:
-                ham = yanit.read().decode("utf-8", "replace")
+                ham = yanit.read()
+                if ham[:2] == b"\x1f\x8b":  # Watsons site haritasi istenmese de gzip geliyor
+                    ham = gzip.decompress(ham)
+                ham = ham.decode("utf-8", "replace")
                 return json.loads(ham) if json_mu else ham
         except (urllib.error.URLError, TimeoutError, ValueError) as e:
             son = e
@@ -555,6 +559,10 @@ MAGAZA_SITELERI = {
     "bt": {"ad": "Bizim Toptan", "alan": "bizimtoptan.com.tr", "bolum": "site",
            "haritalar": ["https://www.bizimtoptan.com.tr/common/sitemapxmlbytype?type=Products"],
            "urun_deseni": r"^https://www\.bizimtoptan\.com\.tr/[a-z0-9-]+$"},
+    # Watsons: 13 Ara'da 403 veriyordu, 29 Ara'da robots.txt ve site haritasi acildi (gzip gelir)
+    "w": {"ad": "Watsons", "alan": "watsons.com.tr", "bolum": "online",
+          "haritalar": ["https://www.watsons.com.tr/api/v2/wtctr/sitemaps/Product-tr_TR-TRY"],
+          "urun_deseni": r"/p/(?:BP_)?\d+$"},
     # Yiltas (Bolu + Duzce D-100 magazasi; yapi market + supermarket bolumu): IdeaSoft altyapili online
     # magaza, robots her seye izin veriyor. Fiyat urun sayfasindaki pageParams'tan (salePrice, KDV dahil).
     "yt": {"ad": "Yıltaş", "alan": "yiltas.com", "bolum": "site",
