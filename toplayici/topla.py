@@ -676,7 +676,7 @@ def _magaza_sayfasi(html):
             except (TypeError, ValueError):
                 continue
             sonuc = {"fiyat": round(fiyat, 2), "baslik": o.get("name"),
-                     "stok": None if not teklif.get("availability") else "InStock" in str(teklif.get("availability")),
+                     "stok": None if not teklif.get("availability") else "instock" in str(teklif.get("availability")).lower(),
                      "barkod": o.get("gtin13") or o.get("gtin") or None}
             # Kart/kampanya fiyati: yalniz bu urunun fiyat blogunda (normalPrice = sayfa fiyati) aranir
             blok = re.search(r'(?:normalPrice|discountedPrice)\\?"\s*:\s*' + str(round(fiyat * 100)) + r'\b(.{0,600})', html, re.S)
