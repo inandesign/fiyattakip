@@ -51,7 +51,7 @@ jobs:
         if: ${{ startsWith(github.event.inputs.siteler, 'sayfa:') }}
         env:
           SITELER: ${{ github.event.inputs.siteler }}
-      - run: python toplayici/kaynak_test.py "${SITELER#kaynak:}"
+      - run: if [ "$SITELER" = kaynak:deney ]; then python toplayici/kaynak_test2.py; else python toplayici/kaynak_test.py "${SITELER#kaynak:}"; fi
         if: ${{ startsWith(github.event.inputs.siteler, 'kaynak:') }}
         env:
           SITELER: ${{ github.event.inputs.siteler }}
