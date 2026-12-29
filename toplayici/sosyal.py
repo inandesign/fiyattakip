@@ -106,6 +106,13 @@ def _paylasim_oku(resimler, talimat, anahtar):
     return urunler, model, meta, okunan
 
 
+def _biteni_bosalt(onbellek, bugun):
+    """Suresi biten paylasimin urunleri atilir ama kaydi 14 gun kalir: silinirse her turda yeniden Gemini'ye gider."""
+    for v in onbellek.values():
+        if v.get("bit") and v["bit"] < bugun:
+            v["urunler"] = []
+
+
 def _tarih(s):
     return s if isinstance(s, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", s) else None
 
@@ -128,8 +135,9 @@ def sosyal_guncelle(onbellek, hesaplar, bugun, durum):
     hesap_id = os.environ.get("IG_HESAP_ID", "").strip()
     gemini = os.environ.get("GEMINI_API_KEY", "").strip()
     sinir = (datetime.strptime(bugun, "%Y-%m-%d") - timedelta(days=SAKLAMA_GUN)).strftime("%Y-%m-%d")
-    for k in [k for k, v in onbellek.items() if (v.get("tarih") or "") < sinir or (v.get("bit") and v["bit"] < bugun)]:
+    for k in [k for k, v in onbellek.items() if (v.get("tarih") or "") < sinir]:
         del onbellek[k]
+    _biteni_bosalt(onbellek, bugun)
     if not (anahtar and hesap_id):
         durum["hatalar"].append("IG_ERISIM_ANAHTARI / IG_HESAP_ID yok: Instagram okunmadi")
         return
@@ -194,5 +202,6 @@ def sosyal_guncelle(onbellek, hesaplar, bugun, durum):
             durum["hatalar"].append(f"@{h['instagram']} {p['id']}: {e}"[:200])
             print(f"  @{h['instagram']} {tarih}: HATA {e}"[:200], flush=True)
         time.sleep(2)
+    _biteni_bosalt(onbellek, bugun)
     if durum.get("bekleyen"):
         print(f"Instagram: {durum['bekleyen']} paylasim sure/sinir nedeniyle sonraki tura kaldi", flush=True)
