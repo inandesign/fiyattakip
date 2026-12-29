@@ -46,6 +46,17 @@ GECMIS_GUN = 75      # her urun-market icin son 75 gun tutulur (uygulama 60 gunl
 GECMIS_SIK_GUN = 30  # son 30 gunde her olcum; daha eskilerde gunde tek nokta (o gunun en dusugu)
 
 
+def sifirlari_at(gecmis):
+    """Gecmise yazilmis 0 TL olcumleri siler (ortalamayi ve en dusuk fiyati bozar); bos kalan seri kalkar."""
+    for tablo in gecmis.values():
+        for mk in tablo.values():
+            for kod in list(mk):
+                mk[kod] = [x for x in mk[kod] if (x[1] or 0) > 0]
+                if not mk[kod]:
+                    del mk[kod]
+    return gecmis
+
+
 def gecmis_kirp(seri, simdi):
     """Seriyi 75 gune kirpar; 30 gunden eski gunleri gunun en dusuk fiyatina indirir."""
     sinir = (simdi - timedelta(days=GECMIS_GUN)).strftime("%Y-%m-%d")
@@ -598,7 +609,7 @@ def son_fiyat(onceki, site, kod, uid, gun=3):
     """Bu tur okunamayan urunun ayni siteden son 'gun' gun icinde okunan fiyati ("eski" isaretli) ya da None."""
     v = (onceki.get(site["bolum"], {}).get(uid) or {}).get(kod)
     sinir = (datetime.now(TR) - timedelta(days=gun)).strftime("%Y-%m-%dT%H:%M")
-    if v and v.get("kaynak") == site["alan"] and (v.get("toplandi") or "") >= sinir:
+    if v and (v.get("fiyat") or 0) > 0 and v.get("kaynak") == site["alan"] and (v.get("toplandi") or "") >= sinir:
         return dict(v, eski=True, durum="erisilemedi")
     return None
 
@@ -631,7 +642,7 @@ def kategori_urunleri(html, kok):
     for kart in re.split(r"<ozd-custom-product-grid-item\b", html)[1:]:
         ad = re.search(r'<h3[^>]*>\s*(?:<!---->)*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', kart, re.S)
         fiyat = re.search(r'class="current-price[^"]*"[^>]*>\s*' + FIYAT_RE.pattern, kart)
-        if not ad or not fiyat:
+        if not ad or not fiyat or not (tl_sayi(fiyat.group(1)) or 0) > 0:
             continue
         r = {"fiyat": tl_sayi(fiyat.group(1)), "baslik": htmlmod.unescape(re.sub(r"<[^>]+>", "", ad.group(2))).strip(),
              "stok": True if "Sepete Ekle" in kart else None, "barkod": None, "firsatlar": []}
@@ -724,6 +735,8 @@ def firsat_metinleri(html, fiyat):
 def magaza_sayfasi(html):
     """Urun sayfasindan fiyat, stok, ad, (varsa) kart/kampanya fiyati ve diger ikinci fiyatlar."""
     r = _magaza_sayfasi(html)
+    if r and not r["fiyat"] > 0:
+        return None  # satista olmayan urunde site 0 TL yaziyor (Migros Toptan): fiyat degil, okunmamis sayilir
     if r and r.get("baslik"):
         r["baslik"] = htmlmod.unescape(htmlmod.unescape(r["baslik"])).strip()
     if r:
@@ -1441,7 +1454,7 @@ def main():
     fiyat_yolu = os.path.join(KOK, "veri", "fiyatlar.json")
     gecmis_yolu = os.path.join(KOK, "veri", "gecmis.json")
     onceki = oku(fiyat_yolu, {})
-    gecmis = oku(gecmis_yolu, {})
+    gecmis = sifirlari_at(oku(gecmis_yolu, {}))
     simdi = datetime.now(TR)
     zaman = simdi.strftime("%Y-%m-%dT%H:%M")
     # Kullanici kurali (13 Ara): gramaj/hacim birebir aranmaz; her boyut toplanir, fiyat bizim boyuta
@@ -1783,9 +1796,9 @@ def main():
                 if bm and isinstance(v.get("fiyat"), (int, float)):
                     v["birim_fiyat"] = birim_tl(v["fiyat"], bm)
                     v["birim"] = BIRIM_ADI.get(bm[0], bm[0])
-                if o and isinstance(o.get("fiyat"), (int, float)):
+                if o and isinstance(o.get("fiyat"), (int, float)) and o["fiyat"] > 0:
                     v["onceki"] = o["fiyat"]
-                    if o["fiyat"] > 0 and abs(v["fiyat"] - o["fiyat"]) / o["fiyat"] > ANORMAL_ORAN:
+                    if abs(v["fiyat"] - o["fiyat"]) / o["fiyat"] > ANORMAL_ORAN:
                         v["anormal"] = True
                         cikti["inceleme"].append({"sehir": anahtar, "urun": uid, "market": kod,
                                                   "onceki": o["fiyat"], "yeni": v["fiyat"]})
