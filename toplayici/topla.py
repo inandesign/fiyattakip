@@ -13,6 +13,7 @@ Kaynaklar:
 
 Yalniz Python standart kutuphanesi kullanir; kurulum gerekmez.
 """
+import gzip
 import html as htmlmod
 import json
 import os
@@ -174,7 +175,10 @@ def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True, kabul=None):
                 "Accept-Language": "tr-TR,tr;q=0.9",
             })
             with urllib.request.urlopen(r, timeout=20) as yanit:
-                ham = yanit.read().decode("utf-8", "replace")
+                ham = yanit.read()
+                if ham[:2] == b"\x1f\x8b":  # Watsons site haritasi istenmese de gzip geliyor
+                    ham = gzip.decompress(ham)
+                ham = ham.decode("utf-8", "replace")
                 return json.loads(ham) if json_mu else ham
         except (urllib.error.URLError, TimeoutError, ValueError) as e:
             son = e
@@ -555,6 +559,10 @@ MAGAZA_SITELERI = {
     "bt": {"ad": "Bizim Toptan", "alan": "bizimtoptan.com.tr", "bolum": "site",
            "haritalar": ["https://www.bizimtoptan.com.tr/common/sitemapxmlbytype?type=Products"],
            "urun_deseni": r"^https://www\.bizimtoptan\.com\.tr/[a-z0-9-]+$"},
+    # Watsons: 13 Ara'da 403 veriyordu, 29 Ara'da robots.txt ve site haritasi acildi (gzip gelir)
+    "w": {"ad": "Watsons", "alan": "watsons.com.tr", "bolum": "online",
+          "haritalar": ["https://www.watsons.com.tr/api/v2/wtctr/sitemaps/Product-tr_TR-TRY"],
+          "urun_deseni": r"/p/(?:BP_)?\d+$"},
     # Yiltas (Bolu + Duzce D-100 magazasi; yapi market + supermarket bolumu): IdeaSoft altyapili online
     # magaza, robots her seye izin veriyor. Fiyat urun sayfasindaki pageParams'tan (salePrice, KDV dahil).
     "yt": {"ad": "Yıltaş", "alan": "yiltas.com", "bolum": "site",
@@ -562,7 +570,8 @@ MAGAZA_SITELERI = {
            "urun_deseni": r"^https://www\.yiltas\.com/urun/"},
 }
 # A101 ("Just a moment" JS sinavi) ve CarrefourSA ("Sorry, you have been blocked") Cloudflare ile sunucu
-# istemcilerini engelliyor (robots.txt A101'de urun sayfalarina izin veriyor); Watsons 403. Engel asilmaya
+# istemcilerini engelliyor (robots.txt A101'de urun sayfalarina izin veriyor);
+# Watsons bazi turlarda 403. Engel asilmaya
 # calisilmaz. BIM'in online magazasi yok, yalniz aktuel urunler sayfasi var (bim_aktuel). Tarim Kredi'nin
 # sitesinde yalniz haftalik kampanya sayfasi fiyatli (brosur_siteleri_topla). Bunlar icin brosur, Instagram ve
 # destekleyici Market Fiyati.
@@ -571,6 +580,24 @@ MARKET_ALANI = {"a": "a101.com.tr", "b": "bim.com.tr", "s": "sokmarket.com.tr", 
                 "g": "gratis.com", "r": "rossmann.com.tr", "o": "ozdilekteyim.com",
                 "bt": "bizimtoptan.com.tr", "y": "yunusonline.com", "yt": "yiltas.com"}
 SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
+
+
+KABUK_BEKLE = float(os.environ.get("KABUK_BEKLE", "60"))  # saniye, bos gelen sayfalar yeniden denenmeden once
+KABUK_DENEME = 1  # 29 Ara denemesi: 1. tekrar 1 sayfa kurtardi, 2. ve 3. tekrar hic
+
+
+def son_fiyat(onceki, site, kod, uid, gun=3):
+    """Bu tur okunamayan urunun ayni siteden son 'gun' gun icinde okunan fiyati ("eski" isaretli) ya da None."""
+    v = (onceki.get(site["bolum"], {}).get(uid) or {}).get(kod)
+    sinir = (datetime.now(TR) - timedelta(days=gun)).strftime("%Y-%m-%dT%H:%M")
+    if v and v.get("kaynak") == site["alan"] and (v.get("toplandi") or "") >= sinir:
+        return dict(v, eski=True, durum="erisilemedi")
+    return None
+
+
+def bos_kabuk(html):
+    """Icerigi tarayicida dolan bos sayfa iskeleti (yapisal veri ve fiyat yok)."""
+    return "enable JavaScript" in html and "ld+json" not in html and not FIYAT_RE.search(html)
 
 
 def site_haritasi(url, derinlik=0, alt_filtre=None):
@@ -592,7 +619,7 @@ def magaza_eslestir(urun, adresler):
     """Site haritasindaki adres adlarindan urune uyanlar: (puan, boyut_farki, adres), en iyisi once."""
     adaylar = []
     for adres in adresler:
-        ad = adres.rstrip("/").rsplit("/", 1)[-1]
+        ad = re.sub(r"/p/[A-Za-z0-9_]+$", "", adres.rstrip("/")).rsplit("/", 1)[-1]  # Watsons: /urun-adi/p/BP_123
         ad = re.sub(r"-p-?\d+$|\.html$|-\d{9,}[a-z0-9]*$", "", ad).replace("-", " ")
         p = puanla(urun, ad, "")
         if p is not None and p[0] >= 0.6:
@@ -658,7 +685,7 @@ def _magaza_sayfasi(html):
             except (TypeError, ValueError):
                 continue
             sonuc = {"fiyat": round(fiyat, 2), "baslik": o.get("name"),
-                     "stok": None if not teklif.get("availability") else "InStock" in str(teklif.get("availability")),
+                     "stok": None if not teklif.get("availability") else "instock" in str(teklif.get("availability")).lower(),
                      "barkod": o.get("gtin13") or o.get("gtin") or None}
             # Kart/kampanya fiyati: yalniz bu urunun fiyat blogunda (normalPrice = sayfa fiyati) aranir
             blok = re.search(r'(?:normalPrice|discountedPrice)\\?"\s*:\s*' + str(round(fiyat * 100)) + r'\b(.{0,600})', html, re.S)
@@ -714,7 +741,8 @@ def kullanici_siteleri():
     Bilinen magazalar gibi okunur: site haritasindaki urun adresleri eslestirilir, fiyat urun sayfasindaki
     yapisal veriden alinir. Site haritasi robots.txt'den bulunur. Engelleyen siteler durum'da hata olarak gorunur."""
     sonuc = {}
-    bilinen = {v["alan"] for v in MAGAZA_SITELERI.values()}
+    # zirhlitoptanmarket.com'da urun sayfasi yok, yalniz katalog var; onu market_kataloglari okuyor
+    bilinen = {v["alan"] for v in MAGAZA_SITELERI.values()} | {"zirhlitoptanmarket.com"}
     for x in oku(os.path.join(KOK, "siteler-kullanici.json"), {}).get("siteler", []):
         if not isinstance(x, dict):
             continue
@@ -779,10 +807,23 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
             d["hata"] += 1
             d["hatalar"].append(f"site haritasi: {e}"[:200])
             print(f"{site['ad']} site haritasi alinamadi: {e}"[:200], flush=True)
+            # Site bu tur kapali: son 3 gunde okunan fiyatlar "eski" isaretiyle korunur, magaza listeden kaybolmaz
+            for u in urunler:
+                eski = son_fiyat(onceki, site, kod, u["id"])
+                if eski:
+                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = eski
             continue
         if not adresler:
             continue
-        for u in urunler:
+        engel = 0  # art arda 403: site otomatik okumayi kapatmis, bu tur israr edilmez
+        # Bos kabuk donen sayfalar (Ozdilek bazen icerigi hazirlamadan yanitliyor) listenin sonunda yeniden denenir;
+        # hemen denemek ise yaramaz, ayni bos sayfa onbellekten gelir.
+        sira, son_gecis = [(u, 0) for u in urunler], 0
+        for u, gecis in sira:  # donerken sonuna ekleme yapilir
+            if gecis > son_gecis:
+                son_gecis = gecis
+                print(f"{site['ad']}: bos gelen sayfalar icin {KABUK_BEKLE:g} sn sonra {gecis}. yeniden deneme", flush=True)
+                time.sleep(KABUK_BEKLE)
             eslesme = magaza_eslestir(u, adresler)
             if not eslesme:
                 d["bulunamadi"] += 1
@@ -790,18 +831,35 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
                 continue
             fark, eksi_puan, adres = eslesme[0]
             try:
+                if engel >= 3:
+                    raise RuntimeError("site bu tur engelledi (403), atlandi")
                 html = istek(adres, json_mu=False, bekle_hatada=10, deneme=2)
                 r = magaza_sayfasi(html)
+                engel = 0
             except Exception as e:
+                engel += "HTTP Error 403" in str(e)
                 d["hata"] += 1
                 if len(d["hatalar"]) < 10:
                     d["hatalar"].append(f"{u['id']}: {e}"[:200])
-                eski = (onceki.get(site["bolum"], {}).get(u["id"]) or {}).get(kod)
+                eski = son_fiyat(onceki, site, kod, u["id"])
                 if eski:
-                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = dict(eski, eski=True, durum="erisilemedi")
-                time.sleep(SITE_BEKLE)
+                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = eski
+                time.sleep(0 if engel >= 3 else SITE_BEKLE)
                 continue
             time.sleep(SITE_BEKLE)
+            if not r and bos_kabuk(html):
+                if gecis < KABUK_DENEME:
+                    sira.append((u, gecis + 1))
+                    continue
+                d["hata"] += 1
+                if len(d["hatalar"]) < 10:
+                    d["hatalar"].append(f"{u['id']}: sayfa bos geldi (site icerigi hazirlamadi)")
+                eski = son_fiyat(onceki, site, kod, u["id"])
+                if eski:
+                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = eski
+                else:
+                    cikti["bulunamadi"].setdefault(u["id"], {})[kaynak] = "sayfa bos geldi, sonraki turda denenecek"
+                continue
             if not r:
                 d["bulunamadi"] += 1
                 cikti["bulunamadi"].setdefault(u["id"], {})[kaynak] = "urun sayfasinda fiyat okunamadi"
@@ -1055,6 +1113,8 @@ def duydum_topla(urunler, cikti, durum, simdi, zaman):
         f["sehir"] = sehir_of.get(f["url"])
     cikti["firsatlar"] += yeni
     d["basarili"] += len({f["urun"] for f in yeni})
+    if onb and not yeni:  # kataloglar okundu ama takip edilen urun yok: saglik ekraninda "bakilmadi" gorunmesin
+        d["bulunamadi"] += len(urunler)
     cikti["kataloglar_duydum"] = [{k: v.get(k) for k in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "sehir")} |
                                   {"urun_sayisi": len(v["urunler"])} for v in onb.values()]
     print(f"duydum: {len(onb)} geçerli katalog, {len(yeni)} takip edilen ürünle eşleşti", flush=True)
@@ -1439,7 +1499,7 @@ def main():
         duydum_topla(urunler, cikti, durum, simdi, zaman)
     brosur_ekleri = brosur_siteleri_topla(urunler, cikti, durum, sehirler, simdi, zaman)
 
-    # Watsons: sitesi otomatik istemcilere 403 veriyor. Fiyati akakce urun sayfasindaki "Piyasa fiyatlari"
+    # Watsons: sitesi otomatik istemcilere zaman zaman 403 veriyor (magaza_topla dener); okunamazsa fiyati akakce urun sayfasindaki "Piyasa fiyatlari"
     # listesinin yalniz Watsons satirindan alinir (sayfa adi bizim urunle birebir uymali). Ayni sayfadaki
     # "Indirim brosurlerinden fiyatlar" satirlari da brosur firsati olarak yazilir.
     if os.environ.get("AKAKCE_WATSONS", "1") == "1":
@@ -1472,7 +1532,10 @@ def main():
                 ak_adres.pop(u["id"], None)  # bir sonraki turda yeniden aranir
                 continue
             w = next((f for ad, f in r["satici"].items() if market_kodu(ad) == "w"), None)
-            if w:
+            kendi = cikti["online"].get(u["id"], {}).get("w") or {}
+            if kendi.get("kaynak") == "watsons.com.tr" and not kendi.get("eski"):
+                pass  # Watsons'in kendi sitesinden okundu; akakce satiri ustune yazilmaz
+            elif w:
                 dw["basarili"] += 1
                 cikti["online"].setdefault(u["id"], {})["w"] = {
                     "fiyat": w, "kaynak": "akakce", "kaynak_adi": "akakçe (Watsons satıcı satırı)", "kanal": "online",

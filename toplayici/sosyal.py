@@ -76,6 +76,18 @@ def _tarih(s):
     return s if isinstance(s, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", s) else None
 
 
+def sirala(adaylar):
+    """En yeni once; ama yerel marketler (sosyal.json'da "sehir" yazan) ile zincirler donusumlu okunur.
+    Yoksa gunde cok paylasan zincirler sureyi doldurur, baska fiyat kaynagi olmayan yerel marketlere sira gelmez."""
+    adaylar = sorted(adaylar, key=lambda a: a[0], reverse=True)
+    yerel = [a for a in adaylar if a[1].get("sehir")]
+    zincir = [a for a in adaylar if not a[1].get("sehir")]
+    sonuc = []
+    while yerel or zincir:
+        sonuc += [l.pop(0) for l in (yerel, zincir) if l]
+    return sonuc
+
+
 def sosyal_guncelle(onbellek, hesaplar, bugun, durum):
     """onbellek: veri/sosyal.json (paylasim id -> kayit). hesaplar: [{kod, magaza, instagram}]"""
     anahtar = os.environ.get("IG_ERISIM_ANAHTARI", "").strip()
@@ -90,7 +102,7 @@ def sosyal_guncelle(onbellek, hesaplar, bugun, durum):
     if not gemini:
         durum["hatalar"].append("GEMINI_API_KEY yok: paylasim resimleri okunamaz")
         return
-    # Once tum hesaplarin paylasimlari toplanir, sonra en yeniden eskiye okunur: boylece ilk hesap
+    # Once tum hesaplarin paylasimlari toplanir, sonra sirala() ile okunur: boylece ilk hesap
     # tum sureyi yemez. Tur suresi sinirli (SOSYAL_DAKIKA); kalanlar bir sonraki tura kalir.
     bitis = time.monotonic() + SURE_DAKIKA * 60
     adaylar = []
@@ -117,7 +129,7 @@ def sosyal_guncelle(onbellek, hesaplar, bugun, durum):
                 onbellek[p["id"]] = kayit
                 continue
             adaylar.append((p.get("timestamp") or "", h, p, kayit, aciklama))
-    adaylar.sort(key=lambda a: a[0], reverse=True)
+    adaylar = sirala(adaylar)
     yeni = 0
     for _, h, p, kayit, aciklama in adaylar:
         if yeni >= EN_COK_YENI or time.monotonic() > bitis:

@@ -14,6 +14,7 @@ Fiyat kaynakları:
 - **Market Fiyatı** (TÜBİTAK, marketfiyati.org.tr): A101, BİM, ŞOK, Migros, CarrefourSA, Tarım Kredi, Hakmar. Şehre yakın şubelerin fiyatı alınır.
 - **akakce.com** (isteğe bağlı): ürüne akakce sayfa adresi yazılırsa Gratis, Watsons, Rossmann, Trendyol, Hepsiburada, Amazon, n11 gibi satıcıların fiyatı da alınır. Siteyi yormamak için ürünler arası 45 saniye beklenir.
 - **tkkoop.com.tr haftalık kampanyalar**: Tarım Kredi Koop Market'in kendi kampanya sayfasındaki tüm ürünler. Fiyatlar yazı olduğu için yapay zekâ kotası harcamaz.
+- **Marketlerin kendi siteleri**: Migros, ŞOK, Gratis, Rossmann, Watsons, Özdilekteyim, Hakmar Express, Migros Toptan, Bizim Toptan, Dermoeczanem, Yıltaş. Bir site o tur kapalıysa ya da sayfayı boş verirse son 3 günde okunan fiyat "eski" işaretiyle korunur. Tek siteyi denemek için: Actions > **Kesif** > siteler = `kaynak:w` (yalnız yazdırır, kaydetmez).
 - **akakce.com broşürleri**: başka kaynaktan okunamayan marketlerin broşür ürünleri. Hangi marketlerin okunacağı `sehirler.json` içinde şehrin `akakce_brosur` listesindedir (şu an Düzce: Migros, Yunus Market, File, Hakmar). Yeni broşür bir kez okunur, 2 günde bir tazelenir. Denemek için: Actions > **Kesif** > siteler = `brosur` (yalnız yazdırır, kaydetmez).
 
 ## Elle çalıştırmak (ilk deneme için)
