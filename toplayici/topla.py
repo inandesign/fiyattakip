@@ -36,6 +36,9 @@ import brosur_siteleri as bs  # noqa: E402
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = timezone(timedelta(hours=3))
 UA = "AkilliSepetFiyat/1.0 (kisisel kullanim; gunde 2 istek dalgasi)"
+# Ayni ad, arama botlarinin kullandigi standart "Mozilla/5.0 (compatible; Ad)" yaziminda. Ozdilek sayfanin icerigini
+# yalniz bu yazimi tanirsa hazirliyor (29 Ara deneyi: eski yazim 0/7, bu yazim 16/17 dolu sayfa). Kimlik gizlenmez.
+UA_UYUMLU = "Mozilla/5.0 (compatible; AkilliSepetFiyat/1.0; kisisel kullanim; gunde 2 istek dalgasi)"
 MF_API = "https://api.marketfiyati.org.tr/api/v2"
 MF_BEKLE = float(os.environ.get("MF_BEKLE", "2"))        # saniye, istekler arasi
 AK_BEKLE = float(os.environ.get("AKAKCE_BEKLE", "45"))   # saniye, akakce istekleri arasi
@@ -163,13 +166,13 @@ def puanla(urun, baslik, marka):
     return round(oran + (0.2 if fark == 0 else 0), 3), (fark if fark is not None else 0.5), onlarin
 
 
-def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True, kabul=None):
+def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True, kabul=None, ua=None):
     son = None
     for i in range(deneme):
         try:
             govde = json.dumps(veri).encode() if veri is not None else None
             r = urllib.request.Request(url, data=govde, headers={
-                "User-Agent": UA,
+                "User-Agent": ua or UA,
                 **({"Content-Type": "application/json"} if govde else {}),  # govdesiz GET'te hatali baslik: tkkoop.com.tr reddediyor
                 "Accept": kabul or ("application/json" if json_mu else "text/html,application/xhtml+xml,*/*;q=0.8"),
                 "Accept-Language": "tr-TR,tr;q=0.9",
@@ -545,6 +548,7 @@ MAGAZA_SITELERI = {
           "haritalar": ["https://www.ozdilekteyim.com/medias2/sitemap.xml"], "alt_filtre": r"product-",
           "urun_deseni": r"ozdilekteyim\.com/(?:market|magaza)/",
           # Gusto Market (/market/) urun sayfalari cogu zaman bos geliyor; kategori sayfalari fiyatlariyla dolu
+          "ua": UA_UYUMLU,
           "kategori_haritasi": "https://www.ozdilekteyim.com/medias2/category-tr-try.xml",
           "kategori_kabul": r"ozdilekteyim\.com/market/(?!kampanya/)[a-z0-9-]+$"},
     # Hakmar Express (Duzce'de magazasi yok; online teslimat kapsami dogrulanmadi): tam online market; robots urun sayfalarina izin veriyor (/arama ve /api/ yasak)
@@ -586,7 +590,7 @@ SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
 
 
 KABUK_BEKLE = float(os.environ.get("KABUK_BEKLE", "60"))  # saniye, bos gelen sayfalar yeniden denenmeden once
-KATEGORI_EN_COK = 40  # bir turda acilacak en cok kategori sayfasi
+KATEGORI_EN_COK = 20  # bir turda acilacak en cok kategori sayfasi
 KABUK_DENEME = 1  # 29 Ara denemesi: 1. tekrar 1 sayfa kurtardi, 2. ve 3. tekrar hic
 
 
@@ -653,7 +657,7 @@ def kategoriden_oku(site, bekleyen):
             okunan.add(k)
             time.sleep(SITE_BEKLE)
             try:
-                bulunan.update(kategori_urunleri(istek(k, json_mu=False, bekle_hatada=10, deneme=1), kok))
+                bulunan.update(kategori_urunleri(istek(k, json_mu=False, bekle_hatada=10, deneme=1, ua=site.get("ua")), kok))
             except Exception as e:
                 print(f"{site['ad']} kategori hatasi {k}: {e}"[:200], flush=True)
                 if "HTTP Error 403" in str(e):
@@ -903,7 +907,7 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
                 if adres in kategoriden:
                     html, r = "", dict(kategoriden[adres])
                 else:
-                    html = istek(adres, json_mu=False, bekle_hatada=10, deneme=2)
+                    html = istek(adres, json_mu=False, bekle_hatada=10, deneme=2, ua=site.get("ua"))
                     r = magaza_sayfasi(html)
                 engel = 0
             except Exception as e:
