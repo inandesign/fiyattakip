@@ -588,7 +588,7 @@ KABUK_DENEME = 3
 
 def bos_kabuk(html):
     """Icerigi tarayicida dolan bos sayfa iskeleti (yapisal veri ve fiyat yok)."""
-    return len(html) < 40000 and "enable JavaScript" in html and "ld+json" not in html
+    return "enable JavaScript" in html and "ld+json" not in html and not FIYAT_RE.search(html)
 
 
 def site_haritasi(url, derinlik=0, alt_filtre=None):
@@ -798,6 +798,12 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
             d["hata"] += 1
             d["hatalar"].append(f"site haritasi: {e}"[:200])
             print(f"{site['ad']} site haritasi alinamadi: {e}"[:200], flush=True)
+            # Site bu tur kapali: son 3 gunde okunan fiyatlar "eski" isaretiyle korunur, magaza listeden kaybolmaz
+            sinir = (datetime.now(TR) - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M")
+            for u in urunler:
+                eski = (onceki.get(site["bolum"], {}).get(u["id"]) or {}).get(kod)
+                if eski and eski.get("kaynak") == site["alan"] and (eski.get("toplandi") or "") >= sinir:
+                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = dict(eski, eski=True, durum="erisilemedi")
             continue
         if not adresler:
             continue

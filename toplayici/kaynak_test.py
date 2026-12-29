@@ -16,7 +16,7 @@ for u in urunler:
     u["boyut_kesin"] = False
 cikti = {"bulunamadi": {}, "firsatlar": [], "site": {}, "online": {}}
 durum = {}
-topla.magaza_topla(urunler, cikti, durum, {}, {})
+topla.magaza_topla(urunler, cikti, durum, topla.oku(os.path.join(topla.KOK, "veri", "fiyatlar.json"), {}), {})
 print("OZET", json.dumps(durum, ensure_ascii=False))
 for uid, n in cikti["bulunamadi"].items():
     print("  yok", uid, n)
