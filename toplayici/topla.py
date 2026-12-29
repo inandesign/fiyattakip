@@ -582,6 +582,15 @@ MARKET_ALANI = {"a": "a101.com.tr", "b": "bim.com.tr", "s": "sokmarket.com.tr", 
 SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
 
 
+KABUK_BEKLE = float(os.environ.get("KABUK_BEKLE", "60"))  # saniye, bos gelen sayfalar yeniden denenmeden once
+KABUK_DENEME = 3
+
+
+def bos_kabuk(html):
+    """Icerigi tarayicida dolan bos sayfa iskeleti (yapisal veri ve fiyat yok)."""
+    return len(html) < 40000 and "enable JavaScript" in html and "ld+json" not in html
+
+
 def site_haritasi(url, derinlik=0, alt_filtre=None):
     xml = istek(url, json_mu=False, bekle_hatada=10, deneme=2, kabul="application/xml,text/xml,*/*")
     loclar = re.findall(r"<loc>\s*([^<]+?)\s*</loc>", xml)
@@ -793,7 +802,14 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
         if not adresler:
             continue
         engel = 0  # art arda 403: site otomatik okumayi kapatmis, bu tur israr edilmez
-        for u in urunler:
+        # Bos kabuk donen sayfalar (Ozdilek bazen icerigi hazirlamadan yanitliyor) listenin sonunda yeniden denenir;
+        # hemen denemek ise yaramaz, ayni bos sayfa onbellekten gelir.
+        sira, son_gecis = [(u, 0) for u in urunler], 0
+        for u, gecis in sira:  # donerken sonuna ekleme yapilir
+            if gecis > son_gecis:
+                son_gecis = gecis
+                print(f"{site['ad']}: bos gelen sayfalar icin {KABUK_BEKLE:g} sn sonra {gecis}. yeniden deneme", flush=True)
+                time.sleep(KABUK_BEKLE)
             eslesme = magaza_eslestir(u, adresler)
             if not eslesme:
                 d["bulunamadi"] += 1
@@ -817,6 +833,18 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
                 time.sleep(SITE_BEKLE)
                 continue
             time.sleep(SITE_BEKLE)
+            if not r and bos_kabuk(html):
+                if gecis < KABUK_DENEME:
+                    sira.append((u, gecis + 1))
+                    continue
+                d["hata"] += 1
+                d["hatalar"].append(f"{u['id']}: sayfa bos geldi (site icerigi hazirlamadi)")
+                eski = (onceki.get(site["bolum"], {}).get(u["id"]) or {}).get(kod)
+                if eski:
+                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = dict(eski, eski=True, durum="erisilemedi")
+                else:
+                    cikti["bulunamadi"].setdefault(u["id"], {})[kaynak] = "sayfa bos geldi, sonraki turda denenecek"
+                continue
             if not r:
                 d["bulunamadi"] += 1
                 cikti["bulunamadi"].setdefault(u["id"], {})[kaynak] = "urun sayfasinda fiyat okunamadi"
