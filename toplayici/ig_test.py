@@ -16,6 +16,21 @@ except Exception as e:
     print("kendi hesap HATA", e)
 # "instagram:ad1,ad2" verilirse yalniz bu aday hesaplar denenir (hesap adi dogrulamak icin)
 adaylar = [x.strip().lstrip("@") for x in os.environ.get("IG_GIRDI", "").partition(":")[2].split(",") if x.strip()]
+if adaylar and adaylar[0].startswith("oku:"):
+    # "instagram:oku:ad1,ad2": son paylasimlari gercek toplayici koduyla okur (Gemini), hicbir sey kaydetmez
+    from datetime import datetime
+    adlar = [adaylar[0][4:]] + adaylar[1:]
+    kok = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    hesaplar = [x for x in json.load(open(os.path.join(kok, "sosyal.json")))["hesaplar"] if x.get("instagram") in adlar]
+    onb = {i: v for i, v in json.load(open(os.path.join(kok, "veri", "sosyal.json"))).items() if v.get("hesap") in adlar}
+    once, durum = {i: len(v["urunler"]) for i, v in onb.items()}, {"basarili": 0, "hata": 0, "hatalar": []}
+    sosyal.EN_COK_YENI, sosyal.SURE_DAKIKA = 5, 8
+    sosyal.sosyal_guncelle(onb, hesaplar, datetime.now().strftime("%Y-%m-%d"), durum)
+    for i, v in sorted(onb.items(), key=lambda x: x[1].get("tarih") or "", reverse=True):
+        print("KAYIT", v["hesap"], v.get("tarih"), v.get("bas"), v.get("bit"), "once", once.get(i), "simdi", len(v["urunler"]), "resim", v.get("resim"))
+        print("     ", [f"{u['marka']} {u['urun']} {u['miktar']} {u['fiyat']}" for u in v["urunler"]][:60])
+    print("DURUM", json.dumps(durum, ensure_ascii=False))
+    sys.exit(0)
 for k in adaylar:
     try:
         v = sosyal._graph(h, {"fields": f"business_discovery.username({k}){{username,name,followers_count,media_count,biography,website}}"}, a)
