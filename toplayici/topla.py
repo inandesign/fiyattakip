@@ -583,7 +583,16 @@ SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
 
 
 KABUK_BEKLE = float(os.environ.get("KABUK_BEKLE", "60"))  # saniye, bos gelen sayfalar yeniden denenmeden once
-KABUK_DENEME = 3
+KABUK_DENEME = 1  # 29 Ara denemesi: 1. tekrar 1 sayfa kurtardi, 2. ve 3. tekrar hic
+
+
+def son_fiyat(onceki, site, kod, uid, gun=3):
+    """Bu tur okunamayan urunun ayni siteden son 'gun' gun icinde okunan fiyati ("eski" isaretli) ya da None."""
+    v = (onceki.get(site["bolum"], {}).get(uid) or {}).get(kod)
+    sinir = (datetime.now(TR) - timedelta(days=gun)).strftime("%Y-%m-%dT%H:%M")
+    if v and v.get("kaynak") == site["alan"] and (v.get("toplandi") or "") >= sinir:
+        return dict(v, eski=True, durum="erisilemedi")
+    return None
 
 
 def bos_kabuk(html):
@@ -799,11 +808,10 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
             d["hatalar"].append(f"site haritasi: {e}"[:200])
             print(f"{site['ad']} site haritasi alinamadi: {e}"[:200], flush=True)
             # Site bu tur kapali: son 3 gunde okunan fiyatlar "eski" isaretiyle korunur, magaza listeden kaybolmaz
-            sinir = (datetime.now(TR) - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M")
             for u in urunler:
-                eski = (onceki.get(site["bolum"], {}).get(u["id"]) or {}).get(kod)
-                if eski and eski.get("kaynak") == site["alan"] and (eski.get("toplandi") or "") >= sinir:
-                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = dict(eski, eski=True, durum="erisilemedi")
+                eski = son_fiyat(onceki, site, kod, u["id"])
+                if eski:
+                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = eski
             continue
         if not adresler:
             continue
@@ -833,10 +841,10 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
                 d["hata"] += 1
                 if len(d["hatalar"]) < 10:
                     d["hatalar"].append(f"{u['id']}: {e}"[:200])
-                eski = (onceki.get(site["bolum"], {}).get(u["id"]) or {}).get(kod)
+                eski = son_fiyat(onceki, site, kod, u["id"])
                 if eski:
-                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = dict(eski, eski=True, durum="erisilemedi")
-                time.sleep(SITE_BEKLE)
+                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = eski
+                time.sleep(0 if engel >= 3 else SITE_BEKLE)
                 continue
             time.sleep(SITE_BEKLE)
             if not r and bos_kabuk(html):
@@ -844,10 +852,11 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
                     sira.append((u, gecis + 1))
                     continue
                 d["hata"] += 1
-                d["hatalar"].append(f"{u['id']}: sayfa bos geldi (site icerigi hazirlamadi)")
-                eski = (onceki.get(site["bolum"], {}).get(u["id"]) or {}).get(kod)
+                if len(d["hatalar"]) < 10:
+                    d["hatalar"].append(f"{u['id']}: sayfa bos geldi (site icerigi hazirlamadi)")
+                eski = son_fiyat(onceki, site, kod, u["id"])
                 if eski:
-                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = dict(eski, eski=True, durum="erisilemedi")
+                    cikti[site["bolum"]].setdefault(u["id"], {})[kod] = eski
                 else:
                     cikti["bulunamadi"].setdefault(u["id"], {})[kaynak] = "sayfa bos geldi, sonraki turda denenecek"
                 continue
