@@ -118,14 +118,20 @@ def _tarih(s):
 
 
 def sirala(adaylar):
-    """En yeni once; ama yerel marketler (sosyal.json'da "sehir" yazan) ile zincirler donusumlu okunur.
-    Yoksa gunde cok paylasan zincirler sureyi doldurur, baska fiyat kaynagi olmayan yerel marketlere sira gelmez."""
-    adaylar = sorted(adaylar, key=lambda a: a[0], reverse=True)
-    yerel = [a for a in adaylar if a[1].get("sehir")]
-    zincir = [a for a in adaylar if not a[1].get("sehir")]
+    """Her hesabin once en yeni paylasimi, sonra ikincisi... (hesaplar sirayla; gunde cok paylasan tek hesap sureyi
+    doldurmaz). Yerel marketlerin (sosyal.json'da "sehir" yazan) cogunun baska fiyat kaynagi yok: her zincir
+    paylasimina karsi iki yerel paylasim okunur."""
+    gruplar = {True: [], False: []}
+    sayac = {}
+    for a in sorted(adaylar, key=lambda a: a[0], reverse=True):
+        ad = a[1].get("instagram")
+        sayac[ad] = sayac.get(ad, 0) + 1
+        gruplar[bool(a[1].get("sehir"))].append((sayac[ad], a))
+    yerel, zincir = ([a for _, a in sorted(gruplar[k], key=lambda x: x[0])] for k in (True, False))
     sonuc = []
     while yerel or zincir:
-        sonuc += [l.pop(0) for l in (yerel, zincir) if l]
+        sonuc += yerel[:2] + zincir[:1]
+        yerel, zincir = yerel[2:], zincir[1:]
     return sonuc
 
 
