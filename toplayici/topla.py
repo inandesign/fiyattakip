@@ -36,6 +36,9 @@ import brosur_siteleri as bs  # noqa: E402
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = timezone(timedelta(hours=3))
 UA = "AkilliSepetFiyat/1.0 (kisisel kullanim; gunde 2 istek dalgasi)"
+# Ayni ad, arama botlarinin kullandigi standart "Mozilla/5.0 (compatible; Ad)" yaziminda. Ozdilek sayfanin icerigini
+# yalniz bu yazimi tanirsa hazirliyor (29 Ara deneyi: eski yazim 0/7, bu yazim 16/17 dolu sayfa). Kimlik gizlenmez.
+UA_UYUMLU = "Mozilla/5.0 (compatible; AkilliSepetFiyat/1.0; kisisel kullanim; gunde 2 istek dalgasi)"
 MF_API = "https://api.marketfiyati.org.tr/api/v2"
 MF_BEKLE = float(os.environ.get("MF_BEKLE", "2"))        # saniye, istekler arasi
 AK_BEKLE = float(os.environ.get("AKAKCE_BEKLE", "45"))   # saniye, akakce istekleri arasi
@@ -163,13 +166,13 @@ def puanla(urun, baslik, marka):
     return round(oran + (0.2 if fark == 0 else 0), 3), (fark if fark is not None else 0.5), onlarin
 
 
-def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True, kabul=None):
+def istek(url, veri=None, bekle_hatada=5, deneme=2, json_mu=True, kabul=None, ua=None):
     son = None
     for i in range(deneme):
         try:
             govde = json.dumps(veri).encode() if veri is not None else None
             r = urllib.request.Request(url, data=govde, headers={
-                "User-Agent": UA,
+                "User-Agent": ua or UA,
                 **({"Content-Type": "application/json"} if govde else {}),  # govdesiz GET'te hatali baslik: tkkoop.com.tr reddediyor
                 "Accept": kabul or ("application/json" if json_mu else "text/html,application/xhtml+xml,*/*;q=0.8"),
                 "Accept-Language": "tr-TR,tr;q=0.9",
@@ -543,7 +546,11 @@ MAGAZA_SITELERI = {
                         "https://www.sokmarket.com.tr/sitemap/ekstra-product_1.xml"], "urun_deseni": r"-p-\d+$"},
     "o": {"ad": "Özdilekteyim", "alan": "ozdilekteyim.com", "bolum": "site",
           "haritalar": ["https://www.ozdilekteyim.com/medias2/sitemap.xml"], "alt_filtre": r"product-",
-          "urun_deseni": r"ozdilekteyim\.com/(?:market|magaza)/"},
+          "urun_deseni": r"ozdilekteyim\.com/(?:market|magaza)/",
+          # Gusto Market (/market/) urun sayfalari cogu zaman bos geliyor; kategori sayfalari fiyatlariyla dolu
+          "ua": UA_UYUMLU,
+          "kategori_haritasi": "https://www.ozdilekteyim.com/medias2/category-tr-try.xml",
+          "kategori_kabul": r"ozdilekteyim\.com/market/(?!kampanya/)[a-z0-9-]+$"},
     # Hakmar Express (Duzce'de magazasi yok; online teslimat kapsami dogrulanmadi): tam online market; robots urun sayfalarina izin veriyor (/arama ve /api/ yasak)
     "k": {"ad": "Hakmar Express", "alan": "hakmarexpress.com.tr", "bolum": "site",
           "haritalar": ["https://www.hakmarexpress.com.tr/sitemap.xml"],
@@ -583,6 +590,7 @@ SITE_BEKLE = float(os.environ.get("SITE_BEKLE", "3"))
 
 
 KABUK_BEKLE = float(os.environ.get("KABUK_BEKLE", "60"))  # saniye, bos gelen sayfalar yeniden denenmeden once
+KATEGORI_EN_COK = 20  # bir turda acilacak en cok kategori sayfasi
 KABUK_DENEME = 1  # 29 Ara denemesi: 1. tekrar 1 sayfa kurtardi, 2. ve 3. tekrar hic
 
 
@@ -598,6 +606,64 @@ def son_fiyat(onceki, site, kod, uid, gun=3):
 def bos_kabuk(html):
     """Icerigi tarayicida dolan bos sayfa iskeleti (yapisal veri ve fiyat yok)."""
     return "enable JavaScript" in html and "ld+json" not in html and not FIYAT_RE.search(html)
+
+
+def _govde(ad):
+    """Adres adindaki kelimelerin govdeleri: 'toz-camasir-deterjani2' -> ['toz', 'camas', 'deter']"""
+    return [k[:5] for k in re.findall(r"[a-z]{3,}", sade(ad)) if k not in ("diger", "urunleri", "urunler", "cesitleri", "malzemeleri", "suyu", "beyaz", "ozel")]
+
+
+def kategori_sec(urun, adres, kategoriler, en_cok=6):
+    """Urunun bulunabilecegi kategori sayfalari: adindaki kelimeleri urun adresinde ya da turunde gecenler."""
+    u = set(_govde(adres.rstrip("/").rsplit("/", 1)[-1])) | set(_govde(f"{urun.get('ad', '')} {urun.get('tur', '')}"))
+    puanli = []
+    for k in kategoriler:
+        g = _govde(k.rsplit("/", 1)[-1])
+        ortak = sum(1 for x in g if x in u)
+        if ortak:
+            puanli.append((-ortak, -ortak / len(g), k))
+    return [k for _, _, k in sorted(puanli)[:en_cok]]
+
+
+def kategori_urunleri(html, kok):
+    """Ozdilek kategori sayfasindaki urun kartlari: {adres: magaza_sayfasi ile ayni bicimde kayit}"""
+    sonuc = {}
+    for kart in re.split(r"<ozd-custom-product-grid-item\b", html)[1:]:
+        ad = re.search(r'<h3[^>]*>\s*(?:<!---->)*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', kart, re.S)
+        fiyat = re.search(r'class="current-price[^"]*"[^>]*>\s*' + FIYAT_RE.pattern, kart)
+        if not ad or not fiyat:
+            continue
+        r = {"fiyat": tl_sayi(fiyat.group(1)), "baslik": htmlmod.unescape(re.sub(r"<[^>]+>", "", ad.group(2))).strip(),
+             "stok": True if "Sepete Ekle" in kart else None, "barkod": None, "firsatlar": []}
+        blok = kart[ad.end():fiyat.start()]
+        eski = [tl_sayi(f) for f in FIYAT_RE.findall(blok)]
+        if eski and max(eski) > r["fiyat"]:
+            r["liste_fiyati"] = max(eski)
+        sonuc[urllib.parse.urljoin(kok, ad.group(1))] = r
+    return sonuc
+
+
+def kategoriden_oku(site, bekleyen):
+    """Urun sayfasi bos gelenleri kategori sayfasindan okur. bekleyen: [(urun, adres)] -> {adres: kayit}"""
+    kok = "https://www." + site["alan"]
+    kategoriler = [k for k in site_haritasi(site["kategori_haritasi"]) if re.search(site["kategori_kabul"], k)]
+    bulunan, okunan = {}, set()
+    for u, adres in bekleyen:
+        for k in kategori_sec(u, adres, kategoriler):
+            if adres in bulunan or len(okunan) >= KATEGORI_EN_COK:
+                break
+            if k in okunan:
+                continue
+            okunan.add(k)
+            time.sleep(SITE_BEKLE)
+            try:
+                bulunan.update(kategori_urunleri(istek(k, json_mu=False, bekle_hatada=10, deneme=1, ua=site.get("ua")), kok))
+            except Exception as e:
+                print(f"{site['ad']} kategori hatasi {k}: {e}"[:200], flush=True)
+                if "HTTP Error 403" in str(e):
+                    return bulunan
+    print(f"{site['ad']}: {len(okunan)} kategori sayfasindan {len(bulunan)} urun fiyati okundu", flush=True)
+    return bulunan
 
 
 def site_haritasi(url, derinlik=0, alt_filtre=None):
@@ -818,12 +884,17 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
         engel = 0  # art arda 403: site otomatik okumayi kapatmis, bu tur israr edilmez
         # Bos kabuk donen sayfalar (Ozdilek bazen icerigi hazirlamadan yanitliyor) listenin sonunda yeniden denenir;
         # hemen denemek ise yaramaz, ayni bos sayfa onbellekten gelir.
-        sira, son_gecis = [(u, 0) for u in urunler], 0
+        sira, son_gecis, bos_gelen, kategoriden = [(u, 0) for u in urunler], 0, [], {}
         for u, gecis in sira:  # donerken sonuna ekleme yapilir
             if gecis > son_gecis:
                 son_gecis = gecis
                 print(f"{site['ad']}: bos gelen sayfalar icin {KABUK_BEKLE:g} sn sonra {gecis}. yeniden deneme", flush=True)
                 time.sleep(KABUK_BEKLE)
+                if site.get("kategori_haritasi") and gecis == 1:
+                    try:
+                        kategoriden = kategoriden_oku(site, bos_gelen)
+                    except Exception as e:
+                        print(f"{site['ad']} kategori haritasi alinamadi: {e}"[:200], flush=True)
             eslesme = magaza_eslestir(u, adresler)
             if not eslesme:
                 d["bulunamadi"] += 1
@@ -833,8 +904,11 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
             try:
                 if engel >= 3:
                     raise RuntimeError("site bu tur engelledi (403), atlandi")
-                html = istek(adres, json_mu=False, bekle_hatada=10, deneme=2)
-                r = magaza_sayfasi(html)
+                if adres in kategoriden:
+                    html, r = "", dict(kategoriden[adres])
+                else:
+                    html = istek(adres, json_mu=False, bekle_hatada=10, deneme=2, ua=site.get("ua"))
+                    r = magaza_sayfasi(html)
                 engel = 0
             except Exception as e:
                 engel += "HTTP Error 403" in str(e)
@@ -849,6 +923,7 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
             time.sleep(SITE_BEKLE)
             if not r and bos_kabuk(html):
                 if gecis < KABUK_DENEME:
+                    bos_gelen.append((u, adres))
                     sira.append((u, gecis + 1))
                     continue
                 d["hata"] += 1

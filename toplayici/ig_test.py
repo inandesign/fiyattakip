@@ -22,6 +22,8 @@ for k in adaylar:
         b = v.get("business_discovery") or {}
         print("ADAY @" + k, "VAR |", b.get("name"), "| takipci", b.get("followers_count"), "| gonderi", b.get("media_count"),
               "| site", b.get("website"), "|", (b.get("biography") or "").replace("\n", " ")[:90])
+        for p in sosyal.paylasimlar(k, h, a):
+            print("   ", (p.get("timestamp") or "")[:10], p.get("media_type"), (p.get("caption") or "").replace("\n", " ")[:110])
     except Exception as e:
         print("ADAY @" + k, "YOK", str(e)[:90])
 if adaylar:
