@@ -570,7 +570,8 @@ MAGAZA_SITELERI = {
            "urun_deseni": r"^https://www\.yiltas\.com/urun/"},
 }
 # A101 ("Just a moment" JS sinavi) ve CarrefourSA ("Sorry, you have been blocked") Cloudflare ile sunucu
-# istemcilerini engelliyor (robots.txt A101'de urun sayfalarina izin veriyor); Watsons 403. Engel asilmaya
+# istemcilerini engelliyor (robots.txt A101'de urun sayfalarina izin veriyor);
+# Watsons bazi turlarda 403. Engel asilmaya
 # calisilmaz. BIM'in online magazasi yok, yalniz aktuel urunler sayfasi var (bim_aktuel). Tarim Kredi'nin
 # sitesinde yalniz haftalik kampanya sayfasi fiyatli (brosur_siteleri_topla). Bunlar icin brosur, Instagram ve
 # destekleyici Market Fiyati.
@@ -600,7 +601,7 @@ def magaza_eslestir(urun, adresler):
     """Site haritasindaki adres adlarindan urune uyanlar: (puan, boyut_farki, adres), en iyisi once."""
     adaylar = []
     for adres in adresler:
-        ad = adres.rstrip("/").rsplit("/", 1)[-1]
+        ad = re.sub(r"/p/[A-Za-z0-9_]+$", "", adres.rstrip("/")).rsplit("/", 1)[-1]  # Watsons: /urun-adi/p/BP_123
         ad = re.sub(r"-p-?\d+$|\.html$|-\d{9,}[a-z0-9]*$", "", ad).replace("-", " ")
         p = puanla(urun, ad, "")
         if p is not None and p[0] >= 0.6:
@@ -790,6 +791,7 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
             continue
         if not adresler:
             continue
+        engel = 0  # art arda 403: site otomatik okumayi kapatmis, bu tur israr edilmez
         for u in urunler:
             eslesme = magaza_eslestir(u, adresler)
             if not eslesme:
@@ -798,9 +800,13 @@ def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
                 continue
             fark, eksi_puan, adres = eslesme[0]
             try:
+                if engel >= 3:
+                    raise RuntimeError("site bu tur engelledi (403), atlandi")
                 html = istek(adres, json_mu=False, bekle_hatada=10, deneme=2)
                 r = magaza_sayfasi(html)
+                engel = 0
             except Exception as e:
+                engel += "HTTP Error 403" in str(e)
                 d["hata"] += 1
                 if len(d["hatalar"]) < 10:
                     d["hatalar"].append(f"{u['id']}: {e}"[:200])
@@ -1447,7 +1453,7 @@ def main():
         duydum_topla(urunler, cikti, durum, simdi, zaman)
     brosur_ekleri = brosur_siteleri_topla(urunler, cikti, durum, sehirler, simdi, zaman)
 
-    # Watsons: sitesi otomatik istemcilere 403 veriyor. Fiyati akakce urun sayfasindaki "Piyasa fiyatlari"
+    # Watsons: sitesi otomatik istemcilere zaman zaman 403 veriyor (magaza_topla dener); okunamazsa fiyati akakce urun sayfasindaki "Piyasa fiyatlari"
     # listesinin yalniz Watsons satirindan alinir (sayfa adi bizim urunle birebir uymali). Ayni sayfadaki
     # "Indirim brosurlerinden fiyatlar" satirlari da brosur firsati olarak yazilir.
     if os.environ.get("AKAKCE_WATSONS", "1") == "1":
@@ -1480,7 +1486,10 @@ def main():
                 ak_adres.pop(u["id"], None)  # bir sonraki turda yeniden aranir
                 continue
             w = next((f for ad, f in r["satici"].items() if market_kodu(ad) == "w"), None)
-            if w:
+            kendi = cikti["online"].get(u["id"], {}).get("w") or {}
+            if kendi.get("kaynak") == "watsons.com.tr" and not kendi.get("eski"):
+                pass  # Watsons'in kendi sitesinden okundu; akakce satiri ustune yazilmaz
+            elif w:
                 dw["basarili"] += 1
                 cikti["online"].setdefault(u["id"], {})["w"] = {
                     "fiyat": w, "kaynak": "akakce", "kaynak_adi": "akakçe (Watsons satıcı satırı)", "kanal": "online",
