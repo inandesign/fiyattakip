@@ -16,6 +16,7 @@
   {"kod": "t",  "magaza": "Tarım Kredi Koop", "instagram": "koopmarket", "kaynak": "tkkoop.com.tr ana sayfa"},
   {"kod": "y",  "magaza": "Yunus Market",   "sehir": "Düzce", "instagram": "yunusmarketler", "kaynak": "Meta API: 'Yunus Marketler Zinciri', site yunusmarket.com.tr (16 Ara)"},
   {"kod": "d",  "magaza": "Düzpaş",         "sehir": "Düzce", "instagram": "duzpasmarket", "kaynak": "Meta API: 'Düzpaş Market', 'Düzce'nin Süper Marketi, 11 şube' (16 Ara)"},
+  {"kod": "n",  "magaza": "Anıl Hipermarket", "sehir": "Düzce", "instagram": "anilhipermarket", "kaynak": "Meta API: 'DÜZCE ANIL HİPERMARKET', site anilhipermarket.com (29 Ara)"},
   {"kod": "f",  "magaza": "File",           "instagram": "filemarketleri", "kaynak": "Meta API: 'FİLE', site file.com.tr (16 Ara)"},
   {"kod": "w",  "magaza": "Watsons",        "instagram": "watsonsturkiye", "kaynak": "Meta API: 'Watsons Türkiye', site watsons.com.tr (16 Ara)"},
   {"kod": "r",  "magaza": "Rossmann",       "instagram": "rossmannturkiye", "kaynak": "Meta API: 'Rossmann Türkiye' (16 Ara)"},
