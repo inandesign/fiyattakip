@@ -723,7 +723,8 @@ def kullanici_siteleri():
     Bilinen magazalar gibi okunur: site haritasindaki urun adresleri eslestirilir, fiyat urun sayfasindaki
     yapisal veriden alinir. Site haritasi robots.txt'den bulunur. Engelleyen siteler durum'da hata olarak gorunur."""
     sonuc = {}
-    bilinen = {v["alan"] for v in MAGAZA_SITELERI.values()}
+    # zirhlitoptanmarket.com'da urun sayfasi yok, yalniz katalog var; onu market_kataloglari okuyor
+    bilinen = {v["alan"] for v in MAGAZA_SITELERI.values()} | {"zirhlitoptanmarket.com"}
     for x in oku(os.path.join(KOK, "siteler-kullanici.json"), {}).get("siteler", []):
         if not isinstance(x, dict):
             continue
@@ -1069,6 +1070,8 @@ def duydum_topla(urunler, cikti, durum, simdi, zaman):
         f["sehir"] = sehir_of.get(f["url"])
     cikti["firsatlar"] += yeni
     d["basarili"] += len({f["urun"] for f in yeni})
+    if onb and not yeni:  # kataloglar okundu ama takip edilen urun yok: saglik ekraninda "bakilmadi" gorunmesin
+        d["bulunamadi"] += len(urunler)
     cikti["kataloglar_duydum"] = [{k: v.get(k) for k in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "sehir")} |
                                   {"urun_sayisi": len(v["urunler"])} for v in onb.values()]
     print(f"duydum: {len(onb)} geçerli katalog, {len(yeni)} takip edilen ürünle eşleşti", flush=True)

@@ -94,6 +94,7 @@ def zirhli_guncelle(onbellek, bugun, durum):
         kayit = onbellek.get(k["id"])
         if kayit and kayit.get("urunler") is not None and kayit.get("pdf") == k["pdf"] and not kayit.get("kalan"):
             kayit.update(k)
+            durum["basarili"] += 1  # daha once okunmus ve hala gecerli katalog
             continue
         if not kayit:
             onbellek[k["id"]] = dict(k, urunler=None)
