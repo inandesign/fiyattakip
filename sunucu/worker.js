@@ -14,6 +14,7 @@
 //                   POST /urun elle eklenen urunu fiyat takip listesine yazar.
 //   GITHUB_DEPO     (istege bagli, Text)    Varsayilan: inandesign/fiyattakip
 //   HESAPLAR        (istege bagli, KV baglantisi) Yonetici onayli kullanici hesaplari (/hesap/...).
+//   FISLER          (istege bagli, KV baglantisi) Kasa fislerinin ozel yedegi (/fis). ERISIM_KODU da gerekir.
 //   /urun icin ERISIM_KODU zorunludur (depoya yazma izni herkese acik olmasin).
 //
 // Istek:  POST /  {"foto":"data:image/jpeg;base64,...","barkod":"869..."|null}
@@ -765,6 +766,67 @@ async function hesapIstegi(request, env, yol) {
   return hata('Bilinmeyen hesap işlemi', 404);
 }
 
+// ---------------------------------------------------------------------------
+// Fis deposu. Kisisel harcama bilgisi oldugu icin GitHub deposuna YAZILMAZ; yalniz bu Worker'a
+// FISLER adiyla baglanan Cloudflare KV alaninda durur. Fotograf saklanmaz.
+//   POST /fis  {"anahtar":"<32 hex>","islem":...}   (X-Erisim-Kodu zorunlu)
+//     yaz   {"fisler":[...en cok 20]}  -> {"yazilan":[id]}   silinmis fis yeniden yazilmaz
+//     liste                            -> {"fisler":[{"id","tarih"} | {"id","sil":true}]}
+//     al    {"idler":[...en cok 50]}   -> {"fisler":[...]}
+//     sil   {"idler":[...en cok 50]}   -> {"silinen":[id]}   (180 gun "silindi" izi kalir, diger telefon da silsin diye)
+//     bosalt                           -> {"silinen":n,"bitti":true|false}   (istege bagli "idler")   hepsini kalici siler
+// anahtar her kullanicinin telefonunda rastgele uretilir; sunucuda yalniz SHA-256 ozeti anahtar adinda
+// kullanilir. Erisim kodunu bilen baska bir kullanici, bu anahtari bilmeden fisleri goremez.
+const FIS_ID = /^f[a-z0-9]{6,30}$/, FIS_EN_BUYUK = 1000000;
+function fisTemizle(f) {
+  if (!f || typeof f !== 'object' || !FIS_ID.test(f.id) || !tarihOku(f.tarih) || !Array.isArray(f.satirlar)) return null;
+  const n = (x, y = 0) => (typeof x === 'number' && isFinite(x) && Math.abs(x) < 1e7 ? x : y), m = (x, u) => metin(x, u) || '';
+  const satirlar = f.satirlar.slice(0, 200).map((s) => {
+    s = s && typeof s === 'object' ? s : {};
+    const u = s.u && typeof s.u === 'object' ? s.u : null, ref = s.ref && typeof s.ref === 'object' && JSON.stringify(s.ref).length <= 600 ? s.ref : null;
+    return { tur: m(s.tur, 10), ham: m(s.ham, 120), ad: m(s.ad, 120), barkod: m(s.barkod, 14) || null, adet: n(s.adet, 1) || 1, tartili: !!s.tartili, paket: m(s.paket, 40),
+      tutar: n(s.tutar), indirim: n(s.indirim), odenen: n(s.odenen), it: m(s.it, 40) || null, ev: !!s.ev, ref,
+      u: u ? { kid: m(u.kid, 60) || null, barkod: m(u.barkod, 14), ad: m(u.ad, 160) } : null };
+  });
+  return { id: f.id, t: m(f.t, 40), tarih: f.tarih, saat: m(f.saat, 5), m: m(f.m, 40), market: m(f.market, 60), toplam: n(f.toplam), genel: n(f.genel), satirlar };
+}
+async function fisDeposu(request, kv) {
+  const ham = await request.text();
+  if (ham.length > FIS_EN_BUYUK) return hata('İstek çok büyük', 413);
+  let g; try { g = JSON.parse(ham); } catch (e) { return hata('Geçersiz istek', 400); }
+  if (!g || typeof g.anahtar !== 'string' || !/^[a-f0-9]{32}$/.test(g.anahtar)) return hata('Fiş anahtarı geçersiz', 400);
+  const on = 'f:' + hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode('fis:' + g.anahtar))) + ':';
+  const idler = (Array.isArray(g.idler) ? g.idler : []).filter((x) => typeof x === 'string' && FIS_ID.test(x)).slice(0, 50);
+  const liste = async () => {
+    const out = []; let cursor;
+    do { const r = await kv.list({ prefix: on, cursor }); out.push(...r.keys); cursor = r.list_complete ? null : r.cursor; } while (cursor);
+    return out;
+  };
+  if (g.islem === 'liste') return yanit({ fisler: (await liste()).map((k) => Object.assign({ id: k.name.slice(on.length) }, k.metadata || {})) });
+  if (g.islem === 'al') return yanit({ fisler: (await Promise.all(idler.map((id) => kv.get(on + id, 'json')))).filter((f) => f && !f.sil) });
+  if (g.islem === 'yaz') {
+    const yazilan = [];
+    for (const x of (Array.isArray(g.fisler) ? g.fisler : []).slice(0, 20)) {
+      const f = fisTemizle(x); if (!f) continue;
+      const eski = await kv.get(on + f.id, 'json');
+      if (!eski) await kv.put(on + f.id, JSON.stringify(f), { metadata: { tarih: f.tarih } });
+      yazilan.push(f.id);
+    }
+    return yanit({ yazilan });
+  }
+  if (g.islem === 'sil') {
+    for (const id of idler) await kv.put(on + id, '{"sil":true}', { metadata: { sil: true }, expirationTtl: 180 * 86400 });
+    return yanit({ silinen: idler });
+  }
+  if (g.islem === 'bosalt') {
+    // KV listesi yeni yazilan kaydi bir dakikaya kadar gostermeyebilir: telefonun bildigi idler de silinir.
+    const l = (await liste()).map((k) => k.name), ek = (Array.isArray(g.idler) ? g.idler : []).filter((x) => typeof x === 'string' && FIS_ID.test(x)).slice(0, 300).map((x) => on + x);
+    const hepsi = [...new Set(l.slice(0, 500).concat(ek))]; for (const k of hepsi) await kv.delete(k);
+    return yanit({ silinen: hepsi.length, bitti: l.length <= 500 });
+  }
+  return hata('Bilinmeyen fiş işlemi', 400);
+}
+
 export default {
   // Beklenmeyen her hata CORS basligiyla JSON doner; yoksa uygulama yalniz "Failed to fetch" gorur.
   async fetch(request, env, ctx) {
@@ -778,7 +840,7 @@ async function isle(request, env, ctx) {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 
     if (request.method === 'GET') {
-      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true, fiyatOku: true, fisOku: true, kesif: true, hesap: !!env.HESAPLAR });
+      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true, fiyatOku: true, fisOku: true, kesif: true, hesap: !!env.HESAPLAR, fisDepo: !!(env.FISLER && env.ERISIM_KODU) });
     }
     if (request.method !== 'POST') return hata('Yalnızca POST kabul edilir', 405);
 
@@ -792,6 +854,12 @@ async function isle(request, env, ctx) {
       let girdi = {};
       try { girdi = await request.json(); } catch (e) { return hata('Geçersiz istek', 400); }
       try { return await canliAra(girdi, ctx); } catch (e) { return hata('Market Fiyatı’na ulaşılamadı: ' + (e && e.message || 'bağlantı hatası'), 502); }
+    }
+
+    if (new URL(request.url).pathname.replace(/\/+$/, '') === '/fis') {
+      if (!env.FISLER) return hata('Sunucuda fiş deposu (FISLER) bağlı değil', 503);
+      if (!env.ERISIM_KODU || request.headers.get('X-Erisim-Kodu') !== env.ERISIM_KODU) return hata('Erişim kodu yanlış', 401);
+      try { return await fisDeposu(request, env.FISLER); } catch (e) { return hata('Fiş deposu hatası (günlük ücretsiz sınır dolmuş olabilir)', 502); }
     }
 
     if (new URL(request.url).pathname.replace(/\/+$/, '') === '/guncelle') {
