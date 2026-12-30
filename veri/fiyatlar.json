@@ -23378,7 +23378,7 @@
    ]
   }
  },
- "dilim": "aksam",
+ "dilim": "sabah",
  "durum": {
   "akakce": {
    "basarili": 0,
@@ -23387,7 +23387,7 @@
    "hatalar": []
   },
   "akakce_brosur": {
-   "basarili": 13,
+   "basarili": 9,
    "bulunamadi": 0,
    "hata": 0,
    "hatalar": []
@@ -23436,7 +23436,7 @@
   },
   "instagram": {
    "basarili": 12,
-   "bekleyen": 92,
+   "bekleyen": 80,
    "bulunamadi": 0,
    "hata": 0,
    "hatalar": [],
@@ -23483,7 +23483,7 @@
    "hatalar": []
   },
   "okatalog": {
-   "basarili": 31,
+   "basarili": 27,
    "bulunamadi": 0,
    "hata": 0,
    "hatalar": []
@@ -24081,201 +24081,6 @@
  },
  "firsatlar": [
   {
-   "baslik": "Colgate Harry Potter Pilli Diş Fırçası",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 449.0,
-   "indirim_yuzde": 36,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 699.00 TL)",
-   "market": "s",
-   "normal_fiyat": 699.0,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/colgate-harry-potter-pilli-dis-fircasi-p-798345",
-   "urun": "colhp"
-  },
-  {
-   "baslik": "Gliss Ultimate Repair Güçlendirici Şampuan 400 Ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 110.0,
-   "indirim_yuzde": 45,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 199.00 TL)",
-   "market": "s",
-   "normal_fiyat": 199.0,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/gliss-ultimate-repair-guclendirici-sampuan-400-ml-p-390576",
-   "urun": "glur"
-  },
-  {
-   "baslik": "Morfose Ossion Mat Putty Wax Esnek Tutuş 100 Ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 159.0,
-   "indirim_yuzde": 31,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 229.00 TL)",
-   "market": "s",
-   "normal_fiyat": 229.0,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/morfose-ossion-mat-putty-wax-esnek-tutus-100-ml-p-798454",
-   "urun": "morvk"
-  },
-  {
-   "baslik": "Nutella Go Kakaolu Fındık Kreması & Grissini 28 g",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 11.95,
-   "indirim_yuzde": 29,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 16.95 TL)",
-   "market": "s",
-   "normal_fiyat": 16.95,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794",
-   "urun": "oz_mxm4ydco"
-  },
-  {
-   "baslik": "Cire Aseptine Vazelin Gül 150 Ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 89.0,
-   "indirim_yuzde": 44,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 159.00 TL)",
-   "market": "s",
-   "normal_fiyat": 159.0,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/cire-aseptine-vazelin-gul-150-ml-p-666577",
-   "urun": "oz_mxkuws28"
-  },
-  {
-   "baslik": "Gliss Full Hair Wonder Şampuan 400 Ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 110.0,
-   "indirim_yuzde": 45,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 199.00 TL)",
-   "market": "s",
-   "normal_fiyat": 199.0,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/gliss-full-hair-wonder-sampuan-400-ml-p-479500",
-   "urun": "oz_mxkv3wmz"
-  },
-  {
-   "baslik": "Cire Aseptine Vazelin Gül 150 Ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 89.0,
-   "indirim_yuzde": 44,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 159.00 TL)",
-   "market": "s",
-   "normal_fiyat": 159.0,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/cire-aseptine-vazelin-gul-150-ml-p-666577",
-   "urun": "oz_mxkwobxn"
-  },
-  {
-   "baslik": "Nutella Go Kakaolu Fındık Kreması & Grissini 28 g",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 11.95,
-   "indirim_yuzde": 29,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 16.95 TL)",
-   "market": "s",
-   "normal_fiyat": 16.95,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794",
-   "urun": "oz_mxlv1hiv"
-  },
-  {
-   "baslik": "Nutella Go Kakaolu Fındık Kreması & Grissini 28 g",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 11.95,
-   "indirim_yuzde": 29,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 16.95 TL)",
-   "market": "s",
-   "normal_fiyat": 16.95,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794",
-   "urun": "oz_mxmfjf9p"
-  },
-  {
-   "baslik": "Nutella Go Kakaolu Fındık Kreması & Grissini 28 g",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 11.95,
-   "indirim_yuzde": 29,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 16.95 TL)",
-   "market": "s",
-   "normal_fiyat": 16.95,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794",
-   "urun": "oz_mxmfm9v8"
-  },
-  {
-   "baslik": "Red Bull Enerji İçeceği 473 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 120.0,
-   "indirim_yuzde": 14,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 140.00 TL)",
-   "market": "s",
-   "normal_fiyat": 140.0,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/red-bull-enerji-icecegi-473-ml-p-8094",
-   "urun": "umxnnfhd7wlyc"
-  },
-  {
-   "baslik": "Red Bull Enerji İçeceği 473 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 120.0,
-   "indirim_yuzde": 14,
-   "kaynak": "sokmarket.com.tr",
-   "kosul": "İndirimli (liste 140.00 TL)",
-   "market": "s",
-   "normal_fiyat": 140.0,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.sokmarket.com.tr/red-bull-enerji-icecegi-473-ml-p-8094",
-   "urun": "umxw4o8x4wxq8"
-  },
-  {
-   "baslik": "Perwoll Sıvı Bakım Deterjanı Renkliler 27 Yıkama 1485 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 199.0,
-   "indirim_yuzde": 26,
-   "kaynak": "ozdilekteyim.com",
-   "kosul": "İndirimli (liste 269.00 TL)",
-   "market": "o",
-   "normal_fiyat": 269.0,
-   "toplandi": "2026-12-30T06:32",
-   "tur": "indirim",
-   "url": "https://www.ozdilekteyim.com/market/perwoll-sivi-bakim-deterjani-renkliler-27-yikama-1485-ml",
-   "urun": "umy1ron9d90m4"
-  },
-  {
    "baslik": "Piu Cosmetic Beyazlatıcı Mor Diş Jeli 50 ml",
    "bitis": null,
    "dogrulama": "sayfadan okundu",
@@ -24561,544 +24366,6 @@
    "urun": "oz_mxkwobxn"
   },
   {
-   "baslangic": "2026-12-29",
-   "baslik": "Barilla Pesto Makarna Sosu 190 g",
-   "bitis": null,
-   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
-   "farkli_boyut": true,
-   "firsat_fiyati": 339.47,
-   "indirim_yuzde": null,
-   "katalog": "BİM Aktüel 29 Aralık Salı",
-   "kaynak": "bim.com.tr",
-   "kosul": "BİM aktüel, ilandaki paket: 190 g = 129.00 TL, stoklarla sınırlı",
-   "market": "b",
-   "normal_fiyat": null,
-   "paket_fiyati": 129.0,
-   "pdf": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
-   "urun": "umxok4fwgvij1"
-  },
-  {
-   "baslangic": "2026-12-29",
-   "baslik": "Patito Patates Cipsi 135 g",
-   "bitis": null,
-   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 39.0,
-   "indirim_yuzde": null,
-   "katalog": "BİM Aktüel 29 Aralık Salı",
-   "kaynak": "bim.com.tr",
-   "kosul": "BİM aktüel, stoklarla sınırlı",
-   "market": "b",
-   "normal_fiyat": null,
-   "paket_fiyati": null,
-   "pdf": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
-   "urun": "umxutsz23pq89"
-  },
-  {
-   "baslangic": "2026-12-29",
-   "baslik": "Master Potato Patates Cipsi 220 g",
-   "bitis": null,
-   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 99.0,
-   "indirim_yuzde": null,
-   "katalog": "BİM Aktüel 29 Aralık Salı",
-   "kaynak": "bim.com.tr",
-   "kosul": "BİM aktüel, stoklarla sınırlı",
-   "market": "b",
-   "normal_fiyat": null,
-   "paket_fiyati": null,
-   "pdf": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
-   "urun": "umxutuk5m8tk1"
-  },
-  {
-   "baslangic": "2026-12-29",
-   "baslik": "Master Potato Patates Cipsi 220 g",
-   "bitis": null,
-   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
-   "farkli_boyut": true,
-   "firsat_fiyati": 72.0,
-   "indirim_yuzde": null,
-   "katalog": "BİM Aktüel 29 Aralık Salı",
-   "kaynak": "bim.com.tr",
-   "kosul": "BİM aktüel, ilandaki paket: 220 g = 99.00 TL, stoklarla sınırlı",
-   "market": "b",
-   "normal_fiyat": null,
-   "paket_fiyati": 99.0,
-   "pdf": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
-   "urun": "umxutyymsjcsv"
-  },
-  {
-   "baslangic": "2026-12-01",
-   "baslik": "Aknaz Tam Yağlı Süzme Peynir 1 kg",
-   "bitis": "2026-12-31",
-   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 199.0,
-   "indirim_yuzde": 13,
-   "katalog": "BİM Aktüel 01-31 Aralık",
-   "kaynak": "bim.com.tr",
-   "kosul": "BİM aktüel (01.12–31.12)",
-   "market": "b",
-   "normal_fiyat": 229.0,
-   "paket_fiyati": null,
-   "pdf": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1730",
-   "urun": "umxt1ak8eyn7d"
-  },
-  {
-   "baslangic": "2026-12-04",
-   "baslik": "Aknaz Tam Yağlı Beyaz Peynir 1000 g",
-   "bitis": "2026-12-31",
-   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 223.0,
-   "indirim_yuzde": 3,
-   "katalog": "BİM Aktüel 04-31 Aralık",
-   "kaynak": "bim.com.tr",
-   "kosul": "BİM aktüel (04.12–31.12)",
-   "market": "b",
-   "normal_fiyat": 229.0,
-   "paket_fiyati": null,
-   "pdf": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1735",
-   "urun": "umxt1ak8eyn7d"
-  },
-  {
-   "baslangic": "2026-12-04",
-   "baslik": "Master Potato Patates Cips Original 160 g",
-   "bitis": "2026-12-31",
-   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 79.5,
-   "indirim_yuzde": null,
-   "katalog": "BİM Aktüel 04-31 Aralık",
-   "kaynak": "bim.com.tr",
-   "kosul": "BİM aktüel (04.12–31.12)",
-   "market": "b",
-   "normal_fiyat": null,
-   "paket_fiyati": null,
-   "pdf": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1735",
-   "urun": "umxutyymsjcsv"
-  },
-  {
-   "baslangic": "2026-12-26",
-   "baslik": "Domestos Ultra Çamaşır Suyu 3240 ml",
-   "bitis": "2027-01-01",
-   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 209.0,
-   "indirim_yuzde": null,
-   "katalog": "BİM Aktüel 26 Aralık-01 Ocak",
-   "kaynak": "bim.com.tr",
-   "kosul": "BİM aktüel (26.12–01.01)",
-   "market": "b",
-   "normal_fiyat": null,
-   "paket_fiyati": null,
-   "pdf": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1741",
-   "urun": "domes"
-  },
-  {
-   "baslangic": "2026-12-18",
-   "baslik": "Domestos Camasır Suyu Çam Ferahlığı 3,24 L",
-   "bitis": "2026-12-31",
-   "dogrulama": "tkkoop.com.tr kampanya sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 219.9,
-   "indirim_yuzde": null,
-   "katalog": "Tarım Kredi Koop 18 - 31 Aralık Yılbaşı Kampanyası",
-   "kaynak": "tkkoop.com.tr",
-   "kosul": "Tarım Kredi kampanyası (18.12–31.12)",
-   "market": "t",
-   "normal_fiyat": null,
-   "paket_fiyati": null,
-   "pdf": null,
-   "sehir": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
-   "urun": "domes"
-  },
-  {
-   "baslangic": "2026-12-18",
-   "baslik": "Red Bull Enerji İçeceği 473 ml",
-   "bitis": "2026-12-31",
-   "dogrulama": "tkkoop.com.tr kampanya sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 99.5,
-   "indirim_yuzde": null,
-   "katalog": "Tarım Kredi Koop 18 - 31 Aralık Yılbaşı Kampanyası",
-   "kaynak": "tkkoop.com.tr",
-   "kosul": "Tarım Kredi kampanyası (18.12–31.12)",
-   "market": "t",
-   "normal_fiyat": null,
-   "paket_fiyati": null,
-   "pdf": null,
-   "sehir": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
-   "urun": "umxnnfhd7wlyc"
-  },
-  {
-   "baslangic": "2026-12-18",
-   "baslik": "Master Potato Original Cips 160 g",
-   "bitis": "2026-12-31",
-   "dogrulama": "tkkoop.com.tr kampanya sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 74.9,
-   "indirim_yuzde": null,
-   "katalog": "Tarım Kredi Koop 18 - 31 Aralık Yılbaşı Kampanyası",
-   "kaynak": "tkkoop.com.tr",
-   "kosul": "Tarım Kredi kampanyası (18.12–31.12)",
-   "market": "t",
-   "normal_fiyat": null,
-   "paket_fiyati": null,
-   "pdf": null,
-   "sehir": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
-   "urun": "umxutyymsjcsv"
-  },
-  {
-   "baslangic": "2026-12-18",
-   "baslik": "Red Bull Enerji İçeceği 473 ml",
-   "bitis": "2026-12-31",
-   "dogrulama": "tkkoop.com.tr kampanya sayfasından okundu",
-   "farkli_boyut": false,
-   "firsat_fiyati": 99.5,
-   "indirim_yuzde": null,
-   "katalog": "Tarım Kredi Koop 18 - 31 Aralık Yılbaşı Kampanyası",
-   "kaynak": "tkkoop.com.tr",
-   "kosul": "Tarım Kredi kampanyası (18.12–31.12)",
-   "market": "t",
-   "normal_fiyat": null,
-   "paket_fiyati": null,
-   "pdf": null,
-   "sehir": null,
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
-   "urun": "umxw4o8x4wxq8"
-  },
-  {
-   "baslangic": "2026-12-22",
-   "baslik": "Fairy Sıvı Bulaşık Deterjanı 1350 ml Limon/Elma Kokulu",
-   "bitis": "2027-01-11",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 96.27,
-   "indirim_yuzde": 36,
-   "katalog": "Migros Migroskop Broşürü",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: farklı boyut = 199.95 TL",
-   "market": "m",
-   "normal_fiyat": 149.95,
-   "paket_fiyati": 199.95,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
-   "urun": "fsivi"
-  },
-  {
-   "baslangic": "2026-12-22",
-   "baslik": "Domestos İkili Etki Çamaşır Suyu Çeşitleri 750 ml",
-   "bitis": "2027-01-11",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 383.79,
-   "indirim_yuzde": null,
-   "katalog": "Migros Migroskop Broşürü",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 750 ml = 89.95 TL",
-   "market": "m",
-   "normal_fiyat": null,
-   "paket_fiyati": 89.95,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
-   "urun": "domes"
-  },
-  {
-   "baslangic": "2026-12-22",
-   "baslik": "Dalin Bebek Şampuanı 700 ml",
-   "bitis": "2027-01-11",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 128.54,
-   "indirim_yuzde": 24,
-   "katalog": "Migros Migroskop Broşürü",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 700 ml = 179.95 TL",
-   "market": "m",
-   "normal_fiyat": 169.95,
-   "paket_fiyati": 179.95,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
-   "urun": "dalin"
-  },
-  {
-   "baslangic": "2026-12-22",
-   "baslik": "Perwoll Sıvı Bakım Deterjanı Çeşitleri 2.75 L",
-   "bitis": "2027-01-11",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 210.87,
-   "indirim_yuzde": null,
-   "katalog": "Migros Migroskop Broşürü",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 2.75 L = 289.95 TL",
-   "market": "m",
-   "normal_fiyat": null,
-   "paket_fiyati": 289.95,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
-   "urun": "umy1ron9d90m4"
-  },
-  {
-   "baslangic": "2026-12-22",
-   "baslik": "Fairy Limon Platinum Sıvı Bulaşık Deterjanı 1.35 L",
-   "bitis": "2027-01-11",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 77.01,
-   "indirim_yuzde": 49,
-   "katalog": "Migros Migroskop Ürünleri",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 1.35 L = 159.95 TL",
-   "market": "m",
-   "normal_fiyat": 149.95,
-   "paket_fiyati": 159.95,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-urunleri-67876",
-   "urun": "fsivi"
-  },
-  {
-   "baslangic": "2026-12-22",
-   "baslik": "Dalin Klasik Bebek Şampuanı 400 ml",
-   "bitis": "2027-01-11",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 99.94,
-   "indirim_yuzde": 41,
-   "katalog": "Migros Migroskop Ürünleri",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 400 ml = 79.95 TL",
-   "market": "m",
-   "normal_fiyat": 169.95,
-   "paket_fiyati": 79.95,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-urunleri-67876",
-   "urun": "dalin"
-  },
-  {
-   "baslangic": "2026-12-24",
-   "baslik": "Beypazarı Maden Suyu Sade 200 ml",
-   "bitis": "2026-12-30",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 990.0,
-   "indirim_yuzde": null,
-   "katalog": "A101 Aldın Aldın",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (24.12–30.12), ilandaki paket: 200 ml = 49.50 TL",
-   "market": "a",
-   "normal_fiyat": null,
-   "paket_fiyati": 49.5,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/a101-24-aralik-2026-aktuel-katalogu-aldin-aldin-67781",
-   "urun": "umxt05itfigeu"
-  },
-  {
-   "baslangic": "2026-12-24",
-   "baslik": "Beypazarı Maden Suyu Sade 200 ml",
-   "bitis": "2026-12-30",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 297.0,
-   "indirim_yuzde": null,
-   "katalog": "A101 Aldın Aldın",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (24.12–30.12), ilandaki paket: 200 ml = 49.50 TL",
-   "market": "a",
-   "normal_fiyat": null,
-   "paket_fiyati": 49.5,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/a101-24-aralik-2026-aktuel-katalogu-aldin-aldin-67781",
-   "urun": "umxt05jr7l2s2"
-  },
-  {
-   "baslangic": "2026-12-24",
-   "baslik": "Beypazarı Maden Suyu Sade 200 ml",
-   "bitis": "2026-12-30",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 185.62,
-   "indirim_yuzde": null,
-   "katalog": "A101 Aldın Aldın",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (24.12–30.12), ilandaki paket: 200 ml = 49.50 TL",
-   "market": "a",
-   "normal_fiyat": null,
-   "paket_fiyati": 49.5,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/a101-24-aralik-2026-aktuel-katalogu-aldin-aldin-67781",
-   "urun": "umxt06sqpxgge"
-  },
-  {
-   "baslangic": "2026-12-24",
-   "baslik": "Beypazarı Maden Suyu Sade 200 ml",
-   "bitis": "2026-12-30",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 297.0,
-   "indirim_yuzde": null,
-   "katalog": "A101 Aldın Aldın",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (24.12–30.12), ilandaki paket: 200 ml = 49.50 TL",
-   "market": "a",
-   "normal_fiyat": null,
-   "paket_fiyati": 49.5,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/a101-24-aralik-2026-aktuel-katalogu-aldin-aldin-67781",
-   "urun": "umxt191n32im0"
-  },
-  {
-   "baslangic": "2026-12-25",
-   "baslik": "Master Potato Patates Cipsi Çeşitleri 160 g",
-   "bitis": "2026-12-31",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": false,
-   "firsat_fiyati": 89.0,
-   "indirim_yuzde": 29,
-   "katalog": "CarrefourSA At Sepete",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (25.12–31.12)",
-   "market": "c",
-   "normal_fiyat": 125.0,
-   "paket_fiyati": null,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/carrefoursa-25-aralik-2026-aktuel-katalogu-at-sepete-68103",
-   "urun": "umxutyymsjcsv"
-  },
-  {
-   "baslangic": "2026-12-30",
-   "baslik": "Fairy Limon Bulaşık Deterjanı 1350 ml",
-   "bitis": "2027-01-05",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 77.01,
-   "indirim_yuzde": null,
-   "katalog": "CarrefourSA At Sepete",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (30.12–05.01), ilandaki paket: 1350 ml = 159.95 TL",
-   "market": "c",
-   "normal_fiyat": null,
-   "paket_fiyati": 159.95,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367",
-   "urun": "fsivi"
-  },
-  {
-   "baslangic": "2026-12-30",
-   "baslik": "Finish Quantum Özel Seri Bulaşık Makinesi Deterjanı Tableti 50 adet",
-   "bitis": "2027-01-05",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 467.93,
-   "indirim_yuzde": null,
-   "katalog": "CarrefourSA At Sepete",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (30.12–05.01), ilandaki paket: 50 adet = 324.95 TL",
-   "market": "c",
-   "normal_fiyat": null,
-   "paket_fiyati": 324.95,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367",
-   "urun": "finish"
-  },
-  {
-   "baslangic": "2026-12-16",
-   "baslik": "Süper Maylo Dev Havlu 1=6",
-   "bitis": "2026-12-31",
-   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 79.9,
-   "indirim_yuzde": null,
-   "katalog": "ŞOK İndirimli Ürünler",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (16.12–31.12), ilandaki paket: farklı boyut = 79.90 TL",
-   "market": "s",
-   "normal_fiyat": null,
-   "paket_fiyati": 79.9,
-   "pdf": null,
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "katalog",
-   "url": "https://www.akakce.com/brosurler/sok-16-aralik-2026-aktuel-katalogu-indirimli-urunler-67545",
-   "urun": "maylo"
-  },
-  {
    "baslangic": null,
    "baslik": "Fairy Limon 650 ml Sıvı Bulaşık Deterjanı (Bim broşürü)",
    "bitis": null,
@@ -25135,22 +24402,638 @@
    "urun": "fsivi"
   },
   {
-   "baslangic": null,
-   "baslik": "Colgate Optic White Purple 40 ml Diş Beyazlatıcı Serum (Watsons broşürü)",
-   "bitis": "2026-12-30",
-   "dogrulama": "akakçe broşür kaydından okundu, broşür resminden kontrol et",
-   "firsat_fiyati": 699.0,
+   "baslik": "Colgate Harry Potter Pilli Diş Fırçası",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 449.0,
+   "indirim_yuzde": 36,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 699.00 TL)",
+   "market": "s",
+   "normal_fiyat": 699.0,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/colgate-harry-potter-pilli-dis-fircasi-p-798345",
+   "urun": "colhp"
+  },
+  {
+   "baslik": "Gliss Ultimate Repair Güçlendirici Şampuan 400 Ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 110.0,
+   "indirim_yuzde": 45,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 199.00 TL)",
+   "market": "s",
+   "normal_fiyat": 199.0,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/gliss-ultimate-repair-guclendirici-sampuan-400-ml-p-390576",
+   "urun": "glur"
+  },
+  {
+   "baslik": "Morfose Ossion Mat Putty Wax Esnek Tutuş 100 Ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 159.0,
+   "indirim_yuzde": 31,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 229.00 TL)",
+   "market": "s",
+   "normal_fiyat": 229.0,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/morfose-ossion-mat-putty-wax-esnek-tutus-100-ml-p-798454",
+   "urun": "morvk"
+  },
+  {
+   "baslik": "Nutella Go Kakaolu Fındık Kreması & Grissini 28 g",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 11.95,
+   "indirim_yuzde": 29,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 16.95 TL)",
+   "market": "s",
+   "normal_fiyat": 16.95,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794",
+   "urun": "oz_mxm4ydco"
+  },
+  {
+   "baslik": "Cire Aseptine Vazelin Gül 150 Ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 89.0,
+   "indirim_yuzde": 44,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 159.00 TL)",
+   "market": "s",
+   "normal_fiyat": 159.0,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/cire-aseptine-vazelin-gul-150-ml-p-666577",
+   "urun": "oz_mxkuws28"
+  },
+  {
+   "baslik": "Gliss Full Hair Wonder Şampuan 400 Ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 110.0,
+   "indirim_yuzde": 45,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 199.00 TL)",
+   "market": "s",
+   "normal_fiyat": 199.0,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/gliss-full-hair-wonder-sampuan-400-ml-p-479500",
+   "urun": "oz_mxkv3wmz"
+  },
+  {
+   "baslik": "Cire Aseptine Vazelin Gül 150 Ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 89.0,
+   "indirim_yuzde": 44,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 159.00 TL)",
+   "market": "s",
+   "normal_fiyat": 159.0,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/cire-aseptine-vazelin-gul-150-ml-p-666577",
+   "urun": "oz_mxkwobxn"
+  },
+  {
+   "baslik": "Nutella Go Kakaolu Fındık Kreması & Grissini 28 g",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 11.95,
+   "indirim_yuzde": 29,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 16.95 TL)",
+   "market": "s",
+   "normal_fiyat": 16.95,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794",
+   "urun": "oz_mxlv1hiv"
+  },
+  {
+   "baslik": "Nutella Go Kakaolu Fındık Kreması & Grissini 28 g",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 11.95,
+   "indirim_yuzde": 29,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 16.95 TL)",
+   "market": "s",
+   "normal_fiyat": 16.95,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794",
+   "urun": "oz_mxmfjf9p"
+  },
+  {
+   "baslik": "Nutella Go Kakaolu Fındık Kreması & Grissini 28 g",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 11.95,
+   "indirim_yuzde": 29,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 16.95 TL)",
+   "market": "s",
+   "normal_fiyat": 16.95,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794",
+   "urun": "oz_mxmfm9v8"
+  },
+  {
+   "baslik": "Red Bull Enerji İçeceği 473 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 120.0,
+   "indirim_yuzde": 14,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 140.00 TL)",
+   "market": "s",
+   "normal_fiyat": 140.0,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/red-bull-enerji-icecegi-473-ml-p-8094",
+   "urun": "umxnnfhd7wlyc"
+  },
+  {
+   "baslik": "Red Bull Enerji İçeceği 473 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 120.0,
+   "indirim_yuzde": 14,
+   "kaynak": "sokmarket.com.tr",
+   "kosul": "İndirimli (liste 140.00 TL)",
+   "market": "s",
+   "normal_fiyat": 140.0,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "indirim",
+   "url": "https://www.sokmarket.com.tr/red-bull-enerji-icecegi-473-ml-p-8094",
+   "urun": "umxw4o8x4wxq8"
+  },
+  {
+   "baslangic": "2026-12-29",
+   "baslik": "Barilla Pesto Makarna Sosu 190 g",
+   "bitis": null,
+   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
+   "farkli_boyut": true,
+   "firsat_fiyati": 339.47,
    "indirim_yuzde": null,
-   "katalog": "Watsons broşürü (akakçe)",
-   "kaynak": "akakce.com",
-   "kosul": "Broşür fiyatı (Son gün Pazartesi)",
-   "market": "w",
+   "katalog": "BİM Aktüel 29 Aralık Salı",
+   "kaynak": "bim.com.tr",
+   "kosul": "BİM aktüel, ilandaki paket: 190 g = 129.00 TL, stoklarla sınırlı",
+   "market": "b",
    "normal_fiyat": null,
-   "resim": "https://cdn.akakce.com/_bro/x/2829/66528/66528_548690_1498820.jpg",
-   "toplandi": "2026-12-30T21:23",
+   "paket_fiyati": 129.0,
+   "pdf": null,
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
-   "url": "https://www.akakce.com/dis-beyazlatici-parlatici/en-ucuz-colgate-optic-white-purple-40-ml-dis-beyazlatici-serum-fiyati,1309316957.html",
-   "urun": "colpur"
+   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
+   "urun": "umxok4fwgvij1"
+  },
+  {
+   "baslangic": "2026-12-29",
+   "baslik": "Patito Patates Cipsi 135 g",
+   "bitis": null,
+   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 39.0,
+   "indirim_yuzde": null,
+   "katalog": "BİM Aktüel 29 Aralık Salı",
+   "kaynak": "bim.com.tr",
+   "kosul": "BİM aktüel, stoklarla sınırlı",
+   "market": "b",
+   "normal_fiyat": null,
+   "paket_fiyati": null,
+   "pdf": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
+   "urun": "umxutsz23pq89"
+  },
+  {
+   "baslangic": "2026-12-29",
+   "baslik": "Master Potato Patates Cipsi 220 g",
+   "bitis": null,
+   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 99.0,
+   "indirim_yuzde": null,
+   "katalog": "BİM Aktüel 29 Aralık Salı",
+   "kaynak": "bim.com.tr",
+   "kosul": "BİM aktüel, stoklarla sınırlı",
+   "market": "b",
+   "normal_fiyat": null,
+   "paket_fiyati": null,
+   "pdf": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
+   "urun": "umxutuk5m8tk1"
+  },
+  {
+   "baslangic": "2026-12-29",
+   "baslik": "Master Potato Patates Cipsi 220 g",
+   "bitis": null,
+   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
+   "farkli_boyut": true,
+   "firsat_fiyati": 72.0,
+   "indirim_yuzde": null,
+   "katalog": "BİM Aktüel 29 Aralık Salı",
+   "kaynak": "bim.com.tr",
+   "kosul": "BİM aktüel, ilandaki paket: 220 g = 99.00 TL, stoklarla sınırlı",
+   "market": "b",
+   "normal_fiyat": null,
+   "paket_fiyati": 99.0,
+   "pdf": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
+   "urun": "umxutyymsjcsv"
+  },
+  {
+   "baslangic": "2026-12-01",
+   "baslik": "Aknaz Tam Yağlı Süzme Peynir 1 kg",
+   "bitis": "2026-12-31",
+   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 199.0,
+   "indirim_yuzde": 13,
+   "katalog": "BİM Aktüel 01-31 Aralık",
+   "kaynak": "bim.com.tr",
+   "kosul": "BİM aktüel (01.12–31.12)",
+   "market": "b",
+   "normal_fiyat": 229.0,
+   "paket_fiyati": null,
+   "pdf": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1730",
+   "urun": "umxt1ak8eyn7d"
+  },
+  {
+   "baslangic": "2026-12-04",
+   "baslik": "Aknaz Tam Yağlı Beyaz Peynir 1000 g",
+   "bitis": "2026-12-31",
+   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 223.0,
+   "indirim_yuzde": 3,
+   "katalog": "BİM Aktüel 04-31 Aralık",
+   "kaynak": "bim.com.tr",
+   "kosul": "BİM aktüel (04.12–31.12)",
+   "market": "b",
+   "normal_fiyat": 229.0,
+   "paket_fiyati": null,
+   "pdf": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1735",
+   "urun": "umxt1ak8eyn7d"
+  },
+  {
+   "baslangic": "2026-12-04",
+   "baslik": "Master Potato Patates Cips Original 160 g",
+   "bitis": "2026-12-31",
+   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 79.5,
+   "indirim_yuzde": null,
+   "katalog": "BİM Aktüel 04-31 Aralık",
+   "kaynak": "bim.com.tr",
+   "kosul": "BİM aktüel (04.12–31.12)",
+   "market": "b",
+   "normal_fiyat": null,
+   "paket_fiyati": null,
+   "pdf": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1735",
+   "urun": "umxutyymsjcsv"
+  },
+  {
+   "baslangic": "2026-12-26",
+   "baslik": "Domestos Ultra Çamaşır Suyu 3240 ml",
+   "bitis": "2027-01-01",
+   "dogrulama": "bim.com.tr aktüel ürünler sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 209.0,
+   "indirim_yuzde": null,
+   "katalog": "BİM Aktüel 26 Aralık-01 Ocak",
+   "kaynak": "bim.com.tr",
+   "kosul": "BİM aktüel (26.12–01.01)",
+   "market": "b",
+   "normal_fiyat": null,
+   "paket_fiyati": null,
+   "pdf": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1741",
+   "urun": "domes"
+  },
+  {
+   "baslangic": "2026-12-18",
+   "baslik": "Domestos Camasır Suyu Çam Ferahlığı 3,24 L",
+   "bitis": "2026-12-31",
+   "dogrulama": "tkkoop.com.tr kampanya sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 219.9,
+   "indirim_yuzde": null,
+   "katalog": "Tarım Kredi Koop 18 - 31 Aralık Yılbaşı Kampanyası",
+   "kaynak": "tkkoop.com.tr",
+   "kosul": "Tarım Kredi kampanyası (18.12–31.12)",
+   "market": "t",
+   "normal_fiyat": null,
+   "paket_fiyati": null,
+   "pdf": null,
+   "sehir": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
+   "urun": "domes"
+  },
+  {
+   "baslangic": "2026-12-18",
+   "baslik": "Red Bull Enerji İçeceği 473 ml",
+   "bitis": "2026-12-31",
+   "dogrulama": "tkkoop.com.tr kampanya sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 99.5,
+   "indirim_yuzde": null,
+   "katalog": "Tarım Kredi Koop 18 - 31 Aralık Yılbaşı Kampanyası",
+   "kaynak": "tkkoop.com.tr",
+   "kosul": "Tarım Kredi kampanyası (18.12–31.12)",
+   "market": "t",
+   "normal_fiyat": null,
+   "paket_fiyati": null,
+   "pdf": null,
+   "sehir": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
+   "urun": "umxnnfhd7wlyc"
+  },
+  {
+   "baslangic": "2026-12-18",
+   "baslik": "Master Potato Original Cips 160 g",
+   "bitis": "2026-12-31",
+   "dogrulama": "tkkoop.com.tr kampanya sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 74.9,
+   "indirim_yuzde": null,
+   "katalog": "Tarım Kredi Koop 18 - 31 Aralık Yılbaşı Kampanyası",
+   "kaynak": "tkkoop.com.tr",
+   "kosul": "Tarım Kredi kampanyası (18.12–31.12)",
+   "market": "t",
+   "normal_fiyat": null,
+   "paket_fiyati": null,
+   "pdf": null,
+   "sehir": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
+   "urun": "umxutyymsjcsv"
+  },
+  {
+   "baslangic": "2026-12-18",
+   "baslik": "Red Bull Enerji İçeceği 473 ml",
+   "bitis": "2026-12-31",
+   "dogrulama": "tkkoop.com.tr kampanya sayfasından okundu",
+   "farkli_boyut": false,
+   "firsat_fiyati": 99.5,
+   "indirim_yuzde": null,
+   "katalog": "Tarım Kredi Koop 18 - 31 Aralık Yılbaşı Kampanyası",
+   "kaynak": "tkkoop.com.tr",
+   "kosul": "Tarım Kredi kampanyası (18.12–31.12)",
+   "market": "t",
+   "normal_fiyat": null,
+   "paket_fiyati": null,
+   "pdf": null,
+   "sehir": null,
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
+   "urun": "umxw4o8x4wxq8"
+  },
+  {
+   "baslangic": "2026-12-22",
+   "baslik": "Fairy Sıvı Bulaşık Deterjanı 1350 ml Limon/Elma Kokulu",
+   "bitis": "2027-01-11",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 96.27,
+   "indirim_yuzde": 36,
+   "katalog": "Migros Migroskop Broşürü",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: farklı boyut = 199.95 TL",
+   "market": "m",
+   "normal_fiyat": 149.95,
+   "paket_fiyati": 199.95,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
+   "urun": "fsivi"
+  },
+  {
+   "baslangic": "2026-12-22",
+   "baslik": "Domestos İkili Etki Çamaşır Suyu Çeşitleri 750 ml",
+   "bitis": "2027-01-11",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 383.79,
+   "indirim_yuzde": null,
+   "katalog": "Migros Migroskop Broşürü",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 750 ml = 89.95 TL",
+   "market": "m",
+   "normal_fiyat": null,
+   "paket_fiyati": 89.95,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
+   "urun": "domes"
+  },
+  {
+   "baslangic": "2026-12-22",
+   "baslik": "Dalin Bebek Şampuanı 700 ml",
+   "bitis": "2027-01-11",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 128.54,
+   "indirim_yuzde": 24,
+   "katalog": "Migros Migroskop Broşürü",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 700 ml = 179.95 TL",
+   "market": "m",
+   "normal_fiyat": 169.95,
+   "paket_fiyati": 179.95,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
+   "urun": "dalin"
+  },
+  {
+   "baslangic": "2026-12-22",
+   "baslik": "Perwoll Sıvı Bakım Deterjanı Çeşitleri 2.75 L",
+   "bitis": "2027-01-11",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 210.87,
+   "indirim_yuzde": null,
+   "katalog": "Migros Migroskop Broşürü",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 2.75 L = 289.95 TL",
+   "market": "m",
+   "normal_fiyat": null,
+   "paket_fiyati": 289.95,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
+   "urun": "umy1ron9d90m4"
+  },
+  {
+   "baslangic": "2026-12-22",
+   "baslik": "Fairy Limon Platinum Sıvı Bulaşık Deterjanı 1.35 L",
+   "bitis": "2027-01-11",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 77.01,
+   "indirim_yuzde": 49,
+   "katalog": "Migros Migroskop Ürünleri",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 1.35 L = 159.95 TL",
+   "market": "m",
+   "normal_fiyat": 149.95,
+   "paket_fiyati": 159.95,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-urunleri-67876",
+   "urun": "fsivi"
+  },
+  {
+   "baslangic": "2026-12-22",
+   "baslik": "Dalin Klasik Bebek Şampuanı 400 ml",
+   "bitis": "2027-01-11",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 99.94,
+   "indirim_yuzde": 41,
+   "katalog": "Migros Migroskop Ürünleri",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (22.12–11.01), ilandaki paket: 400 ml = 79.95 TL",
+   "market": "m",
+   "normal_fiyat": 169.95,
+   "paket_fiyati": 79.95,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-urunleri-67876",
+   "urun": "dalin"
+  },
+  {
+   "baslangic": "2026-12-25",
+   "baslik": "Master Potato Patates Cipsi Çeşitleri 160 g",
+   "bitis": "2026-12-31",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": false,
+   "firsat_fiyati": 89.0,
+   "indirim_yuzde": 29,
+   "katalog": "CarrefourSA At Sepete",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (25.12–31.12)",
+   "market": "c",
+   "normal_fiyat": 125.0,
+   "paket_fiyati": null,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/carrefoursa-25-aralik-2026-aktuel-katalogu-at-sepete-68103",
+   "urun": "umxutyymsjcsv"
+  },
+  {
+   "baslangic": "2026-12-30",
+   "baslik": "Fairy Limon Bulaşık Deterjanı 1350 ml",
+   "bitis": "2027-01-05",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 77.01,
+   "indirim_yuzde": null,
+   "katalog": "CarrefourSA At Sepete",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (30.12–05.01), ilandaki paket: 1350 ml = 159.95 TL",
+   "market": "c",
+   "normal_fiyat": null,
+   "paket_fiyati": 159.95,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367",
+   "urun": "fsivi"
+  },
+  {
+   "baslangic": "2026-12-30",
+   "baslik": "Finish Quantum Özel Seri Bulaşık Makinesi Deterjanı Tableti 50 adet",
+   "bitis": "2027-01-05",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 467.93,
+   "indirim_yuzde": null,
+   "katalog": "CarrefourSA At Sepete",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (30.12–05.01), ilandaki paket: 50 adet = 324.95 TL",
+   "market": "c",
+   "normal_fiyat": null,
+   "paket_fiyati": 324.95,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367",
+   "urun": "finish"
+  },
+  {
+   "baslangic": "2026-12-16",
+   "baslik": "Süper Maylo Dev Havlu 1=6",
+   "bitis": "2026-12-31",
+   "dogrulama": "akakçe broşür kaydından okundu; kart ya da adet koşulu olabilir, broşürden kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 79.9,
+   "indirim_yuzde": null,
+   "katalog": "ŞOK İndirimli Ürünler",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (16.12–31.12), ilandaki paket: farklı boyut = 79.90 TL",
+   "market": "s",
+   "normal_fiyat": null,
+   "paket_fiyati": 79.9,
+   "pdf": null,
+   "sehir": "Düzce",
+   "toplandi": "2026-12-31T00:23",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/brosurler/sok-16-aralik-2026-aktuel-katalogu-indirimli-urunler-67545",
+   "urun": "maylo"
   },
   {
    "baslangic": "2026-12-01",
@@ -25168,73 +25051,10 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115220/indirimli-urunl_021705fd-fdfd-456e-b258-a4207da2aa92.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxt1ak8eyn7d"
-  },
-  {
-   "baslangic": "2026-12-03",
-   "baslik": "Dalin Klasik Bebek Şampuanı 900 ml",
-   "bitis": "2026-12-30",
-   "dogrulama": "broşür resminden yapay zekâ ile okundu, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 110.56,
-   "indirim_yuzde": 53,
-   "katalog": "Gratis İndirim Kataloğu",
-   "kaynak": "okatalog.com",
-   "kosul": "Broşür fiyatı (03.12–30.12), Gold ve Platinum Özel Fiyat, ilandaki paket: 900 ml = 199.00 TL",
-   "market": "g",
-   "normal_fiyat": 233.33,
-   "paket_fiyati": 199.0,
-   "pdf": "https://www.okatalog.com/images/katalog/115222/indirim-katalog_e6f760b7-e96c-4191-a062-cb5f4eac14fa.pdf",
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "kart",
-   "url": "https://www.okatalog.com/duzce/katalog-brosur/gratis",
-   "urun": "dalin"
-  },
-  {
-   "baslangic": "2026-12-03",
-   "baslik": "Gliss Şampuan Çeşitleri/Adedi 400 ml",
-   "bitis": "2026-12-30",
-   "dogrulama": "broşür resminden yapay zekâ ile okundu, broşürden kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 109.0,
-   "indirim_yuzde": 52,
-   "katalog": "Gratis İndirim Kataloğu",
-   "kaynak": "okatalog.com",
-   "kosul": "Broşür fiyatı (03.12–30.12), Gold ve Platinum Özel Fiyat, ilandaki paket: 400 ml = 109.00 TL",
-   "market": "g",
-   "normal_fiyat": 229.0,
-   "paket_fiyati": 109.0,
-   "pdf": "https://www.okatalog.com/images/katalog/115222/indirim-katalog_e6f760b7-e96c-4191-a062-cb5f4eac14fa.pdf",
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "kart",
-   "url": "https://www.okatalog.com/duzce/katalog-brosur/gratis",
-   "urun": "oz_mxkv1c2z"
-  },
-  {
-   "baslangic": "2026-12-03",
-   "baslik": "Gliss Şampuan Çeşitleri/Adedi 400 ml",
-   "bitis": "2026-12-30",
-   "dogrulama": "broşür resminden yapay zekâ ile okundu, broşürden kontrol et",
-   "farkli_boyut": false,
-   "firsat_fiyati": 109.0,
-   "indirim_yuzde": 52,
-   "katalog": "Gratis İndirim Kataloğu",
-   "kaynak": "okatalog.com",
-   "kosul": "Broşür fiyatı (03.12–30.12), Gold ve Platinum Özel Fiyat",
-   "market": "g",
-   "normal_fiyat": 229.0,
-   "paket_fiyati": null,
-   "pdf": "https://www.okatalog.com/images/katalog/115222/indirim-katalog_e6f760b7-e96c-4191-a062-cb5f4eac14fa.pdf",
-   "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
-   "tur": "kart",
-   "url": "https://www.okatalog.com/duzce/katalog-brosur/gratis",
-   "urun": "oz_mxkv3wmz"
   },
   {
    "baslangic": "2026-12-04",
@@ -25252,7 +25072,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115237/firsat-urunleri_1d4f30b0-4220-419e-b9df-a8f643ce35cf.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxt1ak8eyn7d"
@@ -25273,7 +25093,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115237/firsat-urunleri_1d4f30b0-4220-419e-b9df-a8f643ce35cf.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutyymsjcsv"
@@ -25294,7 +25114,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.okatalog.com/images/katalog/115410/indirim-katalog_edd464df-d178-495b-9e89-3d807256e4bb.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/sok",
    "urun": "umxt05jr7l2s2"
@@ -25315,7 +25135,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.okatalog.com/images/katalog/115410/indirim-katalog_edd464df-d178-495b-9e89-3d807256e4bb.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/sok",
    "urun": "umxt191n32im0"
@@ -25336,7 +25156,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.okatalog.com/images/katalog/115429/indirim-katalog_a5a904ac-ec2c-4a47-82ae-48258747be06.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/zirhli-toptan",
    "urun": "oz_mxkv1c2z"
@@ -25357,7 +25177,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115429/indirim-katalog_a5a904ac-ec2c-4a47-82ae-48258747be06.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/zirhli-toptan",
    "urun": "oz_mxkv3wmz"
@@ -25378,7 +25198,7 @@
    "paket_fiyati": 129.0,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxok4fwgvij1"
@@ -25399,7 +25219,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutsz23pq89"
@@ -25420,7 +25240,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutuk5m8tk1"
@@ -25441,7 +25261,7 @@
    "paket_fiyati": 99.0,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutyymsjcsv"
@@ -25462,7 +25282,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115532/indirim-katalog_8fd68e80-7d06-4cd8-be9c-e649c330b5e9.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "kart",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/carrefoursa-super",
    "urun": "umxutyymsjcsv"
@@ -25483,7 +25303,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115562/indirim-katalog_90dc2302-5def-40c8-bda8-9bfe21072c20.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/yunus-market",
    "urun": "maylo"
@@ -25504,7 +25324,7 @@
    "paket_fiyati": 275.0,
    "pdf": "https://www.okatalog.com/images/katalog/115587/indirimli-urunl_81388181-b96e-4651-a607-172371fbc829.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxt1ak8eyn7d"
@@ -25525,7 +25345,7 @@
    "paket_fiyati": 75.0,
    "pdf": "https://www.okatalog.com/images/katalog/115600/haftanin-yildiz_8f0942df-0de5-4aa7-88f7-b29db0db0d89.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/a101",
    "urun": "domes"
@@ -25546,7 +25366,7 @@
    "paket_fiyati": 249.0,
    "pdf": "https://www.okatalog.com/images/katalog/115600/haftanin-yildiz_8f0942df-0de5-4aa7-88f7-b29db0db0d89.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/a101",
    "urun": "umy3g9rs6xmd2"
@@ -25567,7 +25387,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115600/haftanin-yildiz_8f0942df-0de5-4aa7-88f7-b29db0db0d89.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/a101",
    "urun": "umy3geeoqx7ow"
@@ -25588,7 +25408,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115607/indirimli-urunl_4c34681a-fdbc-4b23-b57d-04724df212aa.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "domes"
@@ -25609,7 +25429,7 @@
    "paket_fiyati": 499.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "finish"
@@ -25630,7 +25450,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "domes"
@@ -25651,7 +25471,7 @@
    "paket_fiyati": 139.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "maylo"
@@ -25672,7 +25492,7 @@
    "paket_fiyati": 124.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "dalin"
@@ -25693,7 +25513,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "oz_mxkv1c2z"
@@ -25714,7 +25534,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "oz_mxkv3wmz"
@@ -25735,7 +25555,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umxutyymsjcsv"
@@ -25756,7 +25576,7 @@
    "paket_fiyati": 199.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umy1ron9d90m4"
@@ -25777,7 +25597,7 @@
    "paket_fiyati": 219.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umy3g9rs6xmd2"
@@ -25798,7 +25618,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umy3geeoqx7ow"
@@ -25818,7 +25638,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxnnfhd7wlyc"
@@ -25838,7 +25658,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxt05itfigeu"
@@ -25858,7 +25678,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxt05jr7l2s2"
@@ -25878,7 +25698,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxt06sqpxgge"
@@ -25898,7 +25718,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxt191n32im0"
@@ -25918,7 +25738,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxw4o8x4wxq8"
@@ -25938,7 +25758,7 @@
    "normal_fiyat": 525.0,
    "paket_fiyati": 275.0,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhVv4WpDCzw/",
    "urun": "umxt1ak8eyn7d"
@@ -25958,7 +25778,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 124.9,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhV6_N9meGS/",
    "urun": "dalin"
@@ -25978,7 +25798,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 99.9,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhV6_N9meGS/",
    "urun": "oz_mxkv1c2z"
@@ -25998,7 +25818,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhV6_N9meGS/",
    "urun": "oz_mxkv3wmz"
@@ -26018,7 +25838,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 68.0,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhVS4daqO3E/",
    "urun": "umxnnfhd7wlyc"
@@ -26038,7 +25858,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 68.0,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhVS4daqO3E/",
    "urun": "umxw4o8x4wxq8"
@@ -26058,7 +25878,7 @@
    "normal_fiyat": 137.43,
    "paket_fiyati": 79.95,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhZx0_-BX3p/",
    "urun": "umxutuk5m8tk1"
@@ -26078,7 +25898,7 @@
    "normal_fiyat": 99.95,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhZx0_-BX3p/",
    "urun": "umxutyymsjcsv"
@@ -26098,7 +25918,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhXzZ3CDS3j/",
    "urun": "umxutyymsjcsv"
@@ -26118,7 +25938,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 68.0,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/Dhha4hrKYYo/",
    "urun": "umxnnfhd7wlyc"
@@ -26138,7 +25958,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 68.0,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/Dhha4hrKYYo/",
    "urun": "umxw4o8x4wxq8"
@@ -26158,7 +25978,7 @@
    "normal_fiyat": 525.0,
    "paket_fiyati": 275.0,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhVviAxkUVy/",
    "urun": "umxt1ak8eyn7d"
@@ -26178,23 +25998,16 @@
    "normal_fiyat": 260.0,
    "paket_fiyati": 149.0,
    "pdf": null,
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhfzIYYCnMx/",
    "urun": "maylo"
   }
  ],
- "gemini_cagri": 20,
- "grup": "2",
- "guncelleme": "2026-12-30T21:23",
+ "gemini_cagri": 12,
+ "grup": "3",
+ "guncelleme": "2026-12-31T00:23",
  "inceleme": [
-  {
-   "market": "s",
-   "onceki": 199.0,
-   "sehir": "site",
-   "urun": "morkp",
-   "yeni": 290.0
-  },
   {
    "market": "s",
    "onceki": 58.67,
@@ -26236,6 +26049,27 @@
    "sehir": "Malatya",
    "urun": "morkp",
    "yeni": 290.0
+  },
+  {
+   "market": "m",
+   "onceki": 525.5,
+   "sehir": "site",
+   "urun": "perwol",
+   "yeni": 314.5
+  },
+  {
+   "market": "m",
+   "onceki": 159.95,
+   "sehir": "site",
+   "urun": "umy3g9rs6xmd2",
+   "yeni": 308.95
+  },
+  {
+   "market": "m",
+   "onceki": 239.95,
+   "sehir": "site",
+   "urun": "umy3geeoqx7ow",
+   "yeni": 519.95
   }
  ],
  "kapsama": {
@@ -26244,50 +26078,6 @@
  },
  "kataloglar": {
   "Düzce": [
-   {
-    "bas": "2026-12-24",
-    "baslik": "Aldın Aldın Kataloğu",
-    "bit": "2026-12-30",
-    "kod": "a",
-    "magaza": "A101",
-    "okundu": "2026-12-19T16:06",
-    "pdf": "https://www.okatalog.com/images/katalog/115491/aldin-aldin-kat_1492476c-86a6-4f0b-bb4b-df968bd2129f.pdf",
-    "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/a101",
-    "urun_sayisi": 251
-   },
-   {
-    "bas": "2026-12-03",
-    "baslik": "İndirim Kataloğu",
-    "bit": "2026-12-30",
-    "kod": "g",
-    "magaza": "Gratis",
-    "okundu": "2026-12-13T08:25",
-    "pdf": "https://www.okatalog.com/images/katalog/115222/indirim-katalog_e6f760b7-e96c-4191-a062-cb5f4eac14fa.pdf",
-    "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/gratis",
-    "urun_sayisi": 94
-   },
-   {
-    "bas": "2026-12-24",
-    "baslik": "Aktüel Ürünler Kataloğu",
-    "bit": "2026-12-30",
-    "kod": "k",
-    "magaza": "Hakmar",
-    "okundu": "2026-12-25T04:45",
-    "pdf": "https://www.okatalog.com/images/katalog/115559/aktuel-urunler_3d602d97-362f-45cf-8914-d98aca01d4c2.pdf",
-    "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/hakmar",
-    "urun_sayisi": 33
-   },
-   {
-    "bas": "2026-12-25",
-    "baslik": "İndirim Kataloğu",
-    "bit": "2026-12-30",
-    "kod": "h",
-    "magaza": "Halkmar",
-    "okundu": "2026-12-25T04:55",
-    "pdf": "https://www.okatalog.com/images/katalog/115570/indirim-katalog_637ea196-4b0a-4871-9dca-8f111e45dc5d.pdf",
-    "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/halkmar",
-    "urun_sayisi": 18
-   },
    {
     "bas": "2026-06-22",
     "baslik": "İndirimli Fiyatlar Kataloğu",
@@ -27877,9 +27667,9 @@
   },
   "akakce_brosur": {
    "ardisik_basarisiz": 0,
-   "bulunan": 13,
-   "son_basarili": "2026-12-30T21:23",
-   "son_tur": "2026-12-30T21:23"
+   "bulunan": 9,
+   "son_basarili": "2026-12-31T00:23",
+   "son_tur": "2026-12-31T00:23"
   },
   "akakce_watsons": {
    "ardisik_basarisiz": 3,
@@ -27897,8 +27687,8 @@
   "bim.com.tr": {
    "ardisik_basarisiz": 0,
    "bulunan": 6,
-   "son_basarili": "2026-12-30T21:23",
-   "son_tur": "2026-12-30T21:23"
+   "son_basarili": "2026-12-31T00:23",
+   "son_tur": "2026-12-31T00:23"
   },
   "bizim toptan": {
    "ardisik_basarisiz": 0,
@@ -27913,9 +27703,9 @@
    "son_tur": "2026-12-30T21:23"
   },
   "duydum.com": {
-   "ardisik_basarisiz": 30,
+   "ardisik_basarisiz": 31,
    "bulunan": 0,
-   "son_tur": "2026-12-30T21:23"
+   "son_tur": "2026-12-31T00:23"
   },
   "gratis": {
    "ardisik_basarisiz": 0,
@@ -27929,17 +27719,17 @@
    "ardisik_basarisiz": 0,
    "bulunan": 31,
    "hata_nedeni": "umxnnd75jhb09: https://www.hakmarexpress.com.tr/fresa-bubble-sakiz-aromali-maden-suyu-200-ml-1033633-p: <urlopen error timed out>",
-   "son_basarili": "2026-12-30T06:32",
+   "son_basarili": "2026-12-31T00:23",
    "son_basarisiz": "2026-12-21T06:31",
-   "son_tur": "2026-12-30T06:32"
+   "son_tur": "2026-12-31T00:23"
   },
   "instagram": {
    "ardisik_basarisiz": 0,
    "bulunan": 12,
    "hata_nedeni": "@yunusmarketler 18156787495550067: Gemini şu an yoğun (geçici, Google kaynaklı); bir sonraki turda yeniden denenecek. [gemini-3.8-flash: HTTP 503 This model is currently experiencing high demand. Spik",
-   "son_basarili": "2026-12-30T21:23",
+   "son_basarili": "2026-12-31T00:23",
    "son_basarisiz": "2026-12-30T18:31",
-   "son_tur": "2026-12-30T21:23"
+   "son_tur": "2026-12-31T00:23"
   },
   "marketfiyati": {
    "ardisik_basarisiz": 0,
@@ -27950,8 +27740,8 @@
   "migros": {
    "ardisik_basarisiz": 0,
    "bulunan": 41,
-   "son_basarili": "2026-12-30T06:32",
-   "son_tur": "2026-12-30T06:32"
+   "son_basarili": "2026-12-31T00:23",
+   "son_tur": "2026-12-31T00:23"
   },
   "migros toptan": {
    "ardisik_basarisiz": 0,
@@ -27961,11 +27751,11 @@
   },
   "okatalog": {
    "ardisik_basarisiz": 0,
-   "bulunan": 31,
+   "bulunan": 27,
    "hata_nedeni": "Zırhlı Gross 115595: gemini-3.5-flash-lite: JSONDecodeError Expecting property name enclosed in double quotes: line 1820 column 1 (char 37114)",
-   "son_basarili": "2026-12-30T21:23",
+   "son_basarili": "2026-12-31T00:23",
    "son_basarisiz": "2026-12-25T16:37",
-   "son_tur": "2026-12-30T21:23"
+   "son_tur": "2026-12-31T00:23"
   },
   "rossmann": {
    "ardisik_basarisiz": 0,
@@ -27976,8 +27766,8 @@
   "tkkoop.com.tr": {
    "ardisik_basarisiz": 0,
    "bulunan": 4,
-   "son_basarili": "2026-12-30T21:23",
-   "son_tur": "2026-12-30T21:23"
+   "son_basarili": "2026-12-31T00:23",
+   "son_tur": "2026-12-31T00:23"
   },
   "watsons": {
    "ardisik_basarisiz": 0,
@@ -27999,20 +27789,20 @@
   "zirhlitoptanmarket.com": {
    "ardisik_basarisiz": 0,
    "bulunan": 1,
-   "son_basarili": "2026-12-30T21:23",
-   "son_tur": "2026-12-30T21:23"
+   "son_basarili": "2026-12-31T00:23",
+   "son_tur": "2026-12-31T00:23"
   },
   "özdilekteyim": {
    "ardisik_basarisiz": 0,
    "bulunan": 34,
-   "son_basarili": "2026-12-30T06:32",
-   "son_tur": "2026-12-30T06:32"
+   "son_basarili": "2026-12-31T00:23",
+   "son_tur": "2026-12-31T00:23"
   },
   "şok": {
    "ardisik_basarisiz": 0,
    "bulunan": 35,
-   "son_basarili": "2026-12-30T06:32",
-   "son_tur": "2026-12-30T06:32"
+   "son_basarili": "2026-12-31T00:23",
+   "son_tur": "2026-12-31T00:23"
   }
  },
  "sehirler": {
@@ -32827,7 +32617,7 @@
     "onceki": 39.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/arko-tiras-kopugu-200-ml-shaving-foam-cool-1004046-c7d0b2-p"
    },
    "m": {
@@ -32841,7 +32631,7 @@
     "onceki": 219.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/arko-men-tiras-kopugu-cool-200-ml-p-2087a96"
    },
    "mgt": {
@@ -32869,7 +32659,7 @@
     "onceki": 129.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/arko-tiras-kopugu-cool-200-ml"
    },
    "s": {
@@ -32886,7 +32676,7 @@
     "paket_fiyati": 30.25,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/arko-tras-kopugu-cool-300-ml-p-8474"
    }
   },
@@ -32902,7 +32692,7 @@
     "onceki": 219.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/colgate-harry-potter-6-yas-cocuk-dis-fircasi-p-207824b"
    },
    "o": {
@@ -32916,7 +32706,7 @@
     "onceki": 349.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/colgate-harry-potter-dis-fircasi-6"
    },
    "s": {
@@ -32931,7 +32721,7 @@
     "onceki": 449.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/colgate-harry-potter-pilli-dis-fircasi-p-798345"
    }
   },
@@ -32947,7 +32737,7 @@
     "onceki": 799.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/colgate-optic-white-purple-dis-beyazlatici-serum-40-ml-p-2072205"
    },
    "mgt": {
@@ -32997,7 +32787,7 @@
     "onceki": 99.9,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/dalin-bebek-sampuani-500-ml-1001029-p"
    },
    "m": {
@@ -33011,7 +32801,7 @@
     "onceki": 169.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/dalin-klasik-bebek-sampuani-500-ml-p-1e22eaf"
    },
    "mgt": {
@@ -33045,7 +32835,7 @@
     "paket_fiyati": 249.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/dalin-bebek-sampuani-700-ml-p-7790"
    }
   },
@@ -33078,7 +32868,7 @@
     "onceki": 295.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/domestos-ultra-camasir-suyu-3240-ml-1001866-p"
    },
    "m": {
@@ -33092,7 +32882,7 @@
     "onceki": 294.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/domestos-cam-ferahligi-camasir-suyu-3240-ml-p-1d24fdc"
    },
    "mgt": {
@@ -33123,7 +32913,7 @@
     "onceki": 264.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/domestos-ultra-camasir-suyu-3240-ml-okyanus-ferahligi"
    },
    "s": {
@@ -33137,7 +32927,7 @@
     "onceki": 295.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/domestos-yogun-kivamli-camasir-suyu-cam-ferahligi-3240-ml-p-3989"
    }
   },
@@ -33153,7 +32943,7 @@
     "onceki": 94.95,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/ernet-super-tuz-ruhu-1-l"
    }
   },
@@ -33183,7 +32973,7 @@
     "onceki": 73.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/finish-quantum-bulasik-makinesi-deterjani-tablet-72li-1018568-p"
    },
    "m": {
@@ -33197,7 +32987,7 @@
     "onceki": 333.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/finish-quantum-30-kapsul-bulasik-makinesi-deterjani-tableti-p-1d8b9d5"
    },
    "mgt": {
@@ -33228,7 +33018,7 @@
     "paket_fiyati": 779.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/finish-quantum-tablet-80li-ozel-seri"
    },
    "s": {
@@ -33245,7 +33035,7 @@
     "paket_fiyati": 349.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/finish-quantum-tablet-80-li-p-2614"
    }
   },
@@ -33275,7 +33065,7 @@
     "onceki": 99.9,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/fairy-sivi-bulasik-deterjani-limon-kokulu-650-ml-1000950-p"
    },
    "m": {
@@ -33289,7 +33079,7 @@
     "onceki": 152.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/fairy-sivi-bulasik-deterjani-limon-650-ml-p-1d33814"
    },
    "mgt": {
@@ -33317,7 +33107,7 @@
     "onceki": 119.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/fairy-bulasik-deterjani-650-ml-limon"
    },
    "s": {
@@ -33334,7 +33124,7 @@
     "paket_fiyati": 299.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/fairy-gold-limon-kokulu-bulasik-deterjani-1350-ml-p-901131"
    }
   },
@@ -33350,7 +33140,7 @@
     "onceki": 319.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/gillette-fusion-yedek-tiras-bicagi-4lu-1026022-p"
    },
    "m": {
@@ -33364,7 +33154,7 @@
     "onceki": 1019.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/gillette-fusion-yedek-tiras-bicagi-4-adet-p-20917df"
    },
    "mgt": {
@@ -33392,7 +33182,7 @@
     "onceki": 1119.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/gillette-fusion-4lu-bicak"
    },
    "s": {
@@ -33406,7 +33196,7 @@
     "onceki": 700.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/ekstra/gillette-fusion-4-adet-yedek-tiras-bicagi-p-586642"
    }
   },
@@ -33425,7 +33215,7 @@
     "paket_fiyati": 229.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/gliss-oil-nutritive-sampuan-400-ml-p-20a9d7f"
    },
    "mgt": {
@@ -33459,7 +33249,7 @@
     "paket_fiyati": 225.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/gliss-sampuan-oil-nutritive-400-ml"
    }
   },
@@ -33478,7 +33268,7 @@
     "paket_fiyati": 229.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/gliss-ultimate-repair-sampuan-400-ml-p-20b395c"
    },
    "mgt": {
@@ -33512,7 +33302,7 @@
     "paket_fiyati": 225.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/gliss-sampuan-ultimate-repair-400-ml"
    },
    "s": {
@@ -33530,7 +33320,7 @@
     "paket_fiyati": 110.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/gliss-ultimate-repair-guclendirici-sampuan-400-ml-p-390576"
    }
   },
@@ -33546,7 +33336,7 @@
     "onceki": 515.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/kirlangic-aycicek-yagi-pet-5-lt-1015500-p"
    },
    "mgt": {
@@ -33576,7 +33366,7 @@
     "onceki": 199.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/gillette-mach3-yedek-tiras-bicagi-4lu-1001068-p"
    },
    "m": {
@@ -33590,7 +33380,7 @@
     "onceki": 669.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/gillette-mach3-yedek-tiras-bicagi-4-adet-p-2093ed4"
    },
    "mgt": {
@@ -33618,7 +33408,7 @@
     "onceki": 739.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/gillette-mach3-4lu-bicak"
    }
   },
@@ -33634,7 +33424,7 @@
     "onceki": 679.0,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/mion/marvis-smokers-whitening-mint-85-ml-p-20717d5"
    }
   },
@@ -33667,7 +33457,7 @@
     "onceki": 399.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/super-maylo-bambu-katkili-kagit-havlu-16li-p-1d95434"
    },
    "o": {
@@ -33681,7 +33471,7 @@
     "onceki": 314.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/super-maylo-bambu-katkili-kagit-havlu-16li"
    },
    "s": {
@@ -33698,7 +33488,7 @@
     "paket_fiyati": 149.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/maylo-bambu-katkili-3-katli-kagit-havlu-12-li-p-874655"
    },
    "yt": {
@@ -33728,7 +33518,7 @@
     "onceki": 199.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/morfose-milk-therapy-sac-kopugu-200-ml-1036297-p"
    },
    "m": {
@@ -33742,7 +33532,7 @@
     "onceki": 299.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/morfose-milk-therapy-sac-kopugu-200-ml-p-20dce89"
    },
    "mgt": {
@@ -33770,11 +33560,10 @@
     "onceki": 369.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/morfose-sac-kopugu-milk-therapy-clasic-200-ml"
    },
    "s": {
-    "anormal": true,
     "baslik": "Morfose Milk Therapy Saç Köpüğü 200 Ml",
     "birim": "L",
     "birim_fiyat": 1450.0,
@@ -33782,10 +33571,10 @@
     "guven": "yuksek",
     "kanal": "online",
     "kaynak": "sokmarket.com.tr",
-    "onceki": 199.0,
+    "onceki": 290.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/morfose-milk-therapy-sac-kopugu-200-ml-p-610016"
    }
   },
@@ -33801,7 +33590,7 @@
     "onceki": 349.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/mion/morfose-stick-wax-55-g-p-20d0ee5"
    },
    "s": {
@@ -33816,7 +33605,7 @@
     "onceki": 159.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/morfose-ossion-mat-putty-wax-esnek-tutus-100-ml-p-798454"
    }
   },
@@ -33846,7 +33635,7 @@
     "onceki": 189.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/nutella-findik-kremasi-400-gr-1000624-p"
    },
    "m": {
@@ -33860,7 +33649,7 @@
     "onceki": 189.5,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/nutella-kakaolu-findik-kremasi-400-g-p-6d2d6a"
    },
    "mgt": {
@@ -33888,7 +33677,7 @@
     "onceki": 183.5,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/nutella-findik-kremasi-400-g"
    },
    "s": {
@@ -33902,7 +33691,7 @@
     "onceki": 86.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/nutella-400-g-p-4790"
    }
   },
@@ -33921,7 +33710,7 @@
     "paket_fiyati": 369.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/omo-active-beyazlar-ve-renkliler-icin-toz-deterjan-7-5-kg-1035079-p"
    },
    "m": {
@@ -33935,7 +33724,7 @@
     "onceki": 463.5,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/omo-active-fresh-beyazlar-20-yikama-toz-camasir-deterjani-3-kg-p-1cbbd1d"
    },
    "mgt": {
@@ -33969,7 +33758,7 @@
     "paket_fiyati": 499.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/omo-6-kg-active-oxygen-toz-deterjan-beyaz"
    },
    "s": {
@@ -33986,7 +33775,7 @@
     "paket_fiyati": 529.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/omo-active-fresh-beyazlar-toz-deterjan-4-5-kg-p-434"
    }
   },
@@ -34002,7 +33791,7 @@
     "onceki": 69.9,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/cire-aseptine-vazelin-cesitleri-150-ml-gul-1019775-d51381-p"
    },
    "m": {
@@ -34016,7 +33805,7 @@
     "onceki": 179.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/cire-aseptine-softgulel-yuz-vucut-kremi-200-ml-p-21ad5a0"
    },
    "s": {
@@ -34031,7 +33820,7 @@
     "onceki": 89.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/cire-aseptine-vazelin-gul-150-ml-p-666577"
    },
    "yt": {
@@ -34061,7 +33850,7 @@
     "onceki": 229.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/gliss-oil-nutritive-sampuan-400-ml-p-20a9d7f"
    },
    "mgt": {
@@ -34089,7 +33878,7 @@
     "onceki": 225.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/gliss-sampuan-oil-nutritive-400-ml"
    },
    "s": {
@@ -34103,7 +33892,7 @@
     "onceki": 121.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/gliss-ultimate-oil-elixir-sampuan-500-ml-p-8075"
    }
   },
@@ -34119,7 +33908,7 @@
     "onceki": 229.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/gliss-oil-nutritive-sampuan-400-ml-p-20a9d7f"
    },
    "mgt": {
@@ -34147,7 +33936,7 @@
     "onceki": 225.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/gliss-sampuan-oil-nutritive-400-ml"
    },
    "s": {
@@ -34162,7 +33951,7 @@
     "onceki": 110.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/gliss-full-hair-wonder-sampuan-400-ml-p-479500"
    }
   },
@@ -34178,7 +33967,7 @@
     "onceki": 69.9,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/cire-aseptine-vazelin-cesitleri-150-ml-gul-1019775-d51381-p"
    },
    "m": {
@@ -34192,7 +33981,7 @@
     "onceki": 179.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/cire-aseptine-softgulel-yuz-vucut-kremi-200-ml-p-21ad5a0"
    },
    "s": {
@@ -34207,7 +33996,7 @@
     "onceki": 89.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/cire-aseptine-vazelin-gul-150-ml-p-666577"
    },
    "yt": {
@@ -34254,7 +34043,7 @@
     "paket_fiyati": 329.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/nutella-findik-kremasi-1000g-1018180-p"
    },
    "m": {
@@ -34268,7 +34057,7 @@
     "onceki": 324.5,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/nutella-kakaolu-findik-kremasi-750-g-p-6d2ffd"
    },
    "o": {
@@ -34279,10 +34068,10 @@
     "guven": "orta",
     "kanal": "online",
     "kaynak": "ozdilekteyim.com",
-    "onceki": 314.95,
+    "onceki": 249.9,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/nutella-findik-kremasi-750-g"
    },
    "s": {
@@ -34300,7 +34089,7 @@
     "paket_fiyati": 11.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794"
    }
   },
@@ -34330,7 +34119,7 @@
     "onceki": 24.5,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/nutella-go-kakaolu-findik-kremasi-ve-grissini-28-g-1034306-p"
    },
    "m": {
@@ -34344,7 +34133,7 @@
     "onceki": 31.5,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/nutella-go-kakaolu-findik-kremasi-ve-grissini-28-g-p-6d2065"
    },
    "o": {
@@ -34358,7 +34147,7 @@
     "onceki": 183.5,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/nutella-findik-kremasi-400-g"
    },
    "s": {
@@ -34373,7 +34162,7 @@
     "onceki": 11.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794"
    }
   },
@@ -34406,7 +34195,7 @@
     "paket_fiyati": 329.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/nutella-findik-kremasi-1000g-1018180-p"
    },
    "m": {
@@ -34420,7 +34209,7 @@
     "onceki": 324.5,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/nutella-kakaolu-findik-kremasi-750-g-p-6d2ffd"
    },
    "o": {
@@ -34431,10 +34220,10 @@
     "guven": "orta",
     "kanal": "online",
     "kaynak": "ozdilekteyim.com",
-    "onceki": 314.95,
+    "onceki": 249.9,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/nutella-findik-kremasi-750-g"
    },
    "s": {
@@ -34452,7 +34241,7 @@
     "paket_fiyati": 11.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794"
    }
   },
@@ -34485,7 +34274,7 @@
     "paket_fiyati": 329.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/nutella-findik-kremasi-1000g-1018180-p"
    },
    "m": {
@@ -34499,7 +34288,7 @@
     "onceki": 324.5,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/nutella-kakaolu-findik-kremasi-750-g-p-6d2ffd"
    },
    "o": {
@@ -34510,10 +34299,10 @@
     "guven": "orta",
     "kanal": "online",
     "kaynak": "ozdilekteyim.com",
-    "onceki": 314.95,
+    "onceki": 249.9,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/nutella-findik-kremasi-750-g"
    },
    "s": {
@@ -34531,7 +34320,7 @@
     "paket_fiyati": 11.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/nutella-go-kakaolu-findik-kremasi-grissini-28-g-p-556794"
    }
   },
@@ -34561,22 +34350,23 @@
     "onceki": 429.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/perwoll-camasir-deterjani-goz-alici-siyah-2-97-lt-1001620-p"
    },
    "m": {
-    "baslik": "Perwoll Siyah Sıvı Deterjan 2.97 L",
+    "anormal": true,
+    "baslik": "Perwoll Siyah Sıvı Deterjan 1.485 L",
     "birim": "yıkama",
-    "birim_fiyat": 9.73,
-    "fiyat": 525.5,
+    "birim_fiyat": 5.82,
+    "fiyat": 314.5,
     "guven": "orta",
     "kanal": "online",
     "kaynak": "migros.com.tr",
     "onceki": 525.5,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
-    "url": "https://www.migros.com.tr/hemen/perwoll-siyah-sivi-deterjan-297-l-p-1d1d9dc"
+    "toplandi": "2026-12-31T00:23",
+    "url": "https://www.migros.com.tr/hemen/perwoll-siyah-sivi-deterjan-1485-l-p-1d1d9dd"
    },
    "mgt": {
     "baslik": "Perwoll Çiçek Cazibesi Siyah Sıvı Det.50 Yık.2.75L",
@@ -34606,7 +34396,7 @@
     "paket_fiyati": 199.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/perwoll-sivi-bakim-deterjani-siyahlar-27-yikama-1485-ml"
    },
    "s": {
@@ -34620,7 +34410,7 @@
     "onceki": 449.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/perwoll-sivi-deterjan-siyahlar-2-7-lt-p-1592"
    }
   },
@@ -34633,10 +34423,10 @@
     "guven": "yuksek",
     "kanal": "online",
     "kaynak": "migros.com.tr",
-    "onceki": 569.95,
+    "onceki": 489.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/rexona-men-clinical-protection-active-fresh-stick-deodorant-45-ml-p-218ed2b"
    },
    "mgt": {
@@ -34664,7 +34454,7 @@
     "onceki": 549.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/rexona-clinical-stick-men-active-fresh-45-ml"
    }
   },
@@ -34710,7 +34500,7 @@
     "onceki": 14.5,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/fresa-bubble-sakiz-aromali-maden-suyu-200-ml-1033633-p"
    }
   },
@@ -34729,7 +34519,7 @@
     "paket_fiyati": 80.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/red-bull-enerji-icecegi-250-ml-1000209-p"
    },
    "m": {
@@ -34743,7 +34533,7 @@
     "onceki": 145.5,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/red-bull-enerji-icecegi-473-ml-p-7bbfd2"
    },
    "mgt": {
@@ -34771,7 +34561,7 @@
     "onceki": 140.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/red-bull-enerji-icecegi-473-ml"
    },
    "s": {
@@ -34783,10 +34573,10 @@
     "kanal": "online",
     "kaynak": "sokmarket.com.tr",
     "liste_fiyati": 140.0,
-    "onceki": 140.0,
+    "onceki": 120.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/red-bull-enerji-icecegi-473-ml-p-8094"
    }
   },
@@ -34802,7 +34592,7 @@
     "onceki": 472.9,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/bioderma-sensibio-foaming-500-ml-cilt-temizleme-jeli-p-116894"
    }
   },
@@ -34832,7 +34622,7 @@
     "onceki": 2.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/barilla-fusilli-burgu-makarna-500-gr-1018438-p"
    },
    "m": {
@@ -34843,10 +34633,10 @@
     "guven": "orta",
     "kanal": "online",
     "kaynak": "migros.com.tr",
-    "onceki": 142.46,
+    "onceki": 101.21,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/barilla-casarecce-makarna-500-g-p-4ce5c1"
    },
    "mgt": {
@@ -34874,7 +34664,7 @@
     "onceki": 66.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/barilla-bukle-makarna-500-g"
    },
    "s": {
@@ -34888,7 +34678,7 @@
     "onceki": 119.95,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/barilla-casarecce-makarna-500-g-p-656960"
    }
   },
@@ -34924,7 +34714,7 @@
     "paket_fiyati": 10.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/beypazari-dogal-maden-suyu-premium-750-ml-1025714-p"
    },
    "m": {
@@ -34941,7 +34731,7 @@
     "paket_fiyati": 51.75,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/beypazari-premium-sade-dogal-maden-suyu-750-ml-p-7aaec6"
    },
    "o": {
@@ -34958,7 +34748,7 @@
     "paket_fiyati": 13.5,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/beypazari-maden-suyu-200-ml"
    },
    "s": {
@@ -34975,7 +34765,7 @@
     "paket_fiyati": 42.9,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/beypazari-maden-suyu-750-ml-p-798326"
    }
   },
@@ -35011,7 +34801,7 @@
     "paket_fiyati": 10.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/beypazari-dogal-maden-suyu-premium-750-ml-1025714-p"
    },
    "m": {
@@ -35028,7 +34818,7 @@
     "paket_fiyati": 51.75,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/beypazari-premium-sade-dogal-maden-suyu-750-ml-p-7aaec6"
    },
    "mgt": {
@@ -35062,7 +34852,7 @@
     "paket_fiyati": 13.5,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/beypazari-maden-suyu-200-ml"
    },
    "s": {
@@ -35079,7 +34869,7 @@
     "paket_fiyati": 42.9,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/beypazari-maden-suyu-750-ml-p-798326"
    }
   },
@@ -35112,7 +34902,7 @@
     "onceki": 10.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/beypazari-dogal-maden-suyu-premium-750-ml-1025714-p"
    },
    "m": {
@@ -35126,7 +34916,7 @@
     "onceki": 51.75,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/beypazari-premium-sade-dogal-maden-suyu-750-ml-p-7aaec6"
    },
    "o": {
@@ -35143,7 +34933,7 @@
     "paket_fiyati": 13.5,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/beypazari-maden-suyu-200-ml"
    },
    "s": {
@@ -35157,7 +34947,7 @@
     "onceki": 42.9,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/beypazari-maden-suyu-750-ml-p-798326"
    }
   },
@@ -35193,7 +34983,7 @@
     "paket_fiyati": 10.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/beypazari-dogal-maden-suyu-premium-750-ml-1025714-p"
    },
    "m": {
@@ -35210,7 +35000,7 @@
     "paket_fiyati": 51.75,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/beypazari-premium-sade-dogal-maden-suyu-750-ml-p-7aaec6"
    },
    "mgt": {
@@ -35244,7 +35034,7 @@
     "paket_fiyati": 13.5,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/beypazari-maden-suyu-200-ml"
    },
    "s": {
@@ -35261,7 +35051,7 @@
     "paket_fiyati": 42.9,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/beypazari-maden-suyu-750-ml-p-798326"
    }
   },
@@ -35277,7 +35067,7 @@
     "onceki": 99.0,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/master-potato-2lii-eksi-krema-ve-orijinal-cips-220-g-p-4d8502"
    }
   },
@@ -35307,7 +35097,7 @@
     "onceki": 119.5,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/master-potato-cips-cesitleri-160gr-original-1025365-87cdb1-p"
    },
    "m": {
@@ -35321,7 +35111,7 @@
     "onceki": 125.0,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/master-potato-barbeku-cesnili-patates-cipsi-160-g-p-4d8406"
    },
    "mgt": {
@@ -35349,7 +35139,7 @@
     "onceki": 99.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/master-potato-tatli-patates-soslu-cips-160-g"
    },
    "s": {
@@ -35363,7 +35153,7 @@
     "onceki": 79.9,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/master-potato-bbq-soslu-cips-160-g-p-612915"
    }
   },
@@ -35396,7 +35186,7 @@
     "paket_fiyati": 80.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/red-bull-enerji-icecegi-250-ml-1000209-p"
    },
    "m": {
@@ -35410,7 +35200,7 @@
     "onceki": 145.5,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/red-bull-enerji-icecegi-473-ml-p-7bbfd2"
    },
    "mgt": {
@@ -35438,7 +35228,7 @@
     "onceki": 140.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/red-bull-enerji-icecegi-473-ml"
    },
    "s": {
@@ -35450,10 +35240,10 @@
     "kanal": "online",
     "kaynak": "sokmarket.com.tr",
     "liste_fiyati": 140.0,
-    "onceki": 140.0,
+    "onceki": 120.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/red-bull-enerji-icecegi-473-ml-p-8094"
    }
   },
@@ -35483,7 +35273,7 @@
     "onceki": 99.9,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/perwoll-hizli-yikama-sivi-bakim-deterjani-2-l-1034967-p"
    },
    "m": {
@@ -35497,7 +35287,7 @@
     "onceki": 169.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/perwoll-hizli-yikama-sivi-bakim-deterjani-2-l-p-1d1dbf8"
    },
    "mgt": {
@@ -35522,11 +35312,10 @@
     "guven": "orta",
     "kanal": "online",
     "kaynak": "ozdilekteyim.com",
-    "liste_fiyati": 269.0,
     "onceki": 199.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/perwoll-sivi-bakim-deterjani-renkliler-27-yikama-1485-ml"
    },
    "s": {
@@ -35540,7 +35329,7 @@
     "onceki": 124.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/perwoll-hizli-yikama-2-lt-p-609093"
    }
   },
@@ -35570,21 +35359,22 @@
     "onceki": 199.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/omo-active-fresh-toz-camasir-deterjani-1-5-kg-beyazlar-1004029-592110-p"
    },
    "m": {
+    "anormal": true,
     "baslik": "Omo Express Fresh Ultra Beyaz Sıvı Çamaşır Deterjanı 840 Ml",
     "birim": "adet",
-    "birim_fiyat": 4.32,
-    "fiyat": 159.95,
+    "birim_fiyat": 8.35,
+    "fiyat": 308.95,
     "guven": "orta",
     "kanal": "online",
     "kaynak": "migros.com.tr",
     "onceki": 159.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/omo-express-fresh-ultra-beyaz-sivi-camasir-deterjani-840-ml-p-1c9c952"
    },
    "o": {
@@ -35598,7 +35388,7 @@
     "onceki": 249.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/omo-express-fresh-ultra-beyaz-sivi-camasir-deterjani-21-yikama-840-ml"
    },
    "s": {
@@ -35612,7 +35402,7 @@
     "onceki": 249.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/omo-express-fresh-ultra-beyaz-sivi-deterjan-1480-m-p-518789"
    }
   },
@@ -35642,21 +35432,22 @@
     "onceki": 229.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/omo-active-cold-power-beyazlar-ve-renkliler-icin-sivi-deterjan-1500-ml-1035070-p"
    },
    "m": {
+    "anormal": true,
     "baslik": "Omo Active Fresh Cold Power Beyazlar İçin Sıvı Deterjan 1500 Ml",
     "birim": "L",
-    "birim_fiyat": 162.13,
-    "fiyat": 239.95,
+    "birim_fiyat": 351.32,
+    "fiyat": 519.95,
     "guven": "orta",
     "kanal": "online",
     "kaynak": "migros.com.tr",
     "onceki": 239.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/omo-active-fresh-cold-power-beyazlar-icin-sivi-deterjan-1500-ml-p-1d1dbc0"
    },
    "mgt": {
@@ -35687,7 +35478,7 @@
     "onceki": 249.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/market/omo-express-fresh-sivi-bakim-deterjani-kotu-koku-karsiti-beyazlar-ve-renkliler-37-yikama-1480-ml"
    },
    "s": {
@@ -35701,7 +35492,7 @@
     "onceki": 249.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/omo-express-fresh-beyaz-ve-renkliler-1480-ml-p-282763"
    }
   },
@@ -35717,7 +35508,7 @@
     "onceki": 474.98,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/veet-tuy-dokucu-sprey-krem-hassas-ciltler-icin-150-ml-p-21ca0d2"
    },
    "mgt": {
@@ -35745,7 +35536,7 @@
     "onceki": 899.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.ozdilekteyim.com/magaza/veet-tuy-dokucu-krem-sprey-hassas-ciltler-150-ml"
    }
   },
@@ -35775,7 +35566,7 @@
     "onceki": 270.0,
     "sehir": "site",
     "stok": false,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.hakmarexpress.com.tr/yumos-extra-konsantre-yumusatici-cesitleri-1440-ml-lilyum-1004101-9c5631-p"
    },
    "m": {
@@ -35789,7 +35580,7 @@
     "onceki": 219.95,
     "sehir": "site",
     "stok": null,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.migros.com.tr/hemen/yumos-extra-konsantre-camasir-yumusaticisi-lilyum-1440-ml-60-yikama-p-1d2c247"
    },
    "mgt": {
@@ -35817,12 +35608,12 @@
     "onceki": 299.0,
     "sehir": "site",
     "stok": true,
-    "toplandi": "2026-12-30T06:32",
+    "toplandi": "2026-12-31T00:23",
     "url": "https://www.sokmarket.com.tr/yumos-extra-lilyum-camasir-yumusaticisi-1440-ml-p-7248"
    }
   }
  },
- "toplama_sn": 2119,
+ "toplama_sn": 915,
  "yaklasan": [
   {
    "baslangic": "2027-01-05",
@@ -35840,7 +35631,7 @@
    "paket_fiyati": 79.0,
    "pdf": "https://www.okatalog.com/images/katalog/115616/indirim-katalog_cf4f2e66-e9ec-4454-8a8b-6859d2d14e3b.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-30T21:23",
+   "toplandi": "2026-12-31T00:23",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "domes"
