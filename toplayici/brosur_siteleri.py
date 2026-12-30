@@ -1,7 +1,7 @@
 """Brosur urunlerini yazi olarak yayimlayan siteler (yapay zeka gerekmez).
 
   - tkkoop.com.tr/haftalik-kampanyalar: Tarim Kredi Koop Market'in kendi kampanya sayfasi
-  - akakce.com/brosurler: baska kaynaktan okunamayan marketlerin (sehirler.json "akakce_brosur") brosurleri
+  - akakce.com/brosurler: sitesi okunamayan ya da az okunan marketlerin (sehirler.json "akakce_brosur") brosurleri
 
 Iki sitenin robots.txt'i de bu sayfalara izin veriyor. Bu dosya yalniz sayfa cozer; indirme topla.py'dedir.
 """
@@ -13,7 +13,8 @@ import unicodedata
 TKKOOP = "https://www.tkkoop.com.tr/haftalik-kampanyalar"
 AKAKCE = "https://www.akakce.com"
 # akakce brosur sayfasindaki market adi -> (uygulamadaki market kodu, gorunen ad)
-AKAKCE_MARKET = {"migros": ("m", "Migros"), "yunusmarket": ("y", "Yunus Market"), "filemarket": ("f", "File Market"),
+AKAKCE_MARKET = {"a101": ("a", "A101"), "carrefoursa": ("c", "CarrefourSA"), "sok": ("s", "ŞOK"), "watsons": ("w", "Watsons"),
+                 "migros": ("m", "Migros"), "yunusmarket": ("y", "Yunus Market"), "filemarket": ("f", "File Market"),
                  "hakmar": ("k", "Hakmar"), "ozkuruslargida": ("oz", "Özkuruşlar"),
                  "zirhlitoptanmarket": ("zg", "Zırhlı Gross"), "rossmann": ("r", "Rossmann")}
 AY_KISA = {"oca": 1, "şub": 2, "mar": 3, "nis": 4, "may": 5, "haz": 6, "tem": 7, "ağu": 8, "eyl": 9, "eki": 10, "kas": 11, "ara": 12}

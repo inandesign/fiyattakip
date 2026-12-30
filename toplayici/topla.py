@@ -1213,11 +1213,13 @@ def duydum_topla(urunler, cikti, durum, simdi, zaman):
 
 
 # ---------------- Tarim Kredi kampanya sayfasi + akakce brosurleri ----------------
-# Ikisi de urun adini ve fiyati yazi olarak yayimliyor (robots.txt izinli); Gemini gerekmez. akakce yalniz baska
-# kaynaktan okunamayan marketler icin (sehirler.json "akakce_brosur"). Sonuc {kaynak: [katalog]} olarak doner ve
+# Ikisi de urun adini ve fiyati yazi olarak yayimliyor (robots.txt izinli); Gemini gerekmez. akakce, sitesi okunamayan
+# marketler icin (sehirler.json "akakce_brosur"); baska kaynaktan da gelen urunun akakce kopyasi atilir. Sonuc {kaynak: [katalog]} olarak doner ve
 # veri/katalog-aktif.json'a yazilir; None = bu tur okunamadi, onceki kayitlar korunur.
 AK_BROSUR_BEKLE = float(os.environ.get("AK_BROSUR_BEKLE", "15"))
 AK_BROSUR_EN_COK = int(os.environ.get("AK_BROSUR_EN_COK", "15"))  # bir turda acilacak en cok brosur sayfasi
+AK_LISTE_SAAT = 10  # marketin brosur listesi bu kadar saatte bir acilir (gunde cok tur olsa da)
+AK_EN_UZUN_GUN = 45  # daha uzun sureli "brosurler" tarihi belirsiz sosyal medya paylasimlari: okunmaz
 AK_BROSUR_YENILE = 2  # gun: brosure sonradan urun eklenebildigi icin bu kadar gunde bir yeniden okunur
 
 
@@ -1258,6 +1260,11 @@ def akakce_brosurleri(sozluk, sehirler, onceki_kataloglar, simdi, zaman, d):
         if k.get("kaynak") == "akakce.com":
             onceki.setdefault(k["id"].split(":")[1], k)
     bugun, sinir = simdi.strftime("%Y-%m-%d"), (simdi - timedelta(days=AK_BROSUR_YENILE)).strftime("%Y-%m-%dT%H:%M")
+    liste_sinir = (simdi - timedelta(hours=AK_LISTE_SAAT)).strftime("%Y-%m-%dT%H:%M")
+    # Okunan sayfalarin ham kaydi: katalog-aktif.json'da baska kaynakla ayni urunler atildigi icin oradan geri alinamaz
+    onb_yolu = os.path.join(KOK, "veri", "akakce-brosur.json")
+    onb = oku(onb_yolu, {})
+    listeler, okunan = onb.get("listeler", {}), onb.get("brosurler", {})
     hedef = {}  # market -> sehirler (ayni market iki sehirde istense de bir kez okunur)
     for sehir in sehirler:
         for m in sehir.get("akakce_brosur", []):
@@ -1275,10 +1282,14 @@ def akakce_brosurleri(sozluk, sehirler, onceki_kataloglar, simdi, zaman, d):
     for market in hedef:
         kod, magaza = bs.AKAKCE_MARKET[market]
         eskiler = {b: k for b, k in onceki.items() if k.get("kod") == kod}
+        eskiler.update({b: k for b, k in okunan.items() if k.get("kod") == kod})
         brosurler = None
-        if not engel:
+        if (listeler.get(market) or {}).get("zaman", "") > liste_sinir:
+            brosurler = listeler[market]["brosurler"]
+        elif not engel:
             try:
                 brosurler = bs.akakce_listesi(oku_sayfa(f"{bs.AKAKCE}/brosurler/{market}"), market)
+                listeler[market] = {"zaman": zaman, "brosurler": brosurler}
             except Exception as e:
                 engel = "403" in str(e) or "429" in str(e)
                 d["hata"] += 1
@@ -1289,6 +1300,8 @@ def akakce_brosurleri(sozluk, sehirler, onceki_kataloglar, simdi, zaman, d):
             continue
         for b in brosurler:
             if (b["bit"] and b["bit"] < bugun) or b["baslik"].startswith("5M"):  # 5M Migros yalniz buyuk magazalar
+                continue
+            if b["bas"] and b["bit"] and (datetime.strptime(b["bit"], "%Y-%m-%d") - datetime.strptime(b["bas"], "%Y-%m-%d")).days > AK_EN_UZUN_GUN:
                 continue
             eski, urunler, okundu = eskiler.get(b["id"]), None, zaman
             if eski and (eski.get("okundu") or "") > sinir:
@@ -1306,12 +1319,37 @@ def akakce_brosurleri(sozluk, sehirler, onceki_kataloglar, simdi, zaman, d):
                     d["hatalar"].append(f"{b['id']}: {e}"[:200])
             if urunler is None and eski:
                 urunler, okundu = eski["urunler"], eski.get("okundu")
+            if urunler is None:
+                continue
+            kayit = {"kod": kod, "magaza": magaza, "baslik": b["baslik"], "bas": b["bas"], "bit": b["bit"],
+                     "sayfa": b["sayfa"], "pdf": None, "okundu": okundu, "urunler": urunler}
+            okunan[b["id"]] = kayit  # bos olan da saklanir: her turda yeniden acilmasin
             if urunler:
-                ekle({"kod": kod, "magaza": magaza, "baslik": b["baslik"], "bas": b["bas"], "bit": b["bit"],
-                      "sayfa": b["sayfa"], "pdf": None, "okundu": okundu, "urunler": urunler}, b["id"], market)
+                ekle(kayit, b["id"], market)
     if engel:
         print("akakçe engeli/hız sınırı: kalan broşürler sonraki tura bırakıldı", flush=True)
+    yaz(onb_yolu, {"listeler": {m: v for m, v in listeler.items() if m in hedef},
+                   "brosurler": {b: k for b, k in okunan.items() if not k.get("bit") or k["bit"] >= bugun}})
     return liste
+
+
+def akakce_kopyalarini_at(firsatlar):
+    """Ayni market ve urunun ayni fiyatli firsati baska kaynaktan (okatalog, Instagram...) da geldiyse ya da birden cok
+    akakce brosurunde varsa akakce kopyasi yazilmaz. "resim" alani olanlar akakce urun sayfasindandir, onlara dokunulmaz."""
+    def anahtar(f):
+        return f["urun"], f["market"], round(f.get("firsat_fiyati") or 0, 2)
+
+    def brosur(f):
+        return f.get("kaynak") == "akakce.com" and "resim" not in f and str(f.get("url") or "").startswith(bs.AKAKCE + "/brosurler/")
+    gorulen = {anahtar(f) for f in firsatlar if not brosur(f)}
+    sonuc = []
+    for f in firsatlar:
+        if brosur(f):
+            if anahtar(f) in gorulen:
+                continue
+            gorulen.add(anahtar(f))
+        sonuc.append(f)
+    return sonuc
 
 
 def brosur_siteleri_topla(urunler, cikti, durum, sehirler, simdi, zaman):
@@ -1732,6 +1770,9 @@ def main():
                                           yaklasan=cikti.setdefault("yaklasan", []))
         cikti["firsatlar"] += yeni
         print(f"Instagram: {len(sosyal_onb)} paylasim saklandi, {len(yeni)} takip edilen urun paylasimlarda", flush=True)
+
+    cikti["firsatlar"] = akakce_kopyalarini_at(cikti["firsatlar"])
+    cikti["yaklasan"] = akakce_kopyalarini_at(cikti.get("yaklasan", []))
 
     # Yaklasik fiyat: hicbir kaynakta gercek fiyati bulunamayan urunler icin akakce urun sayfasindaki
     # en dusuk-en yuksek piyasa fiyati (yapisal veri). Satici/sube belli degil; "yaklasik" diye ayri tutulur.

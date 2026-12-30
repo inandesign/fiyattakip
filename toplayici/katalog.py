@@ -300,6 +300,9 @@ def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
         durum["hatalar"].append(f"liste: {e}"[:200])
         return
     print(f"okatalog {sehir_slug}: {len(liste)} brosur", flush=True)
+    if not liste:  # sehir sayfasinda her zaman onlarca brosur var: bos liste sayfa yapisinin degistigini gosterir
+        durum["hata"] += 1
+        durum["hatalar"].append("liste bos geldi: okatalog sayfa yapisi degismis olabilir")
     if not anahtar:
         durum["hatalar"].append("GEMINI_API_KEY yok: brosurler okunmadi")
     yeni, tekrar = 0, []
@@ -314,6 +317,7 @@ def katalog_guncelle(onbellek, sehir_slug, bugun, durum):
         kayit = onbellek.get(k["id"])
         if kayit and kayit.get("urunler") is not None and not kayit.get("kalan"):
             kayit.update({x: k[x] for x in ("magaza", "kod", "baslik", "bas", "bit", "sayfa", "pdf")})
+            durum["basarili"] += 1  # daha once okunmus, hala yayinda: yeni brosur cikmayan tur basarisiz sayilmasin
             continue
         if not kayit:  # okunamasa da listede bagliantisiyla gorunsun
             onbellek[k["id"]] = dict(k, urunler=None)

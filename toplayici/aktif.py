@@ -75,6 +75,22 @@ def tekrarlari_at(kataloglar, kod, asil):
                 abs(f - o["fiyat"]) < 0.01 and 2 * len(_kelimeler(o) & w) >= len(_kelimeler(o)) for f, w in site)]
 
 
+def akakce_tekrarlari_at(kataloglar, bugun):
+    """akakce ayni brosurleri yeniden yayimliyor: baska kaynakta (okatalog, Instagram, kendi sitesi) ya da baska bir
+    akakce brosurunde o gun de gecerli ayni fiyatli, adi uyan urun varsa akakce kopyasi atilir."""
+    def benzer(a, b):
+        return bool(a and b) and 2 * len(a & b) >= min(len(a), len(b))
+    var = {}
+    for k in kataloglar:
+        if k["kaynak"] != "akakce.com" and _gecerli(k, bugun):
+            var.setdefault(k["kod"], []).append((k.get("sehir"), k.get("bas") or "", [(o["fiyat"], _kelimeler(o)) for o in k["urunler"]]))
+    for k in sorted((k for k in kataloglar if k["kaynak"] == "akakce.com" and _gecerli(k, bugun)), key=lambda k: -len(k["urunler"])):
+        basla = max(k.get("bas") or "", bugun)
+        diger = [x for s, bas, l in var.get(k["kod"], []) if s in (None, k.get("sehir")) and bas <= basla for x in l]
+        k["urunler"] = [o for o in k["urunler"] if not any(abs(f - o["fiyat"]) < 0.01 and benzer(_kelimeler(o), w) for f, w in diger)]
+        var.setdefault(k["kod"], []).append((k.get("sehir"), k.get("bas") or "", [(o["fiyat"], _kelimeler(o)) for o in k["urunler"]]))
+
+
 def aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, onceki=None, ekler=None):
     """Aktif katalog listesini dondurur. onceki: bir onceki katalog-aktif.json (BIM okunamazsa korunur).
     ekler: {kaynak: [katalog kayitlari]}; bir kaynak None ise bu tur okunamadi, onceki kayitlari korunur."""
@@ -102,6 +118,7 @@ def aktif_kataloglar(katalog_onb, bim_aktuel, sosyal_onb, hesaplar, bugun, oncek
         else:
             out += [_kayit(v["id"], kaynak, v.get("sehir"), v) for v in liste]
     tekrarlari_at(out, "t", "tkkoop.com.tr")
+    akakce_tekrarlari_at(out, bugun)
     out = [k for k in out if _gecerli(k, bugun)]
     out.sort(key=lambda k: (k.get("sehir") or "", k.get("bit") or "9999", k.get("magaza") or "", k["id"]))
     return out
