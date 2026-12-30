@@ -3,10 +3,13 @@ name: Fiyat topla
 on:
   schedule:
     # GitHub saatleri UTC'dir. Turkiye = UTC+3.
-    # GitHub zamanlanmis isleri saat basinda 30-90 dk gec baslatiyor ve tam tur ~1 saat suruyor;
-    # veri 08:00 / 18:00'de hazir olsun diye tur yaklasik 2 saat once, saat basi disinda baslar.
-    - cron: "47 2 * * *"   # 05:47 Turkiye -> veri ~07:30-08:00
-    - cron: "47 12 * * *"  # 15:47 Turkiye -> veri ~17:30-18:00
+    # 3 saatte bir tur; her tur bir kaynak grubunu okur (toplayici/gruplar.py), brosurler ve Instagram her turda.
+    # Boylece her kaynak gunde 2 kez, hep ayni saatlerde taranir. Grup saatten degil, tetikleyen cron satirindan
+    # secilir (asagida GRUP): GitHub isi 30-120 dk gec baslatsa da grup kaymaz. Satir degisirse GRUP'u da degistir.
+    - cron: "47 2,14 * * *"   # grup 1: 05:47 / 17:47 Turkiye
+    - cron: "47 5,17 * * *"   # grup 2: 08:47 / 20:47
+    - cron: "47 8,20 * * *"   # grup 3: 11:47 / 23:47
+    - cron: "47 11,23 * * *"  # grup 4: 14:47 / 02:47
   push:                     # Uygulamadaki "Simdi guncelle": sunucu istek/guncelle.json'u yazar
     branches: [main]
     paths: ["istek/guncelle.json"]
@@ -18,6 +21,10 @@ on:
         default: ""
       ayikla:
         description: "Deneme: bulunamayan urunlerin adaylarini yazdir, kaydetmez (1 = evet)"
+        required: false
+        default: ""
+      grup:
+        description: "Yalniz bu kaynak grubu (1-4, bos = butun kaynaklar)"
         required: false
         default: ""
 
@@ -33,7 +40,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
+      # Sirada bekleyen tur, kendisi beklerken kaydedilen fiyatlari gorsun diye tetiklendigi andaki degil en guncel
+      # main alinir (yoksa eski veri/ geri yazilir). Elle calistirmada secilen dal.
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.ref || 'main' }}
 
       - uses: actions/setup-python@v6
         with:
@@ -59,6 +70,12 @@ jobs:
         env:
           YALNIZ_URUN: ${{ github.event.inputs.urunler }}
           AYIKLA: ${{ github.event.inputs.ayikla }}
+          GRUP: >-
+            ${{ github.event.schedule == '47 2,14 * * *' && '1'
+            || github.event.schedule == '47 5,17 * * *' && '2'
+            || github.event.schedule == '47 8,20 * * *' && '3'
+            || github.event.schedule == '47 11,23 * * *' && '4'
+            || github.event.inputs.grup }}
           # Brosur okuma icin Google AI Studio anahtari: Settings > Secrets and variables > Actions > GEMINI_API_KEY
           # (yoksa brosurler atlanir, diger kaynaklar calisir)
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

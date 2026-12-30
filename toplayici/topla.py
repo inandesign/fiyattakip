@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Akilli Sepet fiyat toplayici.
 
-Gunde iki kez GitHub Actions'ta calisir. urunler.json'daki urunleri
+GitHub Actions'ta 3 saatte bir calisir; kaynaklar 4 gruba bolunur, her turda bir grup okunur (gruplar.py),
+boylece her kaynak gunde iki kez taranir. urunler.json'daki urunleri
 sehirler.json'daki sehirler icin arar, sonucu veri/fiyatlar.json'a,
 gecmisi veri/gecmis.json'a yazar.
 
@@ -32,10 +33,11 @@ import market_kataloglari  # noqa: E402
 import sosyal  # noqa: E402
 import aktif  # noqa: E402
 import brosur_siteleri as bs  # noqa: E402
+import gruplar  # noqa: E402
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = timezone(timedelta(hours=3))
-UA = "AkilliSepetFiyat/1.0 (kisisel kullanim; gunde 2 istek dalgasi)"
+UA = "AkilliSepetFiyat/1.0 (kisisel kullanim)"
 # Ayni ad, arama botlarinin kullandigi standart "Mozilla/5.0 (compatible; Ad)" yaziminda. Ozdilek sayfanin icerigini
 # yalniz bu yazimi tanirsa hazirliyor (29 Ara deneyi: eski yazim 0/7, bu yazim 16/17 dolu sayfa). Kimlik gizlenmez.
 UA_UYUMLU = "Mozilla/5.0 (compatible; AkilliSepetFiyat/1.0; kisisel kullanim; gunde 2 istek dalgasi)"
@@ -864,10 +866,12 @@ def kategori_adresleri(site):
     return [kok + a.replace("-scp-", "-p-") for a in dict.fromkeys(adresler)]
 
 
-def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None):
+def magaza_topla(urunler, cikti, durum, onceki, adres_onbellek, zaman=None, secilen=None):
     siteler = dict(MAGAZA_SITELERI)
     siteler.update(kullanici_siteleri())
     for kod, site in siteler.items():
+        if not gruplar.taranir(kod, secilen):
+            continue
         kaynak = site["ad"].lower()
         d = durum.setdefault(kaynak, {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []})
         if site.get("kullanici"):
@@ -1475,13 +1479,22 @@ def main():
     if yalniz:
         urunler = [u for u in urunler if u["id"] in yalniz]
 
-    durum = {"marketfiyati": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []},
-             "akakce": {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}}
+    # Zamanli turda yalniz bir kaynak grubu okunur (GRUP); "simdi guncelle" kisa turu grup dinlemez
+    siteler = {**MAGAZA_SITELERI, **kullanici_siteleri()}
+    grup = "" if kismi else os.environ.get("GRUP", "").strip()
+    secilen = gruplar.grup_sec(grup, siteler)
+    mf_var, ak_var = gruplar.taranir("marketfiyati", secilen), gruplar.taranir("akakce", secilen)
+    print(f"Grup {grup}: {', '.join(sorted(secilen))}" if secilen else "Grup yok: butun kaynaklar", flush=True)
+
+    durum = {k: {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}
+             for k, var in (("marketfiyati", mf_var), ("akakce", ak_var)) if var}
     cikti = {"guncelleme": zaman, "dilim": "sabah" if simdi.hour < 13 else "aksam",
              "sehirler": {}, "cesitler": {}, "benzerler": {}, "inceleme": [], "bulunamadi": {}, "firsatlar": [], "yaklasik": {}, "baglantilar": {}, "site": {}, "online": {}, "eslesmeler": {}, "durum": durum}
 
+    gruplar.onceki_tasi(onceki, cikti, {u["id"] for u in urunler}, sehirler, siteler, secilen, simdi.strftime("%Y-%m-%d"))
+
     ardisik_hata = 0
-    for sehir in sehirler:
+    for sehir in sehirler if mf_var else []:
         ardisik_hata = 0
         ad = sehir["ad"]
         sehir_cikti = cikti["sehirler"].setdefault(ad, {})
@@ -1542,7 +1555,7 @@ def main():
         if adres and uid in bilinen_u and coklu_paket(ad, bilinen_u[uid]):
             print(f"akakce adres {uid} coklu paket, yeniden aranacak: {ad}", flush=True)
             del ak_adres[uid]
-    aranacak = [u for u in urunler if not u.get("akakce") and not ak_adres.get(u["id"])][:int(os.environ.get("AKAKCE_ARAMA", "6"))]
+    aranacak = [u for u in urunler if not u.get("akakce") and not ak_adres.get(u["id"])][:int(os.environ.get("AKAKCE_ARAMA", "6")) if ak_var else 0]
     for u in aranacak:
         try:
             ak_adres[u["id"]] = akakce_bul(u)
@@ -1556,7 +1569,7 @@ def main():
             u["akakce"] = ak_adres[u["id"]]
     ak_urunler = [u for u in urunler if u.get("akakce", "").startswith("https://www.akakce.com/")]
     # akakce sayfa ayristirmasi henuz dogrulanmadi (yanlis saticiya fiyat yazabiliyor): AKAKCE=1 olmadan fiyat alinmaz
-    if os.environ.get("AKAKCE") != "1":
+    if os.environ.get("AKAKCE") != "1" or not ak_var:
         ak_urunler = []
     for i, u in enumerate(ak_urunler):
         if i:
@@ -1580,7 +1593,7 @@ def main():
             durum["akakce"]["bulunamadi"] += 1
 
     if os.environ.get("MAGAZALAR", "1") == "1":
-        magaza_topla(urunler, cikti, durum, onceki, ak_adres, zaman)
+        magaza_topla(urunler, cikti, durum, onceki, ak_adres, zaman, secilen)
     if os.environ.get("BIM_AKTUEL", "1") == "1":
         bim_aktuel(urunler, cikti, durum, simdi, zaman)
     if os.environ.get("DUYDUM", "1") == "1":
@@ -1590,7 +1603,7 @@ def main():
     # Watsons: sitesi otomatik istemcilere zaman zaman 403 veriyor (magaza_topla dener); okunamazsa fiyati akakce urun sayfasindaki "Piyasa fiyatlari"
     # listesinin yalniz Watsons satirindan alinir (sayfa adi bizim urunle birebir uymali). Ayni sayfadaki
     # "Indirim brosurlerinden fiyatlar" satirlari da brosur firsati olarak yazilir.
-    if os.environ.get("AKAKCE_WATSONS", "1") == "1":
+    if ak_var and os.environ.get("AKAKCE_WATSONS", "1") == "1":
         durum["akakce_watsons"] = {"basarili": 0, "bulunamadi": 0, "hata": 0, "hatalar": []}
         dw = durum["akakce_watsons"]
         ak_ilk = True
@@ -1724,6 +1737,9 @@ def main():
     # en dusuk-en yuksek piyasa fiyati (yapisal veri). Satici/sube belli degil; "yaklasik" diye ayri tutulur.
     for u in urunler:
         if any(u["id"] in t for t in cikti["sehirler"].values()) or u["id"] in cikti["online"] or u["id"] in cikti["site"]:
+            cikti["yaklasik"].get("genel", {}).pop(u["id"], None)  # onceki turdan tasindi, artik gercek fiyati var
+            continue
+        if not ak_var:
             continue
         adres = u.get("akakce") or ak_adres.get(u["id"])
         if not adres:
@@ -1772,7 +1788,8 @@ def main():
     for u in urunler:
         var = any(u["id"] in t for t in cikti["sehirler"].values()) or u["id"] in cikti["online"] or u["id"] in cikti["site"]
         if not var:
-            cikti["bulunamadi"].setdefault(u["id"], {}).setdefault("marketfiyati", "Market Fiyati'nda uyan urun yok")
+            cikti["bulunamadi"].setdefault(u["id"], {}).setdefault(
+                "marketfiyati", "Market Fiyati'nda uyan urun yok" if mf_var else "henuz bakilmadi, sirasi gelen turda taranacak")
     cikti["kapsama"] = {"toplam": len(urunler),
                         "gercek_fiyatli": sum(1 for u in urunler if any(u["id"] in t for t in cikti["sehirler"].values())
                                               or u["id"] in cikti["online"] or u["id"] in cikti["site"])}
@@ -1784,6 +1801,8 @@ def main():
     def isle(anahtar, tablo, onceki_tablo):
         for uid, mk in tablo.items():
             for kod, v in mk.items():
+                if v.pop("_tasindi", None):
+                    continue  # bu turun grubunda degil: onceki kayit, kendi toplanma zamaniyla aynen kalir
                 o = (onceki_tablo.get(uid) or {}).get(kod)
                 if v.get("eski"):
                     # Erisilemedi: son bilinen fiyat, ilk gozlem zamaniyla birlikte korunur
@@ -1815,6 +1834,9 @@ def main():
     toplam = sum(durum[k]["basarili"] for k in durum)
     print(json.dumps(durum, ensure_ascii=False, indent=1))
     cikti["saglik"] = saglik_guncelle(onceki.get("saglik") or {}, durum, zaman)
+    cikti["durum"] = gruplar.durum_tasi(onceki, durum, siteler, secilen)
+    if grup:
+        cikti["grup"] = grup
     cikti["toplama_sn"] = round(time.time() - BASLANGIC)
     cikti["gemini_cagri"] = katalog.GEMINI_SAYAC.get("cagri", 0)
     deneme = bool(yalniz or os.environ.get("AYIKLA"))
