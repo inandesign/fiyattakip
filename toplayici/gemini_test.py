@@ -1,5 +1,8 @@
 """GEMINI_API_KEY secret'ini dener; anahtari asla yazdirmaz."""
 import json, os, urllib.request, urllib.error
+
+import katalog
+
 a = os.environ.get("GEMINI_API_KEY", "")
 print("uzunluk", len(a), "bosluk/tirnak var" if a != a.strip().strip('"').strip("'") else "temiz", "AIza ile basliyor" if a.strip().startswith("AIza") else "AIza ile BASLAMIYOR")
 a = a.strip().strip('"').strip("'").strip()
@@ -11,4 +14,5 @@ for m in ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]:
         with urllib.request.urlopen(r, timeout=60) as y:
             print(m, "TAMAM", y.status)
     except urllib.error.HTTPError as e:
-        print(m, "HATA", e.code, json.loads(e.read().decode()).get("error", {}).get("message", "")[:200])
+        h = json.loads(e.read().decode()).get("error", {})
+        print(m, "HATA", e.code, h.get("message", "")[:200], "| kota:", katalog.kota_adlari(h) or "-")

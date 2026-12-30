@@ -12,8 +12,11 @@ from datetime import datetime
 OKATALOG = "https://www.okatalog.com"
 UA = "AkilliSepetFiyat/1.0 (kisisel kullanim; brosur okuma)"
 GEMINI_ADRES = "https://generativelanguage.googleapis.com/v1beta/models/"
-MODELLER = [m for m in [os.environ.get("GEMINI_MODEL", "")] if m] + ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
-EN_COK_YENI = int(os.environ.get("KATALOG_EN_COK", "25"))  # bir turda okunacak en fazla yeni PDF
+MODELLER = [m for m in [os.environ.get("GEMINI_MODEL", "")] if m] + ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash"]
+# Ucretsiz kotalar proje basina ve gunluk (3.8/3.6 flash cok dusuk, flash-lite genis). 3.8 sona birakilir: uygulamadaki
+# fotograf/fis okuma once onu kullaniyor. Gunluk kotasi biten model bu turda bir daha denenmez.
+KOTASI_BITEN = set()
+EN_COK_YENI = int(os.environ.get("KATALOG_EN_COK", "8"))  # bir turda okunacak en fazla yeni PDF (gunde 8 tur)
 EN_BUYUK_PDF = 18 * 1024 * 1024
 DILIM = 12  # uzun brosur Gemini'ye bu kadar sayfalik parcalarla gonderilir
 BROSUR_DAKIKA = 12  # bir brosure bir turda ayrilan en fazla sure; kalan sayfalar sonraki turda okunur
@@ -139,6 +142,12 @@ def _tam_nesneler(metin):
     return out
 
 
+def kota_adlari(hata):
+    """429 cevabindaki asilan kotalar: 'GenerateRequestsPerDay...-FreeTier=20' (gunluk mu dakikalik mi anlasilsin)."""
+    return ", ".join(f"{v.get('quotaId')}={v.get('quotaValue')}" for d in hata.get("details") or []
+                     for v in d.get("violations") or [] if v.get("quotaId"))
+
+
 def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=(), zaman_asimi=180, deneme_sayisi=2,
                yarim_olur=False, ilk_model=None):
     """ekler: ek dosyalar [(mime, bayt)] (or. bir paylasimin diger resimleri)
@@ -152,6 +161,9 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
     }).encode()
     son, gecici = None, True
     for model in sorted(MODELLER, key=lambda m: m != ilk_model):
+        if model in KOTASI_BITEN:
+            son = son or f"{model}: gunluk kota doldu"
+            continue
         for deneme in range(deneme_sayisi):
             try:
                 GEMINI_SAYAC["cagri"] += 1
@@ -190,15 +202,20 @@ def gemini_oku(pdf_bayt, anahtar, mime="application/pdf", talimat=None, ekler=()
                 return urunler, model
             except urllib.error.HTTPError as e:
                 try:
-                    neden = json.loads(e.read().decode("utf-8", "replace")).get("error", {}).get("message", "")[:160]
+                    hata = json.loads(e.read().decode("utf-8", "replace")).get("error", {})
+                    neden = hata.get("message", "")[:160]
                 except Exception:
-                    neden = ""
-                son = f"{model}: HTTP {e.code} {neden}"
+                    hata, neden = {}, ""
+                kota = kota_adlari(hata) if e.code == 429 else ""
+                son = f"{model}: HTTP {e.code} {kota or neden}"
                 if e.code not in GECICI_KODLAR and e.code != 404:
                     gecici = False
                 if e.code in (400, 404):
                     break  # bu model yok/desteklemiyor: siradakine gec
                 print(f"  {son}", flush=True)
+                if "PerDay" in kota:
+                    KOTASI_BITEN.add(model)
+                    break
                 time.sleep(20 * (deneme + 1))
             except Exception as e:  # zaman asimi, bozuk JSON
                 son = f"{model}: {type(e).__name__} {str(e)[:120]}"

@@ -1,6 +1,6 @@
 # Fiyat takip (Akıllı Sepet)
 
-Bu depo, Akıllı Sepet uygulaması için market fiyatlarını **her gün 08:00 ve 18:00'de** (Türkiye saati) otomatik toplar. Uygulama fiyatları buradan okur. Sunucu, ücret ya da şifre gerekmez; işi GitHub'ın ücretsiz "Actions" özelliği yapar.
+Bu depo, Akıllı Sepet uygulaması için market fiyatlarını **3 saatte bir** otomatik toplar; kaynaklar 4 gruba bölünmüştür ve her kaynak günde 2 kez taranır. Uygulama fiyatları buradan okur. Sunucu, ücret ya da şifre gerekmez; işi GitHub'ın ücretsiz "Actions" özelliği yapar.
 
 ## Nasıl çalışır
 
@@ -51,7 +51,16 @@ Fiyat kaynakları:
 
 ## Saatler
 
-GitHub saatleri UTC ile yazılır: `0 5 * * *` = 08:00, `0 15 * * *` = 18:00 Türkiye. GitHub yoğun saatlerde işi birkaç dakika ile yarım saat geç başlatabilir. Depoda 60 gün hiç değişiklik olmazsa GitHub zamanlanmış işi durdurur; fiyat dosyası her gün değiştiği için bu normalde olmaz.
+Her turda bir kaynak grubu okunur; broşürler ve Instagram her turda okunur. Diğer grupların fiyatları kendi toplanma saatleriyle aynen kalır.
+
+| Grup | Türkiye saati | Kaynaklar |
+|---|---|---|
+| 1 | 05:47 ve 17:47 | Market Fiyatı (A101, BİM, ŞOK, Migros, CarrefourSA, Tarım Kredi, Hakmar şubeleri) |
+| 2 | 08:47 ve 20:47 | Gratis, Rossmann, Watsons, Dermoeczanem, akakçe |
+| 3 | 11:47 ve 23:47 | Migros, ŞOK, Özdilekteyim, Hakmar Express |
+| 4 | 14:47 ve 02:47 | Migros Toptan, Bizim Toptan, Yıltaş, uygulamadan eklenen siteler |
+
+Gruplar `toplayici/gruplar.py` içinde, saatler `.github/workflows/fiyat-topla.yml` içindedir (GitHub saatleri UTC ile yazılır). GitHub işi 30 dakika ile 2 saat geç başlatabilir. "Run workflow" ile elle başlatınca `grup` boş bırakılırsa bütün kaynaklar taranır. Depoda 60 gün hiç değişiklik olmazsa GitHub zamanlanmış işi durdurur; fiyat dosyası her gün değiştiği için bu normalde olmaz.
 
 ## Kurallar
 

@@ -14,9 +14,11 @@ import katalog
 
 GRAPH = "https://graph.facebook.com/" + os.environ.get("IG_API_SURUM", "v26.0")
 SAKLAMA_GUN = 14
-EN_COK_YENI = int(os.environ.get("SOSYAL_EN_COK", "25"))  # bir turda Gemini'ye gidecek en fazla yeni paylasim
-SURE_DAKIKA = float(os.environ.get("SOSYAL_DAKIKA", "25"))  # Instagram okumasina bir turda ayrilan en fazla sure
+EN_COK_YENI = int(os.environ.get("SOSYAL_EN_COK", "12"))  # bir turda Gemini'ye gidecek en fazla yeni paylasim (gunde 8 tur)
+SURE_DAKIKA = float(os.environ.get("SOSYAL_DAKIKA", "15"))  # Instagram okumasina bir turda ayrilan en fazla sure
 GEMINI_SN = int(os.environ.get("SOSYAL_GEMINI_SN", "120"))  # paylasim basina Gemini zaman asimi (model basina)
+# Paylasimlar once genis kotali modelle okunur; gunde 8 tur, flash modellerinin kucuk gunluk kotasini bitirmesin
+ILK_MODEL = os.environ.get("SOSYAL_MODEL", "gemini-3.5-flash-lite")
 RESIM_EN_COK = int(os.environ.get("SOSYAL_RESIM", "3"))
 RESIM_YEREL = 12  # yerel marketler butun brosurunu coklu paylasimin resimlerine koyuyor: hepsi okunur
 RESIM_DILIM = 3   # Gemini'ye bir istekte giden resim sayisi
@@ -91,7 +93,7 @@ def _paylasim_oku(resimler, talimat, anahtar):
         parca = resimler[i:i + RESIM_DILIM]
         try:
             yeni, model = katalog.gemini_oku(parca[0][1], anahtar, mime=parca[0][0], talimat=talimat, ekler=parca[1:],
-                                             zaman_asimi=GEMINI_SN, deneme_sayisi=1, ilk_model=model)
+                                             zaman_asimi=GEMINI_SN, deneme_sayisi=1, ilk_model=model or ILK_MODEL)
         except Exception as e:
             if not okunan:
                 raise
