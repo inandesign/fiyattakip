@@ -440,6 +440,47 @@
   "tarih": "2026-12-22",
   "urunler": []
  },
+ "17914456605327920": {
+  "bas": "2026-11-06",
+  "baslik": "💳 Bizim Kart’la Çok Al Kazan!",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "bizimtoptan",
+  "id": "17914456605327920",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhmyeoVpLVf/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "aciklama": "%22'ye varan Bizim Kart Para fırsatı",
+    "adet": 100,
+    "eski_fiyat": null,
+    "fiyat": 210.0,
+    "kategori": "İçecek",
+    "kosul": "Bizim Kart ile",
+    "marka": "Doğuş",
+    "miktar": "100 adet",
+    "sayfa": null,
+    "urun": "Karadeniz Demlik Çay"
+   },
+   {
+    "aciklama": "%18'e varan Bizim Kart Para fırsatı",
+    "cesit": "Orta Kavrulmuş",
+    "eski_fiyat": null,
+    "fiyat": 95.0,
+    "kategori": "İçecek",
+    "kosul": "Bizim Kart ile",
+    "marka": "Hatır",
+    "miktar": "100 g",
+    "sayfa": null,
+    "urun": "Türk Kahvesi"
+   }
+  ]
+ },
  "17914561392321137": {
   "bas": "2026-12-25",
   "baslik": "İstikamet Hogwarts, ilk durak Watsons! 🪄",
@@ -567,6 +608,22 @@
   "tarih": "2026-12-23",
   "urunler": []
  },
+ "17917657665666990": {
+  "bas": "2026-12-31",
+  "baslik": "Hoş geldin 2027! Mutlu yıllar!",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "yunusmarketler",
+  "id": "17917657665666990",
+  "kod": "y",
+  "magaza": "Yunus Market",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhmpHbXP734/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "17918014215480987": {
   "bas": "2026-12-23",
   "baslik": "Her katında nefis kakao lezzeti Ülker Deluxe gofrette!",
@@ -623,6 +680,58 @@
   "sayfa": "https://www.instagram.com/p/DhQVfqDCHe-/",
   "tarih": "2026-12-22",
   "urunler": []
+ },
+ "17919481158581573": {
+  "bas": "2026-12-31",
+  "baslik": "31 Aralık Perşembe Haftanın Ürünleri Hakmar Express’te! 🛒",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "hakmarexpress",
+  "id": "17919481158581573",
+  "kod": "k",
+  "magaza": "Hakmar Express",
+  "model": "gemini-3.8-flash",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/Dhm6K8sjf0U/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "aciklama": "Standart beden",
+    "cesit": "Farklı Desenlerde",
+    "eski_fiyat": null,
+    "fiyat": 199.0,
+    "kategori": "Giyim",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Kadın Polar Tek Alt Pijama"
+   },
+   {
+    "aciklama": "M-L-XL-XXL Bedenler",
+    "eski_fiyat": null,
+    "fiyat": 175.0,
+    "kategori": "Giyim",
+    "kosul": "",
+    "marka": "Thermofix",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Yetişkin Yün Korse"
+   },
+   {
+    "aciklama": "Standart beden",
+    "adet": 2,
+    "eski_fiyat": null,
+    "fiyat": 165.0,
+    "kategori": "Giyim",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 Çift",
+    "sayfa": null,
+    "urun": "Akrilik Örme Dizlik"
+   }
+  ]
  },
  "17919858849474200": {
   "bas": "2026-12-20",
@@ -697,6 +806,22 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhX3r1Vw95K/",
   "tarih": "2026-12-25",
+  "urunler": []
+ },
+ "17922266982508369": {
+  "bas": "2026-12-31",
+  "baslik": "📢 Değerli Müşterilerimiz, Çalışma Saatlerimiz Güncellenmiştir!",
+  "bit": "2027-01-01",
+  "bitis_tahmini": false,
+  "hesap": "zirhlimarket",
+  "id": "17922266982508369",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhmrTo6gjFM/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "17922320562264850": {
@@ -3772,6 +3897,45 @@
    }
   ]
  },
+ "18001861059071935": {
+  "bas": "2026-11-30",
+  "baslik": "Yılın son bakım molasına ne dersin? 🫧",
+  "bit": "2027-01-04",
+  "bitis_tahmini": false,
+  "hesap": "watsonsturkiye",
+  "id": "18001861059071935",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/Dhmv7tpNjX7/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "cesit": "Snowy",
+    "eski_fiyat": null,
+    "fiyat": 74.95,
+    "kategori": "Kozmetik",
+    "kosul": "",
+    "marka": "Frudia",
+    "miktar": "25 ml",
+    "sayfa": null,
+    "urun": "Air Snowy Maske"
+   },
+   {
+    "cesit": "Birch Juice",
+    "eski_fiyat": null,
+    "fiyat": 649.9,
+    "kategori": "Kozmetik",
+    "kosul": "",
+    "marka": "Round Lab",
+    "miktar": "150 ml",
+    "sayfa": null,
+    "urun": "Birch Juice Yüz Temizleme Jeli"
+   }
+  ]
+ },
  "18002091951116086": {
   "bas": "2026-12-22",
   "baslik": "🚨 DÜZPAŞ'TA FİYATLAR DAHA DA DÜŞTÜ! 🚨",
@@ -4017,6 +4181,17 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhQi-5yNVcZ/",
   "tarih": "2026-12-22",
+  "urunler": []
+ },
+ "18011193744010640": {
+  "baslik": "Bakışlarını güzelleştirerek yeni yıla merhaba demeye hazır mısın? 👁️​",
+  "hesap": "gratistr",
+  "id": "18011193744010640",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dhmv7IyIm6I/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18011681964043845": {
@@ -4908,6 +5083,22 @@
   "resim": 3,
   "sayfa": "https://www.instagram.com/p/DhhhIJrhqmu/",
   "tarih": "2026-12-29",
+  "urunler": []
+ },
+ "18049975679691278": {
+  "bas": "2026-12-31",
+  "baslik": "Yeni yılın en tatlı detayı diyebilir miyiz?🎄 ​",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18049975679691278",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 2,
+  "sayfa": "https://www.instagram.com/p/Dhm7AwOGTgx/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18055257173645705": {
@@ -6171,6 +6362,17 @@
    }
   ]
  },
+ "18106254005399304": {
+  "baslik": "Cildinde aradığın o pürüzsüz, aydınlık ve taze görünüm şimdi Gratis'te! ✨🌾​",
+  "hesap": "gratistr",
+  "id": "18106254005399304",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dhm3iCWgaBb/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18106334456423621": {
   "bas": "2026-12-25",
   "baslik": "Cildinin nem ihtiyacına üç adımda bakım! 💧",
@@ -6428,6 +6630,17 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhfwztrlMQJ/",
   "tarih": "2026-12-28",
+  "urunler": []
+ },
+ "18111749462641188": {
+  "baslik": "Makyaj çantamın vazgeçilmezleri! 💄",
+  "hesap": "sokmarketler",
+  "id": "18111749462641188",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhmqrVCMffW/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18112049765460415": {
@@ -7114,6 +7327,22 @@
   "resim": 12,
   "sayfa": "https://www.instagram.com/p/DhPkK6fCAdC/",
   "tarih": "2026-12-22",
+  "urunler": []
+ },
+ "18114618986262447": {
+  "bas": "2026-12-31",
+  "baslik": "2027’nin her gününün iyi hissettirmesi dileğiyle… ❤️",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "rossmannturkiye",
+  "id": "18114618986262447",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/Dhm20RYj45f/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18114646193525871": {
@@ -9217,6 +9446,17 @@
    }
   ]
  },
+ "18123646679117641": {
+  "baslik": "Yılbaşı gecesinin yıldızı sen ol! ✨​",
+  "hesap": "gratistr",
+  "id": "18123646679117641",
+  "kod": "g",
+  "magaza": "Gratis",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/Dhm4SBdhAA1/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18123766261995801": {
   "bas": "2026-12-17",
   "baslik": "Tivoli bambu çerezlik çeşitleri 150 TL fırsatı 17 Aralık - 4 Ocak tarihleri arasında CarrefourSA’lar",
@@ -9381,6 +9621,164 @@
   "tarih": "2026-12-27",
   "urunler": []
  },
+ "18124583069055873": {
+  "bas": "2026-12-31",
+  "baslik": "⭐ YILIN SON FIRSATLARI DÜZPAŞ’TA! ⭐",
+  "bit": "2026-12-31",
+  "bitis_tahmini": false,
+  "hesap": "duzpasmarket",
+  "id": "18124583069055873",
+  "kod": "d",
+  "magaza": "Düzpaş",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 2,
+  "sayfa": "https://www.instagram.com/p/Dhmts30lj7J/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 14.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 adet",
+    "sayfa": null,
+    "urun": "Limon File"
+   },
+   {
+    "cesit": "Finike",
+    "eski_fiyat": null,
+    "fiyat": 39.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Portakal Finike"
+   },
+   {
+    "cesit": "Çarliston",
+    "eski_fiyat": null,
+    "fiyat": 89.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Biber Çarliston"
+   },
+   {
+    "cesit": "Yerli",
+    "eski_fiyat": null,
+    "fiyat": 89.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Muz Yerli"
+   },
+   {
+    "cesit": "Gölcük",
+    "eski_fiyat": null,
+    "fiyat": 44.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Armut Gölcük"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 69.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Salatalık"
+   },
+   {
+    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
+    "eski_fiyat": null,
+    "fiyat": 109.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Baget"
+   },
+   {
+    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
+    "eski_fiyat": null,
+    "fiyat": 154.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Pirzola"
+   },
+   {
+    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
+    "eski_fiyat": null,
+    "fiyat": 224.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Bonfile"
+   },
+   {
+    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
+    "eski_fiyat": null,
+    "fiyat": 109.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Kelebek"
+   },
+   {
+    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
+    "eski_fiyat": null,
+    "fiyat": 274.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "But Izgara"
+   },
+   {
+    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
+    "eski_fiyat": null,
+    "fiyat": 194.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Kanat Izgara"
+   },
+   {
+    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
+    "eski_fiyat": null,
+    "fiyat": 164.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Şenpiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Sarma"
+   }
+  ]
+ },
  "18124586872770330": {
   "bas": "2026-12-27",
   "baslik": "Banyonda böyle renkli bir tasarıma kim hayır diyebilir? 💁‍♀️ ​",
@@ -9540,6 +9938,55 @@
     "miktar": "20 g",
     "sayfa": null,
     "urun": "Freeze Fresh Dondurularak Kurutulmuş Meyve"
+   }
+  ]
+ },
+ "18125153501599301": {
+  "bas": "2026-12-31",
+  "baslik": "Aldın Aldın! | Aldın Aldın ürünleri 31 Aralık’tan itibaren A101’lerde, A101 Kapıda’da ve A101 Ekstra",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "18125153501599301",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/Dhm1lq7NM_8/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "adet": 2,
+    "eski_fiyat": null,
+    "fiyat": 49.5,
+    "kategori": "Kozmetik",
+    "kosul": "",
+    "marka": "Beauty House",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Yılbaşı Özel Tasarım Makyaj Süngeri Seti"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 59.5,
+    "kategori": "Kozmetik",
+    "kosul": "",
+    "marka": "Beauty House",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Yılbaşı Özel Tasarım Kirpik Kıvırıcı"
+   },
+   {
+    "adet": 3,
+    "eski_fiyat": null,
+    "fiyat": 39.5,
+    "kategori": "Kozmetik",
+    "kosul": "",
+    "marka": "Beauty House",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Yılbaşı Özel Tasarım Tırnak Törpüsü Seti"
    }
   ]
  },
@@ -17845,6 +18292,22 @@
   "resim": 3,
   "sayfa": "https://www.instagram.com/p/DhkimZYFsSx/",
   "tarih": "2026-12-30",
+  "urunler": []
+ },
+ "18387475948242194": {
+  "bas": "2026-01-01",
+  "baslik": "CarrefourSA’nın dijital cüzdanı Payfour’a özel meyve ve sebze çeşitlerinde fırsatlar 1-3 Ocak tarihl",
+  "bit": "2026-01-03",
+  "bitis_tahmini": false,
+  "hesap": "carrefoursa",
+  "id": "18387475948242194",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/Dhmxzl8KHHu/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18390001906300444": {
