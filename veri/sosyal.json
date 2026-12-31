@@ -206,6 +206,17 @@
    }
   ]
  },
+ "17883592803567013": {
+  "baslik": "Enerji dolu bir yıl dileriz. ☕️",
+  "hesap": "carrefoursa",
+  "id": "17883592803567013",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhngBTblDk0/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "17884216731562280": {
   "bas": "2026-12-23",
   "baslik": "Lezzetli tatlıların eşlikçisi Dr.Oetker çikolatalı sos!",
@@ -2247,6 +2258,33 @@
    }
   ]
  },
+ "17971658648980980": {
+  "bas": "2027-01-01",
+  "baslik": "KOOP’ta yeni, sofranızda çıtır çıtır! 😋",
+  "bit": "2027-01-11",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "17971658648980980",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhniDEoT8Mg/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 209.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Banvit",
+    "miktar": "700 g",
+    "sayfa": null,
+    "urun": "Çıtır Tavuk Parçaları"
+   }
+  ]
+ },
  "17972589174226325": {
   "baslik": "Yeni yıl sofrasında Berrak var! ",
   "hesap": "migros_tr",
@@ -3840,6 +3878,22 @@
    }
   ]
  },
+ "17996220936109166": {
+  "bas": "2026-12-31",
+  "baslik": "2027 Hepimize İyi Gelecek! 🧡",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "migros_tr",
+  "id": "17996220936109166",
+  "kod": "m",
+  "magaza": "Migros",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/Dhnk3YVCef3/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "17996384847094171": {
   "baslik": "Sofranızda gurme bir lezzete yer açın! 🐟",
   "hesap": "koopmarket",
@@ -4146,6 +4200,17 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhdOX-aFrB3/",
   "tarih": "2026-12-27",
+  "urunler": []
+ },
+ "18000722703119052": {
+  "baslik": "Minik lokmalar, büyük lezzet!",
+  "hesap": "bimturkiye",
+  "id": "18000722703119052",
+  "kod": "b",
+  "magaza": "BİM",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhnUJzZBxet/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18000986231840265": {
@@ -5904,6 +5969,17 @@
   "tarih": "2026-12-22",
   "urunler": []
  },
+ "18079771346505783": {
+  "baslik": "Bereket dolu bir yıl dileriz! ",
+  "hesap": "carrefoursa",
+  "id": "18079771346505783",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhngCc5j8PX/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18082813988446560": {
   "bas": "2026-12-23",
   "baslik": "#EvTekstil alışverişinizi ister ŞOK’tan ister Cepte ŞOK’tan yapın, her alışverişte paranızı artırın.",
@@ -6524,6 +6600,34 @@
   "tarih": "2026-12-30",
   "urunler": []
  },
+ "18104195495393015": {
+  "bas": "2027-01-01",
+  "baslik": "Seçili ürünler indirimli fiyatlarıyla 1-11 Ocak tarihleri arasında mağazalarımızda sizleri bekliyor.",
+  "bit": "2027-01-11",
+  "bitis_tahmini": false,
+  "hesap": "bimturkiye",
+  "id": "18104195495393015",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhnlAYkCpk7/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "cesit": "Burgu, Tel Şehriye, İnce Uzun, Fiyonk, B",
+    "eski_fiyat": 19.75,
+    "fiyat": 18.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Cardella",
+    "miktar": "500 g",
+    "sayfa": null,
+    "urun": "Makarna Çeşitleri"
+   }
+  ]
+ },
  "18104260415408762": {
   "baslik": "Zamanın izlerine karşı kuzeyin doğasından gelen bakım. ❄️✨​",
   "hesap": "gratistr",
@@ -6881,6 +6985,55 @@
   "sayfa": "https://www.instagram.com/reel/DhlI5CthO1R/",
   "tarih": "2026-12-30",
   "urunler": []
+ },
+ "18109804772359693": {
+  "baslik": "Yeni yıl heyecanı, renkleri ve ışıltısıyla CarrefourSA'da! 🎄💫",
+  "hesap": "carrefoursa",
+  "id": "18109804772359693",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhnWd80ja1g/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
+ "18110268578431029": {
+  "bas": "2027-01-01",
+  "baslik": "🚨 Ticaretiniz için Kazandıran Fırsatlar kampanyası 1 Ocak’ta başlıyor!🎉",
+  "bit": "2027-01-15",
+  "bitis_tahmini": false,
+  "hesap": "bizimtoptan",
+  "id": "18110268578431029",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhnbrVzhu4j/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "eski_fiyat": 45.0,
+    "fiyat": 39.9,
+    "kategori": "İçecek",
+    "kosul": "",
+    "marka": "Cola Turka",
+    "miktar": "1 L",
+    "sayfa": null,
+    "urun": "Pet"
+   },
+   {
+    "cesit": "Çeşitleri",
+    "eski_fiyat": 309.0,
+    "fiyat": 249.0,
+    "kategori": "Bebek",
+    "kosul": "",
+    "marka": "Sleepy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Natural Double Soft Bebek Bezi Çeşitleri"
+   }
+  ]
  },
  "18110800307394050": {
   "baslik": "İşin uzmanı cevapladı.",
@@ -8863,6 +9016,17 @@
    }
   ]
  },
+ "18119335520123848": {
+  "baslik": "Bu 4 tarihe dikkat! | Hande Kazanova 🧡",
+  "hesap": "migros_tr",
+  "id": "18119335520123848",
+  "kod": "m",
+  "magaza": "Migros",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhngeuJCROc/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18119933642153850": {
   "bas": "2026-12-25",
   "baslik": "Trends for you ile güzellik trendlerini keşfet! 💗",
@@ -9410,6 +9574,22 @@
   "tarih": "2026-12-27",
   "urunler": []
  },
+ "18121820200832324": {
+  "bas": "2026-12-31",
+  "baslik": "2027 yılının hepimize sağlık, mutluluk, huzur ve bereket getirmesini dileriz. 💚✨",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "hakmarexpress",
+  "id": "18121820200832324",
+  "kod": "k",
+  "magaza": "Hakmar Express",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhngDRditIi/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18121920142820814": {
   "bas": "2026-12-23",
   "baslik": "Dondurmanın yanına soya sosu mu? Evet, yanlış okumadınız! 👀 Bunu mutlaka denemeniz lazım!",
@@ -9434,6 +9614,22 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhVvqi5zZY7/",
   "tarih": "2026-12-24",
+  "urunler": []
+ },
+ "18122302160607903": {
+  "bas": "2026-12-31",
+  "baslik": "Yıltaş Mağazacılık’ın kuruluşuna öncülük eden, vizyonu ve emeğiyle kurumumuzun temellerini atan kıym",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "yiltascom",
+  "id": "18122302160607903",
+  "kod": "yt",
+  "magaza": "Yıltaş",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhnQZjOisN0/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18122374033818358": {
@@ -11153,6 +11349,22 @@
   "tarih": "2026-12-30",
   "urunler": []
  },
+ "18134454436994589": {
+  "bas": "2026-12-31",
+  "baslik": "Birlikte manifestliyoruz! 💁‍♀️ Yeni yılda kendine ayırdığın zaman artsın, bakım rutininden güzellik ",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18134454436994589",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhnjLeEisZv/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18134753321487708": {
   "bas": "2026-12-29",
   "baslik": "Yeni yıl öncesi cildine küçük bir güzellik molası ver! 🧖‍♀️✨ ​",
@@ -11500,6 +11712,17 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhGPYh0oxPO/",
   "tarih": "2026-12-18",
+  "urunler": []
+ },
+ "18140560951679649": {
+  "baslik": "Sağlık dolu bir yıl dileriz! 🥦",
+  "hesap": "carrefoursa",
+  "id": "18140560951679649",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "pdf": null,
+  "sayfa": "https://www.instagram.com/reel/DhngB0EDPHt/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18140694088775203": {
@@ -14344,6 +14567,22 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhSIFFgso2j/",
   "tarih": "2026-12-23",
+  "urunler": []
+ },
+ "18179841091457945": {
+  "bas": "2026-12-31",
+  "baslik": "2027 için dilekler tutuldu! 🕯️",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "watsonsturkiye",
+  "id": "18179841091457945",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhngBXkgNpY/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18180138943455881": {
@@ -18720,6 +18959,22 @@
   "tarih": "2026-12-21",
   "urunler": []
  },
+ "18356072551283312": {
+  "bas": "2026-12-31",
+  "baslik": "Tatlı bir yıl dileriz ! 🍫 ",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "carrefoursa",
+  "id": "18356072551283312",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhngCosCsgJ/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18356598523265711": {
   "bas": "2026-12-23",
   "baslik": "Flormar’ın en sevilen fondöteni, şimdi yenilenen formülüyle çok daha ince ve hafif! 🤍",
@@ -19099,6 +19354,22 @@
   "tarih": "2026-12-26",
   "urunler": []
  },
+ "18396446647228192": {
+  "bas": "2026-01-02",
+  "baslik": "Miniklerin günlük rutininde oyun saati kadar süt saati de keyifli! 🐻🥛",
+  "bit": "2026-01-15",
+  "bitis_tahmini": false,
+  "hesap": "ozkuruslargida",
+  "id": "18396446647228192",
+  "kod": "oz",
+  "magaza": "Özkuruşlar",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhlCuCXtGvW/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18398308624226690": {
   "bas": "2026-12-26",
   "baslik": "26 Aralık - 1 Ocak tarihleri arasında A101’lerde, A101 Kapıda’da ve A101 Ekstra’da!",
@@ -19403,6 +19674,22 @@
   "tarih": "2026-12-29",
   "urunler": []
  },
+ "18406586842166021": {
+  "bas": "2026-01-01",
+  "baslik": "Çaylar demlensin, sofralar kurulsun! ☕️",
+  "bit": "2026-01-10",
+  "bitis_tahmini": false,
+  "hesap": "ozkuruslargida",
+  "id": "18406586842166021",
+  "kod": "oz",
+  "magaza": "Özkuruşlar",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhnZFpQHqdo/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18406894108230418": {
   "bas": "2026-12-23",
   "baslik": "Cildine ihtiyaç duyduğu nemi verirken bakım rutinine konfor kat! Skin1004 Madagascar Centella Probio",
@@ -19486,6 +19773,22 @@
     "urun": "Toz Şeker"
    }
   ]
+ },
+ "18421497727091207": {
+  "bas": "2026-12-31",
+  "baslik": "Her Perşembe ve Cuma Cepte ŞOK’tan yapacağınız 2500 TL ve üzeri alışverişe 250 win para kazanma fırs",
+  "bit": "2027-01-01",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "18421497727091207",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.8-flash",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhnSRUroIhX/",
+  "tarih": "2026-12-31",
+  "urunler": []
  },
  "18421610758095600": {
   "bas": "2026-12-27",

@@ -892,6 +892,21 @@
      ]
     },
     {
+     "baslik": "Mr. Oxy Maxima Sıvı Bulaşık Deterjanı Limon 4 Lt",
+     "birim": "L",
+     "birim_tl": 47.25,
+     "boyut": "4 L",
+     "fiyat": 189.0,
+     "marka": "Mr. Oxy",
+     "market": "b",
+     "market_sayisi": 1,
+     "mf_id": "1T8X",
+     "miktar": [
+      "ml",
+      4000.0
+     ]
+    },
+    {
      "baslik": "Desto Nektarin & Sakura Sıvı Bulaşık Deterjanı 750 Ml",
      "birim": "L",
      "birim_tl": 60.0,
@@ -916,21 +931,6 @@
      "market": "t",
      "market_sayisi": 1,
      "mf_id": "01IL",
-     "miktar": [
-      "ml",
-      750.0
-     ]
-    },
-    {
-     "baslik": "All Natura Sıvı Bulaşık Deterjanı 750 Ml",
-     "birim": "L",
-     "birim_tl": 78.67,
-     "boyut": "750 ml",
-     "fiyat": 59.0,
-     "marka": "All Natura",
-     "market": "a",
-     "market_sayisi": 1,
-     "mf_id": "3WKW",
      "miktar": [
       "ml",
       750.0
@@ -1153,6 +1153,21 @@
      ]
     },
     {
+     "baslik": "Elidor Anında Onarıcı Bakım Şampuanı 650 Ml",
+     "birim": "L",
+     "birim_tl": 292.23,
+     "boyut": "650 ml",
+     "fiyat": 189.95,
+     "marka": "Elidor",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "1T4H",
+     "miktar": [
+      "ml",
+      650.0
+     ]
+    },
+    {
      "baslik": "Elidor Anında Onarıcı Şampuan 650 Ml",
      "birim": "L",
      "birim_tl": 307.54,
@@ -1183,6 +1198,21 @@
      ]
     },
     {
+     "baslik": "Pantene Onarıcı & Koruyucu Şampuan 800 Ml",
+     "birim": "L",
+     "birim_tl": 324.94,
+     "boyut": "800 ml",
+     "fiyat": 259.95,
+     "marka": "Pantene",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "0ABI",
+     "miktar": [
+      "ml",
+      800.0
+     ]
+    },
+    {
      "baslik": "Elidor Onarıcı Şampuan 400 Ml",
      "birim": "L",
      "birim_tl": 330.0,
@@ -1192,36 +1222,6 @@
      "market": "a",
      "market_sayisi": 1,
      "mf_id": "1TXW",
-     "miktar": [
-      "ml",
-      400.0
-     ]
-    },
-    {
-     "baslik": "Dove Yoğun Onarıcı Şampuan 400 Ml",
-     "birim": "L",
-     "birim_tl": 347.5,
-     "boyut": "400 ml",
-     "fiyat": 139.0,
-     "marka": "Dove",
-     "market": "s",
-     "market_sayisi": 1,
-     "mf_id": "1YC0",
-     "miktar": [
-      "ml",
-      400.0
-     ]
-    },
-    {
-     "baslik": "Elidor Superblend Saç Bakım Şampuanı Anında Onarıcı Bakım 400 Ml",
-     "birim": "L",
-     "birim_tl": 399.87,
-     "boyut": "400 ml",
-     "fiyat": 159.95,
-     "marka": "Elidor",
-     "market": "m",
-     "market_sayisi": 2,
-     "mf_id": "1OHY",
      "miktar": [
       "ml",
       400.0
@@ -2411,6 +2411,21 @@
      ]
     },
     {
+     "baslik": "Sarıkız Doğal Maden Suyu Cam 250 Ml",
+     "birim": "L",
+     "birim_tl": 51.0,
+     "boyut": "250 ml",
+     "fiyat": 12.75,
+     "marka": "Sarıkız",
+     "market": "t",
+     "market_sayisi": 1,
+     "mf_id": "1K6X",
+     "miktar": [
+      "ml",
+      250.0
+     ]
+    },
+    {
      "baslik": "Fuska Kuzu Kulağı Aromalı Maden Suyu 250 Ml",
      "birim": "L",
      "birim_tl": 100.0,
@@ -2498,21 +2513,6 @@
      "miktar": [
       "ml",
       750.0
-     ]
-    },
-    {
-     "baslik": "Sırma Misket Limon Portakal Çiçeği Maden Suyu 250 Ml",
-     "birim": "L",
-     "birim_tl": 130.0,
-     "boyut": "250 ml",
-     "fiyat": 32.5,
-     "marka": "Sırma",
-     "market": "a",
-     "market_sayisi": 1,
-     "mf_id": "1G75",
-     "miktar": [
-      "ml",
-      250.0
      ]
     }
    ],
@@ -2871,11 +2871,11 @@
     {
      "baslik": "Mr. Oxy Fast Hızlı Yıkama Sıvı Çamaşır Deterjanı 1.48 Lt",
      "birim": "L",
-     "birim_tl": 108.07,
+     "birim_tl": 107.43,
      "boyut": "1,48 L",
-     "fiyat": 159.95,
+     "fiyat": 159.0,
      "marka": "Mr. Oxy",
-     "market": "c",
+     "market": "t",
      "market_sayisi": 2,
      "mf_id": "0C48",
      "miktar": [
@@ -3085,21 +3085,6 @@
      ]
     },
     {
-     "baslik": "Colgate Çocuk Diş Fırçası Bulut & Deniz Kızı 1 Adet",
-     "birim": "adet",
-     "birim_tl": 39.5,
-     "boyut": "1 adet",
-     "fiyat": 39.5,
-     "marka": "Colgate",
-     "market": "a",
-     "market_sayisi": 2,
-     "mf_id": "051I",
-     "miktar": [
-      "adet",
-      1.0
-     ]
-    },
-    {
      "baslik": "Banat Nasreddin Hoca Lisanslı Çocuk Diş Fırçası 1 Adet",
      "birim": "adet",
      "birim_tl": 54.9,
@@ -3130,6 +3115,21 @@
      ]
     },
     {
+     "baslik": "Colgate Çocuk Diş Fırçası Bulut & Deniz Kızı 1 Adet",
+     "birim": "adet",
+     "birim_tl": 80.0,
+     "boyut": "1 adet",
+     "fiyat": 80.0,
+     "marka": "Colgate",
+     "market": "s",
+     "market_sayisi": 1,
+     "mf_id": "051I",
+     "miktar": [
+      "adet",
+      1.0
+     ]
+    },
+    {
      "baslik": "Banat Kukuli Işıklı Çocuk Diş Fırçası 1 Adet",
      "birim": "adet",
      "birim_tl": 239.95,
@@ -3147,14 +3147,29 @@
    ],
    "colpur": [
     {
+     "baslik": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
+     "birim": "L",
+     "birim_tl": 1666.67,
+     "boyut": "75 ml",
+     "fiyat": 125.0,
+     "marka": "Sensodyne",
+     "market": "c",
+     "market_sayisi": 1,
+     "mf_id": "0RQP",
+     "miktar": [
+      "ml",
+      75.0
+     ]
+    },
+    {
      "baslik": "Oral-B Pro-3DW Adv Ekspres Beyazlatıcı Diş Macunu 75 Ml",
      "birim": "L",
-     "birim_tl": 2533.33,
+     "birim_tl": 3332.67,
      "boyut": "75 ml",
-     "fiyat": 190.0,
+     "fiyat": 249.95,
      "marka": "Oral-B",
-     "market": "c",
-     "market_sayisi": 2,
+     "market": "m",
+     "market_sayisi": 1,
      "mf_id": "20DI",
      "miktar": [
       "ml",
@@ -3207,6 +3222,21 @@
      ]
     },
     {
+     "baslik": "Parodontax Aktif Diş Eti Onarımı Beyazlatıcı Diş Macunu 75 Ml",
+     "birim": "L",
+     "birim_tl": 4132.67,
+     "boyut": "75 ml",
+     "fiyat": 309.95,
+     "marka": "Parodontax",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "1UX1",
+     "miktar": [
+      "ml",
+      75.0
+     ]
+    },
+    {
      "baslik": "Sensodyne Hızlı Rahatlama Beyazlatıcı Diş Macunu 75 Ml",
      "birim": "L",
      "birim_tl": 4399.33,
@@ -3231,36 +3261,6 @@
      "market": "c",
      "market_sayisi": 1,
      "mf_id": "1X7R",
-     "miktar": [
-      "ml",
-      75.0
-     ]
-    },
-    {
-     "baslik": "Sensodyne Onarım & Koruma Beyazlatıcı Diş Macunu 75 Ml",
-     "birim": "L",
-     "birim_tl": 4666.0,
-     "boyut": "75 ml",
-     "fiyat": 349.95,
-     "marka": "Sensodyne",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "07VG",
-     "miktar": [
-      "ml",
-      75.0
-     ]
-    },
-    {
-     "baslik": "Colgate Hassasiyete Anında Çözüm Onarım + Beyazlatıcı Diş Macunu 75 Ml",
-     "birim": "L",
-     "birim_tl": 5066.0,
-     "boyut": "75 ml",
-     "fiyat": 379.95,
-     "marka": "Colgate",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "0UVR",
      "miktar": [
       "ml",
       75.0
@@ -3451,6 +3451,21 @@
      ]
     },
     {
+     "baslik": "Güldal Kıvamlı Klasik Çamaşır Suyu 4 Lt",
+     "birim": "L",
+     "birim_tl": 29.75,
+     "boyut": "4 L",
+     "fiyat": 119.0,
+     "marka": "Güldal",
+     "market": "b",
+     "market_sayisi": 1,
+     "mf_id": "0C37",
+     "miktar": [
+      "ml",
+      4000.0
+     ]
+    },
+    {
      "baslik": "Hypo Çamaşır Suyu 2.33 Lt",
      "birim": "L",
      "birim_tl": 34.12,
@@ -3478,21 +3493,6 @@
      "miktar": [
       "ml",
       5000.0
-     ]
-    },
-    {
-     "baslik": "Hypo Ultra Çamaşır Suyu 3.24 Lt",
-     "birim": "L",
-     "birim_tl": 39.81,
-     "boyut": "3,24 L",
-     "fiyat": 129.0,
-     "marka": "Hypo",
-     "market": "b",
-     "market_sayisi": 1,
-     "mf_id": "06VN",
-     "miktar": [
-      "ml",
-      3240.0
      ]
     }
    ],
@@ -3896,6 +3896,36 @@
      ]
     },
     {
+     "baslik": "Pantene Onarıcı Ve Koruyucu Şampuan 625 Ml",
+     "birim": "L",
+     "birim_tl": 286.4,
+     "boyut": "625 ml",
+     "fiyat": 179.0,
+     "marka": "Pantene",
+     "market": "a",
+     "market_sayisi": 2,
+     "mf_id": "0EEP",
+     "miktar": [
+      "ml",
+      625.0
+     ]
+    },
+    {
+     "baslik": "Elidor Anında Onarıcı Bakım Şampuanı 650 Ml",
+     "birim": "L",
+     "birim_tl": 292.23,
+     "boyut": "650 ml",
+     "fiyat": 189.95,
+     "marka": "Elidor",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "1T4H",
+     "miktar": [
+      "ml",
+      650.0
+     ]
+    },
+    {
      "baslik": "Elidor Anında Onarıcı Şampuan 650 Ml",
      "birim": "L",
      "birim_tl": 307.54,
@@ -3969,36 +3999,6 @@
       "ml",
       400.0
      ]
-    },
-    {
-     "baslik": "Elidor Anında Onarıcı Bakım Şampuanı 650 Ml",
-     "birim": "L",
-     "birim_tl": 476.85,
-     "boyut": "650 ml",
-     "fiyat": 309.95,
-     "marka": "Elidor",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "1T4H",
-     "miktar": [
-      "ml",
-      650.0
-     ]
-    },
-    {
-     "baslik": "Pantene Onarıcı Ve Koruyucu Şampuan 625 Ml",
-     "birim": "L",
-     "birim_tl": 495.92,
-     "boyut": "625 ml",
-     "fiyat": 309.95,
-     "marka": "Pantene",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "0EEP",
-     "miktar": [
-      "ml",
-      625.0
-     ]
     }
    ],
    "jbyag": [
@@ -4019,6 +4019,21 @@
     }
    ],
    "kirl5": [
+    {
+     "baslik": "Karam Ayçiçek Yağı 5 Lt",
+     "birim": "L",
+     "birim_tl": 89.0,
+     "boyut": "5 L",
+     "fiyat": 445.0,
+     "marka": "Karam",
+     "market": "a",
+     "market_sayisi": 1,
+     "mf_id": "23G1",
+     "miktar": [
+      "ml",
+      5000.0
+     ]
+    },
     {
      "baslik": "Abalı Ayçiçek Yağı 5 Lt",
      "birim": "L",
@@ -4159,6 +4174,21 @@
      ]
     },
     {
+     "baslik": "Hobby Style & Protect Belirgin Bukleler Saç Köpüğü 150 Ml",
+     "birim": "L",
+     "birim_tl": 1066.33,
+     "boyut": "150 ml",
+     "fiyat": 159.95,
+     "marka": "Hobby",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "0V8V",
+     "miktar": [
+      "ml",
+      150.0
+     ]
+    },
+    {
      "baslik": "Morfose Ultra Strong Saç Köpüğü 200 Ml",
      "birim": "L",
      "birim_tl": 1499.75,
@@ -4183,21 +4213,6 @@
      "market": "m",
      "market_sayisi": 1,
      "mf_id": "0PM5",
-     "miktar": [
-      "ml",
-      150.0
-     ]
-    },
-    {
-     "baslik": "Hobby Style & Protect Belirgin Bukleler Saç Köpüğü 150 Ml",
-     "birim": "L",
-     "birim_tl": 2099.67,
-     "boyut": "150 ml",
-     "fiyat": 314.95,
-     "marka": "Hobby",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "0V8V",
      "miktar": [
       "ml",
       150.0
@@ -4908,6 +4923,21 @@
      ]
     },
     {
+     "baslik": "Old Spice Bearglove Stick Deodorant 50 Ml",
+     "birim": "L",
+     "birim_tl": 5999.0,
+     "boyut": "50 ml",
+     "fiyat": 299.95,
+     "marka": "Old Spice",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "0UGQ",
+     "miktar": [
+      "ml",
+      50.0
+     ]
+    },
+    {
      "baslik": "Rexona Invisible Black White Stick Deodorant 50 Ml",
      "birim": "L",
      "birim_tl": 6599.0,
@@ -4966,21 +4996,6 @@
       "ml",
       50.0
      ]
-    },
-    {
-     "baslik": "Dove Invisible Dry Stick Deodorant 50 Ml",
-     "birim": "L",
-     "birim_tl": 7299.0,
-     "boyut": "50 ml",
-     "fiyat": 364.95,
-     "marka": "Dove",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "202I",
-     "miktar": [
-      "ml",
-      50.0
-     ]
     }
    ],
    "umxnnfhd7wlyc": [
@@ -4994,21 +5009,6 @@
      "market": "b",
      "market_sayisi": 2,
      "mf_id": "0U2P",
-     "miktar": [
-      "ml",
-      1000.0
-     ]
-    },
-    {
-     "baslik": "You Can Blue Enerji İçeceği 1 Lt",
-     "birim": "L",
-     "birim_tl": 45.0,
-     "boyut": "1 L",
-     "fiyat": 45.0,
-     "marka": "You Can",
-     "market": "a",
-     "market_sayisi": 1,
-     "mf_id": "02XY",
      "miktar": [
       "ml",
       1000.0
@@ -5030,6 +5030,21 @@
      ]
     },
     {
+     "baslik": "Black Bruin Enerji İçeceği 1 Lt",
+     "birim": "L",
+     "birim_tl": 45.0,
+     "boyut": "1 L",
+     "fiyat": 45.0,
+     "marka": "Black Bruin",
+     "market": "b",
+     "market_sayisi": 5,
+     "mf_id": "0ZII",
+     "miktar": [
+      "ml",
+      1000.0
+     ]
+    },
+    {
      "baslik": "Tornado Enerji İçeceği 1 Lt",
      "birim": "L",
      "birim_tl": 49.9,
@@ -5039,21 +5054,6 @@
      "market": "s",
      "market_sayisi": 1,
      "mf_id": "0ERF",
-     "miktar": [
-      "ml",
-      1000.0
-     ]
-    },
-    {
-     "baslik": "Black Bruin Mango Enerji İçeceği 1 Lt",
-     "birim": "L",
-     "birim_tl": 55.0,
-     "boyut": "1 L",
-     "fiyat": 55.0,
-     "marka": "Black Bruin",
-     "market": "a",
-     "market_sayisi": 1,
-     "mf_id": "020H",
      "miktar": [
       "ml",
       1000.0
@@ -5102,6 +5102,21 @@
      "miktar": [
       "ml",
       500.0
+     ]
+    },
+    {
+     "baslik": "Hotline Enerji İçeceği 250 Ml",
+     "birim": "L",
+     "birim_tl": 91.6,
+     "boyut": "250 ml",
+     "fiyat": 22.9,
+     "marka": "Hotline",
+     "market": "s",
+     "market_sayisi": 1,
+     "mf_id": "1031",
+     "miktar": [
+      "ml",
+      250.0
      ]
     }
    ],
@@ -5231,21 +5246,6 @@
    ],
    "umxt06sqpxgge": [
     {
-     "baslik": "Sarıkız Doğal Maden Suyu Cam 250 Ml",
-     "birim": "L",
-     "birim_tl": 48.0,
-     "boyut": "250 ml",
-     "fiyat": 12.0,
-     "marka": "Sarıkız",
-     "market": "s",
-     "market_sayisi": 2,
-     "mf_id": "1K6X",
-     "miktar": [
-      "ml",
-      250.0
-     ]
-    },
-    {
      "baslik": "Sarıkız Maden Suyu 250 Ml",
      "birim": "L",
      "birim_tl": 48.0,
@@ -5255,6 +5255,21 @@
      "market": "b",
      "market_sayisi": 1,
      "mf_id": "0CSU",
+     "miktar": [
+      "ml",
+      250.0
+     ]
+    },
+    {
+     "baslik": "Sarıkız Doğal Maden Suyu Cam 250 Ml",
+     "birim": "L",
+     "birim_tl": 48.0,
+     "boyut": "250 ml",
+     "fiyat": 12.0,
+     "marka": "Sarıkız",
+     "market": "s",
+     "market_sayisi": 2,
+     "mf_id": "1K6X",
      "miktar": [
       "ml",
       250.0
@@ -5691,11 +5706,11 @@
     {
      "baslik": "Mr. Oxy Fast Hızlı Yıkama Sıvı Çamaşır Deterjanı 1.48 Lt",
      "birim": "L",
-     "birim_tl": 108.07,
+     "birim_tl": 107.43,
      "boyut": "1,48 L",
-     "fiyat": 159.95,
+     "fiyat": 159.0,
      "marka": "Mr. Oxy",
-     "market": "c",
+     "market": "t",
      "market_sayisi": 2,
      "mf_id": "0C48",
      "miktar": [
@@ -6211,6 +6226,21 @@
      ]
     },
     {
+     "baslik": "ABC Bembeyaz Parlak Çamaşır Suyu 4 Lt",
+     "birim": "L",
+     "birim_tl": 24.75,
+     "boyut": "4 L",
+     "fiyat": 99.0,
+     "marka": "ABC",
+     "market": "b",
+     "market_sayisi": 1,
+     "mf_id": "0QHY",
+     "miktar": [
+      "ml",
+      4000.0
+     ]
+    },
+    {
      "baslik": "Migros Çamaşır Suyu 4 Lt",
      "birim": "L",
      "birim_tl": 26.49,
@@ -6280,21 +6310,6 @@
      "market": "s",
      "market_sayisi": 1,
      "mf_id": "0MLM",
-     "miktar": [
-      "ml",
-      2500.0
-     ]
-    },
-    {
-     "baslik": "Migros Çamaşır Suyu Parfümlü 2.5 Lt",
-     "birim": "L",
-     "birim_tl": 27.58,
-     "boyut": "2,5 L",
-     "fiyat": 68.95,
-     "marka": "Migros",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "0WHN",
      "miktar": [
       "ml",
       2500.0
@@ -6701,6 +6716,36 @@
    ],
    "glur": [
     {
+     "baslik": "Elidor Anında Onarıcı Bakım Şampuanı 650 Ml",
+     "birim": "L",
+     "birim_tl": 292.23,
+     "boyut": "650 ml",
+     "fiyat": 189.95,
+     "marka": "Elidor",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "1T4H",
+     "miktar": [
+      "ml",
+      650.0
+     ]
+    },
+    {
+     "baslik": "Pantene Onarıcı Ve Koruyucu Şampuan 625 Ml",
+     "birim": "L",
+     "birim_tl": 303.92,
+     "boyut": "625 ml",
+     "fiyat": 189.95,
+     "marka": "Pantene",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "0EEP",
+     "miktar": [
+      "ml",
+      625.0
+     ]
+    },
+    {
      "baslik": "Elidor Anında Onarıcı Şampuan 400 Ml",
      "birim": "L",
      "birim_tl": 317.25,
@@ -6776,48 +6821,18 @@
      ]
     },
     {
-     "baslik": "Elidor Anında Onarıcı Bakım Şampuanı 650 Ml",
+     "baslik": "L'Oréal Paris Elseve Komple Onarıcı 5 Bakım Şampuanı 300 Ml",
      "birim": "L",
-     "birim_tl": 476.85,
-     "boyut": "650 ml",
-     "fiyat": 309.95,
-     "marka": "Elidor",
+     "birim_tl": 549.83,
+     "boyut": "300 ml",
+     "fiyat": 164.95,
+     "marka": "L'Oréal Paris",
      "market": "m",
      "market_sayisi": 1,
-     "mf_id": "1T4H",
+     "mf_id": "1Q97",
      "miktar": [
       "ml",
-      650.0
-     ]
-    },
-    {
-     "baslik": "Pantene Onarıcı Ve Koruyucu Şampuan 625 Ml",
-     "birim": "L",
-     "birim_tl": 495.92,
-     "boyut": "625 ml",
-     "fiyat": 309.95,
-     "marka": "Pantene",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "0EEP",
-     "miktar": [
-      "ml",
-      625.0
-     ]
-    },
-    {
-     "baslik": "Pantene Onarıcı Ve Koruyucu 3'ü 1 Arada Şampuan 400 Ml",
-     "birim": "L",
-     "birim_tl": 649.87,
-     "boyut": "400 ml",
-     "fiyat": 259.95,
-     "marka": "Pantene",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "1B5B",
-     "miktar": [
-      "ml",
-      400.0
+      300.0
      ]
     }
    ],
@@ -7056,6 +7071,21 @@
    ],
    "morkp": [
     {
+     "baslik": "Hobby Style & Protect Belirgin Bukleler Saç Köpüğü 150 Ml",
+     "birim": "L",
+     "birim_tl": 1066.33,
+     "boyut": "150 ml",
+     "fiyat": 159.95,
+     "marka": "Hobby",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "0V8V",
+     "miktar": [
+      "ml",
+      150.0
+     ]
+    },
+    {
      "baslik": "Schwarzkopf Got2b Twisted Bukle Belirginleştirici Saç Köpüğü 250 Ml",
      "birim": "L",
      "birim_tl": 1359.8,
@@ -7095,21 +7125,6 @@
      "market": "m",
      "market_sayisi": 1,
      "mf_id": "0PM5",
-     "miktar": [
-      "ml",
-      150.0
-     ]
-    },
-    {
-     "baslik": "Hobby Style & Protect Belirgin Bukleler Saç Köpüğü 150 Ml",
-     "birim": "L",
-     "birim_tl": 2099.67,
-     "boyut": "150 ml",
-     "fiyat": 314.95,
-     "marka": "Hobby",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "0V8V",
      "miktar": [
       "ml",
       150.0
@@ -8633,9 +8648,9 @@
     {
      "baslik": "Mr. Oxy Fast Hızlı Yıkama Sıvı Çamaşır Deterjanı 1.48 Lt",
      "birim": "L",
-     "birim_tl": 134.46,
+     "birim_tl": 107.43,
      "boyut": "1,48 L",
-     "fiyat": 199.0,
+     "fiyat": 159.0,
      "marka": "Mr. Oxy",
      "market": "t",
      "market_sayisi": 2,
@@ -9596,18 +9611,18 @@
      ]
     },
     {
-     "baslik": "Restorex Kolajen Biotin Şampuan 500 Ml",
+     "baslik": "Daily Perfection Şampuan 425 Ml",
      "birim": "L",
-     "birim_tl": 219.9,
-     "boyut": "500 ml",
-     "fiyat": 109.95,
-     "marka": "Restorex",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "1SP9",
+     "birim_tl": 234.12,
+     "boyut": "425 ml",
+     "fiyat": 99.5,
+     "marka": "Daily Perfection",
+     "market": "a",
+     "market_sayisi": 2,
+     "mf_id": "1WLN",
      "miktar": [
       "ml",
-      500.0
+      425.0
      ]
     }
    ],
@@ -9640,6 +9655,36 @@
      "miktar": [
       "ml",
       880.0
+     ]
+    },
+    {
+     "baslik": "Elidor Anında Onarıcı Bakım Şampuanı 650 Ml",
+     "birim": "L",
+     "birim_tl": 292.23,
+     "boyut": "650 ml",
+     "fiyat": 189.95,
+     "marka": "Elidor",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "1T4H",
+     "miktar": [
+      "ml",
+      650.0
+     ]
+    },
+    {
+     "baslik": "Pantene Onarıcı Ve Koruyucu Şampuan 625 Ml",
+     "birim": "L",
+     "birim_tl": 303.92,
+     "boyut": "625 ml",
+     "fiyat": 189.95,
+     "marka": "Pantene",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "0EEP",
+     "miktar": [
+      "ml",
+      625.0
      ]
     },
     {
@@ -9700,36 +9745,6 @@
      "miktar": [
       "ml",
       350.0
-     ]
-    },
-    {
-     "baslik": "Elidor Superblend Saç Bakım Şampuanı Anında Onarıcı Bakım 400 Ml",
-     "birim": "L",
-     "birim_tl": 399.87,
-     "boyut": "400 ml",
-     "fiyat": 159.95,
-     "marka": "Elidor",
-     "market": "m",
-     "market_sayisi": 2,
-     "mf_id": "1OHY",
-     "miktar": [
-      "ml",
-      400.0
-     ]
-    },
-    {
-     "baslik": "Elidor Anında Onarıcı Bakım Şampuanı 650 Ml",
-     "birim": "L",
-     "birim_tl": 476.85,
-     "boyut": "650 ml",
-     "fiyat": 309.95,
-     "marka": "Elidor",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "1T4H",
-     "miktar": [
-      "ml",
-      650.0
      ]
     }
    ],
@@ -9966,6 +9981,21 @@
      ]
     },
     {
+     "baslik": "Hobby Style & Protect Belirgin Bukleler Saç Köpüğü 150 Ml",
+     "birim": "L",
+     "birim_tl": 1066.33,
+     "boyut": "150 ml",
+     "fiyat": 159.95,
+     "marka": "Hobby",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "0V8V",
+     "miktar": [
+      "ml",
+      150.0
+     ]
+    },
+    {
      "baslik": "Morfose Ultra Strong Saç Köpüğü 200 Ml",
      "birim": "L",
      "birim_tl": 1499.75,
@@ -9978,21 +10008,6 @@
      "miktar": [
       "ml",
       200.0
-     ]
-    },
-    {
-     "baslik": "Hobby Style & Protect Belirgin Bukleler Saç Köpüğü 150 Ml",
-     "birim": "L",
-     "birim_tl": 2099.67,
-     "boyut": "150 ml",
-     "fiyat": 314.95,
-     "marka": "Hobby",
-     "market": "m",
-     "market_sayisi": 1,
-     "mf_id": "0V8V",
-     "miktar": [
-      "ml",
-      150.0
      ]
     },
     {
@@ -10317,21 +10332,6 @@
    ],
    "oz_mxkv3wmz": [
     {
-     "baslik": "Schwarzkopf Gliss Oil Nutritive Şampuan 400 Ml",
-     "birim": "L",
-     "birim_tl": 272.5,
-     "boyut": "400 ml",
-     "fiyat": 109.0,
-     "marka": "Schwarzkopf",
-     "market": "s",
-     "market_sayisi": 1,
-     "mf_id": "3YKO",
-     "miktar": [
-      "ml",
-      400.0
-     ]
-    },
-    {
      "baslik": "Schwarzkopf Gliss Oil Nutritive Besleyici Şampuan 400 Ml",
      "birim": "L",
      "birim_tl": 497.5,
@@ -10341,6 +10341,21 @@
      "market": "s",
      "market_sayisi": 1,
      "mf_id": "1OMP",
+     "miktar": [
+      "ml",
+      400.0
+     ]
+    },
+    {
+     "baslik": "Schwarzkopf Gliss Oil Nutritive Şampuan 400 Ml",
+     "birim": "L",
+     "birim_tl": 574.87,
+     "boyut": "400 ml",
+     "fiyat": 229.95,
+     "marka": "Schwarzkopf",
+     "market": "m",
+     "market_sayisi": 1,
+     "mf_id": "1WOG",
      "miktar": [
       "ml",
       400.0
@@ -11051,21 +11066,6 @@
    ],
    "umxt06sqpxgge": [
     {
-     "baslik": "Sarıkız Doğal Maden Suyu Cam 250 Ml",
-     "birim": "L",
-     "birim_tl": 48.0,
-     "boyut": "250 ml",
-     "fiyat": 12.0,
-     "marka": "Sarıkız",
-     "market": "s",
-     "market_sayisi": 2,
-     "mf_id": "1K6X",
-     "miktar": [
-      "ml",
-      250.0
-     ]
-    },
-    {
      "baslik": "Sarıkız Maden Suyu 250 Ml",
      "birim": "L",
      "birim_tl": 48.0,
@@ -11075,6 +11075,21 @@
      "market": "b",
      "market_sayisi": 1,
      "mf_id": "0CSU",
+     "miktar": [
+      "ml",
+      250.0
+     ]
+    },
+    {
+     "baslik": "Sarıkız Doğal Maden Suyu Cam 250 Ml",
+     "birim": "L",
+     "birim_tl": 48.0,
+     "boyut": "250 ml",
+     "fiyat": 12.0,
+     "marka": "Sarıkız",
+     "market": "s",
+     "market_sayisi": 2,
+     "mf_id": "1K6X",
      "miktar": [
       "ml",
       250.0
@@ -11496,9 +11511,9 @@
     {
      "baslik": "Mr. Oxy Fast Hızlı Yıkama Sıvı Çamaşır Deterjanı 1.48 Lt",
      "birim": "L",
-     "birim_tl": 134.46,
+     "birim_tl": 107.43,
      "boyut": "1,48 L",
-     "fiyat": 199.0,
+     "fiyat": 159.0,
      "marka": "Mr. Oxy",
      "market": "t",
      "market_sayisi": 1,
@@ -18033,8 +18048,8 @@
      "boyut": "2,7 L",
      "marketler": {
       "s": {
-       "birim_fiyat": "166,30 ₺/Lt",
-       "fiyat": 449.0
+       "birim_fiyat": "100,00 ₺/Lt",
+       "fiyat": 270.0
       }
      },
      "mf_id": "0NNZ",
@@ -18106,8 +18121,8 @@
        "fiyat": 79.5
       },
       "c": {
-       "birim_fiyat": "183,10 ₺/Lt",
-       "fiyat": 65.0
+       "birim_fiyat": "312,54 ₺/Lt",
+       "fiyat": 110.95
       },
       "m": {
        "birim_fiyat": "312,54 ₺/Lt",
@@ -18398,8 +18413,8 @@
        "fiyat": 149.95
       },
       "m": {
-       "birim_fiyat": "190,42 ₺/Lt",
-       "fiyat": 159.95
+       "birim_fiyat": "357,08 ₺/Lt",
+       "fiyat": 299.95
       },
       "t": {
        "birim_fiyat": "226,07 ₺/Lt",
@@ -18616,6 +18631,10 @@
       "b": {
        "birim_fiyat": "358,00 ₺/Lt",
        "fiyat": 179.0
+      },
+      "c": {
+       "birim_fiyat": "359,90 ₺/Lt",
+       "fiyat": 179.95
       },
       "m": {
        "birim_fiyat": "339,90 ₺/Lt",
@@ -18982,6 +19001,21 @@
      "miktar": [
       "ml",
       200.0
+     ]
+    },
+    {
+     "baslik": "Johnson's Bebek Yağı 500 Ml",
+     "boyut": "500 ml",
+     "marketler": {
+      "c": {
+       "birim_fiyat": "699,94 ₺/Lt",
+       "fiyat": 349.97
+      }
+     },
+     "mf_id": "0HKC",
+     "miktar": [
+      "ml",
+      500.0
      ]
     }
    ],
@@ -19726,8 +19760,8 @@
      "boyut": "2,7 L",
      "marketler": {
       "s": {
-       "birim_fiyat": "166,30 ₺/Lt",
-       "fiyat": 449.0
+       "birim_fiyat": "100,00 ₺/Lt",
+       "fiyat": 270.0
       }
      },
      "mf_id": "0NNZ",
@@ -20133,8 +20167,8 @@
        "fiyat": 149.95
       },
       "m": {
-       "birim_fiyat": "190,42 ₺/Lt",
-       "fiyat": 159.95
+       "birim_fiyat": "357,08 ₺/Lt",
+       "fiyat": 299.95
       },
       "t": {
        "birim_fiyat": "226,07 ₺/Lt",
@@ -20546,6 +20580,21 @@
      "miktar": [
       "adet",
       2.0
+     ]
+    },
+    {
+     "baslik": "Gillette Fusion Yedek Bıçak 4 Adet",
+     "boyut": "4 adet",
+     "marketler": {
+      "m": {
+       "birim_fiyat": "249,99 ₺/Adet",
+       "fiyat": 999.95
+      }
+     },
+     "mf_id": "1OMQ",
+     "miktar": [
+      "adet",
+      4.0
      ]
     }
    ],
@@ -21382,8 +21431,8 @@
        "fiyat": 289.95
       },
       "s": {
-       "birim_fiyat": "166,30 ₺/Lt",
-       "fiyat": 449.0
+       "birim_fiyat": "100,00 ₺/Lt",
+       "fiyat": 270.0
       }
      },
      "mf_id": "0MUA",
@@ -21735,8 +21784,8 @@
      "boyut": "840 ml",
      "marketler": {
       "m": {
-       "birim_fiyat": "190,42 ₺/Lt",
-       "fiyat": 159.95
+       "birim_fiyat": "357,08 ₺/Lt",
+       "fiyat": 299.95
       },
       "t": {
        "birim_fiyat": "226,07 ₺/Lt",
@@ -22565,7 +22614,7 @@
        "fiyat": 109.0
       }
      },
-     "mf_id": "1WOG",
+     "mf_id": "3YKO",
      "miktar": [
       "ml",
       400.0
@@ -22960,8 +23009,8 @@
      "boyut": "2,7 L",
      "marketler": {
       "s": {
-       "birim_fiyat": "166,30 ₺/Lt",
-       "fiyat": 449.0
+       "birim_fiyat": "100,00 ₺/Lt",
+       "fiyat": 270.0
       }
      },
      "mf_id": "0NNZ",
@@ -23281,8 +23330,8 @@
      "boyut": "840 ml",
      "marketler": {
       "m": {
-       "birim_fiyat": "190,42 ₺/Lt",
-       "fiyat": 159.95
+       "birim_fiyat": "357,08 ₺/Lt",
+       "fiyat": 299.95
       },
       "t": {
        "birim_fiyat": "226,07 ₺/Lt",
@@ -23436,7 +23485,7 @@
   },
   "instagram": {
    "basarili": 12,
-   "bekleyen": 61,
+   "bekleyen": 58,
    "bulunamadi": 0,
    "hata": 0,
    "hatalar": [],
@@ -24644,7 +24693,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 129.0,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
    "urun": "umxok4fwgvij1"
@@ -24664,7 +24713,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
    "urun": "umxutsz23pq89"
@@ -24684,7 +24733,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
    "urun": "umxutuk5m8tk1"
@@ -24704,7 +24753,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 99.0,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
    "urun": "umxutyymsjcsv"
@@ -24724,7 +24773,7 @@
    "normal_fiyat": 229.0,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1730",
    "urun": "umxt1ak8eyn7d"
@@ -24744,7 +24793,7 @@
    "normal_fiyat": 229.0,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1735",
    "urun": "umxt1ak8eyn7d"
@@ -24764,7 +24813,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1735",
    "urun": "umxutyymsjcsv"
@@ -24784,7 +24833,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1741",
    "urun": "domes"
@@ -24805,7 +24854,7 @@
    "paket_fiyati": null,
    "pdf": null,
    "sehir": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
    "urun": "domes"
@@ -24826,7 +24875,7 @@
    "paket_fiyati": null,
    "pdf": null,
    "sehir": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
    "urun": "umxnnfhd7wlyc"
@@ -24847,7 +24896,7 @@
    "paket_fiyati": null,
    "pdf": null,
    "sehir": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
    "urun": "umxutyymsjcsv"
@@ -24868,7 +24917,7 @@
    "paket_fiyati": null,
    "pdf": null,
    "sehir": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.tkkoop.com.tr/haftalik-kampanyalar/yilbasi-kampanyasi",
    "urun": "umxw4o8x4wxq8"
@@ -24889,7 +24938,7 @@
    "paket_fiyati": 199.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
    "urun": "fsivi"
@@ -24910,7 +24959,7 @@
    "paket_fiyati": 89.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
    "urun": "domes"
@@ -24931,7 +24980,7 @@
    "paket_fiyati": 179.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
    "urun": "dalin"
@@ -24952,7 +25001,7 @@
    "paket_fiyati": 289.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
    "urun": "umy1ron9d90m4"
@@ -24973,7 +25022,7 @@
    "paket_fiyati": 159.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-urunleri-67876",
    "urun": "fsivi"
@@ -24994,7 +25043,7 @@
    "paket_fiyati": 79.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-urunleri-67876",
    "urun": "dalin"
@@ -25015,7 +25064,7 @@
    "paket_fiyati": null,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/carrefoursa-25-aralik-2026-aktuel-katalogu-at-sepete-68103",
    "urun": "umxutyymsjcsv"
@@ -25036,7 +25085,7 @@
    "paket_fiyati": 159.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367",
    "urun": "fsivi"
@@ -25057,7 +25106,7 @@
    "paket_fiyati": 324.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367",
    "urun": "finish"
@@ -25078,7 +25127,7 @@
    "paket_fiyati": 79.9,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/sok-16-aralik-2026-aktuel-katalogu-indirimli-urunler-67545",
    "urun": "maylo"
@@ -25099,7 +25148,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115220/indirimli-urunl_021705fd-fdfd-456e-b258-a4207da2aa92.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxt1ak8eyn7d"
@@ -25120,7 +25169,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115237/firsat-urunleri_1d4f30b0-4220-419e-b9df-a8f643ce35cf.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxt1ak8eyn7d"
@@ -25141,7 +25190,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115237/firsat-urunleri_1d4f30b0-4220-419e-b9df-a8f643ce35cf.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutyymsjcsv"
@@ -25162,7 +25211,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.okatalog.com/images/katalog/115410/indirim-katalog_edd464df-d178-495b-9e89-3d807256e4bb.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/sok",
    "urun": "umxt05jr7l2s2"
@@ -25183,7 +25232,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.okatalog.com/images/katalog/115410/indirim-katalog_edd464df-d178-495b-9e89-3d807256e4bb.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/sok",
    "urun": "umxt191n32im0"
@@ -25204,7 +25253,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.okatalog.com/images/katalog/115429/indirim-katalog_a5a904ac-ec2c-4a47-82ae-48258747be06.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/zirhli-toptan",
    "urun": "oz_mxkv1c2z"
@@ -25225,7 +25274,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115429/indirim-katalog_a5a904ac-ec2c-4a47-82ae-48258747be06.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/zirhli-toptan",
    "urun": "oz_mxkv3wmz"
@@ -25246,7 +25295,7 @@
    "paket_fiyati": 129.0,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxok4fwgvij1"
@@ -25267,7 +25316,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutsz23pq89"
@@ -25288,7 +25337,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutuk5m8tk1"
@@ -25309,7 +25358,7 @@
    "paket_fiyati": 99.0,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutyymsjcsv"
@@ -25330,7 +25379,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115532/indirim-katalog_8fd68e80-7d06-4cd8-be9c-e649c330b5e9.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "kart",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/carrefoursa-super",
    "urun": "umxutyymsjcsv"
@@ -25351,7 +25400,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115562/indirim-katalog_90dc2302-5def-40c8-bda8-9bfe21072c20.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/yunus-market",
    "urun": "maylo"
@@ -25372,7 +25421,7 @@
    "paket_fiyati": 275.0,
    "pdf": "https://www.okatalog.com/images/katalog/115587/indirimli-urunl_81388181-b96e-4651-a607-172371fbc829.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxt1ak8eyn7d"
@@ -25393,7 +25442,7 @@
    "paket_fiyati": 75.0,
    "pdf": "https://www.okatalog.com/images/katalog/115600/haftanin-yildiz_8f0942df-0de5-4aa7-88f7-b29db0db0d89.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/a101",
    "urun": "domes"
@@ -25414,7 +25463,7 @@
    "paket_fiyati": 249.0,
    "pdf": "https://www.okatalog.com/images/katalog/115600/haftanin-yildiz_8f0942df-0de5-4aa7-88f7-b29db0db0d89.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/a101",
    "urun": "umy3g9rs6xmd2"
@@ -25435,7 +25484,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115600/haftanin-yildiz_8f0942df-0de5-4aa7-88f7-b29db0db0d89.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/a101",
    "urun": "umy3geeoqx7ow"
@@ -25456,7 +25505,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115607/indirimli-urunl_4c34681a-fdbc-4b23-b57d-04724df212aa.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "domes"
@@ -25477,7 +25526,7 @@
    "paket_fiyati": 499.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "finish"
@@ -25498,7 +25547,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "domes"
@@ -25519,7 +25568,7 @@
    "paket_fiyati": 139.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "maylo"
@@ -25540,7 +25589,7 @@
    "paket_fiyati": 124.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "dalin"
@@ -25561,7 +25610,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "oz_mxkv1c2z"
@@ -25582,7 +25631,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "oz_mxkv3wmz"
@@ -25603,7 +25652,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umxutyymsjcsv"
@@ -25624,7 +25673,7 @@
    "paket_fiyati": 199.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umy1ron9d90m4"
@@ -25645,7 +25694,7 @@
    "paket_fiyati": 219.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umy3g9rs6xmd2"
@@ -25666,7 +25715,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umy3geeoqx7ow"
@@ -25686,7 +25735,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxnnfhd7wlyc"
@@ -25706,7 +25755,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxt05itfigeu"
@@ -25726,7 +25775,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxt05jr7l2s2"
@@ -25746,7 +25795,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxt06sqpxgge"
@@ -25766,7 +25815,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxt191n32im0"
@@ -25786,7 +25835,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 59.95,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhNzKeIDSDB/",
    "urun": "umxw4o8x4wxq8"
@@ -25806,7 +25855,7 @@
    "normal_fiyat": 525.0,
    "paket_fiyati": 275.0,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhVv4WpDCzw/",
    "urun": "umxt1ak8eyn7d"
@@ -25826,7 +25875,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 124.9,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhV6_N9meGS/",
    "urun": "dalin"
@@ -25846,7 +25895,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 99.9,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhV6_N9meGS/",
    "urun": "oz_mxkv1c2z"
@@ -25866,7 +25915,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhV6_N9meGS/",
    "urun": "oz_mxkv3wmz"
@@ -25886,7 +25935,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 68.0,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhVS4daqO3E/",
    "urun": "umxnnfhd7wlyc"
@@ -25906,7 +25955,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 68.0,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhVS4daqO3E/",
    "urun": "umxw4o8x4wxq8"
@@ -25926,7 +25975,7 @@
    "normal_fiyat": 137.43,
    "paket_fiyati": 79.95,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhZx0_-BX3p/",
    "urun": "umxutuk5m8tk1"
@@ -25946,7 +25995,7 @@
    "normal_fiyat": 99.95,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhZx0_-BX3p/",
    "urun": "umxutyymsjcsv"
@@ -25966,7 +26015,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhXzZ3CDS3j/",
    "urun": "umxutyymsjcsv"
@@ -25986,7 +26035,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 68.0,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/Dhha4hrKYYo/",
    "urun": "umxnnfhd7wlyc"
@@ -26006,7 +26055,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 68.0,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/Dhha4hrKYYo/",
    "urun": "umxw4o8x4wxq8"
@@ -26026,7 +26075,7 @@
    "normal_fiyat": 525.0,
    "paket_fiyati": 275.0,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhVviAxkUVy/",
    "urun": "umxt1ak8eyn7d"
@@ -26046,15 +26095,15 @@
    "normal_fiyat": 260.0,
    "paket_fiyati": 149.0,
    "pdf": null,
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhfzIYYCnMx/",
    "urun": "maylo"
   }
  ],
- "gemini_cagri": 12,
- "grup": "4",
- "guncelleme": "2026-12-31T15:29",
+ "gemini_cagri": 15,
+ "grup": "1",
+ "guncelleme": "2026-12-31T18:30",
  "inceleme": [
   {
    "market": "o",
@@ -26069,6 +26118,34 @@
    "sehir": "site",
    "urun": "umxt191n32im0",
    "yeni": 389.4
+  },
+  {
+   "market": "m",
+   "onceki": 159.95,
+   "sehir": "Düzce",
+   "urun": "umy3g9rs6xmd2",
+   "yeni": 299.95
+  },
+  {
+   "market": "m",
+   "onceki": 159.95,
+   "sehir": "Ankara",
+   "urun": "umy3g9rs6xmd2",
+   "yeni": 299.95
+  },
+  {
+   "market": "m",
+   "onceki": 159.95,
+   "sehir": "Sivas",
+   "urun": "umy3g9rs6xmd2",
+   "yeni": 299.95
+  },
+  {
+   "market": "m",
+   "onceki": 159.95,
+   "sehir": "Malatya",
+   "urun": "umy3g9rs6xmd2",
+   "yeni": 299.95
   }
  ],
  "kapsama": {
@@ -27667,8 +27744,8 @@
   "akakce_brosur": {
    "ardisik_basarisiz": 0,
    "bulunan": 10,
-   "son_basarili": "2026-12-31T15:29",
-   "son_tur": "2026-12-31T15:29"
+   "son_basarili": "2026-12-31T18:30",
+   "son_tur": "2026-12-31T18:30"
   },
   "akakce_watsons": {
    "ardisik_basarisiz": 4,
@@ -27686,8 +27763,8 @@
   "bim.com.tr": {
    "ardisik_basarisiz": 0,
    "bulunan": 6,
-   "son_basarili": "2026-12-31T15:29",
-   "son_tur": "2026-12-31T15:29"
+   "son_basarili": "2026-12-31T18:30",
+   "son_tur": "2026-12-31T18:30"
   },
   "bizim toptan": {
    "ardisik_basarisiz": 0,
@@ -27702,9 +27779,9 @@
    "son_tur": "2026-12-31T09:40"
   },
   "duydum.com": {
-   "ardisik_basarisiz": 36,
+   "ardisik_basarisiz": 37,
    "bulunan": 0,
-   "son_tur": "2026-12-31T15:29"
+   "son_tur": "2026-12-31T18:30"
   },
   "gratis": {
    "ardisik_basarisiz": 0,
@@ -27726,15 +27803,15 @@
    "ardisik_basarisiz": 0,
    "bulunan": 12,
    "hata_nedeni": "@sokmarketler 17947782363397104: gemini-3.8-flash: TimeoutError The read operation timed out",
-   "son_basarili": "2026-12-31T15:29",
+   "son_basarili": "2026-12-31T18:30",
    "son_basarisiz": "2026-12-31T12:34",
-   "son_tur": "2026-12-31T15:29"
+   "son_tur": "2026-12-31T18:30"
   },
   "marketfiyati": {
    "ardisik_basarisiz": 0,
    "bulunan": 160,
-   "son_basarili": "2026-12-31T06:33",
-   "son_tur": "2026-12-31T06:33"
+   "son_basarili": "2026-12-31T18:30",
+   "son_tur": "2026-12-31T18:30"
   },
   "migros": {
    "ardisik_basarisiz": 0,
@@ -27752,9 +27829,9 @@
    "ardisik_basarisiz": 0,
    "bulunan": 27,
    "hata_nedeni": "Zırhlı Gross 115595: gemini-3.5-flash-lite: JSONDecodeError Expecting property name enclosed in double quotes: line 1820 column 1 (char 37114)",
-   "son_basarili": "2026-12-31T15:29",
+   "son_basarili": "2026-12-31T18:30",
    "son_basarisiz": "2026-12-25T16:37",
-   "son_tur": "2026-12-31T15:29"
+   "son_tur": "2026-12-31T18:30"
   },
   "rossmann": {
    "ardisik_basarisiz": 0,
@@ -27765,8 +27842,8 @@
   "tkkoop.com.tr": {
    "ardisik_basarisiz": 0,
    "bulunan": 4,
-   "son_basarili": "2026-12-31T15:29",
-   "son_tur": "2026-12-31T15:29"
+   "son_basarili": "2026-12-31T18:30",
+   "son_tur": "2026-12-31T18:30"
   },
   "watsons": {
    "ardisik_basarisiz": 0,
@@ -27788,8 +27865,8 @@
   "zirhlitoptanmarket.com": {
    "ardisik_basarisiz": 0,
    "bulunan": 1,
-   "son_basarili": "2026-12-31T15:29",
-   "son_tur": "2026-12-31T15:29"
+   "son_basarili": "2026-12-31T18:30",
+   "son_tur": "2026-12-31T18:30"
   },
   "özdilekteyim": {
    "ardisik_basarisiz": 0,
@@ -27816,10 +27893,10 @@
      "onceki": 224.95,
      "sehir": "Ankara",
      "sube": "Ankara Tunalı Hılmı Cad Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Arko+Men+Cool+T%C4%B1ra%C5%9F+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -27830,10 +27907,10 @@
      "onceki": 219.95,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Arko+Men+Cool+T%C4%B1ra%C5%9F+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "colpur": {
@@ -27849,10 +27926,10 @@
      "paket_fiyati": 162.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Colgate+Max+White+Purple+75+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:17"
+     "zaman": "31.12.2026 08:17"
     }
    },
    "dalin": {
@@ -27865,10 +27942,10 @@
      "onceki": 179.0,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Dalin+Bebek+%C5%9Eampuan%C4%B1+500+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "domes": {
@@ -27881,10 +27958,10 @@
      "onceki": 295.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Domestos+%C3%87am+Ferahl%C4%B1%C4%9F%C4%B1+%C3%87ama%C5%9F%C4%B1r+Suyu+3.24+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "finish": {
@@ -27900,10 +27977,10 @@
      "paket_fiyati": 513.95,
      "sehir": "Ankara",
      "sube": "Ziya Gökalp Ankara M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Finish+Quantum+H1a+Tablet+50+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     },
     "s": {
      "birim": "adet",
@@ -27917,10 +27994,10 @@
      "paket_fiyati": 519.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Finish+Quantum+H1a+Tablet+50+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     }
    },
    "fsivi": {
@@ -27933,10 +28010,10 @@
      "onceki": 99.0,
      "sehir": "Ankara",
      "sube": "Yeni Kızılay Çankaya Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -27947,10 +28024,10 @@
      "onceki": 99.0,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "c": {
      "birim": "L",
@@ -27961,10 +28038,10 @@
      "onceki": 74.95,
      "sehir": "Ankara",
      "sube": "Ankara Tunalı Hılmı Cad Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -27975,10 +28052,10 @@
      "onceki": 152.95,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "fus5": {
@@ -27991,10 +28068,10 @@
      "onceki": 1019.0,
      "sehir": "Ankara",
      "sube": "Ankara Ayrancı Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Gillette+Fusion+Yedek+B%C4%B1%C3%A7ak+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "glon": {
@@ -28010,10 +28087,10 @@
      "paket_fiyati": 109.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:18"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "glur": {
@@ -28029,10 +28106,10 @@
      "paket_fiyati": 229.95,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "s": {
      "birim": "L",
@@ -28046,10 +28123,10 @@
      "paket_fiyati": 110.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "t": {
      "birim": "L",
@@ -28063,10 +28140,10 @@
      "paket_fiyati": 109.0,
      "sehir": "Ankara",
      "sube": "Ankara Pankobirlik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "jbyag": {
@@ -28082,10 +28159,10 @@
      "paket_fiyati": 149.95,
      "sehir": "Ankara",
      "sube": "Ankara Tunalı Hılmı Cad Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -28099,10 +28176,10 @@
      "paket_fiyati": 149.95,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -28116,10 +28193,10 @@
      "paket_fiyati": 159.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "kirl5": {
@@ -28132,10 +28209,10 @@
      "onceki": 449.0,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+K%C4%B1rlang%C4%B1%C3%A7+Ay%C3%A7i%C3%A7ek+Ya%C4%9F%C4%B1+Pet+5+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "mach3": {
@@ -28148,10 +28225,10 @@
      "onceki": 609.95,
      "sehir": "Ankara",
      "sube": "Ziya Gökalp Ankara M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Gillette+Mach3+Start+T%C4%B1ra%C5%9F+B%C4%B1%C3%A7a%C4%9F%C4%B1+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "morkp": {
@@ -28164,10 +28241,10 @@
      "onceki": 189.0,
      "sehir": "Ankara",
      "sube": "Yeni Kızılay Çankaya Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -28178,10 +28255,10 @@
      "onceki": 299.95,
      "sehir": "Ankara",
      "sube": "Ziya Gökalp Ankara M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "s": {
      "birim": "L",
@@ -28192,10 +28269,10 @@
      "onceki": 290.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "nutella": {
@@ -28207,11 +28284,11 @@
      "kaynak": "marketfiyati",
      "onceki": 183.5,
      "sehir": "Ankara",
-     "sube": "Ankara Çankaya Esat Cad",
-     "toplandi": "2026-12-31T06:33",
+     "sube": "Ankara Tunalı Hılmı Cad Süper",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+400+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "kg",
@@ -28222,10 +28299,10 @@
      "onceki": 183.5,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+400+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "omo": {
@@ -28241,10 +28318,10 @@
      "paket_fiyati": 529.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Omo+Matik+Active+Fresh+Beyazlar+Toz+Deterjan+4.5+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "kg",
@@ -28258,10 +28335,10 @@
      "paket_fiyati": 499.0,
      "sehir": "Ankara",
      "sube": "Ankara Pankobirlik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Matik+Active+Fresh+Beyazlar+Toz+Deterjan+4.5+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxkuws28": {
@@ -28274,10 +28351,10 @@
      "onceki": 89.0,
      "sehir": "Ankara",
      "sube": "Ankara Pankobirlik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxkv1c2z": {
@@ -28290,10 +28367,10 @@
      "onceki": 109.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:18"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "oz_mxkv3wmz": {
@@ -28306,10 +28383,10 @@
      "onceki": 109.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:18"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "oz_mxkwobxn": {
@@ -28322,10 +28399,10 @@
      "onceki": 89.0,
      "sehir": "Ankara",
      "sube": "Ankara Pankobirlik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxlv1hiv": {
@@ -28338,10 +28415,10 @@
      "onceki": 314.95,
      "sehir": "Ankara",
      "sube": "Ankara Çankaya Esat Cad",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "kg",
@@ -28352,10 +28429,10 @@
      "onceki": 314.95,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "oz_mxm4ydco": {
@@ -28368,10 +28445,10 @@
      "onceki": 39.5,
      "sehir": "Ankara",
      "sube": "Yeni Kızılay Çankaya Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Nutella+Go+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+%26+Grissini+28+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:23"
+     "zaman": "31.12.2026 08:23"
     },
     "b": {
      "birim": "adet",
@@ -28382,10 +28459,10 @@
      "onceki": 29.5,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Nutella+Go+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+%26+Grissini+28+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:23"
+     "zaman": "31.12.2026 08:23"
     }
    },
    "oz_mxmfjf9p": {
@@ -28398,10 +28475,10 @@
      "onceki": 314.95,
      "sehir": "Ankara",
      "sube": "Ankara Çankaya Esat Cad",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "kg",
@@ -28412,10 +28489,10 @@
      "onceki": 314.95,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "oz_mxmfm9v8": {
@@ -28428,10 +28505,10 @@
      "onceki": 314.95,
      "sehir": "Ankara",
      "sube": "Ankara Çankaya Esat Cad",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "kg",
@@ -28442,10 +28519,10 @@
      "onceki": 314.95,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "perwol": {
@@ -28458,10 +28535,10 @@
      "onceki": 499.5,
      "sehir": "Ankara",
      "sube": "Sakarya Caddesi Çankaya Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Perwoll+Siyah+S%C4%B1v%C4%B1+Deterjan+2.97+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "yıkama",
@@ -28472,10 +28549,10 @@
      "onceki": 249.9,
      "sehir": "Ankara",
      "sube": "Ankara Ulus Market",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Perwoll+Siyah+S%C4%B1v%C4%B1+Deterjan+2.97+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "rexcl": {
@@ -28488,10 +28565,10 @@
      "onceki": 489.95,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Rexona+Clinical+Protection+Shower+Clean+45+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "umxnnfhd7wlyc": {
@@ -28504,10 +28581,10 @@
      "onceki": 140.0,
      "sehir": "Ankara",
      "sube": "Yeni Kızılay Çankaya Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -28518,10 +28595,10 @@
      "onceki": 140.0,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "c": {
      "birim": "L",
@@ -28532,10 +28609,10 @@
      "onceki": 85.0,
      "sehir": "Ankara",
      "sube": "Ankara Çankaya Bahçelıevler",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -28546,10 +28623,10 @@
      "onceki": 141.0,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -28560,10 +28637,10 @@
      "onceki": 120.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -28574,10 +28651,10 @@
      "onceki": 99.5,
      "sehir": "Ankara",
      "sube": "Ankara Kolej Market",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umxt05jr7l2s2": {
@@ -28590,10 +28667,10 @@
      "onceki": 69.95,
      "sehir": "Ankara",
      "sube": "Ankara Tunalı Hılmı Cad Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "L",
@@ -28604,10 +28681,10 @@
      "onceki": 69.95,
      "sehir": "Ankara",
      "sube": "Mjet Meşrutiyet Cd Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "s": {
      "birim": "L",
@@ -28618,10 +28695,10 @@
      "onceki": 66.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "t": {
      "birim": "L",
@@ -28632,10 +28709,10 @@
      "onceki": 66.0,
      "sehir": "Ankara",
      "sube": "Ankara Kızılay Market",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt06sqpxgge": {
@@ -28648,10 +28725,10 @@
      "onceki": 42.9,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Maden+Suyu+750+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:18"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "umxt191n32im0": {
@@ -28664,10 +28741,10 @@
      "onceki": 69.95,
      "sehir": "Ankara",
      "sube": "Ankara Tunalı Hılmı Cad Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "L",
@@ -28678,10 +28755,10 @@
      "onceki": 69.95,
      "sehir": "Ankara",
      "sube": "Mjet Meşrutiyet Cd Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "s": {
      "birim": "L",
@@ -28692,10 +28769,10 @@
      "onceki": 66.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "t": {
      "birim": "L",
@@ -28706,10 +28783,10 @@
      "onceki": 66.0,
      "sehir": "Ankara",
      "sube": "Ankara Kızılay Market",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt1ak8eyn7d": {
@@ -28722,10 +28799,10 @@
      "onceki": 229.0,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Aknaz+Az+Ya%C4%9Fl%C4%B1+Beyaz+Peynir+1+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutsz23pq89": {
@@ -28738,10 +28815,10 @@
      "onceki": 39.0,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Patito+Ac%C4%B1+Lime+Aromal%C4%B1+Patates+Cipsi+135+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutuk5m8tk1": {
@@ -28754,10 +28831,10 @@
      "onceki": 99.0,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Master+Potato+Orijinal+%26+Ek%C5%9Fi+Krema+Patates+Cipsi+220+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutyymsjcsv": {
@@ -28770,10 +28847,10 @@
      "onceki": 125.0,
      "sehir": "Ankara",
      "sube": "Ankara Tunalı Hılmı Cad Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "kg",
@@ -28784,10 +28861,10 @@
      "onceki": 69.9,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "t": {
      "birim": "kg",
@@ -28798,10 +28875,10 @@
      "onceki": 74.9,
      "sehir": "Ankara",
      "sube": "Ankara Pankobirlik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxw4o8x4wxq8": {
@@ -28814,10 +28891,10 @@
      "onceki": 140.0,
      "sehir": "Ankara",
      "sube": "Yeni Kızılay Çankaya Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -28828,10 +28905,10 @@
      "onceki": 140.0,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "c": {
      "birim": "L",
@@ -28842,10 +28919,10 @@
      "onceki": 85.0,
      "sehir": "Ankara",
      "sube": "Ankara Çankaya Bahçelıevler",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -28856,10 +28933,10 @@
      "onceki": 141.0,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -28870,10 +28947,10 @@
      "onceki": 120.0,
      "sehir": "Ankara",
      "sube": "Kızılay Selanik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -28884,10 +28961,10 @@
      "onceki": 99.5,
      "sehir": "Ankara",
      "sube": "Ankara Kolej Market",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umy1ron9d90m4": {
@@ -28900,10 +28977,10 @@
      "onceki": 140.0,
      "sehir": "Ankara",
      "sube": "Ankara Emek 4 Cadde Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Perwoll+H%C4%B1zl%C4%B1+Y%C4%B1kama+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+2+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -28914,10 +28991,10 @@
      "onceki": 169.95,
      "sehir": "Ankara",
      "sube": "Mjet Saraçoğlu Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Perwoll+H%C4%B1zl%C4%B1+Y%C4%B1kama+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+2+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "umy3g9rs6xmd2": {
@@ -28930,24 +29007,25 @@
      "onceki": 149.95,
      "sehir": "Ankara",
      "sube": "Ankara Tunalı Hılmı Cad Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
+     "anormal": true,
      "birim": "adet",
-     "birim_fiyat": 4.32,
-     "fiyat": 159.95,
+     "birim_fiyat": 8.11,
+     "fiyat": 299.95,
      "kanal": "market",
      "kaynak": "marketfiyati",
      "onceki": 159.95,
      "sehir": "Ankara",
      "sube": "Mjet Meşrutiyet Cd Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "adet",
@@ -28958,10 +29036,10 @@
      "onceki": 189.9,
      "sehir": "Ankara",
      "sube": "Ankara Pankobirlik",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umy3geeoqx7ow": {
@@ -28974,10 +29052,10 @@
      "onceki": 189.0,
      "sehir": "Ankara",
      "sube": "Izmir Caddesi Miniçankaya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "c": {
      "birim": "L",
@@ -28988,10 +29066,10 @@
      "onceki": 275.0,
      "sehir": "Ankara",
      "sube": "Ankara Emek 4 Cadde Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -29002,10 +29080,10 @@
      "onceki": 479.95,
      "sehir": "Ankara",
      "sube": "Karanfil Sk Kızılay Ankara M",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "t": {
      "birim": "L",
@@ -29016,10 +29094,10 @@
      "onceki": 299.0,
      "sehir": "Ankara",
      "sube": "Ankara Ulus Market",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "yumos": {
@@ -29032,10 +29110,10 @@
      "onceki": 219.0,
      "sehir": "Ankara",
      "sube": "Sakarya Caddesi Çankaya Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Yumo%C5%9F+Extra+Lilyum+2.52+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "c": {
      "birim": "yıkama",
@@ -29046,10 +29124,10 @@
      "onceki": 239.95,
      "sehir": "Ankara",
      "sube": "Ankara Çankaya Şılı Meydanı Mı",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Yumo%C5%9F+Extra+Lilyum+2.52+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "yıkama",
@@ -29060,10 +29138,10 @@
      "onceki": 474.95,
      "sehir": "Ankara",
      "sube": "Mjet Meşrutiyet Cd Ankara",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Yumo%C5%9F+Extra+Lilyum+2.52+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    }
   },
@@ -29078,10 +29156,10 @@
      "onceki": 125.0,
      "sehir": "Düzce",
      "sube": "Düzce Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Arko+Men+Cool+T%C4%B1ra%C5%9F+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -29092,10 +29170,10 @@
      "onceki": 219.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Arko+Men+Cool+T%C4%B1ra%C5%9F+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -29106,10 +29184,10 @@
      "onceki": 109.9,
      "sehir": "Düzce",
      "sube": "Düzce Merkez Darıcı",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Arko+Men+Cool+T%C4%B1ra%C5%9F+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "colhp": {
@@ -29122,10 +29200,10 @@
      "onceki": 219.95,
      "sehir": "Düzce",
      "sube": "Kültür Mahallesi Düzce Mmm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Colgate+Harry+Potter+6%2B+Ya%C5%9F+%C3%87ocuk+Di%C5%9F+F%C4%B1r%C3%A7as%C4%B1+1+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     }
    },
    "colpur": {
@@ -29141,10 +29219,10 @@
      "paket_fiyati": 162.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Colgate+Max+White+Purple+75+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:17"
+     "zaman": "31.12.2026 08:17"
     }
    },
    "dalin": {
@@ -29157,10 +29235,10 @@
      "onceki": 179.0,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Dalin+Bebek+%C5%9Eampuan%C4%B1+500+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "domes": {
@@ -29173,10 +29251,10 @@
      "onceki": 295.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Domestos+%C3%87am+Ferahl%C4%B1%C4%9F%C4%B1+%C3%87ama%C5%9F%C4%B1r+Suyu+3.24+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "finish": {
@@ -29192,10 +29270,10 @@
      "paket_fiyati": 513.95,
      "sehir": "Düzce",
      "sube": "Kültür Mahallesi Düzce Mmm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Finish+Quantum+H1a+Tablet+50+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     },
     "s": {
      "birim": "adet",
@@ -29209,10 +29287,10 @@
      "paket_fiyati": 519.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Finish+Quantum+H1a+Tablet+50+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     }
    },
    "fsivi": {
@@ -29225,10 +29303,10 @@
      "onceki": 99.0,
      "sehir": "Düzce",
      "sube": "Şerefiye Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -29239,10 +29317,10 @@
      "onceki": 99.0,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "c": {
      "birim": "L",
@@ -29253,10 +29331,10 @@
      "onceki": 74.95,
      "sehir": "Düzce",
      "sube": "Düzce Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "k": {
      "birim": "L",
@@ -29267,10 +29345,10 @@
      "onceki": 99.9,
      "sehir": "Düzce",
      "sube": "Tütüncüoğlu  Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Ahakmarexpress.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -29281,10 +29359,10 @@
      "onceki": 149.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "fus5": {
@@ -29297,10 +29375,10 @@
      "onceki": 1019.0,
      "sehir": "Düzce",
      "sube": "Düzce Metek Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Gillette+Fusion+Yedek+B%C4%B1%C3%A7ak+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "adet",
@@ -29311,10 +29389,10 @@
      "onceki": 1019.95,
      "sehir": "Düzce",
      "sube": "Körpeşler Mah Düzce Mm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Gillette+Fusion+Yedek+B%C4%B1%C3%A7ak+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "glon": {
@@ -29330,10 +29408,10 @@
      "paket_fiyati": 229.95,
      "sehir": "Düzce",
      "sube": "Kültür Mahallesi Düzce Mmm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "glur": {
@@ -29349,10 +29427,10 @@
      "paket_fiyati": 229.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "s": {
      "birim": "L",
@@ -29366,10 +29444,10 @@
      "paket_fiyati": 110.0,
      "sehir": "Düzce",
      "sube": "Düzce Mimar Sinan Cad",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "t": {
      "birim": "L",
@@ -29383,10 +29461,10 @@
      "paket_fiyati": 109.0,
      "sehir": "Düzce",
      "sube": "Düzce Merkez Körpeşler",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "jbyag": {
@@ -29402,10 +29480,10 @@
      "paket_fiyati": 149.95,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -29419,10 +29497,10 @@
      "paket_fiyati": 149.95,
      "sehir": "Düzce",
      "sube": "Kültür Mahallesi Düzce Mmm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -29436,10 +29514,10 @@
      "paket_fiyati": 159.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "kirl5": {
@@ -29452,10 +29530,10 @@
      "onceki": 449.0,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+K%C4%B1rlang%C4%B1%C3%A7+Ay%C3%A7i%C3%A7ek+Ya%C4%9F%C4%B1+Pet+5+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "k": {
      "birim": "L",
@@ -29466,10 +29544,10 @@
      "onceki": 515.0,
      "sehir": "Düzce",
      "sube": "Tütüncüoğlu  Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Ahakmarexpress.com.tr+K%C4%B1rlang%C4%B1%C3%A7+Ay%C3%A7i%C3%A7ek+Ya%C4%9F%C4%B1+Pet+5+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "mach3": {
@@ -29482,10 +29560,10 @@
      "onceki": 609.95,
      "sehir": "Düzce",
      "sube": "Düzce Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Gillette+Mach3+Start+T%C4%B1ra%C5%9F+B%C4%B1%C3%A7a%C4%9F%C4%B1+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "adet",
@@ -29496,10 +29574,10 @@
      "onceki": 609.95,
      "sehir": "Düzce",
      "sube": "Körpeşler Mah Düzce Mm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Gillette+Mach3+Start+T%C4%B1ra%C5%9F+B%C4%B1%C3%A7a%C4%9F%C4%B1+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "morkp": {
@@ -29512,10 +29590,10 @@
      "onceki": 189.0,
      "sehir": "Düzce",
      "sube": "Bulvar Merkez Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -29526,10 +29604,10 @@
      "onceki": 299.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "s": {
      "birim": "L",
@@ -29540,10 +29618,10 @@
      "onceki": 290.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "nutella": {
@@ -29556,10 +29634,10 @@
      "onceki": 183.5,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+400+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "kg",
@@ -29570,10 +29648,10 @@
      "onceki": 183.5,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+400+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "omo": {
@@ -29589,10 +29667,10 @@
      "paket_fiyati": 529.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Omo+Matik+Active+Fresh+Beyazlar+Toz+Deterjan+4.5+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "kg",
@@ -29606,10 +29684,10 @@
      "paket_fiyati": 499.0,
      "sehir": "Düzce",
      "sube": "Düzce Merkez Aydınpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Matik+Active+Fresh+Beyazlar+Toz+Deterjan+4.5+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxkuws28": {
@@ -29622,10 +29700,10 @@
      "onceki": 159.95,
      "sehir": "Düzce",
      "sube": "Kültür Mahallesi Düzce Mmm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxkv1c2z": {
@@ -29638,10 +29716,10 @@
      "onceki": 229.95,
      "sehir": "Düzce",
      "sube": "Kültür Mahallesi Düzce Mmm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "oz_mxkv3wmz": {
@@ -29654,10 +29732,10 @@
      "onceki": 229.95,
      "sehir": "Düzce",
      "sube": "Kültür Mahallesi Düzce Mmm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "oz_mxkwobxn": {
@@ -29670,10 +29748,10 @@
      "onceki": 159.95,
      "sehir": "Düzce",
      "sube": "Kültür Mahallesi Düzce Mmm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxlv1hiv": {
@@ -29686,10 +29764,10 @@
      "onceki": 314.95,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "kg",
@@ -29700,10 +29778,10 @@
      "onceki": 314.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "oz_mxm4ydco": {
@@ -29716,10 +29794,10 @@
      "onceki": 39.5,
      "sehir": "Düzce",
      "sube": "Şerefiye Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Nutella+Go+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+%26+Grissini+28+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:23"
+     "zaman": "31.12.2026 08:23"
     },
     "b": {
      "birim": "adet",
@@ -29730,10 +29808,10 @@
      "onceki": 29.5,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Nutella+Go+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+%26+Grissini+28+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:23"
+     "zaman": "31.12.2026 08:23"
     }
    },
    "oz_mxmfjf9p": {
@@ -29746,10 +29824,10 @@
      "onceki": 314.95,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "kg",
@@ -29760,10 +29838,10 @@
      "onceki": 314.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "oz_mxmfm9v8": {
@@ -29776,10 +29854,10 @@
      "onceki": 314.95,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "kg",
@@ -29790,10 +29868,10 @@
      "onceki": 314.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "perwol": {
@@ -29806,10 +29884,10 @@
      "onceki": 499.5,
      "sehir": "Düzce",
      "sube": "Kuyumcuzade Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Perwoll+Siyah+S%C4%B1v%C4%B1+Deterjan+2.97+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "yıkama",
@@ -29820,10 +29898,10 @@
      "onceki": 249.9,
      "sehir": "Düzce",
      "sube": "Düzce Merkez Aydınpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Perwoll+Siyah+S%C4%B1v%C4%B1+Deterjan+2.97+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "rexcl": {
@@ -29836,10 +29914,10 @@
      "onceki": 489.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Rexona+Clinical+Protection+Shower+Clean+45+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "umxnnfhd7wlyc": {
@@ -29852,10 +29930,10 @@
      "onceki": 140.0,
      "sehir": "Düzce",
      "sube": "Şerefiye Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -29866,10 +29944,10 @@
      "onceki": 140.0,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "c": {
      "birim": "L",
@@ -29880,10 +29958,10 @@
      "onceki": 141.0,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -29894,10 +29972,10 @@
      "onceki": 141.0,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -29908,10 +29986,10 @@
      "onceki": 120.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -29922,10 +30000,10 @@
      "onceki": 99.5,
      "sehir": "Düzce",
      "sube": "Düzce Merkez Aydınpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umxt05itfigeu": {
@@ -29938,10 +30016,10 @@
      "onceki": 220.0,
      "sehir": "Düzce",
      "sube": "Düzce Hamidiye",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Maden+Suyu+20x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt05jr7l2s2": {
@@ -29954,10 +30032,10 @@
      "onceki": 69.95,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "k": {
      "birim": "L",
@@ -29968,10 +30046,10 @@
      "onceki": 69.5,
      "sehir": "Düzce",
      "sube": "Tütüncüoğlu  Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Ahakmarexpress.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "L",
@@ -29982,10 +30060,10 @@
      "onceki": 69.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "s": {
      "birim": "L",
@@ -29996,10 +30074,10 @@
      "onceki": 66.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt06sqpxgge": {
@@ -30012,10 +30090,10 @@
      "onceki": 42.9,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Maden+Suyu+750+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:18"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "umxt191n32im0": {
@@ -30028,10 +30106,10 @@
      "onceki": 69.95,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "k": {
      "birim": "L",
@@ -30042,10 +30120,10 @@
      "onceki": 69.5,
      "sehir": "Düzce",
      "sube": "Tütüncüoğlu  Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Ahakmarexpress.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "L",
@@ -30056,10 +30134,10 @@
      "onceki": 69.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "s": {
      "birim": "L",
@@ -30070,10 +30148,10 @@
      "onceki": 66.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt19jywwmox": {
@@ -30086,10 +30164,10 @@
      "onceki": 99.9,
      "sehir": "Düzce",
      "sube": "Tütüncüoğlu  Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Ahakmarexpress.com.tr+Wellmax+Antifrizli+Cam+Suyu+3+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxt1ak8eyn7d": {
@@ -30102,10 +30180,10 @@
      "onceki": 229.0,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Aknaz+Az+Ya%C4%9Fl%C4%B1+Beyaz+Peynir+1+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutsz23pq89": {
@@ -30118,10 +30196,10 @@
      "onceki": 39.0,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Patito+Ac%C4%B1+Lime+Aromal%C4%B1+Patates+Cipsi+135+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutuk5m8tk1": {
@@ -30134,10 +30212,10 @@
      "onceki": 99.0,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Master+Potato+Orijinal+%26+Ek%C5%9Fi+Krema+Patates+Cipsi+220+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutyymsjcsv": {
@@ -30150,10 +30228,10 @@
      "onceki": 125.0,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "m": {
      "birim": "kg",
@@ -30164,10 +30242,10 @@
      "onceki": 69.9,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "t": {
      "birim": "kg",
@@ -30178,10 +30256,10 @@
      "onceki": 74.9,
      "sehir": "Düzce",
      "sube": "Düzce Merkez Aydınpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxw4o8x4wxq8": {
@@ -30194,10 +30272,10 @@
      "onceki": 140.0,
      "sehir": "Düzce",
      "sube": "Şerefiye Düzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -30208,10 +30286,10 @@
      "onceki": 140.0,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "c": {
      "birim": "L",
@@ -30222,10 +30300,10 @@
      "onceki": 141.0,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -30236,10 +30314,10 @@
      "onceki": 141.0,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -30250,10 +30328,10 @@
      "onceki": 120.0,
      "sehir": "Düzce",
      "sube": "Düzce Rasim Betir Paşa",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -30264,10 +30342,10 @@
      "onceki": 99.5,
      "sehir": "Düzce",
      "sube": "Düzce Merkez Aydınpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umy1ron9d90m4": {
@@ -30280,10 +30358,10 @@
      "onceki": 140.0,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Perwoll+H%C4%B1zl%C4%B1+Y%C4%B1kama+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+2+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -30294,10 +30372,10 @@
      "onceki": 169.95,
      "sehir": "Düzce",
      "sube": "Kültür Mahallesi Düzce Mmm",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Perwoll+H%C4%B1zl%C4%B1+Y%C4%B1kama+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+2+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "t": {
      "birim": "L",
@@ -30308,10 +30386,10 @@
      "onceki": 84.9,
      "sehir": "Düzce",
      "sube": "Düzce Merkez Aydınpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Perwoll+H%C4%B1zl%C4%B1+Y%C4%B1kama+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+2+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "umy3g9rs6xmd2": {
@@ -30324,24 +30402,25 @@
      "onceki": 149.95,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
+     "anormal": true,
      "birim": "adet",
-     "birim_fiyat": 4.32,
-     "fiyat": 159.95,
+     "birim_fiyat": 8.11,
+     "fiyat": 299.95,
      "kanal": "market",
      "kaynak": "marketfiyati",
      "onceki": 159.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "adet",
@@ -30352,10 +30431,10 @@
      "onceki": 189.9,
      "sehir": "Düzce",
      "sube": "Düzce Merkez Aydınpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umy3geeoqx7ow": {
@@ -30368,10 +30447,10 @@
      "onceki": 189.0,
      "sehir": "Düzce",
      "sube": "Parkdüzce",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "c": {
      "birim": "L",
@@ -30382,10 +30461,10 @@
      "onceki": 275.0,
      "sehir": "Düzce",
      "sube": "Düzce Süper",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -30396,10 +30475,10 @@
      "onceki": 479.95,
      "sehir": "Düzce",
      "sube": "Düzce M Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "t": {
      "birim": "L",
@@ -30410,10 +30489,10 @@
      "onceki": 299.0,
      "sehir": "Düzce",
      "sube": "Düzce Cedidiye Market",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "yumos": {
@@ -30426,10 +30505,10 @@
      "onceki": 239.95,
      "sehir": "Düzce",
      "sube": "Düzce Memursen Mını",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Acarrefoursa.com+Yumo%C5%9F+Extra+Lilyum+2.52+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    }
   },
@@ -30444,10 +30523,10 @@
      "onceki": 219.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Arko+Men+Cool+T%C4%B1ra%C5%9F+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -30458,10 +30537,10 @@
      "onceki": 109.9,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Arko+Men+Cool+T%C4%B1ra%C5%9F+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "colhp": {
@@ -30474,10 +30553,10 @@
      "onceki": 219.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Colgate+Harry+Potter+6%2B+Ya%C5%9F+%C3%87ocuk+Di%C5%9F+F%C4%B1r%C3%A7as%C4%B1+1+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     }
    },
    "colpur": {
@@ -30490,10 +30569,10 @@
      "onceki": 799.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Colgate+Max+White+Purple+75+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "dalin": {
@@ -30506,10 +30585,10 @@
      "onceki": 179.0,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Dalin+Bebek+%C5%9Eampuan%C4%B1+500+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "domes": {
@@ -30522,10 +30601,10 @@
      "onceki": 295.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Domestos+%C3%87am+Ferahl%C4%B1%C4%9F%C4%B1+%C3%87ama%C5%9F%C4%B1r+Suyu+3.24+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "finish": {
@@ -30541,10 +30620,10 @@
      "paket_fiyati": 499.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Finish+Quantum+H1a+Tablet+50+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     },
     "s": {
      "birim": "adet",
@@ -30558,10 +30637,10 @@
      "paket_fiyati": 519.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Finish+Quantum+H1a+Tablet+50+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     }
    },
    "fsivi": {
@@ -30574,10 +30653,10 @@
      "onceki": 99.0,
      "sehir": "Malatya",
      "sube": "Ilyas Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -30588,10 +30667,10 @@
      "onceki": 99.0,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -30602,29 +30681,26 @@
      "onceki": 149.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "fus5": {
     "m": {
      "birim": "adet",
-     "birim_fiyat": 309.98,
-     "farkli_boyut": true,
-     "fiyat": 1239.9,
+     "birim_fiyat": 249.99,
+     "fiyat": 999.95,
      "kanal": "market",
      "kaynak": "marketfiyati",
      "onceki": 1239.9,
-     "paket_boyut": "2 adet",
-     "paket_fiyati": 619.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Gillette+Fusion+Yedek+B%C4%B1%C3%A7ak+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "glon": {
@@ -30640,10 +30716,10 @@
      "paket_fiyati": 229.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "glur": {
@@ -30659,10 +30735,10 @@
      "paket_fiyati": 229.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "s": {
      "birim": "L",
@@ -30676,10 +30752,10 @@
      "paket_fiyati": 110.0,
      "sehir": "Malatya",
      "sube": "Malatya Ilyas Mah",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "t": {
      "birim": "L",
@@ -30693,10 +30769,10 @@
      "paket_fiyati": 109.0,
      "sehir": "Malatya",
      "sube": "Malatya Yeşilyurt",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "jbyag": {
@@ -30712,10 +30788,10 @@
      "paket_fiyati": 149.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -30729,10 +30805,10 @@
      "paket_fiyati": 159.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "kirl5": {
@@ -30745,10 +30821,10 @@
      "onceki": 449.0,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+K%C4%B1rlang%C4%B1%C3%A7+Ay%C3%A7i%C3%A7ek+Ya%C4%9F%C4%B1+Pet+5+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "mach3": {
@@ -30761,10 +30837,10 @@
      "onceki": 599.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Gillette+Mach3+Start+T%C4%B1ra%C5%9F+B%C4%B1%C3%A7a%C4%9F%C4%B1+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "maylo": {
@@ -30780,10 +30856,10 @@
      "paket_fiyati": 179.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Maylo+S%C3%BCper+Bambu+Katk%C4%B1l%C4%B1+Dev+Havlu+2+Rulo",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     }
    },
    "morkp": {
@@ -30796,10 +30872,10 @@
      "onceki": 189.0,
      "sehir": "Malatya",
      "sube": "Ilyas Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -30810,10 +30886,10 @@
      "onceki": 299.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "s": {
      "birim": "L",
@@ -30824,10 +30900,10 @@
      "onceki": 290.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "nutella": {
@@ -30840,10 +30916,10 @@
      "onceki": 183.5,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+400+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "omo": {
@@ -30859,10 +30935,10 @@
      "paket_fiyati": 529.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Omo+Matik+Active+Fresh+Beyazlar+Toz+Deterjan+4.5+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "kg",
@@ -30876,10 +30952,10 @@
      "paket_fiyati": 499.0,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar Yeni",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Matik+Active+Fresh+Beyazlar+Toz+Deterjan+4.5+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxkuws28": {
@@ -30892,10 +30968,10 @@
      "onceki": 159.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "adet",
@@ -30906,10 +30982,10 @@
      "onceki": 89.0,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar Yeni",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxkv1c2z": {
@@ -30922,10 +30998,10 @@
      "onceki": 229.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "oz_mxkv3wmz": {
@@ -30938,10 +31014,10 @@
      "onceki": 229.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "oz_mxkwobxn": {
@@ -30954,10 +31030,10 @@
      "onceki": 159.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "adet",
@@ -30968,10 +31044,10 @@
      "onceki": 89.0,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar Yeni",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxlv1hiv": {
@@ -30984,10 +31060,10 @@
      "onceki": 314.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "oz_mxm4ydco": {
@@ -31000,10 +31076,10 @@
      "onceki": 39.5,
      "sehir": "Malatya",
      "sube": "Bentbaşı Yeşilyurt Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Nutella+Go+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+%26+Grissini+28+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:23"
+     "zaman": "31.12.2026 08:23"
     },
     "b": {
      "birim": "adet",
@@ -31014,10 +31090,10 @@
      "onceki": 29.5,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Nutella+Go+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+%26+Grissini+28+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:23"
+     "zaman": "31.12.2026 08:23"
     },
     "s": {
      "birim": "adet",
@@ -31028,10 +31104,10 @@
      "onceki": 16.95,
      "sehir": "Malatya",
      "sube": "Malatya Ilyas Mah",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Nutella+Go+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+%26+Grissini+28+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:23"
+     "zaman": "31.12.2026 08:23"
     }
    },
    "oz_mxmfjf9p": {
@@ -31044,10 +31120,10 @@
      "onceki": 314.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "oz_mxmfm9v8": {
@@ -31060,10 +31136,10 @@
      "onceki": 314.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "perwol": {
@@ -31076,10 +31152,10 @@
      "onceki": 499.5,
      "sehir": "Malatya",
      "sube": "Bentbaşı Yeşilyurt Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Perwoll+Siyah+S%C4%B1v%C4%B1+Deterjan+2.97+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "yıkama",
@@ -31090,10 +31166,10 @@
      "onceki": 249.9,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar Yeni",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Perwoll+Siyah+S%C4%B1v%C4%B1+Deterjan+2.97+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "rexcl": {
@@ -31106,10 +31182,10 @@
      "onceki": 489.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Rexona+Clinical+Protection+Shower+Clean+45+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "umxnnfhd7wlyc": {
@@ -31122,10 +31198,10 @@
      "onceki": 140.0,
      "sehir": "Malatya",
      "sube": "Bentbaşı Yeşilyurt Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -31136,10 +31212,10 @@
      "onceki": 140.0,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -31150,10 +31226,10 @@
      "onceki": 141.0,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -31164,10 +31240,10 @@
      "onceki": 120.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -31178,10 +31254,10 @@
      "onceki": 99.5,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umxt05itfigeu": {
@@ -31194,10 +31270,10 @@
      "onceki": 220.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Maden+Suyu+20x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt05jr7l2s2": {
@@ -31210,10 +31286,10 @@
      "onceki": 69.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "s": {
      "birim": "L",
@@ -31224,10 +31300,10 @@
      "onceki": 66.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt06sqpxgge": {
@@ -31240,10 +31316,10 @@
      "onceki": 42.9,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Maden+Suyu+750+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:18"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "umxt191n32im0": {
@@ -31256,10 +31332,10 @@
      "onceki": 69.95,
      "sehir": "Malatya",
      "sube": "5m Malatya Park",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "s": {
      "birim": "L",
@@ -31270,10 +31346,10 @@
      "onceki": 66.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt1ak8eyn7d": {
@@ -31286,10 +31362,10 @@
      "onceki": 229.0,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Aknaz+Az+Ya%C4%9Fl%C4%B1+Beyaz+Peynir+1+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutsz23pq89": {
@@ -31302,10 +31378,10 @@
      "onceki": 39.0,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Patito+Ac%C4%B1+Lime+Aromal%C4%B1+Patates+Cipsi+135+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutuk5m8tk1": {
@@ -31318,10 +31394,10 @@
      "onceki": 99.0,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Master+Potato+Orijinal+%26+Ek%C5%9Fi+Krema+Patates+Cipsi+220+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutyymsjcsv": {
@@ -31334,10 +31410,10 @@
      "onceki": 69.9,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "t": {
      "birim": "kg",
@@ -31348,10 +31424,10 @@
      "onceki": 74.9,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxw4o8x4wxq8": {
@@ -31364,10 +31440,10 @@
      "onceki": 140.0,
      "sehir": "Malatya",
      "sube": "Bentbaşı Yeşilyurt Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -31378,10 +31454,10 @@
      "onceki": 140.0,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -31392,10 +31468,10 @@
      "onceki": 141.0,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -31406,10 +31482,10 @@
      "onceki": 120.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -31420,10 +31496,10 @@
      "onceki": 99.5,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umy1ron9d90m4": {
@@ -31436,26 +31512,27 @@
      "onceki": 169.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Perwoll+H%C4%B1zl%C4%B1+Y%C4%B1kama+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+2+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "umy3g9rs6xmd2": {
     "m": {
+     "anormal": true,
      "birim": "adet",
-     "birim_fiyat": 4.32,
-     "fiyat": 159.95,
+     "birim_fiyat": 8.11,
+     "fiyat": 299.95,
      "kanal": "market",
      "kaynak": "marketfiyati",
      "onceki": 159.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "adet",
@@ -31466,10 +31543,10 @@
      "onceki": 189.9,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar Yeni",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umy3geeoqx7ow": {
@@ -31482,10 +31559,10 @@
      "onceki": 189.0,
      "sehir": "Malatya",
      "sube": "Çavuşoğlu  Yeşilyurt  Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -31496,10 +31573,10 @@
      "onceki": 479.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "t": {
      "birim": "L",
@@ -31510,10 +31587,10 @@
      "onceki": 299.0,
      "sehir": "Malatya",
      "sube": "Malatya Cirikpınar Yeni",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "yumos": {
@@ -31526,10 +31603,10 @@
      "onceki": 219.95,
      "sehir": "Malatya",
      "sube": "Mjet Turgut Temelli Cd Malatya",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Yumo%C5%9F+Extra+Lilyum+2.52+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "yıkama",
@@ -31540,10 +31617,10 @@
      "onceki": 299.0,
      "sehir": "Malatya",
      "sube": "Malatya Sarıcoğlu",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Yumo%C5%9F+Extra+Lilyum+2.52+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    }
   },
@@ -31558,10 +31635,10 @@
      "onceki": 219.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Arko+Men+Cool+T%C4%B1ra%C5%9F+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -31572,10 +31649,10 @@
      "onceki": 109.9,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Buruciye",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Arko+Men+Cool+T%C4%B1ra%C5%9F+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "colhp": {
@@ -31588,10 +31665,10 @@
      "onceki": 219.95,
      "sehir": "Sivas",
      "sube": "Sivas Mmm Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Colgate+Harry+Potter+6%2B+Ya%C5%9F+%C3%87ocuk+Di%C5%9F+F%C4%B1r%C3%A7as%C4%B1+1+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     }
    },
    "colpur": {
@@ -31604,10 +31681,10 @@
      "onceki": 799.95,
      "sehir": "Sivas",
      "sube": "Sivas Mmm Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Colgate+Max+White+Purple+75+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "dalin": {
@@ -31620,10 +31697,10 @@
      "onceki": 179.0,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Dalin+Bebek+%C5%9Eampuan%C4%B1+500+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "domes": {
@@ -31636,10 +31713,10 @@
      "onceki": 295.0,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Domestos+%C3%87am+Ferahl%C4%B1%C4%9F%C4%B1+%C3%87ama%C5%9F%C4%B1r+Suyu+3.24+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "finish": {
@@ -31655,10 +31732,10 @@
      "paket_fiyati": 499.95,
      "sehir": "Sivas",
      "sube": "Sivas Mmm Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Finish+Quantum+H1a+Tablet+50+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     },
     "s": {
      "birim": "adet",
@@ -31672,10 +31749,10 @@
      "paket_fiyati": 519.0,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Finish+Quantum+H1a+Tablet+50+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     }
    },
    "fsivi": {
@@ -31688,10 +31765,10 @@
      "onceki": 99.0,
      "sehir": "Sivas",
      "sube": "Hikmet Işık Merkez Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -31702,10 +31779,10 @@
      "onceki": 99.0,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -31716,10 +31793,10 @@
      "onceki": 149.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Fairy+S%C4%B1v%C4%B1+Bula%C5%9F%C4%B1k+Deterjan%C4%B1+Limon+650+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "fus5": {
@@ -31732,10 +31809,10 @@
      "onceki": 999.95,
      "sehir": "Sivas",
      "sube": "Sivas Mmm Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Gillette+Fusion+Yedek+B%C4%B1%C3%A7ak+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "glon": {
@@ -31751,10 +31828,10 @@
      "paket_fiyati": 109.0,
      "sehir": "Sivas",
      "sube": "Sivas Mevlana",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:18"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "glur": {
@@ -31770,10 +31847,10 @@
      "paket_fiyati": 229.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "s": {
      "birim": "L",
@@ -31787,10 +31864,10 @@
      "paket_fiyati": 110.0,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Ultimate+Repair+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "jbyag": {
@@ -31806,10 +31883,10 @@
      "paket_fiyati": 149.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -31823,10 +31900,10 @@
      "paket_fiyati": 159.0,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Johnson%27s+Bebek+Ya%C4%9F%C4%B1+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "kirl5": {
@@ -31839,10 +31916,10 @@
      "onceki": 449.0,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+K%C4%B1rlang%C4%B1%C3%A7+Ay%C3%A7i%C3%A7ek+Ya%C4%9F%C4%B1+Pet+5+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "mach3": {
@@ -31855,10 +31932,10 @@
      "onceki": 659.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Gillette+Mach3+Start+T%C4%B1ra%C5%9F+B%C4%B1%C3%A7a%C4%9F%C4%B1+4+Adet",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "maylo": {
@@ -31874,10 +31951,10 @@
      "paket_fiyati": 179.95,
      "sehir": "Sivas",
      "sube": "Sivas Park Mm Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Maylo+S%C3%BCper+Bambu+Katk%C4%B1l%C4%B1+Dev+Havlu+2+Rulo",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:20"
+     "zaman": "31.12.2026 08:20"
     }
    },
    "morkp": {
@@ -31890,10 +31967,10 @@
      "onceki": 189.0,
      "sehir": "Sivas",
      "sube": "Hikmet Işık Merkez Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -31904,10 +31981,10 @@
      "onceki": 299.95,
      "sehir": "Sivas",
      "sube": "Sivas Park Mm Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "s": {
      "birim": "L",
@@ -31918,10 +31995,10 @@
      "onceki": 290.0,
      "sehir": "Sivas",
      "sube": "Sivas Nahcivan",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Morfose+Milk+Therapy+Sa%C3%A7+K%C3%B6p%C3%BC%C4%9F%C3%BC+200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "nutella": {
@@ -31934,10 +32011,10 @@
      "onceki": 183.5,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+400+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "omo": {
@@ -31953,10 +32030,10 @@
      "paket_fiyati": 529.0,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Omo+Matik+Active+Fresh+Beyazlar+Toz+Deterjan+4.5+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "kg",
@@ -31970,10 +32047,10 @@
      "paket_fiyati": 499.0,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Kazancılar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Matik+Active+Fresh+Beyazlar+Toz+Deterjan+4.5+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxkuws28": {
@@ -31986,10 +32063,10 @@
      "onceki": 159.95,
      "sehir": "Sivas",
      "sube": "Sivas Mmm Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "adet",
@@ -32000,10 +32077,10 @@
      "onceki": 89.0,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Kazancılar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxkv1c2z": {
@@ -32016,26 +32093,25 @@
      "onceki": 109.0,
      "sehir": "Sivas",
      "sube": "Sivas Mevlana",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:18"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "oz_mxkv3wmz": {
-    "m": {
+    "s": {
      "birim": "L",
-     "birim_fiyat": 574.87,
-     "fiyat": 229.95,
+     "birim_fiyat": 272.5,
+     "fiyat": 109.0,
      "kanal": "market",
      "kaynak": "marketfiyati",
-     "onceki": 229.95,
      "sehir": "Sivas",
-     "sube": "Sivas Mmm Migros",
-     "toplandi": "2026-12-31T06:33",
-     "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
+     "sube": "Sivas Mevlana",
+     "toplandi": "2026-12-31T18:30",
+     "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Schwarzkopf+Gliss+Oil+Nutritive+%C5%9Eampuan+400+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "oz_mxkwobxn": {
@@ -32048,10 +32124,10 @@
      "onceki": 159.95,
      "sehir": "Sivas",
      "sube": "Sivas Mmm Migros",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "adet",
@@ -32062,10 +32138,10 @@
      "onceki": 89.0,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Kazancılar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Cire+Aseptine+Vazelin+G%C3%BCl+150+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:25"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "oz_mxlv1hiv": {
@@ -32078,10 +32154,10 @@
      "onceki": 314.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "oz_mxm4ydco": {
@@ -32094,10 +32170,10 @@
      "onceki": 39.5,
      "sehir": "Sivas",
      "sube": "Hikmet Işık Merkez Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Nutella+Go+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+%26+Grissini+28+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:23"
+     "zaman": "31.12.2026 08:23"
     },
     "b": {
      "birim": "adet",
@@ -32108,10 +32184,10 @@
      "onceki": 29.5,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Nutella+Go+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+%26+Grissini+28+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:23"
+     "zaman": "31.12.2026 08:23"
     }
    },
    "oz_mxmfjf9p": {
@@ -32124,10 +32200,10 @@
      "onceki": 314.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "oz_mxmfm9v8": {
@@ -32140,10 +32216,10 @@
      "onceki": 314.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Nutella+Kakaolu+F%C4%B1nd%C4%B1k+Kremas%C4%B1+750+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "perwol": {
@@ -32156,10 +32232,10 @@
      "onceki": 499.5,
      "sehir": "Sivas",
      "sube": "Hikmet Işık Merkez Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Perwoll+Siyah+S%C4%B1v%C4%B1+Deterjan+2.97+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:25"
     },
     "t": {
      "birim": "yıkama",
@@ -32170,10 +32246,10 @@
      "onceki": 249.9,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Kümbet",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Perwoll+Siyah+S%C4%B1v%C4%B1+Deterjan+2.97+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:25"
     }
    },
    "rexcl": {
@@ -32186,10 +32262,10 @@
      "onceki": 489.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Rexona+Clinical+Protection+Shower+Clean+45+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "umxnnfhd7wlyc": {
@@ -32202,10 +32278,10 @@
      "onceki": 140.0,
      "sehir": "Sivas",
      "sube": "Hikmet Işık Merkez Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -32216,10 +32292,10 @@
      "onceki": 140.0,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -32230,10 +32306,10 @@
      "onceki": 141.0,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -32244,10 +32320,10 @@
      "onceki": 120.0,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -32258,10 +32334,10 @@
      "onceki": 99.5,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Kazancılar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umxt05jr7l2s2": {
@@ -32274,10 +32350,10 @@
      "onceki": 69.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "s": {
      "birim": "L",
@@ -32288,10 +32364,10 @@
      "onceki": 66.0,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt06sqpxgge": {
@@ -32304,10 +32380,10 @@
      "onceki": 42.9,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Maden+Suyu+750+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:18"
+     "zaman": "31.12.2026 08:18"
     }
    },
    "umxt191n32im0": {
@@ -32320,10 +32396,10 @@
      "onceki": 69.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     },
     "s": {
      "birim": "L",
@@ -32334,10 +32410,10 @@
      "onceki": 66.0,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Beypazar%C4%B1+Do%C4%9Fal+Maden+Suyu+6x200+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxt1ak8eyn7d": {
@@ -32350,10 +32426,10 @@
      "onceki": 229.0,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Aknaz+Az+Ya%C4%9Fl%C4%B1+Beyaz+Peynir+1+Kg",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutsz23pq89": {
@@ -32366,10 +32442,10 @@
      "onceki": 39.0,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Patito+Ac%C4%B1+Lime+Aromal%C4%B1+Patates+Cipsi+135+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutuk5m8tk1": {
@@ -32382,10 +32458,10 @@
      "onceki": 99.0,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Master+Potato+Orijinal+%26+Ek%C5%9Fi+Krema+Patates+Cipsi+220+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:24"
+     "zaman": "31.12.2026 08:24"
     }
    },
    "umxutyymsjcsv": {
@@ -32398,10 +32474,10 @@
      "onceki": 69.9,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     },
     "t": {
      "birim": "kg",
@@ -32412,10 +32488,10 @@
      "onceki": 74.9,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Kazancılar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Master+Potato+Original+Patates+Cipsi+160+Gr",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:27"
     }
    },
    "umxw4o8x4wxq8": {
@@ -32428,10 +32504,10 @@
      "onceki": 140.0,
      "sehir": "Sivas",
      "sube": "Hikmet Işık Merkez Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "b": {
      "birim": "L",
@@ -32442,10 +32518,10 @@
      "onceki": 140.0,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "m": {
      "birim": "L",
@@ -32456,10 +32532,10 @@
      "onceki": 141.0,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "s": {
      "birim": "L",
@@ -32470,10 +32546,10 @@
      "onceki": 120.0,
      "sehir": "Sivas",
      "sube": "Sivas Atabey",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Asokmarket.com.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "L",
@@ -32484,10 +32560,10 @@
      "onceki": 99.5,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Kazancılar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Red+Bull+Enerji+%C4%B0%C3%A7ece%C4%9Fi+473+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:26"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umy1ron9d90m4": {
@@ -32500,26 +32576,27 @@
      "onceki": 169.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Perwoll+H%C4%B1zl%C4%B1+Y%C4%B1kama+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+2+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "umy3g9rs6xmd2": {
     "m": {
+     "anormal": true,
      "birim": "adet",
-     "birim_fiyat": 4.32,
-     "fiyat": 159.95,
+     "birim_fiyat": 8.11,
+     "fiyat": 299.95,
      "kanal": "market",
      "kaynak": "marketfiyati",
      "onceki": 159.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     },
     "t": {
      "birim": "adet",
@@ -32530,10 +32607,10 @@
      "onceki": 189.9,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Kazancılar",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Express+Fresh+Ultra+Beyaz+S%C4%B1v%C4%B1+%C3%87ama%C5%9F%C4%B1r+Deterjan%C4%B1+840+Ml",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:26"
     }
    },
    "umy3geeoqx7ow": {
@@ -32546,10 +32623,10 @@
      "onceki": 189.0,
      "sehir": "Sivas",
      "sube": "Kepeneksivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Abim.com.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "m": {
      "birim": "L",
@@ -32560,10 +32637,10 @@
      "onceki": 479.95,
      "sehir": "Sivas",
      "sube": "Mjet Istasyon Cad Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Amigros.com.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     },
     "t": {
      "birim": "L",
@@ -32574,10 +32651,10 @@
      "onceki": 299.0,
      "sehir": "Sivas",
      "sube": "Sivas Merkez Dört Eylül",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Atarimkredi.org.tr+Omo+Express+Fresh+Beyazlar+%C4%B0%C3%A7in+S%C4%B1v%C4%B1+Deterjan+1.48+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:28"
+     "zaman": "31.12.2026 08:28"
     }
    },
    "yumos": {
@@ -32590,10 +32667,10 @@
      "onceki": 219.0,
      "sehir": "Sivas",
      "sube": "Paşabey Merkez Sivas",
-     "toplandi": "2026-12-31T06:33",
+     "toplandi": "2026-12-31T18:30",
      "url": "https://www.google.com/search?q=site%3Aa101.com.tr+Yumo%C5%9F+Extra+Lilyum+2.52+Lt",
      "url_tur": "arama",
-     "zaman": "30.12.2026 08:27"
+     "zaman": "31.12.2026 08:27"
     }
    }
   }
@@ -35607,7 +35684,7 @@
    }
   }
  },
- "toplama_sn": 955,
+ "toplama_sn": 1975,
  "yaklasan": [
   {
    "baslangic": "2027-01-05",
@@ -35625,7 +35702,7 @@
    "paket_fiyati": 79.0,
    "pdf": "https://www.okatalog.com/images/katalog/115616/indirim-katalog_cf4f2e66-e9ec-4454-8a8b-6859d2d14e3b.pdf",
    "sehir": "Düzce",
-   "toplandi": "2026-12-31T15:29",
+   "toplandi": "2026-12-31T18:30",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "domes"
