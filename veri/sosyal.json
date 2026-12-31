@@ -1161,6 +1161,22 @@
   "tarih": "2026-12-30",
   "urunler": []
  },
+ "17949018804409687": {
+  "bas": "2026-12-30",
+  "baslik": "Hacimli kirpikler, etkileyici bakışlar!👁️🖤​",
+  "bit": "2027-01-06",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "17949018804409687",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhlAb_3ittD/",
+  "tarih": "2026-12-30",
+  "urunler": []
+ },
  "17950401003083543": {
   "bas": "2026-12-25",
   "baslik": "YIL SONU FIRSATLARI HALKMAR’DA! 🛒",
@@ -1228,6 +1244,22 @@
    }
   ]
  },
+ "17954218362368704": {
+  "bas": "2026-12-30",
+  "baslik": "Yemeklerinize lezzet, alışverişinize avantaj katın! 💚",
+  "bit": "2027-01-06",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "17954218362368704",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/Dhkn2eYz4PU/",
+  "tarih": "2026-12-30",
+  "urunler": []
+ },
  "17955221205361853": {
   "bas": "2026-12-27",
   "baslik": "Yeni yıl sohbetlerine zencefil ve tarçın kokusu eşlik etsin! 🤗",
@@ -1242,6 +1274,45 @@
   "sayfa": "https://www.instagram.com/p/Dhc7vOOqy8P/",
   "tarih": "2026-12-27",
   "urunler": []
+ },
+ "17955247881062849": {
+  "bas": "2026-12-30",
+  "baslik": "Lipton’dan trend lezzetler! 💚",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "17955247881062849",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhkdFEVShek/",
+  "tarih": "2026-12-30",
+  "urunler": [
+   {
+    "cesit": "Classic",
+    "eski_fiyat": 39.9,
+    "fiyat": 29.9,
+    "kategori": "İçecek",
+    "kosul": "",
+    "marka": "Lipton",
+    "miktar": "14 g",
+    "sayfa": null,
+    "urun": "Chai Tea Latte"
+   },
+   {
+    "cesit": "Vanilya Aromalı / Classic",
+    "eski_fiyat": 39.9,
+    "fiyat": 29.9,
+    "kategori": "İçecek",
+    "kosul": "",
+    "marka": "Lipton",
+    "miktar": "12 g",
+    "sayfa": null,
+    "urun": "Matcha Vanilya Aromalı / Classic"
+   }
+  ]
  },
  "17956050258056131": {
   "baslik": "Kore güzelliğini, güzellik danışmanımız Merve’nin önerileriyle keşfet! 💚",
@@ -5078,6 +5149,22 @@
    }
   ]
  },
+ "18072735749716884": {
+  "bas": "2026-12-17",
+  "baslik": "İthal peynirlerde 1 alana 1 bedava fırsatı 17 Aralık - 4 Ocak tarihleri arasında CarrefourSA’lar ve ",
+  "bit": "2027-01-04",
+  "bitis_tahmini": false,
+  "hesap": "carrefoursa",
+  "id": "18072735749716884",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhknM5IlOn8/",
+  "tarih": "2026-12-30",
+  "urunler": []
+ },
  "18076675550786796": {
   "baslik": "Ceviz kabukları bu kez yeni yıl ağacını süslemek için sahnede! 🎄​",
   "hesap": "carrefoursa",
@@ -5445,6 +5532,22 @@
   "tarih": "2026-12-23",
   "urunler": []
  },
+ "18092089538705414": {
+  "bas": "2026-12-30",
+  "baslik": "Yeni yılda sepet sepet mutluluk Rossmann’da! 🎄🎁",
+  "bit": "2027-01-06",
+  "bitis_tahmini": true,
+  "hesap": "rossmannturkiye",
+  "id": "18092089538705414",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhkESVUjJKa/",
+  "tarih": "2026-12-30",
+  "urunler": []
+ },
  "18093491477302640": {
   "bas": "2026-12-22",
   "baslik": "Migros’a bu hafta neler gelmiş neler! 🚀",
@@ -5591,6 +5694,44 @@
    }
   ]
  },
+ "18101837612254487": {
+  "bas": "2026-12-31",
+  "baslik": "Aldın Aldın! | Aldın Aldın ürünleri 31 Aralık’tan itibaren A101’lerde ve A101 Ekstra’da!",
+  "bit": "2027-01-06",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "18101837612254487",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 2,
+  "sayfa": "https://www.instagram.com/p/DhkNeEVBOaE/",
+  "tarih": "2026-12-30",
+  "urunler": [
+   {
+    "adet": 6,
+    "eski_fiyat": null,
+    "fiyat": 64.5,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Plastik Slim Askı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 499.0,
+    "kategori": "Giyim",
+    "kosul": "300 TL ve üzeri alışverişinizde peşin fiyatına 6 taksit",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Kadın Düğmeli Pijama Takımı"
+   }
+  ]
+ },
  "18102728093680606": {
   "baslik": "Antrenmanını bölmeden besin değerlerini karşılaştırmak mı? 🏋️‍♀️💪 Sepetindeki ürünlerin protein oran",
   "hesap": "migros_tr",
@@ -5637,6 +5778,22 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/Dhfk6L-JRXl/",
   "tarih": "2026-12-28",
+  "urunler": []
+ },
+ "18104582261103818": {
+  "bas": "2026-12-29",
+  "baslik": "Bir paketinde 13,5 g protein içeren Harras'ın yeni quarkıyla rengarenk bi kase hazırladık💜💛🫠",
+  "bit": "2027-01-05",
+  "bitis_tahmini": true,
+  "hesap": "filemarketleri",
+  "id": "18104582261103818",
+  "kod": "f",
+  "magaza": "File",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhiG7EhhctY/",
+  "tarih": "2026-12-29",
   "urunler": []
  },
  "18104677853403416": {
@@ -9225,6 +9382,22 @@
   "tarih": "2026-12-28",
   "urunler": []
  },
+ "18126681695065827": {
+  "bas": "2026-12-30",
+  "baslik": "Hediye kutusundan K-Beauty’nin en güçlü bakım favorileri çıktı! 🎁",
+  "bit": "2027-01-06",
+  "bitis_tahmini": true,
+  "hesap": "watsonsturkiye",
+  "id": "18126681695065827",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhknraHgTuO/",
+  "tarih": "2026-12-30",
+  "urunler": []
+ },
  "18126804233471120": {
   "bas": "2026-12-26",
   "baslik": "Güzellik dolu advent calendar çeşitlerinden hangisi çıktı? ✨​",
@@ -9238,6 +9411,22 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhakhkhGcAn/",
   "tarih": "2026-12-26",
+  "urunler": []
+ },
+ "18127242683075920": {
+  "bas": "2026-12-22",
+  "baslik": "Yılbaşı sofralarının tadı; damakta iz bırakan lezzetler ve gece boyunca eksilmeyen kahkahalarla bir ",
+  "bit": "2027-01-11",
+  "bitis_tahmini": false,
+  "hesap": "migros_tr",
+  "id": "18127242683075920",
+  "kod": "m",
+  "magaza": "Migros",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhkjLFwKoVZ/",
+  "tarih": "2026-12-30",
   "urunler": []
  },
  "18127975577048521": {
@@ -10353,6 +10542,22 @@
    }
   ]
  },
+ "18142764469643256": {
+  "bas": "2026-12-16",
+  "baslik": "🏨İşletmeniz için çok çeşit, uygun fiyat burada.",
+  "bit": "2026-12-29",
+  "bitis_tahmini": false,
+  "hesap": "bizimtoptan",
+  "id": "18142764469643256",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhkmoNZsLwX/",
+  "tarih": "2026-12-30",
+  "urunler": []
+ },
  "18142784953650387": {
   "bas": "2026-12-07",
   "baslik": "Wildfare Kuruyemiş Ürünlerinde Efsane Fiyatlarla Güzeliz! 💁‍♀️🥜🛍️ ​",
@@ -11058,6 +11263,55 @@
     "miktar": "750 ml",
     "sayfa": null,
     "urun": "Çamaşır Suyu Ultra"
+   }
+  ]
+ },
+ "18152087725604817": {
+  "bas": "2026-01-01",
+  "baslik": "1 Ocak'tan itibaren mağazalarımızda.",
+  "bit": "2027-01-06",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18152087725604817",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/Dhj3SD5DuOx/",
+  "tarih": "2026-12-30",
+  "urunler": [
+   {
+    "aciklama": "6'lı set",
+    "adet": 6,
+    "eski_fiyat": null,
+    "fiyat": 219.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "LAV",
+    "miktar": "~160 cc",
+    "sayfa": null,
+    "urun": "Helen Çay Bardağı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 199.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "LAV",
+    "miktar": "~1900 cc",
+    "sayfa": null,
+    "urun": "Kilitli Cam Saklama Kabı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 149.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "LAV",
+    "miktar": "~1200 cc",
+    "sayfa": null,
+    "urun": "Kilitli Cam Saklama Kabı"
    }
   ]
  },
@@ -12647,6 +12901,208 @@
     "miktar": "",
     "sayfa": null,
     "urun": "Portatif 4 Kapaklı Dolap"
+   }
+  ]
+ },
+ "18184638361382754": {
+  "bas": "2026-12-29",
+  "baslik": "Browni çeşitlerinden çikolataya, bisküviden krakere sevilen Eti ürünleri avantajlı fiyatlarıyla Hakm",
+  "bit": "2027-01-11",
+  "bitis_tahmini": false,
+  "hesap": "hakmarexpress",
+  "id": "18184638361382754",
+  "kod": "k",
+  "magaza": "Hakmar Express",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhkVXl9ASL8/",
+  "tarih": "2026-12-30",
+  "urunler": [
+   {
+    "adet": 10,
+    "cesit": "Çikolatalı",
+    "eski_fiyat": 94.5,
+    "fiyat": 75.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "160 g",
+    "sayfa": null,
+    "urun": "Kek Çikolatalı Browni Intense"
+   },
+   {
+    "cesit": "Çikolatalı",
+    "eski_fiyat": 132.5,
+    "fiyat": 99.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "285 g",
+    "sayfa": null,
+    "urun": "Kek Çikolatalı Browni Selection"
+   },
+   {
+    "adet": 9,
+    "cesit": "Çikolatalı",
+    "eski_fiyat": 74.5,
+    "fiyat": 59.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "180 g",
+    "sayfa": null,
+    "urun": "Kek Çikolatalı Browni Gold"
+   },
+   {
+    "eski_fiyat": 17.5,
+    "fiyat": 13.5,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "45 g",
+    "sayfa": null,
+    "urun": "Kek Browni Gold"
+   },
+   {
+    "eski_fiyat": 24.5,
+    "fiyat": 19.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "48-50 g",
+    "sayfa": null,
+    "urun": "Kek Çikolatalı Browni Intense"
+   },
+   {
+    "cesit": "Çikolatalı Fındıklı",
+    "eski_fiyat": 17.5,
+    "fiyat": 13.5,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "40 g",
+    "sayfa": null,
+    "urun": "Kek Çikolatalı Fındıklı Browni"
+   },
+   {
+    "cesit": "Çikolatalı",
+    "eski_fiyat": 29.5,
+    "fiyat": 22.5,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "50 g",
+    "sayfa": null,
+    "urun": "Çikolatalı Gofret Karam Gurme"
+   },
+   {
+    "cesit": "Yer Fıstıklı",
+    "eski_fiyat": 24.5,
+    "fiyat": 19.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "45 g",
+    "sayfa": null,
+    "urun": "Bar Yer Fıstıklı Canga"
+   },
+   {
+    "cesit": "Cookie Karamel",
+    "eski_fiyat": 25.0,
+    "fiyat": 19.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "45 g",
+    "sayfa": null,
+    "urun": "Bar Cookie Karamel Canga"
+   },
+   {
+    "cesit": "Yer Fıstıklı Karamelli",
+    "eski_fiyat": 22.0,
+    "fiyat": 17.5,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "50 g",
+    "sayfa": null,
+    "urun": "Bar Yer Fıstıklı Karamelli Maximus"
+   },
+   {
+    "cesit": "Çikolatalı",
+    "eski_fiyat": 34.0,
+    "fiyat": 27.5,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "80 g",
+    "sayfa": null,
+    "urun": "Bisküvi Çikolatalı Benimo"
+   },
+   {
+    "eski_fiyat": 29.75,
+    "fiyat": 22.5,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "100 g",
+    "sayfa": null,
+    "urun": "Bisküvi Tutku"
+   },
+   {
+    "cesit": "Sütlü Çikolatalı",
+    "eski_fiyat": 39.5,
+    "fiyat": 31.5,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "114 g",
+    "sayfa": null,
+    "urun": "Bisküvi Sütlü Çikolatalı Burçak"
+   },
+   {
+    "adet": 6,
+    "cesit": "Frambuaz",
+    "eski_fiyat": 49.5,
+    "fiyat": 39.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "114 g",
+    "sayfa": null,
+    "urun": "Turta Frambuaz Tartini"
+   },
+   {
+    "cesit": "Bitter %70 Kakao",
+    "eski_fiyat": 66.5,
+    "fiyat": 49.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "60 g",
+    "sayfa": null,
+    "urun": "Çikolata Kare Bitter %70 Kakao Karam"
+   },
+   {
+    "eski_fiyat": 20.5,
+    "fiyat": 15.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "45 g",
+    "sayfa": null,
+    "urun": "Bisküvi Turta Tart Tutku"
+   },
+   {
+    "eski_fiyat": 24.5,
+    "fiyat": 19.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Eti",
+    "miktar": "50 g",
+    "sayfa": null,
+    "urun": "Kraker Çubuk Crax"
    }
   ]
  },
