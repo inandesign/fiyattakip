@@ -21276,13 +21276,14 @@
    "bit": "2027-01-10",
    "kod": "k",
    "magaza": "Hakmar",
-   "okundu": "2026-12-29T07:46",
+   "okundu": "2026-12-31T09:40",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/hakmar-25-aralik-2026-aktuel-katalogu-indirim-brosuru-68214",
    "urunler": [
     {
      "fiyat": 149.9,
      "marka": "Bahçıvan",
+     "miktar": "",
      "sayfa": 1,
      "url": "https://www.akakce.com/peynir/en-ucuz-bahcivan-cecil-i-180-gr-fiyati,1795590357.html",
      "urun": "Çeçil/Örgü/Dil Peyniri Çeşitleri 180/200 gr"
