@@ -992,19 +992,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhLS3NTT2LN/",
   "tarih": "2026-12-20",
-  "urunler": [
-   {
-    "cesit": "Limon Kokulu",
-    "eski_fiyat": null,
-    "fiyat": 139.0,
-    "kategori": "Temizlik",
-    "kosul": "",
-    "marka": "Elit",
-    "miktar": "4 L",
-    "sayfa": null,
-    "urun": "Bulaşık Deterjanı"
-   }
-  ]
+  "urunler": []
  },
  "17920123668486193": {
   "bas": "2026-12-26",
@@ -1476,38 +1464,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhYEOMul7dK/",
   "tarih": "2026-12-25",
-  "urunler": [
-   {
-    "eski_fiyat": 39.0,
-    "fiyat": 29.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Portakal"
-   },
-   {
-    "eski_fiyat": 35.0,
-    "fiyat": 29.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Sıkmalık Portakal"
-   },
-   {
-    "eski_fiyat": 35.0,
-    "fiyat": 29.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Mandalina"
-   }
-  ]
+  "urunler": []
  },
  "17933565954558457": {
   "baslik": "Kapalıçarşı’nın tarihi sokaklarında geceye koşu heyecanı! 🏃‍♀️🏃🌙",
@@ -1695,43 +1652,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVzFZwlG22/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "aciklama": "100% Arabica",
-    "cesit": "House Blend",
-    "eski_fiyat": 199.0,
-    "fiyat": 155.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Vip",
-    "miktar": "250 g",
-    "sayfa": null,
-    "urun": "Çekirdek Kahve"
-   },
-   {
-    "eski_fiyat": 119.0,
-    "fiyat": 99.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Agah",
-    "miktar": "1 L",
-    "sayfa": null,
-    "urun": "Boza"
-   },
-   {
-    "aciklama": "Erzincan",
-    "adet": 12,
-    "cesit": "Zengin Magnezyumlu",
-    "eski_fiyat": 99.0,
-    "fiyat": 82.5,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Kızılay",
-    "miktar": "12x200 ml",
-    "sayfa": null,
-    "urun": "Maden Suyu"
-   }
-  ]
+  "urunler": []
  },
  "17954218362368704": {
   "bas": "2026-12-30",
@@ -1854,20 +1775,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVZoWrFwAb/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "aciklama": "2 yıl garanti",
-    "cesit": "Koyu Metalik Gri ve Metalik Kırmızı renk",
-    "eski_fiyat": null,
-    "fiyat": 79990.0,
-    "kategori": "Elektronik",
-    "kosul": "Peşin fiyatına 12 taksit",
-    "marka": "Volta",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "VT5 Üç Tekerlekli Elektrikli Moped"
-   }
-  ]
+  "urunler": []
  },
  "17959774305315782": {
   "baslik": "18 Aralık - 8 Ocak tarihleri arasında A101’lerde ve A101 Kapıda’da!",
@@ -2060,41 +1968,7 @@
   "resim": 3,
   "sayfa": "https://www.instagram.com/p/DhnH_aEJPTM/",
   "tarih": "2026-12-31",
-  "urunler": [
-   {
-    "cesit": "Donuk",
-    "eski_fiyat": null,
-    "fiyat": 230.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Tarım Kredi",
-    "miktar": "400 g",
-    "sayfa": null,
-    "urun": "Dana Kıyması Donuk"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 439.0,
-    "kategori": "Gıda",
-    "kosul": "Markalar bölgesel farklılık gösterebilir",
-    "marka": "Köytev / Aydoğdu",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Ördek"
-   },
-   {
-    "adet": 3,
-    "cesit": "Tam Yağlı",
-    "eski_fiyat": null,
-    "fiyat": 315.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Tarım Kredi",
-    "miktar": "525 g",
-    "sayfa": null,
-    "urun": "Olgunlaştırılmış 3 Dilimli Koyun İnek, Keçi İnek Peyniri"
-   }
-  ]
+  "urunler": []
  },
  "17964249438032380": {
   "bas": "2026-12-23",
@@ -2454,41 +2328,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVvxFpCZkr/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "cesit": "Çilekli",
-    "eski_fiyat": 25.0,
-    "fiyat": 20.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Pınar Kido",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Çilekli Süt"
-   },
-   {
-    "cesit": "Kakaolu",
-    "eski_fiyat": 25.0,
-    "fiyat": 20.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Pınar Kido",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Kakaolu Süt"
-   },
-   {
-    "cesit": "Çilekli",
-    "eski_fiyat": 22.5,
-    "fiyat": 18.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Torku Miniki",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Çilekli Süt"
-   }
-  ]
+  "urunler": []
  },
  "17980760691187577": {
   "bas": "2026-12-24",
@@ -3248,18 +3088,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhYEUhPNUWh/",
   "tarih": "2026-12-25",
-  "urunler": [
-   {
-    "eski_fiyat": 124.0,
-    "fiyat": 109.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "İthal Muz"
-   }
-  ]
+  "urunler": []
  },
  "17984800190915171": {
   "baslik": "Birbirinden farklı ürünleri keşfetmek, yeni güzellikler deneyimlemek ve alışveriş keyfini doyasıya y",
@@ -3364,572 +3193,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhNzKeIDSDB/",
   "tarih": "2026-12-21",
-  "urunler": [
-   {
-    "eski_fiyat": null,
-    "fiyat": 169.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Özk",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Piliç Bonfile"
-   },
-   {
-    "cesit": "Ekstra",
-    "eski_fiyat": null,
-    "fiyat": 649.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kokteyl Çerez Ekstra"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 499.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Göle",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Eski Kaşar"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 84.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Ancora",
-    "miktar": "1 lt",
-    "sayfa": null,
-    "urun": "Sıkma Meyve Suyu"
-   },
-   {
-    "adet": 15,
-    "eski_fiyat": null,
-    "fiyat": 139.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Farmbella",
-    "miktar": "15'li",
-    "sayfa": null,
-    "urun": "Organik Yumurta"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 89.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Milka",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Tablet Çikolata"
-   },
-   {
-    "aciklama": "Ekonomik paket",
-    "eski_fiyat": null,
-    "fiyat": 475.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Nescafe",
-    "miktar": "285 gr",
-    "sayfa": null,
-    "urun": "Gold"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 249.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Tchibo",
-    "miktar": "250 gr",
-    "sayfa": null,
-    "urun": "Selection Gold Filtre Kahve"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 249.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Kahve Dünyası",
-    "miktar": "250 gr",
-    "sayfa": null,
-    "urun": "Çekirdek Kahve"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 199.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Kahve Dünyası",
-    "miktar": "250 gr",
-    "sayfa": null,
-    "urun": "Filtre Kahve"
-   },
-   {
-    "adet": 15,
-    "eski_fiyat": null,
-    "fiyat": 109.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Nescafe",
-    "miktar": "15'li",
-    "sayfa": null,
-    "urun": "3in1 / 2in1 Paket"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 199.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Nestle",
-    "miktar": "625 gr",
-    "sayfa": null,
-    "urun": "Coffee Mate"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 149.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Nescafe",
-    "miktar": "100 gr",
-    "sayfa": null,
-    "urun": "Classic Eko"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 199.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Jacobs",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Kapsül Kahve Çeşitleri"
-   },
-   {
-    "adet": 6,
-    "eski_fiyat": null,
-    "fiyat": 59.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Beypazarı",
-    "miktar": "6'lı",
-    "sayfa": null,
-    "urun": "Maden Suyu"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 59.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Fuse Tea",
-    "miktar": "1.5 lt",
-    "sayfa": null,
-    "urun": "Soğuk Çay"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 69.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Cappy",
-    "miktar": "1 lt",
-    "sayfa": null,
-    "urun": "Pulpy Meyve Suyu"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 29.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Coca Cola",
-    "miktar": "250 ml",
-    "sayfa": null,
-    "urun": "Kutu Gazlı İçecek"
-   },
-   {
-    "cesit": "Coca Cola / Fanta / Sprite",
-    "eski_fiyat": null,
-    "fiyat": 64.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Coca Cola",
-    "miktar": "1.5 lt",
-    "sayfa": null,
-    "urun": "Gazlı İçecek"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 59.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Cappy",
-    "miktar": "1 lt",
-    "sayfa": null,
-    "urun": "Meyve Suyu"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 54.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Uludağ",
-    "miktar": "1.5 lt",
-    "sayfa": null,
-    "urun": "Gazoz"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 39.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Lipton",
-    "miktar": "1 lt",
-    "sayfa": null,
-    "urun": "Ice Tea"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 239.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Pfanner",
-    "miktar": "2 lt",
-    "sayfa": null,
-    "urun": "Meyve Suyu"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 129.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Benorganik",
-    "miktar": "946 ml",
-    "sayfa": null,
-    "urun": "Meyve Suyu"
-   },
-   {
-    "aciklama": "Tekli 9,95 TL",
-    "adet": 6,
-    "eski_fiyat": null,
-    "fiyat": 59.7,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Kardelen",
-    "miktar": "6x1.5 lt",
-    "sayfa": null,
-    "urun": "Su"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 59.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Çaykur",
-    "miktar": "2.5 lt",
-    "sayfa": null,
-    "urun": "Didi Soğuk Çay"
-   },
-   {
-    "adet": 6,
-    "eski_fiyat": null,
-    "fiyat": 73.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Avşar",
-    "miktar": "6'lı",
-    "sayfa": null,
-    "urun": "Meyveli Maden Suyu"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 59.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Nescafe",
-    "miktar": "250 ml",
-    "sayfa": null,
-    "urun": "Xpress Soğuk Kahve"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 59.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Red Bull",
-    "miktar": "250 ml",
-    "sayfa": null,
-    "urun": "Enerji İçeceği"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 59.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Monster",
-    "miktar": "500 ml",
-    "sayfa": null,
-    "urun": "Enerji İçeceği"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 49.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Doğanay",
-    "miktar": "1 lt",
-    "sayfa": null,
-    "urun": "Şalgam Suyu"
-   },
-   {
-    "cesit": "Mega",
-    "eski_fiyat": null,
-    "fiyat": 849.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kokteyl Çerez Mega"
-   },
-   {
-    "cesit": "Naturel",
-    "eski_fiyat": null,
-    "fiyat": 699.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kokteyl Çerez Naturel"
-   },
-   {
-    "cesit": "Anaçıtlak",
-    "eski_fiyat": null,
-    "fiyat": 1299.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Siirt Fıstık Anaçıtlak"
-   },
-   {
-    "cesit": "Çiğ",
-    "eski_fiyat": null,
-    "fiyat": 799.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Badem Çiğ"
-   },
-   {
-    "cesit": "240 Klb.",
-    "eski_fiyat": null,
-    "fiyat": 699.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kaju Kavrulmuş"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 449.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kabak Çekirdek Nevşehir"
-   },
-   {
-    "cesit": "13-15 Mm.",
-    "eski_fiyat": null,
-    "fiyat": 599.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Fındık İçi Ordu"
-   },
-   {
-    "cesit": "No:1",
-    "eski_fiyat": null,
-    "fiyat": 549.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kayısı No:1"
-   },
-   {
-    "cesit": "Sarı",
-    "eski_fiyat": null,
-    "fiyat": 179.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Üzüm Sarı"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 599.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Dağ İncir"
-   },
-   {
-    "cesit": "Medjoul Jumbo",
-    "eski_fiyat": null,
-    "fiyat": 699.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Hurma Medjoul Jumbo"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 299.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Kavrulmuş Ultra Kokteyl"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 229.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Kavrulmuş Ekstra Kokteyl"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 499.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Kavrulmuş Siirt Fıstık"
-   },
-   {
-    "cesit": "Sukkari Yaş",
-    "eski_fiyat": null,
-    "fiyat": 119.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ravza",
-    "miktar": "500 gr",
-    "sayfa": null,
-    "urun": "Hurma Sukkari Yaş"
-   },
-   {
-    "cesit": "Çiğ",
-    "eski_fiyat": null,
-    "fiyat": 299.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Çiğ Badem"
-   },
-   {
-    "cesit": "Kavrulmuş",
-    "eski_fiyat": null,
-    "fiyat": 279.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Fındık İçi Kavrulmuş"
-   },
-   {
-    "cesit": "Tuzlu",
-    "eski_fiyat": null,
-    "fiyat": 129.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Kavrulmuş Tuzlu Fıstık"
-   },
-   {
-    "cesit": "Kelebek",
-    "eski_fiyat": null,
-    "fiyat": 199.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Ceviz İçi Kelebek Vakum"
-   },
-   {
-    "cesit": "Sarı Leblebi",
-    "eski_fiyat": null,
-    "fiyat": 89.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Kavrulmuş Sarı Leblebi"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 89.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Şeker Leblebi"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 79.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 gr",
-    "sayfa": null,
-    "urun": "Çıtır Leblebi"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 119.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "380 gr",
-    "sayfa": null,
-    "urun": "Kabuklu Fıstık"
-   }
-  ]
+  "urunler": []
  },
  "17995432779114315": {
   "bas": "2026-12-25",
@@ -3944,41 +3208,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVv4WpDCzw/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "eski_fiyat": 499.0,
-    "fiyat": 449.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Yörsan",
-    "miktar": "1000 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Taze Kaşar Peyniri"
-   },
-   {
-    "cesit": "Klasik",
-    "eski_fiyat": 315.0,
-    "fiyat": 275.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Aknaz",
-    "miktar": "600 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Klasik Beyaz Peynir"
-   },
-   {
-    "aciklama": "Çiğ sütten üretilmiştir",
-    "cesit": "Bergama",
-    "eski_fiyat": 265.0,
-    "fiyat": 225.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Binvezir",
-    "miktar": "400 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Olgunlaştırılmış Bergama İnek Tulum Peyniri"
-   }
-  ]
+  "urunler": []
  },
  "17996220936109166": {
   "bas": "2026-12-31",
@@ -4076,211 +3306,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhQwPkjDRJf/",
   "tarih": "2026-12-22",
-  "urunler": [
-   {
-    "adet": 10,
-    "cesit": "Çikolatalı Fındıklı",
-    "eski_fiyat": 79.0,
-    "fiyat": 59.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "300 g",
-    "sayfa": null,
-    "urun": "Çokokrens Çikolatalı Fındıklı Bisküvi"
-   },
-   {
-    "adet": 10,
-    "cesit": "Proteinli",
-    "eski_fiyat": 99.0,
-    "fiyat": 69.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "280 g",
-    "sayfa": null,
-    "urun": "Probis Proteinli Bisküvi"
-   },
-   {
-    "cesit": "Karamelli",
-    "eski_fiyat": 22.5,
-    "fiyat": 15.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "40 g",
-    "sayfa": null,
-    "urun": "Albeni Karamelli Çikolata"
-   },
-   {
-    "cesit": "Sütlü Çikolatalı",
-    "eski_fiyat": 29.5,
-    "fiyat": 22.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "35 g",
-    "sayfa": null,
-    "urun": "Dido Sütlü Çikolatalı Gofret"
-   },
-   {
-    "cesit": "Çikolatalı",
-    "eski_fiyat": 17.5,
-    "fiyat": 13.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "36 g",
-    "sayfa": null,
-    "urun": "Çikolatalı Gofret"
-   },
-   {
-    "cesit": "Çikolata",
-    "eski_fiyat": 44.5,
-    "fiyat": 29.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "33 g",
-    "sayfa": null,
-    "urun": "Napoliten Çikolata"
-   },
-   {
-    "cesit": "Fındıklı",
-    "eski_fiyat": 89.0,
-    "fiyat": 59.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "170 g",
-    "sayfa": null,
-    "urun": "Rulokat Fındıklı Rulo Gofret"
-   },
-   {
-    "cesit": "Fındıklı",
-    "eski_fiyat": 125.0,
-    "fiyat": 79.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "250 g",
-    "sayfa": null,
-    "urun": "Hobby Mini Fındıklı Çikolata"
-   },
-   {
-    "cesit": "Çikolatalı",
-    "eski_fiyat": 89.0,
-    "fiyat": 59.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "235 g",
-    "sayfa": null,
-    "urun": "Dankek Çikolatalı Rulo Pasta"
-   },
-   {
-    "cesit": "Çikolatalı",
-    "eski_fiyat": 105.0,
-    "fiyat": 69.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "240 g",
-    "sayfa": null,
-    "urun": "Halley Çikolatalı Sandviç Bisküvi"
-   },
-   {
-    "adet": 4,
-    "cesit": "Çikolata Kremalı",
-    "eski_fiyat": 107.5,
-    "fiyat": 89.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "400 g",
-    "sayfa": null,
-    "urun": "Saklıköy Çikolata Kremalı Bisküvi"
-   },
-   {
-    "cesit": "Sütlü",
-    "eski_fiyat": 69.0,
-    "fiyat": 45.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "60 g",
-    "sayfa": null,
-    "urun": "Sütlü Kare Çikolata"
-   },
-   {
-    "eski_fiyat": 19.0,
-    "fiyat": 13.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "80 g",
-    "sayfa": null,
-    "urun": "Çubuk Kraker"
-   },
-   {
-    "adet": 4,
-    "cesit": "Peynirli",
-    "eski_fiyat": 75.0,
-    "fiyat": 49.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "280 g",
-    "sayfa": null,
-    "urun": "Çizi Peynirli Kraker"
-   },
-   {
-    "adet": 4,
-    "eski_fiyat": 139.0,
-    "fiyat": 89.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "800 g",
-    "sayfa": null,
-    "urun": "Pötibör Bisküvi"
-   },
-   {
-    "adet": 3,
-    "cesit": "Sütlü / Kakaolu",
-    "eski_fiyat": 87.0,
-    "fiyat": 49.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "450 g",
-    "sayfa": null,
-    "urun": "Sütlü / Kakaolu Pötibör Bisküvi"
-   },
-   {
-    "adet": 3,
-    "cesit": "Fındıklı / Çikolata Kremalı",
-    "eski_fiyat": null,
-    "fiyat": 55.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "252-270 g",
-    "sayfa": null,
-    "urun": "İkram Fındıklı / Çikolata Kremalı Bisküvi"
-   },
-   {
-    "adet": 4,
-    "eski_fiyat": 199.0,
-    "fiyat": 119.0,
-    "kategori": "Bebek",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "800 g",
-    "sayfa": null,
-    "urun": "Bebe Bisküvisi"
-   }
-  ]
+  "urunler": []
  },
  "17999206752024415": {
   "baslik": "Splat ile ışıltılı gülüşleri keşfet! 💁‍♀️🦷✨​",
@@ -4292,6 +3318,365 @@
   "sayfa": "https://www.instagram.com/reel/DhIK1iWwsH6/",
   "tarih": "2026-12-19",
   "urunler": []
+ },
+ "17999284431119817": {
+  "bas": "2027-01-02",
+  "baslik": "Hafta Sonu Fırsatları ŞOK’ta! 💛 Haftanın fırsat ürünleriyle alışverişinizi ister ŞOK’tan ister Cepte",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "17999284431119817",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "resim": 2,
+  "sayfa": "https://www.instagram.com/p/DhnEBEmCCnV/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 999.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Uzaktan Kumandalı Pick-Up"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 2490.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Gyrocar Silikon Teker Uzaktan Kumandalı Araba"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 1190.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Uzaktan Kumandalı Mini Ekskavatör"
+   },
+   {
+    "aciklama": "420 parça",
+    "eski_fiyat": null,
+    "fiyat": 199.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Blok Sarı Yasemin Buketi"
+   },
+   {
+    "aciklama": "255 parça",
+    "eski_fiyat": null,
+    "fiyat": 999.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Hareketli Blok Gül Buketi"
+   },
+   {
+    "aciklama": "765 parça",
+    "eski_fiyat": null,
+    "fiyat": 1250.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Vazoda Blok Çiçekler"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 1290.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Kameralı Uzaktan Kumandalı Araba"
+   },
+   {
+    "aciklama": "Çek-bırak",
+    "eski_fiyat": null,
+    "fiyat": 150.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Dağılan Araç"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 100.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Blok Araç Çeşitleri"
+   },
+   {
+    "aciklama": "40 cm",
+    "eski_fiyat": null,
+    "fiyat": 1190.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Gokidy",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Kapibara Pelüş Top"
+   },
+   {
+    "aciklama": "35 cm",
+    "eski_fiyat": null,
+    "fiyat": 599.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Pufu Toys",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Pelüş Tilki"
+   },
+   {
+    "aciklama": "42 cm çap",
+    "eski_fiyat": null,
+    "fiyat": 450.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Dart"
+   },
+   {
+    "adet": 5,
+    "eski_fiyat": 145.0,
+    "fiyat": 99.0,
+    "kategori": "Gıda",
+    "kosul": "50 TL ve üzeri alışverişlerde",
+    "marka": "Ülker",
+    "miktar": "500 g",
+    "sayfa": null,
+    "urun": "Biskrem 5'li Paket"
+   },
+   {
+    "eski_fiyat": 199.0,
+    "fiyat": 99.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "50 TL ve üzeri alışverişlerde",
+    "marka": "Duru",
+    "miktar": "600 ml",
+    "sayfa": null,
+    "urun": "Şampuan Çeşitleri"
+   },
+   {
+    "cesit": "Kakao",
+    "eski_fiyat": 349.0,
+    "fiyat": 179.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "50 TL ve üzeri alışverişlerde",
+    "marka": "Nivea",
+    "miktar": "400 ml",
+    "sayfa": null,
+    "urun": "El ve Vücut Bakım Kremi"
+   },
+   {
+    "adet": 6,
+    "eski_fiyat": 119.0,
+    "fiyat": 79.0,
+    "kategori": "Gıda",
+    "kosul": "50 TL ve üzeri alışverişlerde",
+    "marka": "Ülker",
+    "miktar": "420 g",
+    "sayfa": null,
+    "urun": "Çizi Kraker 6'lı Paket"
+   },
+   {
+    "adet": 3,
+    "eski_fiyat": null,
+    "fiyat": 299.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "MrBeast Lab",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "3'lü Figür Tüpü"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 100.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Toysup",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Sürpriz Rugby Topu"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 75.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Toysup",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Sürpriz Parmak Futbolu"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 75.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Zuru Metal Machines",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Tekli Araba"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 299.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Hot Wheels",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Hot Ones Serisi Tekli Araba"
+   },
+   {
+    "adet": 2,
+    "eski_fiyat": null,
+    "fiyat": 250.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Hot Wheels",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "2'li Arabalar"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 299.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Hot Wheels",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Silver Pantone Serisi Tekli Araba"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 499.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Disney Pixar Cars",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Işıklı Tekli Karakter Araba"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 499.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Disney Pixar Cars",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Rescue Metal Araba"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 499.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Transformers",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Blokees Blok Figür Sürpriz Paket"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 699.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Jurassic World",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Dinozor Fırlatıcı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 175.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Matchbox",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Özel Lisanslı Araçlar"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 129.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Matchbox",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Tekli Arabalar"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 250.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Sanrio Kuromi / Hello Kitty",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Pırpır Uçak"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 250.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Sanrio Kuromi / Hello Kitty",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Helikopter"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 350.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Heroes of Goo Jit Zu",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Esnek Figür"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 399.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Zuru Coco Surprise",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Külahlı Pelüş"
+   }
+  ]
  },
  "18000502101069766": {
   "baslik": "Yenileyici el bakımıyla şekillenen tırnaklar, peeling ile arınan eller… Yeni yıl öncesi ellerinde yu",
@@ -4350,20 +3735,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhKzJhOD7p6/",
   "tarih": "2026-12-20",
-  "urunler": [
-   {
-    "aciklama": "Spa Manikür, Spa Pedikür, Kalıcı Oje El/Ayak, Kuru Manikür",
-    "adet": 2,
-    "eski_fiyat": null,
-    "fiyat": 1200.0,
-    "kategori": "Kişisel bakım",
-    "kosul": "Gratis Kart'a özel",
-    "marka": "Gratis Beauty",
-    "miktar": "2 seans",
-    "sayfa": null,
-    "urun": "2 Seans Bakım Paketi (Spa Manikür, Spa Pedikür, Kalıcı Oje El, Kalıcı Oje Ayak, Kuru Manikür)"
-   }
-  ]
+  "urunler": []
  },
  "18001861059071935": {
   "bas": "2026-11-30",
@@ -4431,6 +3803,22 @@
   "tarih": "2026-12-23",
   "urunler": []
  },
+ "18002543916115167": {
+  "bas": "2026-12-28",
+  "baslik": "Alışveriş arabanızı seçin, bakalım sizi ne bekliyor! 🧡",
+  "bit": "2027-01-04",
+  "bitis_tahmini": true,
+  "hesap": "zirhlimarket",
+  "id": "18002543916115167",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhfeZBAgtAZ/",
+  "tarih": "2026-12-28",
+  "urunler": []
+ },
  "18003243732101288": {
   "bas": "2026-12-29",
   "baslik": "Kaliteli ve güvenli alışverişin tek adresi Yunus Market'e sizleri de bekliyoruz!",
@@ -4445,61 +3833,7 @@
   "resim": 2,
   "sayfa": "https://www.instagram.com/p/DhhtDEJKzKV/",
   "tarih": "2026-12-29",
-  "urunler": [
-   {
-    "aciklama": "4-6 Kişilik",
-    "eski_fiyat": null,
-    "fiyat": 449.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Yaş Pasta"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 279.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Su Böreği"
-   },
-   {
-    "cesit": "Cevizli",
-    "eski_fiyat": null,
-    "fiyat": 399.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Cevizli Baklava"
-   },
-   {
-    "cesit": "Tam Buğday",
-    "eski_fiyat": null,
-    "fiyat": 54.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 adet",
-    "sayfa": null,
-    "urun": "Tam Buğday Ekmek"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 109.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Çabata Ekmek"
-   }
-  ]
+  "urunler": []
  },
  "18003429306021185": {
   "bas": "2026-12-23",
@@ -4800,6 +4134,22 @@
   "tarih": "2026-12-29",
   "urunler": []
  },
+ "18019284500764281": {
+  "bas": "2026-12-31",
+  "baslik": "Superfresh mısır ile 1 ürün, 3 menü fikri!",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "bizimtoptan",
+  "id": "18019284500764281",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/Dhn6rEdh_b9/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18019818503761089": {
   "baslik": "Sleepy Multi Dry Kumaş El & Yüz Havlusu, hassas cildiniz için özel geliştirilen ipeksi çubuk dokusu ",
   "hesap": "gratistr",
@@ -4878,17 +4228,6 @@
   "tarih": "2026-12-24",
   "urunler": []
  },
- "18022644038994055": {
-  "baslik": "Kurtköy’de bir ürünün rafa gelişini merak eden Fuat, kendini dev bir deponun kapısında buldu. 📦",
-  "hesap": "zirhlimarket",
-  "id": "18022644038994055",
-  "kod": "zg",
-  "magaza": "Zırhlı Gross",
-  "pdf": null,
-  "sayfa": "https://www.instagram.com/reel/DhDfmpYIo87/",
-  "tarih": "2026-12-17",
-  "urunler": []
- },
  "18023222705980023": {
   "baslik": "Mutfağım Sivri Bamya tüm BİM mağazalarında!",
   "hesap": "bimturkiye",
@@ -4935,21 +4274,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhILBdgReMq/",
   "tarih": "2026-12-19",
-  "urunler": [
-   {
-    "aciklama": "50'li",
-    "adet": 50,
-    "cesit": "Pro",
-    "eski_fiyat": 279.0,
-    "fiyat": 249.0,
-    "kategori": "Temizlik",
-    "kosul": "",
-    "marka": "Bingo",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Akıllı Bulaşık Makinesi Kapsülü Pro"
-   }
-  ]
+  "urunler": []
  },
  "18028835543944452": {
   "baslik": "Watsons İyilik Hareketi ile daha sürdürülebilir bir gelecek için attığımız adımları, Boğaziçi Üniver",
@@ -5904,20 +5229,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhKvzLgBvWv/",
   "tarih": "2026-12-20",
-  "urunler": [
-   {
-    "aciklama": "Pofuduk Bebek Bezi",
-    "cesit": "62'li / 78'li / 100'lü",
-    "eski_fiyat": 449.0,
-    "fiyat": 349.0,
-    "kategori": "Bebek",
-    "kosul": "",
-    "marka": "Baby Turco",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Avantaj Paketi Bebek Bezi Çeşitleri"
-   }
-  ]
+  "urunler": []
  },
  "18060208841591183": {
   "bas": "2026-12-28",
@@ -5991,19 +5303,7 @@
   "resim": 1,
   "sayfa": "https://www.instagram.com/p/DhhkdZBN09G/",
   "tarih": "2026-12-29",
-  "urunler": [
-   {
-    "aciklama": "Kilogram fiyatı",
-    "eski_fiyat": null,
-    "fiyat": 699.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kandıra Hindisi"
-   }
-  ]
+  "urunler": []
  },
  "18068674589633428": {
   "bas": "2026-12-23",
@@ -6018,20 +5318,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhQf2H3N9iM/",
   "tarih": "2026-12-22",
-  "urunler": [
-   {
-    "adet": 6,
-    "cesit": "Farklı desen seçenekleriyle",
-    "eski_fiyat": null,
-    "fiyat": 179.95,
-    "kategori": "Ev ve mutfak",
-    "kosul": "",
-    "marka": "",
-    "miktar": "6 Parça",
-    "sayfa": null,
-    "urun": "Metal Desenli Tepsili Çerezlik Seti"
-   }
-  ]
+  "urunler": []
  },
  "18072735749716884": {
   "bas": "2026-12-17",
@@ -6162,6 +5449,22 @@
    }
   ]
  },
+ "18083318384762737": {
+  "bas": "2026-12-31",
+  "baslik": "“Yeni yıl sofram için her şey tamam!” demeden önce bu lezzetlere mutlaka göz at. 👀🧀",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "migros_tr",
+  "id": "18083318384762737",
+  "kod": "m",
+  "magaza": "Migros",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/Dhnjy2biDXw/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18083351369416613": {
   "bas": "2026-12-24",
   "baslik": "Neden ‘’Obaçay Rize Siyah Çay’’ sorusunun cevabı içinde saklı.",
@@ -6218,19 +5521,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhIAnxijG4-/",
   "tarih": "2026-12-19",
-  "urunler": [
-   {
-    "cesit": "%82 Süt Yağı",
-    "eski_fiyat": null,
-    "fiyat": 469.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Aktek",
-    "miktar": "1000 g",
-    "sayfa": null,
-    "urun": "Tereyağı"
-   }
-  ]
+  "urunler": []
  },
  "18084100526584494": {
   "bas": "2026-12-28",
@@ -6452,19 +5743,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhYERkwhHUd/",
   "tarih": "2026-12-25",
-  "urunler": [
-   {
-    "aciklama": "%15 indirim",
-    "eski_fiyat": 350.0,
-    "fiyat": 295.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kestane"
-   }
-  ]
+  "urunler": []
  },
  "18091149485320180": {
   "bas": "2026-12-23",
@@ -6598,6 +5877,22 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhS5ofAsxYW/",
   "tarih": "2026-12-23",
+  "urunler": []
+ },
+ "18099965231167410": {
+  "bas": "2026-01-01",
+  "baslik": "EFSANE %50 İNDİRİM YARIN BAŞLIYOR! 💁‍♀️🛍️🏃‍♀️​",
+  "bit": "2026-01-03",
+  "bitis_tahmini": false,
+  "hesap": "gratistr",
+  "id": "18099965231167410",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/Dhnm1IsCoJL/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18101128307688774": {
@@ -6814,18 +6109,7 @@
   "resim": 1,
   "sayfa": "https://www.instagram.com/p/DhkftqfBrao/",
   "tarih": "2026-12-30",
-  "urunler": [
-   {
-    "eski_fiyat": 330.0,
-    "fiyat": 279.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Besler",
-    "miktar": "4,3 KG",
-    "sayfa": null,
-    "urun": "Domates Salçası"
-   }
-  ]
+  "urunler": []
  },
  "18105275555424027": {
   "bas": "2026-12-20",
@@ -6855,41 +6139,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVzUG5nKG9/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "cesit": "Original, Ketçap Aromalı, Peynir Soğan A",
-    "eski_fiyat": 75.0,
-    "fiyat": 59.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ruffles",
-    "miktar": "125 g",
-    "sayfa": null,
-    "urun": "Patates Cipsi Çeşitleri"
-   },
-   {
-    "cesit": "Süzme Peynir ve Taze Soğan Aromalı, Baha",
-    "eski_fiyat": 75.0,
-    "fiyat": 59.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Lays",
-    "miktar": "125 g",
-    "sayfa": null,
-    "urun": "Patates Cipsi Çeşitleri"
-   },
-   {
-    "cesit": "Klasik 125 g, Yoğurt ve Mevsim Yeşillikl",
-    "eski_fiyat": 75.0,
-    "fiyat": 59.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Patos",
-    "miktar": "185 g",
-    "sayfa": null,
-    "urun": "Rolls"
-   }
-  ]
+  "urunler": []
  },
  "18105405581430302": {
   "bas": "2026-12-25",
@@ -6904,42 +6154,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVzbv8EhTc/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "cesit": "Duo",
-    "eski_fiyat": 89.0,
-    "fiyat": 79.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Sayley",
-    "miktar": "500 g",
-    "sayfa": null,
-    "urun": "Sütlü & Kakaolu Fındık Kreması Duo"
-   },
-   {
-    "adet": 12,
-    "cesit": "Kakaolu Kremalı",
-    "eski_fiyat": 69.0,
-    "fiyat": 42.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Eti",
-    "miktar": "270 g",
-    "sayfa": null,
-    "urun": "Kakaolu Kremalı Pötibör Bisküvi"
-   },
-   {
-    "cesit": "%70 Bitter",
-    "eski_fiyat": 51.0,
-    "fiyat": 36.75,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Eti",
-    "miktar": "60 g",
-    "sayfa": null,
-    "urun": "Karam Bitter Çikolata"
-   }
-  ]
+  "urunler": []
  },
  "18106254005399304": {
   "baslik": "Cildinde aradığın o pürüzsüz, aydınlık ve taze görünüm şimdi Gratis'te! ✨🌾​",
@@ -7131,6 +6346,56 @@
    }
   ]
  },
+ "18109259312531325": {
+  "bas": "2026-12-31",
+  "baslik": "Muratbey Taze Kaşar Peyniri 500 G 349 TL, Reis Baldo Pirinç 2 KG 249,95 TL, Yudum Egemden Naturel Sı",
+  "bit": "2027-01-04",
+  "bitis_tahmini": false,
+  "hesap": "carrefoursa",
+  "id": "18109259312531325",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhmtD7Tq2Qc/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "cesit": "Tam Yağlı",
+    "eski_fiyat": null,
+    "fiyat": 349.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Muratbey",
+    "miktar": "500 G",
+    "sayfa": null,
+    "urun": "Taze Kaşar Peyniri"
+   },
+   {
+    "cesit": "Uzun Tane",
+    "eski_fiyat": null,
+    "fiyat": 249.95,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Reis",
+    "miktar": "2 KG",
+    "sayfa": null,
+    "urun": "Baldo Pirinç"
+   },
+   {
+    "cesit": "Yoğun/Yumuşak Lezzet",
+    "eski_fiyat": null,
+    "fiyat": 499.95,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Yudum",
+    "miktar": "2 L",
+    "sayfa": null,
+    "urun": "Egemden Naturel Sızma Zeytinyağı"
+   }
+  ]
+ },
  "18109604528353616": {
   "bas": "2026-12-30",
   "baslik": "Yılbaşı makyajına hazır mısın? ✨",
@@ -7220,42 +6485,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVzimYjl4Y/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "adet": 30,
-    "cesit": "Platinum",
-    "eski_fiyat": 475.0,
-    "fiyat": 375.0,
-    "kategori": "Temizlik",
-    "kosul": "",
-    "marka": "Fairy",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Bulaşık Makinesi Deterjanı Kapsül Platinum"
-   },
-   {
-    "cesit": "Limon",
-    "eski_fiyat": 170.0,
-    "fiyat": 139.0,
-    "kategori": "Temizlik",
-    "kosul": "",
-    "marka": "Senfoni",
-    "miktar": "4 L",
-    "sayfa": null,
-    "urun": "Sıvı Bulaşık Deterjanı"
-   },
-   {
-    "cesit": "Orijinal Limon Kokulu",
-    "eski_fiyat": 149.0,
-    "fiyat": 99.0,
-    "kategori": "Temizlik",
-    "kosul": "",
-    "marka": "Fairy",
-    "miktar": "650 ml",
-    "sayfa": null,
-    "urun": "Sıvı Bulaşık Deterjanı"
-   }
-  ]
+  "urunler": []
  },
  "18111090398368329": {
   "bas": "2026-12-28",
@@ -8151,315 +7381,7 @@
   "resim": 3,
   "sayfa": "https://www.instagram.com/p/DhZx0_-BX3p/",
   "tarih": "2026-12-26",
-  "urunler": [
-   {
-    "eski_fiyat": 139.95,
-    "fiyat": 109.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ETİ",
-    "miktar": "285 gr",
-    "sayfa": null,
-    "urun": "Browni Selection"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 14.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ÜLKER",
-    "miktar": "36 gr",
-    "sayfa": null,
-    "urun": "Çikolatalı Gofret"
-   },
-   {
-    "cesit": "Sütlü",
-    "eski_fiyat": 74.95,
-    "fiyat": 49.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ÜLKER",
-    "miktar": "60 gr",
-    "sayfa": null,
-    "urun": "Sütlü Kare Çikolata"
-   },
-   {
-    "eski_fiyat": 74.95,
-    "fiyat": 49.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ÜLKER",
-    "miktar": "229 gr",
-    "sayfa": null,
-    "urun": "Petibör Çokokrem Sandviç"
-   },
-   {
-    "eski_fiyat": 39.95,
-    "fiyat": 36.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ÜLKER",
-    "miktar": "33 gr",
-    "sayfa": null,
-    "urun": "Napoliten Çikolata"
-   },
-   {
-    "cesit": "Antep Fıstıklı",
-    "eski_fiyat": 34.95,
-    "fiyat": 29.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "BEYOĞLU",
-    "miktar": "40 gr",
-    "sayfa": null,
-    "urun": "Gofret"
-   },
-   {
-    "eski_fiyat": 29.95,
-    "fiyat": 24.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ÜLKER",
-    "miktar": "35 gr",
-    "sayfa": null,
-    "urun": "Laviva"
-   },
-   {
-    "aciklama": "4'lü Ekonomik Paket",
-    "adet": 4,
-    "eski_fiyat": 114.95,
-    "fiyat": 94.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ÜLKER",
-    "miktar": "800 gr",
-    "sayfa": null,
-    "urun": "Petibör Bisküvi"
-   },
-   {
-    "cesit": "Kakaolu Fındık Kremalı",
-    "eski_fiyat": 54.95,
-    "fiyat": 44.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "W.MASTER",
-    "miktar": "90 gr",
-    "sayfa": null,
-    "urun": "Kakaolu Fındık Kremalı Rulo Gofret"
-   },
-   {
-    "eski_fiyat": 64.95,
-    "fiyat": 49.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ÜLKER",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Dankek Lokmalık"
-   },
-   {
-    "cesit": "Karışık",
-    "eski_fiyat": 219.95,
-    "fiyat": 149.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KURUGÖL",
-    "miktar": "350 gr",
-    "sayfa": null,
-    "urun": "Karışık Kuruyemiş Eko"
-   },
-   {
-    "cesit": "Tuzlu",
-    "eski_fiyat": 114.95,
-    "fiyat": 99.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KURUGÖL",
-    "miktar": "400 gr",
-    "sayfa": null,
-    "urun": "Ayçekirdek Tuzlu"
-   },
-   {
-    "eski_fiyat": 159.95,
-    "fiyat": 129.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KURUGÖL",
-    "miktar": "400 gr",
-    "sayfa": null,
-    "urun": "Kabuklu Fıstık"
-   },
-   {
-    "cesit": "Kokteyl",
-    "eski_fiyat": 122.95,
-    "fiyat": 99.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "YEŞİLLER",
-    "miktar": "400 gr",
-    "sayfa": null,
-    "urun": "Duble Kokteyl Kuruyemiş"
-   },
-   {
-    "cesit": "Tuzlu",
-    "eski_fiyat": 152.95,
-    "fiyat": 129.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "YEŞİLLER",
-    "miktar": "400 gr",
-    "sayfa": null,
-    "urun": "Tuzlu Fıstık"
-   },
-   {
-    "eski_fiyat": 159.95,
-    "fiyat": 129.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "YEŞİLLER",
-    "miktar": "600 gr",
-    "sayfa": null,
-    "urun": "Siyah Çekirdek"
-   },
-   {
-    "cesit": "Sütlü",
-    "eski_fiyat": 69.95,
-    "fiyat": 49.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ETİ",
-    "miktar": "60 gr",
-    "sayfa": null,
-    "urun": "Çikolata Bol Sütlü"
-   },
-   {
-    "cesit": "Sütlü",
-    "eski_fiyat": 42.95,
-    "fiyat": 32.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "ETİ",
-    "miktar": "32 gr",
-    "sayfa": null,
-    "urun": "Çikolata Mini Bol Sütlü"
-   },
-   {
-    "eski_fiyat": 164.95,
-    "fiyat": 139.95,
-    "kategori": "Bebek",
-    "kosul": "",
-    "marka": "ETİ",
-    "miktar": "700 gr",
-    "sayfa": null,
-    "urun": "Cicibebe Bebek Bisküvisi"
-   },
-   {
-    "aciklama": "Parti Boy",
-    "eski_fiyat": 90.0,
-    "fiyat": 79.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "LAYS / RUFFLES / DORİTOS",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Cips Çeşitleri"
-   },
-   {
-    "aciklama": "2'li Lezzet Paket",
-    "adet": 2,
-    "eski_fiyat": 135.0,
-    "fiyat": 120.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "CIPSO / Patos",
-    "miktar": "345 gr",
-    "sayfa": null,
-    "urun": "Yoğurt Mevsim Yeşillikli Cips 160 gr + Patos Acı Biber 185 gr"
-   },
-   {
-    "eski_fiyat": 42.95,
-    "fiyat": 34.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "TOPZCORN",
-    "miktar": "105 gr",
-    "sayfa": null,
-    "urun": "Popcorn Patlamış Mısır"
-   },
-   {
-    "eski_fiyat": 99.95,
-    "fiyat": 79.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "MASTER POTATO",
-    "miktar": "160 gr",
-    "sayfa": null,
-    "urun": "Patates Cipsi Çeşitleri"
-   },
-   {
-    "eski_fiyat": 79.95,
-    "fiyat": 64.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "LİPTON",
-    "miktar": "1.5 lt",
-    "sayfa": null,
-    "urun": "Ice Tea Çeşitleri"
-   },
-   {
-    "eski_fiyat": 66.95,
-    "fiyat": 49.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "PEPSİ",
-    "miktar": "1 lt",
-    "sayfa": null,
-    "urun": "Kola"
-   },
-   {
-    "cesit": "Şeftali-Karpuz",
-    "eski_fiyat": 66.95,
-    "fiyat": 49.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "FUSE TEA",
-    "miktar": "1 lt",
-    "sayfa": null,
-    "urun": "Soğuk Çay"
-   },
-   {
-    "eski_fiyat": 64.95,
-    "fiyat": 54.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "LİPTON",
-    "miktar": "1 lt",
-    "sayfa": null,
-    "urun": "Ice Tea Çeşitleri"
-   },
-   {
-    "cesit": "Portakal / Kola",
-    "eski_fiyat": 49.95,
-    "fiyat": 39.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "UZAY",
-    "miktar": "1 lt",
-    "sayfa": null,
-    "urun": "Gazoz Çeşitleri"
-   },
-   {
-    "cesit": "Kola / Portakal Gazozu",
-    "eski_fiyat": 79.95,
-    "fiyat": 74.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "COLA TURKA / ÇAMLIÇA",
-    "miktar": "2.5 lt",
-    "sayfa": null,
-    "urun": "Gazlı İçecek Çeşitleri"
-   }
-  ]
+  "urunler": []
  },
  "18116368541338985": {
   "baslik": "Beyaz çikolata lezzeti! 🤩",
@@ -8483,6 +7405,59 @@
   "tarih": "2026-12-24",
   "urunler": []
  },
+ "18116475545280244": {
+  "bas": "2027-01-01",
+  "baslik": "KOOP’ta sadece üç gün! 📢",
+  "bit": "2027-01-03",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "18116475545280244",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/Dhng9RqJMmo/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "aciklama": "1-3 Ocak tarihleri arasında geçerlidir.",
+    "cesit": "Taze",
+    "eski_fiyat": null,
+    "fiyat": 999.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Konet",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Dana Kavurma"
+   },
+   {
+    "aciklama": "1-3 Ocak tarihleri arasında geçerlidir.",
+    "adet": 6,
+    "eski_fiyat": null,
+    "fiyat": 49.9,
+    "kategori": "İçecek",
+    "kosul": "",
+    "marka": "Kızılcahamam",
+    "miktar": "6x200 ml",
+    "sayfa": null,
+    "urun": "Doğal Maden Suyu"
+   },
+   {
+    "aciklama": "1-3 Ocak tarihleri arasında geçerlidir.",
+    "cesit": "Donuk",
+    "eski_fiyat": null,
+    "fiyat": 79.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Beypiliç",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Piliç Baget"
+   }
+  ]
+ },
  "18116505983237991": {
   "bas": "2026-12-24",
   "baslik": "Yeni yıla tatlı bir başlangıç yapmaya ne dersiniz? 🎄✨",
@@ -8496,19 +7471,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVWPBmNw7C/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "cesit": "Kakaolu / Sade",
-    "eski_fiyat": null,
-    "fiyat": 299.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Züber",
-    "miktar": "315 g",
-    "sayfa": null,
-    "urun": "Nutzilla Fındık Kreması"
-   }
-  ]
+  "urunler": []
  },
  "18116542064626380": {
   "baslik": "4 haftalık ışıltı dolu değişim! ✨🍊",
@@ -8601,43 +7564,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVsHM-maq1/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "aciklama": "Pedallı, el değmeden açılabilen kapak",
-    "cesit": "Farklı renklerde",
-    "eski_fiyat": null,
-    "fiyat": 199.0,
-    "kategori": "Ev ve mutfak",
-    "kosul": "",
-    "marka": "Dunya",
-    "miktar": "8 Litre",
-    "sayfa": null,
-    "urun": "Pedallı Çöp Kovası"
-   },
-   {
-    "aciklama": "Pratik kapaklı",
-    "adet": 3,
-    "cesit": "Farklı renklerde",
-    "eski_fiyat": null,
-    "fiyat": 99.9,
-    "kategori": "Ev ve mutfak",
-    "kosul": "",
-    "marka": "Dunya",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Saklama Kabı"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 149.0,
-    "kategori": "Ev ve mutfak",
-    "kosul": "",
-    "marka": "Paşabahçe",
-    "miktar": "1080 cc",
-    "sayfa": null,
-    "urun": "Kulplu Kare Tepsi Borcam"
-   }
-  ]
+  "urunler": []
  },
  "18116989196336709": {
   "bas": "2026-12-28",
@@ -9104,19 +8031,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhIU0zvj3yz/",
   "tarih": "2026-12-19",
-  "urunler": [
-   {
-    "aciklama": "Paketlerin kullanım süresi 1 aydır.",
-    "eski_fiyat": null,
-    "fiyat": 1750.0,
-    "kategori": "Kişisel bakım",
-    "kosul": "Gratis Kart'a Özel",
-    "marka": "Gratis Beauty",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Aralık'ta Ellerinle Parla Paket Bakım (Yenileyici El Bakımı, Spa Manikür, Kalıcı Oje Uygulama El, Nailart Tek Tırnak Klasik)"
-   }
-  ]
+  "urunler": []
  },
  "18118699229170266": {
   "baslik": "Yılın en uzun gecesinde Migros yanında!✨🧡",
@@ -9153,29 +8068,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhadawcgAFG/",
   "tarih": "2026-12-26",
-  "urunler": [
-   {
-    "cesit": "Kaymaklı",
-    "eski_fiyat": 190.0,
-    "fiyat": 125.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "500 gr",
-    "sayfa": null,
-    "urun": "Terem Gurme Kaymaklı Kase Margarin"
-   },
-   {
-    "eski_fiyat": 79.0,
-    "fiyat": 52.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "250 gr",
-    "sayfa": null,
-    "urun": "Terem Paket Margarin"
-   }
-  ]
+  "urunler": []
  },
  "18119335520123848": {
   "baslik": "Bu 4 tarihe dikkat! | Hande Kazanova 🧡",
@@ -10190,41 +9083,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVvpurIAGy/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "cesit": "Yarım Yağlı",
-    "eski_fiyat": 185.0,
-    "fiyat": 165.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Dost",
-    "miktar": "3000 g",
-    "sayfa": null,
-    "urun": "Yarım Yağlı Yoğurt"
-   },
-   {
-    "cesit": "Tam Yağlı",
-    "eski_fiyat": 119.0,
-    "fiyat": 105.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Dost",
-    "miktar": "1500 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Yoğurt"
-   },
-   {
-    "cesit": "Tam Yağlı, Ekşi Maya",
-    "eski_fiyat": 119.0,
-    "fiyat": 99.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Binvezir",
-    "miktar": "1500 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Yoğurt"
-   }
-  ]
+  "urunler": []
  },
  "18123646679117641": {
   "baslik": "Yılbaşı gecesinin yıldızı sen ol! ✨​",
@@ -10306,40 +9165,7 @@
   "resim": 3,
   "sayfa": "https://www.instagram.com/p/DhXzZ3CDS3j/",
   "tarih": "2026-12-25",
-  "urunler": [
-   {
-    "aciklama": "Bol Sütlü, %45, %54 ve %70 Bitter",
-    "cesit": "Bol Sütlü, %45, %54 ve %70 Bitter",
-    "eski_fiyat": null,
-    "fiyat": 34.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Eti",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Kare Çikolata Çeşitleri"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 299.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "KVR",
-    "miktar": "300 g",
-    "sayfa": null,
-    "urun": "Ultra Kokteyl"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 79.95,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Master Potato",
-    "miktar": "160 g",
-    "sayfa": null,
-    "urun": "Patates Çerezi Çeşitleri"
-   }
-  ]
+  "urunler": []
  },
  "18124066390801856": {
   "baslik": "Tek Hamurla 5 Farklı Lezzet 🍪🧡",
@@ -10415,149 +9241,7 @@
   "resim": 2,
   "sayfa": "https://www.instagram.com/p/Dhmts30lj7J/",
   "tarih": "2026-12-31",
-  "urunler": [
-   {
-    "eski_fiyat": null,
-    "fiyat": 14.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 adet",
-    "sayfa": null,
-    "urun": "Limon File"
-   },
-   {
-    "cesit": "Finike",
-    "eski_fiyat": null,
-    "fiyat": 39.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Portakal Finike"
-   },
-   {
-    "cesit": "Çarliston",
-    "eski_fiyat": null,
-    "fiyat": 89.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Biber Çarliston"
-   },
-   {
-    "cesit": "Yerli",
-    "eski_fiyat": null,
-    "fiyat": 89.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Muz Yerli"
-   },
-   {
-    "cesit": "Gölcük",
-    "eski_fiyat": null,
-    "fiyat": 44.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Armut Gölcük"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 69.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Salatalık"
-   },
-   {
-    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
-    "eski_fiyat": null,
-    "fiyat": 109.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Şenpiliç",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Baget"
-   },
-   {
-    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
-    "eski_fiyat": null,
-    "fiyat": 154.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Şenpiliç",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Pirzola"
-   },
-   {
-    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
-    "eski_fiyat": null,
-    "fiyat": 224.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Şenpiliç",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Bonfile"
-   },
-   {
-    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
-    "eski_fiyat": null,
-    "fiyat": 109.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Şenpiliç",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kelebek"
-   },
-   {
-    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
-    "eski_fiyat": null,
-    "fiyat": 274.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Şenpiliç",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "But Izgara"
-   },
-   {
-    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
-    "eski_fiyat": null,
-    "fiyat": 194.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Şenpiliç",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Kanat Izgara"
-   },
-   {
-    "aciklama": "Şubelerimizde parça tavuk ürünler soslanır.",
-    "eski_fiyat": null,
-    "fiyat": 164.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Şenpiliç",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Sarma"
-   }
-  ]
+  "urunler": []
  },
  "18124586872770330": {
   "bas": "2026-12-27",
@@ -10680,6 +9364,93 @@
     "miktar": "",
     "sayfa": null,
     "urun": "Saç Fırçası Yılbaşı Charmlı"
+   }
+  ]
+ },
+ "18125097850945457": {
+  "bas": "2026-12-21",
+  "baslik": "Makyajına ışıltı, alışverişine fırsat kat! 💖✨",
+  "bit": "2027-01-03",
+  "bitis_tahmini": false,
+  "hesap": "rossmannturkiye",
+  "id": "18125097850945457",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhmyKrcjGb0/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "aciklama": "Toplam Stok 16.290",
+    "eski_fiyat": 749.0,
+    "fiyat": 369.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "Flormar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Mascara Longer Than Ever"
+   },
+   {
+    "aciklama": "Toplam Stok 12.390",
+    "cesit": "All Night Black, Volumizing Black, Chrom",
+    "eski_fiyat": 1124.0,
+    "fiyat": 559.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "L'Oréal Paris",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Panorama Maskara Çeşitleri"
+   },
+   {
+    "aciklama": "Toplam Stok 15.320",
+    "cesit": "01 Mintini, 02 Blue Boba, 03 Passion Jui",
+    "eski_fiyat": 474.0,
+    "fiyat": 239.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "Maybelline",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Lifter Gel Dudak Parlatıcısı Çeşitleri"
+   },
+   {
+    "aciklama": "Toplam Stok 9.000",
+    "eski_fiyat": 1059.0,
+    "fiyat": 529.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "L'Oréal Paris",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Telescopic Extensionist Maskara"
+   },
+   {
+    "aciklama": "Toplam Stok 16.490",
+    "cesit": "Black, Brown, Cosmic Black",
+    "eski_fiyat": 1049.0,
+    "fiyat": 519.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "Maybelline",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Lash Sensational Sky High Maskara"
+   },
+   {
+    "aciklama": "Toplam Stok 14.090",
+    "cesit": "Allık: 001 Pinky Glow, 002 Peachy Glow, ",
+    "eski_fiyat": 449.0,
+    "fiyat": 219.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "Flormar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Puffy Likit Allık & Kontür Çeşitleri"
    }
   ]
  },
@@ -10987,41 +9758,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhdF52PQ4ZT/",
   "tarih": "2026-12-27",
-  "urunler": [
-   {
-    "cesit": "001 Extreme Black",
-    "eski_fiyat": 950.0,
-    "fiyat": 380.0,
-    "kategori": "Kozmetik",
-    "kosul": "Gratis Kart ile Gold ve Platinum müşterilere özel",
-    "marka": "GOSH",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Catchy Eyes Maskara"
-   },
-   {
-    "cesit": "004 Silver Stone",
-    "eski_fiyat": 592.0,
-    "fiyat": 236.5,
-    "kategori": "Kozmetik",
-    "kosul": "Gratis Kart ile Gold ve Platinum müşterilere özel",
-    "marka": "GOSH",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Metal Eyes Göz Kalemi"
-   },
-   {
-    "cesit": "004 Light Copper",
-    "eski_fiyat": 962.0,
-    "fiyat": 384.5,
-    "kategori": "Kozmetik",
-    "kosul": "Gratis Kart ile Gold ve Platinum müşterilere özel",
-    "marka": "GOSH",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Forever Mineral Stick Göz Farı"
-   }
-  ]
+  "urunler": []
  },
  "18129013391472743": {
   "baslik": "Cilt bakımının geek’leri yolda! 🚐💙",
@@ -11176,41 +9913,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhfoWgpBqUa/",
   "tarih": "2026-12-28",
-  "urunler": [
-   {
-    "cesit": "01 Light",
-    "eski_fiyat": 1311.0,
-    "fiyat": 655.5,
-    "kategori": "Kozmetik",
-    "kosul": "Gold ve Platinum kartlılara özel",
-    "marka": "Maybelline New York",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Instant Anti Age Eraser Kapatıcı"
-   },
-   {
-    "cesit": "001 Black",
-    "eski_fiyat": 972.0,
-    "fiyat": 486.0,
-    "kategori": "Kozmetik",
-    "kosul": "Gold ve Platinum kartlılara özel",
-    "marka": "Flormar",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Longer Than Ever Kirpik Uzatıcı Etkili Besleyici Maskara"
-   },
-   {
-    "cesit": "100 Black",
-    "eski_fiyat": 185.0,
-    "fiyat": 92.5,
-    "kategori": "Kozmetik",
-    "kosul": "Gold ve Platinum kartlılara özel",
-    "marka": "Beaulis",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Glide It Eyeliner"
-   }
-  ]
+  "urunler": []
  },
  "18131083823284742": {
   "bas": "2026-12-25",
@@ -11393,19 +10096,23 @@
   "resim": 1,
   "sayfa": "https://www.instagram.com/reel/Dhk4ALliaR5/",
   "tarih": "2026-12-30",
-  "urunler": [
-   {
-    "aciklama": "Her müşteri kampanyalı fiyat ile en fazla 2 kg ür",
-    "eski_fiyat": 879.95,
-    "fiyat": 599.95,
-    "kategori": "Gıda",
-    "kosul": "1.000 TL üzeri alışverişte",
-    "marka": "CarrefourSA",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Dana Kıyma"
-   }
-  ]
+  "urunler": []
+ },
+ "18132804502918645": {
+  "bas": "2025-01-01",
+  "baslik": "Seçili ürünler indirimli fiyatlarıyla 1-4 Ocak tarihleri arasında mağazalarımızda sizleri bekliyor. ",
+  "bit": "2025-01-04",
+  "bitis_tahmini": false,
+  "hesap": "bimturkiye",
+  "id": "18132804502918645",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhnuiGpCtWy/",
+  "tarih": "2026-12-31",
+  "urunler": []
  },
  "18132841490307255": {
   "baslik": "Unfilter Beauty’nin ilk reklam filmi yayında! 💖🎬",
@@ -11431,42 +10138,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVskZ_iUAZ/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "aciklama": "Parmak / Kangal",
-    "cesit": "Parmak / Kangal",
-    "eski_fiyat": 599.0,
-    "fiyat": 399.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Cumhuriyet / Şahin / Emin",
-    "miktar": "400 g",
-    "sayfa": null,
-    "urun": "Dana Sucuk"
-   },
-   {
-    "cesit": "İnegöl Köfte",
-    "eski_fiyat": 315.0,
-    "fiyat": 259.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Emin",
-    "miktar": "400 g",
-    "sayfa": null,
-    "urun": "Dana & Kuzu İnegöl Köfte"
-   },
-   {
-    "cesit": "Izgara Köfte",
-    "eski_fiyat": 315.0,
-    "fiyat": 259.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Emin",
-    "miktar": "400 g",
-    "sayfa": null,
-    "urun": "Dana & Kuzu Izgara Köfte"
-   }
-  ]
+  "urunler": []
  },
  "18133301320846041": {
   "bas": "2026-12-29",
@@ -11482,18 +10154,7 @@
   "resim": 1,
   "sayfa": "https://www.instagram.com/p/DhiVPmjIrL1/",
   "tarih": "2026-12-29",
-  "urunler": [
-   {
-    "eski_fiyat": null,
-    "fiyat": 9999.0,
-    "kategori": "Ev ve mutfak",
-    "kosul": "",
-    "marka": "Smeg",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Retro Ekmek Kızartma Makinesi"
-   }
-  ]
+  "urunler": []
  },
  "18133748215857458": {
   "bas": "2026-12-30",
@@ -11670,6 +10331,22 @@
   "tarih": "2026-12-27",
   "urunler": []
  },
+ "18136710361765071": {
+  "bas": "2026-12-31",
+  "baslik": "Yeni yılın heyecanı, birlikte olmanın mutluluğu. Sevdiklerinizle geçireceğiniz nice güzel yıllara.🩵",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "18136710361765071",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhoCEXnKLHD/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18136898765489963": {
   "baslik": "The Ceel Biberiye Suyu ile saç bakım rutinine ferahlatıcı bir dokunuş kat! 🌿​",
   "hesap": "gratistr",
@@ -11761,19 +10438,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhdFRQADRcg/",
   "tarih": "2026-12-27",
-  "urunler": [
-   {
-    "aciklama": "Gratis Kart Gold ve Platinum müşterilerine özel",
-    "eski_fiyat": null,
-    "fiyat": 199.0,
-    "kategori": "Kozmetik",
-    "kosul": "Judydoll marka ürün alımına özel",
-    "marka": "Judydoll",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Renkli Nemlendirici"
-   }
-  ]
+  "urunler": []
  },
  "18137555032765462": {
   "baslik": "Fuat rafları gördü, depoya girdi, mağazanın nasıl işlediğini adım adım öğrendi. Ama genel merkeze ge",
@@ -11851,20 +10516,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/Dhf4f2As44L/",
   "tarih": "2026-12-28",
-  "urunler": [
-   {
-    "aciklama": "Tam yağlı olgunlaştırılmış beyaz peynir",
-    "cesit": "Tam Yağlı, İnek, Keçi ve Koyun Sütünden",
-    "eski_fiyat": null,
-    "fiyat": 329.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Tarım Kredi",
-    "miktar": "525 g",
-    "sayfa": null,
-    "urun": "Olgunlaştırılmış Beyaz Peynir"
-   }
-  ]
+  "urunler": []
  },
  "18138667969762538": {
   "bas": "2026-12-26",
@@ -11943,6 +10595,22 @@
   "resim": 1,
   "sayfa": "https://www.instagram.com/p/Dhh4HeMq_aE/",
   "tarih": "2026-12-29",
+  "urunler": []
+ },
+ "18141346253499122": {
+  "bas": "2026-12-31",
+  "baslik": "31 Aralık 2026 tarihinde Yemeksepeti üzerinden vereceğiniz Hakmar Express market siparişlerinde ücre",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "hakmarexpress",
+  "id": "18141346253499122",
+  "kod": "k",
+  "magaza": "Hakmar Express",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/Dhmsq4vCnOZ/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18141470599663156": {
@@ -12870,113 +11538,7 @@
   "resim": 1,
   "sayfa": "https://www.instagram.com/p/DhmmJUBhqWL/",
   "tarih": "2026-12-31",
-  "urunler": [
-   {
-    "cesit": "Orijinal",
-    "eski_fiyat": 99.95,
-    "fiyat": 69.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "COCA-COLA",
-    "miktar": "2.5 LT",
-    "sayfa": null,
-    "urun": "Coca-Cola"
-   },
-   {
-    "cesit": "Portakal",
-    "eski_fiyat": 89.95,
-    "fiyat": 69.95,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "FANTA",
-    "miktar": "2.5 LT",
-    "sayfa": null,
-    "urun": "Fanta"
-   },
-   {
-    "eski_fiyat": 1149.99,
-    "fiyat": 899.99,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "HALKMAR",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Dana Kasap Sucuk"
-   },
-   {
-    "eski_fiyat": 1999.95,
-    "fiyat": 1499.95,
-    "kategori": "Ev ve mutfak",
-    "kosul": "",
-    "marka": "COLORIA",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Boyanabilir Battaniye"
-   },
-   {
-    "cesit": "Finike",
-    "eski_fiyat": 54.99,
-    "fiyat": 39.99,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "HALKMAR",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Portakal Finike"
-   },
-   {
-    "eski_fiyat": 899.99,
-    "fiyat": 749.99,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "HALKMAR",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Dana Kıyma"
-   },
-   {
-    "cesit": "Santa Maria",
-    "eski_fiyat": 99.99,
-    "fiyat": 74.99,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "HALKMAR",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Armut"
-   },
-   {
-    "cesit": "Yerli",
-    "eski_fiyat": 119.99,
-    "fiyat": 99.99,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "HALKMAR",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Muz"
-   },
-   {
-    "eski_fiyat": 34.99,
-    "fiyat": 29.99,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "HALKMAR",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Limon"
-   },
-   {
-    "eski_fiyat": 69.99,
-    "fiyat": 49.99,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "HALKMAR",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Pırasa"
-   }
-  ]
+  "urunler": []
  },
  "18151869595609341": {
   "bas": "2026-12-22",
@@ -14340,373 +12902,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVviAxkUVy/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "aciklama": "Markalar bölgelere göre farklılık gösterebilir.",
-    "cesit": "Eski Kaşar",
-    "eski_fiyat": 239.0,
-    "fiyat": 199.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Yelken",
-    "miktar": "300 g",
-    "sayfa": null,
-    "urun": "Eski Kaşar"
-   },
-   {
-    "aciklama": "Markalar bölgelere göre farklılık gösterebilir.",
-    "cesit": "Hellim",
-    "eski_fiyat": 125.0,
-    "fiyat": 109.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ekici",
-    "miktar": "225 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Hellim Peyniri"
-   },
-   {
-    "eski_fiyat": 118.0,
-    "fiyat": 99.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Dost",
-    "miktar": "200 g",
-    "sayfa": null,
-    "urun": "Kaymak"
-   },
-   {
-    "eski_fiyat": 62.0,
-    "fiyat": 55.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Dost",
-    "miktar": "200 ml",
-    "sayfa": null,
-    "urun": "%18 Yağlı Krema"
-   },
-   {
-    "eski_fiyat": 142.0,
-    "fiyat": 109.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Aknaz",
-    "miktar": "500 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Süzme Peynir"
-   },
-   {
-    "eski_fiyat": 419.0,
-    "fiyat": 369.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Yörsan",
-    "miktar": "700 g",
-    "sayfa": null,
-    "urun": "Tereyağı"
-   },
-   {
-    "eski_fiyat": 499.0,
-    "fiyat": 449.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Yörsan",
-    "miktar": "1000 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Taze Kaşar Peyniri"
-   },
-   {
-    "eski_fiyat": 265.0,
-    "fiyat": 225.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Binvezir",
-    "miktar": "400 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Olgunlaştırılmış İnek Tulum Peyniri"
-   },
-   {
-    "eski_fiyat": 249.0,
-    "fiyat": 219.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Peyman",
-    "miktar": "250 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Tulum Peyniri"
-   },
-   {
-    "cesit": "Çubuk Toptane",
-    "eski_fiyat": 150.0,
-    "fiyat": 125.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Aknaz",
-    "miktar": "250 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Eritme Peyniri"
-   },
-   {
-    "eski_fiyat": 315.0,
-    "fiyat": 275.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Aknaz",
-    "miktar": "600 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Klasik Beyaz Peynir"
-   },
-   {
-    "eski_fiyat": 135.0,
-    "fiyat": 119.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Aknaz",
-    "miktar": "500 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Krem Peynir"
-   },
-   {
-    "eski_fiyat": 185.0,
-    "fiyat": 165.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Dost",
-    "miktar": "3000 g",
-    "sayfa": null,
-    "urun": "Yarım Yağlı Yoğurt"
-   },
-   {
-    "eski_fiyat": 119.0,
-    "fiyat": 105.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Dost",
-    "miktar": "1500 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Yoğurt"
-   },
-   {
-    "eski_fiyat": 119.0,
-    "fiyat": 99.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Binvezir",
-    "miktar": "1500 g",
-    "sayfa": null,
-    "urun": "Tam Yağlı Yoğurt"
-   },
-   {
-    "cesit": "Laktozsuz",
-    "eski_fiyat": 52.5,
-    "fiyat": 44.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Danone",
-    "miktar": "1 L",
-    "sayfa": null,
-    "urun": "Laktozsuz Süt"
-   },
-   {
-    "eski_fiyat": 58.5,
-    "fiyat": 52.5,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Dost",
-    "miktar": "1 L",
-    "sayfa": null,
-    "urun": "%3,1 Yağlı Süt"
-   },
-   {
-    "aciklama": "Markalar bölgelere göre farklılık gösterebilir.",
-    "cesit": "Çilekli",
-    "eski_fiyat": 25.0,
-    "fiyat": 20.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Pınar Kido",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Çilekli Süt"
-   },
-   {
-    "aciklama": "Markalar bölgelere göre farklılık gösterebilir.",
-    "cesit": "Kakaolu",
-    "eski_fiyat": 25.0,
-    "fiyat": 20.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Pınar Kido",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Kakaolu Süt"
-   },
-   {
-    "eski_fiyat": 72.5,
-    "fiyat": 64.5,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Dost",
-    "miktar": "1,5 L",
-    "sayfa": null,
-    "urun": "Ayran"
-   },
-   {
-    "eski_fiyat": 72.5,
-    "fiyat": 64.5,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Binvezir",
-    "miktar": "1,5 L",
-    "sayfa": null,
-    "urun": "Ayran"
-   },
-   {
-    "aciklama": "Markalar bölgelere göre farklılık gösterebilir.",
-    "cesit": "Sade",
-    "eski_fiyat": 125.0,
-    "fiyat": 109.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Altınkılıç",
-    "miktar": "1 L",
-    "sayfa": null,
-    "urun": "Kefir"
-   },
-   {
-    "aciklama": "Markalar bölgelere göre farklılık gösterebilir.",
-    "cesit": "Sade",
-    "eski_fiyat": 109.0,
-    "fiyat": 99.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "İçim",
-    "miktar": "1 L",
-    "sayfa": null,
-    "urun": "Kefir"
-   },
-   {
-    "cesit": "Çilekli",
-    "eski_fiyat": 22.0,
-    "fiyat": 17.5,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Sek",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Çilekli Aromalı Süt"
-   },
-   {
-    "cesit": "Kakaolu",
-    "eski_fiyat": 22.0,
-    "fiyat": 17.5,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Sek",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Kakaolu Süt"
-   },
-   {
-    "cesit": "Çilekli",
-    "eski_fiyat": 20.5,
-    "fiyat": 16.5,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "İçimino",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Çilekli Süt"
-   },
-   {
-    "cesit": "Kakaolu",
-    "eski_fiyat": 20.5,
-    "fiyat": 16.5,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "İçimino",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Kakaolu Süt"
-   },
-   {
-    "cesit": "Çilekli / Sade",
-    "eski_fiyat": 74.5,
-    "fiyat": 64.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Activia",
-    "miktar": "400 g",
-    "sayfa": null,
-    "urun": "Probiyotikli Yoğurt"
-   },
-   {
-    "adet": 4,
-    "eski_fiyat": 125.0,
-    "fiyat": 99.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Activia",
-    "miktar": "4x100 g",
-    "sayfa": null,
-    "urun": "Probiyotikli Yoğurt"
-   },
-   {
-    "cesit": "Çilekli Aromalı Yoğurt / Çikolatalı Pudi",
-    "eski_fiyat": 42.5,
-    "fiyat": 29.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Danone",
-    "miktar": "67 g",
-    "sayfa": null,
-    "urun": "Hüpper Puding"
-   },
-   {
-    "cesit": "Çilekli",
-    "eski_fiyat": 22.5,
-    "fiyat": 18.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Torku",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Çilekli Süt"
-   },
-   {
-    "cesit": "Kakaolu",
-    "eski_fiyat": 22.5,
-    "fiyat": 18.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Torku",
-    "miktar": "180 ml",
-    "sayfa": null,
-    "urun": "Kakaolu Süt"
-   },
-   {
-    "cesit": "Çilekli",
-    "eski_fiyat": 63.0,
-    "fiyat": 44.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Danone",
-    "miktar": "90 g",
-    "sayfa": null,
-    "urun": "Çilekli Yoğurt Süprix"
-   },
-   {
-    "cesit": "Çilekli / Kayısı&Şeftali / Orman Meyveli",
-    "eski_fiyat": 72.0,
-    "fiyat": 62.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Dost",
-    "miktar": "500 g",
-    "sayfa": null,
-    "urun": "Meyveli Yoğurt"
-   }
-  ]
+  "urunler": []
  },
  "18174816937430720": {
   "bas": "2026-12-30",
@@ -15735,91 +13931,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhS2CnOliE2/",
   "tarih": "2026-12-23",
-  "urunler": [
-   {
-    "aciklama": "9 cm",
-    "cesit": "Farklı renk seçenekleri",
-    "eski_fiyat": null,
-    "fiyat": 155.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Yılbaşı Çiçeği"
-   },
-   {
-    "aciklama": "9 cm",
-    "cesit": "Pic.Glauca Conica, Chamaec.Ellwoodii, Ch",
-    "eski_fiyat": null,
-    "fiyat": 199.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "Asya Lale",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Herdemyeşil Yılbaşı Serisi"
-   },
-   {
-    "cesit": "Dieffenbachia, Monstera, Madagaskar Palm",
-    "eski_fiyat": null,
-    "fiyat": 299.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Salon Bitkileri"
-   },
-   {
-    "aciklama": "10,5 cm",
-    "cesit": "Farklı renk seçenekleri",
-    "eski_fiyat": null,
-    "fiyat": 135.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Kalanchoe"
-   },
-   {
-    "aciklama": "10,5 cm",
-    "cesit": "Farklı renk seçenekleri",
-    "eski_fiyat": null,
-    "fiyat": 219.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Mini Gül"
-   },
-   {
-    "aciklama": "12 cm",
-    "cesit": "Farklı renk seçenekleri",
-    "eski_fiyat": null,
-    "fiyat": 199.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "Asya Lale",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Nergis"
-   },
-   {
-    "aciklama": "9,5 cm",
-    "cesit": "Farklı renk seçenekleri",
-    "eski_fiyat": null,
-    "fiyat": 105.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "Asya Lale",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Sümbül"
-   }
-  ]
+  "urunler": []
  },
  "18194461936420896": {
   "bas": "2026-12-25",
@@ -17436,30 +15548,7 @@
   "resim": 2,
   "sayfa": "https://www.instagram.com/p/Dhk6AULpKEO/",
   "tarih": "2026-12-30",
-  "urunler": [
-   {
-    "cesit": "Ekşi Krema ve Soğan Aromalı, Sade",
-    "eski_fiyat": null,
-    "fiyat": 74.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Cipso",
-    "miktar": "160 g",
-    "sayfa": null,
-    "urun": "Tube Patates Çerezi"
-   },
-   {
-    "adet": 4,
-    "eski_fiyat": null,
-    "fiyat": 119.0,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Sarıyer",
-    "miktar": "4x1 L",
-    "sayfa": null,
-    "urun": "Kola"
-   }
-  ]
+  "urunler": []
  },
  "18205343596352877": {
   "baslik": "Ferahlatıcı ve kullanışlı bir hediye seçeneği: Old Spice Çantalı Seti. 🎁​",
@@ -17486,267 +15575,7 @@
   "resim": 4,
   "sayfa": "https://www.instagram.com/p/Dhdjbb4khfl/",
   "tarih": "2026-12-27",
-  "urunler": [
-   {
-    "cesit": "Köftelik",
-    "eski_fiyat": null,
-    "fiyat": 745.0,
-    "kategori": "Gıda",
-    "kosul": "1 kg ile sınırlıdır",
-    "marka": "Düzpaş",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Dana Köftelik Kıyma"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 875.0,
-    "kategori": "Gıda",
-    "kosul": "2 kg ile sınırlıdır",
-    "marka": "Düzpaş",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Dana Kuşbaşı"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 895.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Düzpaş",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Dana Sucuk"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 349.9,
-    "kategori": "Gıda",
-    "kosul": "2000 TL ve üzeri alışverişlerde, 1 adet ile sınırlıdır",
-    "marka": "Çotanak",
-    "miktar": "5 Lt",
-    "sayfa": null,
-    "urun": "Ayçiçek Yağı"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 339.9,
-    "kategori": "İçecek",
-    "kosul": "1 adet ile sınırlıdır",
-    "marka": "Çaykur",
-    "miktar": "1000 gr",
-    "sayfa": null,
-    "urun": "Tiryaki Çayı"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 339.9,
-    "kategori": "Gıda",
-    "kosul": "1 adet ile sınırlıdır",
-    "marka": "Safir Hekimoğulları",
-    "miktar": "10 kg",
-    "sayfa": null,
-    "urun": "Un"
-   },
-   {
-    "cesit": "Tam Yağlı",
-    "eski_fiyat": null,
-    "fiyat": 349.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ekici",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Lokum Peynir Tam Yağlı"
-   },
-   {
-    "cesit": "290-350",
-    "eski_fiyat": null,
-    "fiyat": 239.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Düzpaş",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Siyah Kuru Sele Zeytin"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 129.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Kebir",
-    "miktar": "2000 gr",
-    "sayfa": null,
-    "urun": "Köy Tipi Yoğurt (Bidon)"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 649.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Torku",
-    "miktar": "1000 gr",
-    "sayfa": null,
-    "urun": "Rulo Tereyağı"
-   },
-   {
-    "cesit": "Tam Yağlı",
-    "eski_fiyat": null,
-    "fiyat": 299.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Güneşoğlu",
-    "miktar": "600 gr",
-    "sayfa": null,
-    "urun": "Tam Yağlı Taze Kaşar Peyniri"
-   },
-   {
-    "cesit": "Osmancık",
-    "eski_fiyat": null,
-    "fiyat": 399.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Düzpaş Bakliyat",
-    "miktar": "5 kg",
-    "sayfa": null,
-    "urun": "Pirinç Osmancık"
-   },
-   {
-    "cesit": "Kırmızı",
-    "eski_fiyat": null,
-    "fiyat": 169.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Hünkar",
-    "miktar": "2500 gr",
-    "sayfa": null,
-    "urun": "Kırmızı Mercimek"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 54.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Tamek",
-    "miktar": "830 gr",
-    "sayfa": null,
-    "urun": "Domates Salçası"
-   },
-   {
-    "cesit": "Çeşitleri",
-    "eski_fiyat": null,
-    "fiyat": 19.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Arbella",
-    "miktar": "500 gr",
-    "sayfa": null,
-    "urun": "Makarna"
-   },
-   {
-    "cesit": "Doyfarm",
-    "eski_fiyat": null,
-    "fiyat": 89.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Şenpilic",
-    "miktar": "750 gr",
-    "sayfa": null,
-    "urun": "Piliç Salam Doyfarm"
-   },
-   {
-    "cesit": "Baton",
-    "eski_fiyat": null,
-    "fiyat": 89.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Şenpilic",
-    "miktar": "380 gr",
-    "sayfa": null,
-    "urun": "Piliç Baton Sucuk"
-   },
-   {
-    "cesit": "Çeşitleri",
-    "eski_fiyat": null,
-    "fiyat": 349.9,
-    "kategori": "Temizlik",
-    "kosul": "",
-    "marka": "ABC",
-    "miktar": "10 kg",
-    "sayfa": null,
-    "urun": "Matik"
-   },
-   {
-    "adet": 40,
-    "cesit": "40'lı",
-    "eski_fiyat": null,
-    "fiyat": 279.9,
-    "kategori": "Temizlik",
-    "kosul": "",
-    "marka": "Solo",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Ultra Tuvalet Kağıdı"
-   },
-   {
-    "cesit": "Çeşitleri",
-    "eski_fiyat": null,
-    "fiyat": 119.9,
-    "kategori": "Temizlik",
-    "kosul": "",
-    "marka": "ABC",
-    "miktar": "1440 ml",
-    "sayfa": null,
-    "urun": "Yumuşatıcı"
-   },
-   {
-    "aciklama": "Ekmeğe sürelim mi?",
-    "eski_fiyat": null,
-    "fiyat": 89.5,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Ülker",
-    "miktar": "400 gr",
-    "sayfa": null,
-    "urun": "Çokokrem"
-   },
-   {
-    "aciklama": "Ekonomik Set",
-    "adet": 2,
-    "cesit": "2'li Set",
-    "eski_fiyat": null,
-    "fiyat": 109.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Tukaş",
-    "miktar": "650 gr + 550 gr",
-    "sayfa": null,
-    "urun": "Ketçap Mayonez Set"
-   },
-   {
-    "aciklama": "Çayın yanına bir dilim...",
-    "eski_fiyat": null,
-    "fiyat": 64.9,
-    "kategori": "İçecek",
-    "kosul": "",
-    "marka": "Ülker Çamlıca",
-    "miktar": "2.5 lt",
-    "sayfa": null,
-    "urun": "Portakal"
-   },
-   {
-    "cesit": "Kakaolu / Sade",
-    "eski_fiyat": null,
-    "fiyat": 89.9,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Mudurnu",
-    "miktar": "500 gr",
-    "sayfa": null,
-    "urun": "Helva"
-   }
-  ]
+  "urunler": []
  },
  "18214074532373731": {
   "baslik": "Aldın Aldın! | Aldın Aldın ürünleri 31 Aralık’tan itibaren A101’lerde ve A101 Ekstra’da!",
@@ -17787,19 +15616,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhNugPSMToN/",
   "tarih": "2026-12-21",
-  "urunler": [
-   {
-    "cesit": "Tuzsuz",
-    "eski_fiyat": null,
-    "fiyat": 469.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Mis",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Tereyağı"
-   }
-  ]
+  "urunler": []
  },
  "18215522311368207": {
   "bas": "2026-12-16",
@@ -19724,126 +17541,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVlSccj5O1/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "aciklama": "22 Tuş, Hayvan Sesleri, Nota Sesi",
-    "eski_fiyat": null,
-    "fiyat": 249.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Piyano"
-   },
-   {
-    "aciklama": "1000 Parça, 2.2 Mm Kalınlık, 48x68 Cm",
-    "eski_fiyat": null,
-    "fiyat": 199.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Puzzle"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 149.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Sürtmeli Savunma Araçları"
-   },
-   {
-    "aciklama": "8 Cm",
-    "eski_fiyat": null,
-    "fiyat": 249.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "GooJitZu",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Spider-Man Mini"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 99.9,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Figürlü Silgi Deniz Kızı Sevimli Araçlar"
-   },
-   {
-    "aciklama": "220 g",
-    "eski_fiyat": null,
-    "fiyat": 149.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "All Star",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Top Soft Yumuşak"
-   },
-   {
-    "adet": 2,
-    "eski_fiyat": null,
-    "fiyat": 169.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Raket Set Fileli"
-   },
-   {
-    "aciklama": "200 Parça",
-    "eski_fiyat": null,
-    "fiyat": 499.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Yapı Kale Seti"
-   },
-   {
-    "aciklama": "50 cm Yükseklik, 16 cm En, 40 cm Boy",
-    "eski_fiyat": null,
-    "fiyat": 299.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Baston Puset"
-   },
-   {
-    "aciklama": "Müzikli Ses, Motor Sesi, Araba Çalıştırma",
-    "eski_fiyat": null,
-    "fiyat": 149.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Direksiyon"
-   },
-   {
-    "eski_fiyat": null,
-    "fiyat": 299.0,
-    "kategori": "Diğer",
-    "kosul": "",
-    "marka": "Fashion",
-    "miktar": "",
-    "sayfa": null,
-    "urun": "Oyuncak Bebek Pullu-Örgülü"
-   }
-  ]
+  "urunler": []
  },
  "18395752138239336": {
   "baslik": "Yılbaşında hediye seçmek zor diyorsan, kullanışlı bir hediye önerimiz var. 💁‍♀️​",
@@ -20052,18 +17750,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhYEYevBeJy/",
   "tarih": "2026-12-25",
-  "urunler": [
-   {
-    "eski_fiyat": 125.0,
-    "fiyat": 99.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "",
-    "miktar": "1 kg",
-    "sayfa": null,
-    "urun": "Ananas"
-   }
-  ]
+  "urunler": []
  },
  "18401647456166647": {
   "bas": "2026-12-23",
@@ -20124,41 +17811,7 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/p/DhVzMtmlFeY/",
   "tarih": "2026-12-24",
-  "urunler": [
-   {
-    "cesit": "Party Kabuksuz Karışım, Çiğ Karışım",
-    "eski_fiyat": 195.0,
-    "fiyat": 155.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Simbat",
-    "miktar": "200 g",
-    "sayfa": null,
-    "urun": "Karışık Kuruyemiş Çeşitleri"
-   },
-   {
-    "cesit": "Kavrulmuş",
-    "eski_fiyat": 149.0,
-    "fiyat": 119.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Simbat",
-    "miktar": "150 g",
-    "sayfa": null,
-    "urun": "Fındık İçi"
-   },
-   {
-    "cesit": "Kavrulmuş, Çiğ",
-    "eski_fiyat": 134.0,
-    "fiyat": 107.0,
-    "kategori": "Gıda",
-    "kosul": "",
-    "marka": "Simbat",
-    "miktar": "150 g",
-    "sayfa": null,
-    "urun": "Badem İçi"
-   }
-  ]
+  "urunler": []
  },
  "18406304209161279": {
   "bas": "2026-12-29",
@@ -20432,17 +18085,6 @@
   "tarih": "2026-12-30",
   "urunler": []
  },
- "18498848290106188": {
-  "baslik": "Bu hafta FİLE’ye yeni gelen 10 ürünü birlikte inceleyelim🤩",
-  "hesap": "filemarketleri",
-  "id": "18498848290106188",
-  "kod": "f",
-  "magaza": "File",
-  "pdf": null,
-  "sayfa": "https://www.instagram.com/reel/DhC8fLExBiN/",
-  "tarih": "2026-12-17",
-  "urunler": []
- },
  "18507478942106243": {
   "bas": "2026-12-29",
   "baslik": "Üç adımda nem, bakım ve doğal ışıltı! ✨",
@@ -20637,6 +18279,22 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhikOI-mTRx/",
   "tarih": "2026-12-29",
+  "urunler": []
+ },
+ "18662872756045867": {
+  "bas": "2026-12-31",
+  "baslik": "Yıllardır makyaj rutinlerinin vazgeçilmezi, Serenay’ın da favorisi! 🤍 Cildinle bütünleşen ince yapıs",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "watsonsturkiye",
+  "id": "18662872756045867",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.8-flash",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhmwC2uN9Yg/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18669260995003936": {
