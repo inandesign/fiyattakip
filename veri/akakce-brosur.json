@@ -17529,13 +17529,14 @@
    "bit": "2027-01-03",
    "kod": "y",
    "magaza": "Yunus Market",
-   "okundu": "2026-12-30T06:32",
+   "okundu": "2027-01-01T06:37",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/yunusmarket-25-aralik-2026-aktuel-katalogu-instagram-postu-68146",
    "urunler": [
     {
      "fiyat": 29.95,
      "kosul": "kg fiyatı",
+     "marka": "",
      "miktar": "1 kg",
      "sayfa": 1,
      "url": "https://www.akakce.com/meyve/en-ucuz-washington-portakal-kg-fiyati,1801542125.html",
@@ -17543,6 +17544,7 @@
     },
     {
      "fiyat": 79.9,
+     "marka": "",
      "miktar": "2.5 L",
      "sayfa": 1,
      "url": "https://www.akakce.com/gazli-icecek/en-ucuz-coca-cola-2-5-lt-fiyati,4389449.html",
@@ -17551,6 +17553,7 @@
     {
      "fiyat": 299.95,
      "kosul": "kg fiyatı",
+     "marka": "",
      "miktar": "1 kg",
      "sayfa": 1,
      "urun": "Şekerci Kestane"
@@ -17558,17 +17561,18 @@
     {
      "fiyat": 389.0,
      "kosul": "kg fiyatı",
+     "marka": "",
      "miktar": "1 kg",
      "sayfa": 1,
      "urun": "Gürova Klasik Peynir"
     },
     {
      "fiyat": 449.9,
-     "marka": "KOMİLİ",
+     "marka": "",
      "miktar": "5 L",
      "sayfa": 1,
      "url": "https://www.akakce.com/sivi-yag/en-ucuz-komili-kubbeli-pet-aycicek-yagi-5lt-fiyati,48056176.html",
-     "urun": "Ayçiçek Yağı"
+     "urun": "Komili Ayçiçek Yağı"
     }
    ]
   },
