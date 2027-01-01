@@ -23504,7 +23504,7 @@
   },
   "instagram": {
    "basarili": 12,
-   "bekleyen": 26,
+   "bekleyen": 24,
    "bulunamadi": 0,
    "hata": 0,
    "hatalar": [],
@@ -23565,10 +23565,8 @@
   "tkkoop.com.tr": {
    "basarili": 0,
    "bulunamadi": 0,
-   "hata": 1,
-   "hatalar": [
-    "kampanya sayfasında fiyatlı ürün bulunamadı (sayfa yapısı değişmiş olabilir)"
-   ]
+   "hata": 0,
+   "hatalar": []
   },
   "watsons": {
    "basarili": 17,
@@ -24151,306 +24149,6 @@
  },
  "firsatlar": [
   {
-   "baslik": "Piu Cosmetic Beyazlatıcı Mor Diş Jeli 50 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 157.0,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 314.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/dis-beyazlatici-parlaticilar/piu-cosmetic-beyazlatici-mor-dis-jeli-50-ml-p-10215941",
-   "urun": "piu"
-  },
-  {
-   "baslik": "Colgate Harry Potter Çocuk Diş Bakım Seti (Diş Fırçası + Diş Macunu 50 ml)",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 224.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 449.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/bebek-cocuk-dis-bakimi/colgate-harry-potter-cocuk-dis-bakim-seti-dis-fircasi-dis-macunu-50-ml-p-10223130",
-   "urun": "colhp"
-  },
-  {
-   "baslik": "Gliss Ultimate Repair Şampuan 400 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 99.0,
-   "indirim_yuzde": 57,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 229.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-ultimate-repair-sampuan-400-ml-p-10200713",
-   "urun": "glur"
-  },
-  {
-   "baslik": "Gliss Oil Nutritive Şampuan 400 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 99.0,
-   "indirim_yuzde": 57,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 229.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-oil-nutritive-sampuan-400-ml-p-10200712",
-   "urun": "glon"
-  },
-  {
-   "baslik": "Morfose Milk Therapy Butter Mucizevi Saç Bakım Yağı 200 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 154.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 309.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/sac-bakim-yaglari-serumlari/morfose-milk-therapy-butter-mucizevi-sac-bakim-yagi-200-ml-p-10442295",
-   "urun": "morkp"
-  },
-  {
-   "baslik": "Morfose Ossion Islak Görünüm Veren Saç Waxı 100 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 124.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 249.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/wax-jole/morfose-ossion-islak-gorunum-veren-sac-waxi-100-ml-p-10224140",
-   "urun": "morvk"
-  },
-  {
-   "baslik": "Bee Beauty Kuru Şampuan Orange Bliss Extra Volume 200 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 74.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 149.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/kuru-sampuan/bee-beauty-kuru-sampuan-orange-bliss-extra-volume-200-ml-p-10588594",
-   "urun": "bee"
-  },
-  {
-   "baslik": "The Bath Factory Duş Jeli Liberty 400 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 194.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 389.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/dus-jeli/the-bath-factory-dus-jeli-liberty-400-ml-p-10213401",
-   "urun": "bath"
-  },
-  {
-   "baslik": "Veet Tüy Dökücü Krem Sprey 150 ml Hassas Ciltler İçin",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 602.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 1205.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/tuy-dokucu-sararticilar/veet-tuy-dokucu-krem-sprey-150-ml-hassas-ciltler-icin-p-10038027",
-   "urun": "veet"
-  },
-  {
-   "baslik": "Rexona Men Clinical Protection Confidence Erkek Deodorant Roll On 45 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 284.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 569.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/erkek-rollon-stick/rexona-men-clinical-protection-confidence-erkek-deodorant-roll-on-45-ml-p-10215925",
-   "urun": "rexcl"
-  },
-  {
-   "baslik": "Gillette Mach3 Start Yedek Tıraş Bıçağı 4'lü",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 374.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 749.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/yedek-bicaklar/gillette-mach3-start-yedek-tiras-bicagi-4lu-p-10173782",
-   "urun": "mach3"
-  },
-  {
-   "baslik": "Gillette Fusion 4 Adet Yedek Tıraş Bıçağı",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 824.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 1649.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/yedek-bicaklar/gillette-fusion-4-adet-yedek-tiras-bicagi-p-10201654",
-   "urun": "fus5"
-  },
-  {
-   "baslik": "Arko Men Cool Serinletici Tıraş Köpüğü 200 ml + 200 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 87.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 175.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/tiras-jel-kopuk-kremleri/arko-men-cool-serinletici-tiras-kopugu-200-ml-200-ml-p-10457796",
-   "urun": "arko"
-  },
-  {
-   "baslik": "Dalin Civciv Şişe Bebek Şampuanı 500 ml (Asortili)",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 159.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 319.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/bebek-cocuk-sampuanlari/dalin-civciv-sise-bebek-sampuani-500-ml-asortili-p-10657879",
-   "urun": "dalin"
-  },
-  {
-   "baslik": "Benri Makyaj Temizleme Mendili Kuru ve Hassas Ciltler İçin 25'li",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 38.0,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 76.5,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/makyaj-temizleme-mendili/benri-makyaj-temizleme-mendili-kuru-ve-hassas-ciltler-icin-25li-p-10025569",
-   "urun": "oz_mxkuvlji"
-  },
-  {
-   "baslik": "Cire Aseptine Gül Vazelin 150 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 76.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 153.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/vazelin/cire-aseptine-gul-vazelin-150-ml-p-10073574",
-   "urun": "oz_mxkuws28"
-  },
-  {
-   "baslik": "Gliss Oil Nutritive Şampuan 400 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 99.0,
-   "indirim_yuzde": 57,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 229.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-oil-nutritive-sampuan-400-ml-p-10200712",
-   "urun": "oz_mxkv1c2z"
-  },
-  {
-   "baslik": "Gliss Oil Nutritive Şampuan 400 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 99.0,
-   "indirim_yuzde": 57,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 229.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-oil-nutritive-sampuan-400-ml-p-10200712",
-   "urun": "oz_mxkv3wmz"
-  },
-  {
-   "baslik": "Cire Aseptine Gül Vazelin 150 ml",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 76.5,
-   "indirim_yuzde": 50,
-   "kaynak": "gratis.com",
-   "kosul": "Gratis Kart ile",
-   "market": "g",
-   "normal_fiyat": 153.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "kart",
-   "url": "https://www.gratis.com/vazelin/cire-aseptine-gul-vazelin-150-ml-p-10073574",
-   "urun": "oz_mxkwobxn"
-  },
-  {
-   "baslik": "Bioderma Atoderm Gentle Shower Gel 1Lt",
-   "bitis": null,
-   "dogrulama": "sayfadan okundu",
-   "firsat_fiyati": 1599.0,
-   "indirim_yuzde": 6,
-   "kaynak": "dermoeczanem.com",
-   "kosul": "Sepette 100 TL indirimli",
-   "market": "de",
-   "normal_fiyat": 1699.0,
-   "toplandi": "2026-12-31T21:25",
-   "tur": "sepette",
-   "url": "https://www.dermoeczanem.com/bioderma-atoderm-gentle-shower-gel-1lt",
-   "urun": "umxnnvogh9zak"
-  },
-  {
    "baslik": "Perwoll Sıvı Deterjan Siyahlar 2.7 Lt",
    "bitis": null,
    "dogrulama": "sayfadan okundu",
@@ -24646,6 +24344,291 @@
    "urun": "umxw4o8x4wxq8"
   },
   {
+   "baslik": "Piu Cosmetic Beyazlatıcı Mor Diş Jeli 50 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 204.0,
+   "indirim_yuzde": 35,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 314.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/dis-beyazlatici-parlaticilar/piu-cosmetic-beyazlatici-mor-dis-jeli-50-ml-p-10215941",
+   "urun": "piu"
+  },
+  {
+   "baslik": "Colgate Harry Potter Çocuk Diş Bakım Seti (Diş Fırçası + Diş Macunu 50 ml)",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 349.0,
+   "indirim_yuzde": 22,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 449.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/bebek-cocuk-dis-bakimi/colgate-harry-potter-cocuk-dis-bakim-seti-dis-fircasi-dis-macunu-50-ml-p-10223130",
+   "urun": "colhp"
+  },
+  {
+   "baslik": "Gliss Ultimate Repair Şampuan 400 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 99.0,
+   "indirim_yuzde": 57,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 229.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-ultimate-repair-sampuan-400-ml-p-10200713",
+   "urun": "glur"
+  },
+  {
+   "baslik": "Gliss Oil Nutritive Şampuan 400 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 99.0,
+   "indirim_yuzde": 57,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 229.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-oil-nutritive-sampuan-400-ml-p-10200712",
+   "urun": "glon"
+  },
+  {
+   "baslik": "Morfose Milk Therapy Butter Mucizevi Saç Bakım Yağı 200 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 154.5,
+   "indirim_yuzde": 50,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 309.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/sac-bakim-yaglari-serumlari/morfose-milk-therapy-butter-mucizevi-sac-bakim-yagi-200-ml-p-10442295",
+   "urun": "morkp"
+  },
+  {
+   "baslik": "Bee Beauty Kuru Şampuan Orange Bliss Extra Volume 200 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 74.5,
+   "indirim_yuzde": 50,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 149.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/kuru-sampuan/bee-beauty-kuru-sampuan-orange-bliss-extra-volume-200-ml-p-10588594",
+   "urun": "bee"
+  },
+  {
+   "baslik": "The Bath Factory Duş Jeli Liberty 400 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 299.0,
+   "indirim_yuzde": 23,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 389.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/dus-jeli/the-bath-factory-dus-jeli-liberty-400-ml-p-10213401",
+   "urun": "bath"
+  },
+  {
+   "baslik": "Veet Tüy Dökücü Krem Sprey 150 ml Hassas Ciltler İçin",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 753.0,
+   "indirim_yuzde": 38,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 1205.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/tuy-dokucu-sararticilar/veet-tuy-dokucu-krem-sprey-150-ml-hassas-ciltler-icin-p-10038027",
+   "urun": "veet"
+  },
+  {
+   "baslik": "Rexona Men Clinical Protection Confidence Erkek Deodorant Roll On 45 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 299.0,
+   "indirim_yuzde": 47,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 569.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/erkek-rollon-stick/rexona-men-clinical-protection-confidence-erkek-deodorant-roll-on-45-ml-p-10215925",
+   "urun": "rexcl"
+  },
+  {
+   "baslik": "Gillette Mach3 Start Yedek Tıraş Bıçağı 4'lü",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 669.0,
+   "indirim_yuzde": 11,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 749.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/yedek-bicaklar/gillette-mach3-start-yedek-tiras-bicagi-4lu-p-10173782",
+   "urun": "mach3"
+  },
+  {
+   "baslik": "Gillette Fusion 4 Adet Yedek Tıraş Bıçağı",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 1499.0,
+   "indirim_yuzde": 9,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 1649.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/yedek-bicaklar/gillette-fusion-4-adet-yedek-tiras-bicagi-p-10201654",
+   "urun": "fus5"
+  },
+  {
+   "baslik": "Arko Men Cool Serinletici Tıraş Köpüğü 200 ml + 200 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 159.0,
+   "indirim_yuzde": 9,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 175.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/tiras-jel-kopuk-kremleri/arko-men-cool-serinletici-tiras-kopugu-200-ml-200-ml-p-10457796",
+   "urun": "arko"
+  },
+  {
+   "baslik": "Dalin Civciv Şişe Bebek Şampuanı 500 ml (Asortili)",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 159.5,
+   "indirim_yuzde": 50,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 319.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/bebek-cocuk-sampuanlari/dalin-civciv-sise-bebek-sampuani-500-ml-asortili-p-10657879",
+   "urun": "dalin"
+  },
+  {
+   "baslik": "Benri Makyaj Temizleme Mendili Kuru ve Hassas Ciltler İçin 25'li",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 38.0,
+   "indirim_yuzde": 50,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 76.5,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/makyaj-temizleme-mendili/benri-makyaj-temizleme-mendili-kuru-ve-hassas-ciltler-icin-25li-p-10025569",
+   "urun": "oz_mxkuvlji"
+  },
+  {
+   "baslik": "Cire Aseptine Gül Vazelin 150 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 76.5,
+   "indirim_yuzde": 50,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 153.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/vazelin/cire-aseptine-gul-vazelin-150-ml-p-10073574",
+   "urun": "oz_mxkuws28"
+  },
+  {
+   "baslik": "Gliss Oil Nutritive Şampuan 400 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 99.0,
+   "indirim_yuzde": 57,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 229.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-oil-nutritive-sampuan-400-ml-p-10200712",
+   "urun": "oz_mxkv1c2z"
+  },
+  {
+   "baslik": "Gliss Oil Nutritive Şampuan 400 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 99.0,
+   "indirim_yuzde": 57,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 229.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-oil-nutritive-sampuan-400-ml-p-10200712",
+   "urun": "oz_mxkv3wmz"
+  },
+  {
+   "baslik": "Cire Aseptine Gül Vazelin 150 ml",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 76.5,
+   "indirim_yuzde": 50,
+   "kaynak": "gratis.com",
+   "kosul": "Gratis Kart ile",
+   "market": "g",
+   "normal_fiyat": 153.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "kart",
+   "url": "https://www.gratis.com/vazelin/cire-aseptine-gul-vazelin-150-ml-p-10073574",
+   "urun": "oz_mxkwobxn"
+  },
+  {
+   "baslik": "Bioderma Atoderm Gentle Shower Gel 1Lt",
+   "bitis": null,
+   "dogrulama": "sayfadan okundu",
+   "firsat_fiyati": 1599.0,
+   "indirim_yuzde": 6,
+   "kaynak": "dermoeczanem.com",
+   "kosul": "Sepette 100 TL indirimli",
+   "market": "de",
+   "normal_fiyat": 1699.0,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "sepette",
+   "url": "https://www.dermoeczanem.com/bioderma-atoderm-gentle-shower-gel-1lt",
+   "urun": "umxnnvogh9zak"
+  },
+  {
    "baslangic": "2026-12-29",
    "baslik": "Barilla Pesto Makarna Sosu 190 g",
    "bitis": null,
@@ -24660,7 +24643,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 129.0,
    "pdf": null,
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
    "urun": "umxok4fwgvij1"
@@ -24680,7 +24663,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
    "urun": "umxutsz23pq89"
@@ -24700,7 +24683,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
    "urun": "umxutuk5m8tk1"
@@ -24720,7 +24703,7 @@
    "normal_fiyat": null,
    "paket_fiyati": 99.0,
    "pdf": null,
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1744",
    "urun": "umxutyymsjcsv"
@@ -24740,7 +24723,7 @@
    "normal_fiyat": null,
    "paket_fiyati": null,
    "pdf": null,
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1741",
    "urun": "domes"
@@ -24761,7 +24744,7 @@
    "paket_fiyati": 199.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
    "urun": "fsivi"
@@ -24782,7 +24765,7 @@
    "paket_fiyati": 89.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
    "urun": "domes"
@@ -24803,7 +24786,7 @@
    "paket_fiyati": 179.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
    "urun": "dalin"
@@ -24824,7 +24807,7 @@
    "paket_fiyati": 289.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-brosuru-67875",
    "urun": "umy1ron9d90m4"
@@ -24845,7 +24828,7 @@
    "paket_fiyati": 159.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-urunleri-67876",
    "urun": "fsivi"
@@ -24866,7 +24849,7 @@
    "paket_fiyati": 79.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-migroskop-urunleri-67876",
    "urun": "dalin"
@@ -24887,7 +24870,7 @@
    "paket_fiyati": 159.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367",
    "urun": "fsivi"
@@ -24908,10 +24891,28 @@
    "paket_fiyati": 324.95,
    "pdf": null,
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367",
    "urun": "finish"
+  },
+  {
+   "baslangic": null,
+   "baslik": "Colgate Optic White Purple 40 ml Diş Beyazlatıcı Serum (Watsons broşürü)",
+   "bitis": "2027-01-01",
+   "dogrulama": "akakçe broşür kaydından okundu, broşür resminden kontrol et",
+   "firsat_fiyati": 699.0,
+   "indirim_yuzde": null,
+   "katalog": "Watsons broşürü (akakçe)",
+   "kaynak": "akakce.com",
+   "kosul": "Broşür fiyatı (Son gün Pazartesi)",
+   "market": "w",
+   "normal_fiyat": null,
+   "resim": "https://cdn.akakce.com/_bro/x/2829/66528/66528_548690_1498820.jpg",
+   "toplandi": "2027-01-01T09:42",
+   "tur": "katalog",
+   "url": "https://www.akakce.com/dis-beyazlatici-parlatici/en-ucuz-colgate-optic-white-purple-40-ml-dis-beyazlatici-serum-fiyati,1309316957.html",
+   "urun": "colpur"
   },
   {
    "baslangic": "2026-12-16",
@@ -24929,7 +24930,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.okatalog.com/images/katalog/115410/indirim-katalog_edd464df-d178-495b-9e89-3d807256e4bb.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/sok",
    "urun": "umxt05jr7l2s2"
@@ -24950,7 +24951,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.okatalog.com/images/katalog/115410/indirim-katalog_edd464df-d178-495b-9e89-3d807256e4bb.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/sok",
    "urun": "umxt191n32im0"
@@ -24971,7 +24972,7 @@
    "paket_fiyati": 129.0,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxok4fwgvij1"
@@ -24992,7 +24993,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutsz23pq89"
@@ -25013,7 +25014,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutuk5m8tk1"
@@ -25034,7 +25035,7 @@
    "paket_fiyati": 99.0,
    "pdf": "https://www.okatalog.com/images/katalog/115509/indirim-katalog_fd39b72c-0b2e-46c9-ad4e-2b56e70dbca8.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "umxutyymsjcsv"
@@ -25055,7 +25056,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115532/indirim-katalog_8fd68e80-7d06-4cd8-be9c-e649c330b5e9.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "kart",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/carrefoursa-super",
    "urun": "umxutyymsjcsv"
@@ -25076,7 +25077,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115562/indirim-katalog_90dc2302-5def-40c8-bda8-9bfe21072c20.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/yunus-market",
    "urun": "maylo"
@@ -25097,7 +25098,7 @@
    "paket_fiyati": 75.0,
    "pdf": "https://www.okatalog.com/images/katalog/115600/haftanin-yildiz_8f0942df-0de5-4aa7-88f7-b29db0db0d89.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/a101",
    "urun": "domes"
@@ -25118,7 +25119,7 @@
    "paket_fiyati": 249.0,
    "pdf": "https://www.okatalog.com/images/katalog/115600/haftanin-yildiz_8f0942df-0de5-4aa7-88f7-b29db0db0d89.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/a101",
    "urun": "umy3g9rs6xmd2"
@@ -25139,7 +25140,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115600/haftanin-yildiz_8f0942df-0de5-4aa7-88f7-b29db0db0d89.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/a101",
    "urun": "umy3geeoqx7ow"
@@ -25160,7 +25161,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.okatalog.com/images/katalog/115607/indirimli-urunl_4c34681a-fdbc-4b23-b57d-04724df212aa.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "domes"
@@ -25181,7 +25182,7 @@
    "paket_fiyati": 499.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "finish"
@@ -25202,7 +25203,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "domes"
@@ -25223,7 +25224,7 @@
    "paket_fiyati": 139.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "maylo"
@@ -25244,7 +25245,7 @@
    "paket_fiyati": 124.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "dalin"
@@ -25265,7 +25266,7 @@
    "paket_fiyati": 99.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "oz_mxkv1c2z"
@@ -25286,7 +25287,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "oz_mxkv3wmz"
@@ -25307,7 +25308,7 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umxutyymsjcsv"
@@ -25328,7 +25329,7 @@
    "paket_fiyati": 199.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umy1ron9d90m4"
@@ -25349,7 +25350,7 @@
    "paket_fiyati": 219.9,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umy3g9rs6xmd2"
@@ -25370,170 +25371,10 @@
    "paket_fiyati": null,
    "pdf": "https://www.zirhlitoptanmarket.com/wp-content/uploads/2026/12/zirhli-gross-25-aralik-3-ocak-katalog.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.zirhlitoptanmarket.com/kataloglar/25-aralik-3-ocak-indirimleri/",
    "urun": "umy3geeoqx7ow"
-  },
-  {
-   "baslangic": "2026-12-25",
-   "baslik": "Dalin Bebek Şampuanı Klasik 700 ml",
-   "bitis": "2027-01-03",
-   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 89.21,
-   "indirim_yuzde": null,
-   "katalog": "Zırhlı Gross 📣 Hesabını Bilenlere Yılın Son Büyük İndirimleri Zırhlı Gross'ta!",
-   "kaynak": "instagram.com",
-   "kosul": "Instagram paylaşımı (25.12–03.01), ilandaki paket: 700 ml = 124.90 TL",
-   "market": "zg",
-   "normal_fiyat": null,
-   "paket_fiyati": 124.9,
-   "pdf": null,
-   "toplandi": "2027-01-01T06:37",
-   "tur": "katalog",
-   "url": "https://www.instagram.com/p/DhV6_N9meGS/",
-   "urun": "dalin"
-  },
-  {
-   "baslangic": "2026-12-25",
-   "baslik": "Gliss Şampuan Çeşitleri 400 ml",
-   "bitis": "2027-01-03",
-   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 99.9,
-   "indirim_yuzde": null,
-   "katalog": "Zırhlı Gross 📣 Hesabını Bilenlere Yılın Son Büyük İndirimleri Zırhlı Gross'ta!",
-   "kaynak": "instagram.com",
-   "kosul": "Instagram paylaşımı (25.12–03.01), ilandaki paket: 400 ml = 99.90 TL",
-   "market": "zg",
-   "normal_fiyat": null,
-   "paket_fiyati": 99.9,
-   "pdf": null,
-   "toplandi": "2027-01-01T06:37",
-   "tur": "katalog",
-   "url": "https://www.instagram.com/p/DhV6_N9meGS/",
-   "urun": "oz_mxkv1c2z"
-  },
-  {
-   "baslangic": "2026-12-25",
-   "baslik": "Gliss Şampuan Çeşitleri 400 ml",
-   "bitis": "2027-01-03",
-   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
-   "farkli_boyut": false,
-   "firsat_fiyati": 99.9,
-   "indirim_yuzde": null,
-   "katalog": "Zırhlı Gross 📣 Hesabını Bilenlere Yılın Son Büyük İndirimleri Zırhlı Gross'ta!",
-   "kaynak": "instagram.com",
-   "kosul": "Instagram paylaşımı (25.12–03.01)",
-   "market": "zg",
-   "normal_fiyat": null,
-   "paket_fiyati": null,
-   "pdf": null,
-   "toplandi": "2027-01-01T06:37",
-   "tur": "katalog",
-   "url": "https://www.instagram.com/p/DhV6_N9meGS/",
-   "urun": "oz_mxkv3wmz"
-  },
-  {
-   "baslangic": "2026-12-24",
-   "baslik": "Red Bull Enerji İçeceği 250 ml",
-   "bitis": "2027-01-03",
-   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 128.66,
-   "indirim_yuzde": null,
-   "katalog": "Yunus Market Kaliteli ve güvenli alışverişin tek adresi Yunus Market'e sizleri de bekliyoruz!",
-   "kaynak": "instagram.com",
-   "kosul": "Instagram paylaşımı (24.12–03.01), ilandaki paket: 250 ml = 68.00 TL",
-   "market": "y",
-   "normal_fiyat": null,
-   "paket_fiyati": 68.0,
-   "pdf": null,
-   "toplandi": "2027-01-01T06:37",
-   "tur": "katalog",
-   "url": "https://www.instagram.com/p/DhVS4daqO3E/",
-   "urun": "umxnnfhd7wlyc"
-  },
-  {
-   "baslangic": "2026-12-24",
-   "baslik": "Red Bull Enerji İçeceği 250 ml",
-   "bitis": "2027-01-03",
-   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 128.66,
-   "indirim_yuzde": null,
-   "katalog": "Yunus Market Kaliteli ve güvenli alışverişin tek adresi Yunus Market'e sizleri de bekliyoruz!",
-   "kaynak": "instagram.com",
-   "kosul": "Instagram paylaşımı (24.12–03.01), ilandaki paket: 250 ml = 68.00 TL",
-   "market": "y",
-   "normal_fiyat": null,
-   "paket_fiyati": 68.0,
-   "pdf": null,
-   "toplandi": "2027-01-01T06:37",
-   "tur": "katalog",
-   "url": "https://www.instagram.com/p/DhVS4daqO3E/",
-   "urun": "umxw4o8x4wxq8"
-  },
-  {
-   "baslangic": "2026-12-29",
-   "baslik": "Red Bull Enerji İçeceği Çeşitleri 250 ml",
-   "bitis": "2027-01-03",
-   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 128.66,
-   "indirim_yuzde": null,
-   "katalog": "Yunus Market Kaliteli ve güvenli alışverişin tek adresi Yunus Market'e sizleri de bekliyoruz!",
-   "kaynak": "instagram.com",
-   "kosul": "Instagram paylaşımı (29.12–03.01), ilandaki paket: 250 ml = 68.00 TL",
-   "market": "y",
-   "normal_fiyat": null,
-   "paket_fiyati": 68.0,
-   "pdf": null,
-   "toplandi": "2027-01-01T06:37",
-   "tur": "katalog",
-   "url": "https://www.instagram.com/p/Dhha4hrKYYo/",
-   "urun": "umxnnfhd7wlyc"
-  },
-  {
-   "baslangic": "2026-12-29",
-   "baslik": "Red Bull Enerji İçeceği Çeşitleri 250 ml",
-   "bitis": "2027-01-03",
-   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 128.66,
-   "indirim_yuzde": null,
-   "katalog": "Yunus Market Kaliteli ve güvenli alışverişin tek adresi Yunus Market'e sizleri de bekliyoruz!",
-   "kaynak": "instagram.com",
-   "kosul": "Instagram paylaşımı (29.12–03.01), ilandaki paket: 250 ml = 68.00 TL",
-   "market": "y",
-   "normal_fiyat": null,
-   "paket_fiyati": 68.0,
-   "pdf": null,
-   "toplandi": "2027-01-01T06:37",
-   "tur": "katalog",
-   "url": "https://www.instagram.com/p/Dhha4hrKYYo/",
-   "urun": "umxw4o8x4wxq8"
-  },
-  {
-   "baslangic": "2026-12-29",
-   "baslik": "Süper Maylo Bambu Havlu 3 Katlı 12'li",
-   "bitis": "2027-01-03",
-   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
-   "farkli_boyut": true,
-   "firsat_fiyati": 198.67,
-   "indirim_yuzde": 24,
-   "katalog": "Yıltaş Yıltaş'ta 29 Aralık - 3 Ocak İndirim Fırsatları!",
-   "kaynak": "instagram.com",
-   "kosul": "Instagram paylaşımı (29.12–03.01), ilandaki paket: 12'li = 149.00 TL",
-   "market": "yt",
-   "normal_fiyat": 260.0,
-   "paket_fiyati": 149.0,
-   "pdf": null,
-   "toplandi": "2027-01-01T06:37",
-   "tur": "katalog",
-   "url": "https://www.instagram.com/p/DhfzIYYCnMx/",
-   "urun": "maylo"
   },
   {
    "baslangic": "2026-12-29",
@@ -25550,7 +25391,7 @@
    "normal_fiyat": 1390.0,
    "paket_fiyati": 57.5,
    "pdf": null,
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhiBwKInEAx/",
    "urun": "umxt05itfigeu"
@@ -25570,7 +25411,7 @@
    "normal_fiyat": 417.0,
    "paket_fiyati": 57.5,
    "pdf": null,
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhiBwKInEAx/",
    "urun": "umxt05jr7l2s2"
@@ -25590,15 +25431,175 @@
    "normal_fiyat": 417.0,
    "paket_fiyati": 57.5,
    "pdf": null,
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.instagram.com/p/DhiBwKInEAx/",
    "urun": "umxt191n32im0"
+  },
+  {
+   "baslangic": "2026-12-25",
+   "baslik": "Dalin Bebek Şampuanı Klasik 700 ml",
+   "bitis": "2027-01-03",
+   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 89.21,
+   "indirim_yuzde": null,
+   "katalog": "Zırhlı Gross 📣 Hesabını Bilenlere Yılın Son Büyük İndirimleri Zırhlı Gross'ta!",
+   "kaynak": "instagram.com",
+   "kosul": "Instagram paylaşımı (25.12–03.01), ilandaki paket: 700 ml = 124.90 TL",
+   "market": "zg",
+   "normal_fiyat": null,
+   "paket_fiyati": 124.9,
+   "pdf": null,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "katalog",
+   "url": "https://www.instagram.com/p/DhV6_N9meGS/",
+   "urun": "dalin"
+  },
+  {
+   "baslangic": "2026-12-25",
+   "baslik": "Gliss Şampuan Çeşitleri 400 ml",
+   "bitis": "2027-01-03",
+   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 99.9,
+   "indirim_yuzde": null,
+   "katalog": "Zırhlı Gross 📣 Hesabını Bilenlere Yılın Son Büyük İndirimleri Zırhlı Gross'ta!",
+   "kaynak": "instagram.com",
+   "kosul": "Instagram paylaşımı (25.12–03.01), ilandaki paket: 400 ml = 99.90 TL",
+   "market": "zg",
+   "normal_fiyat": null,
+   "paket_fiyati": 99.9,
+   "pdf": null,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "katalog",
+   "url": "https://www.instagram.com/p/DhV6_N9meGS/",
+   "urun": "oz_mxkv1c2z"
+  },
+  {
+   "baslangic": "2026-12-25",
+   "baslik": "Gliss Şampuan Çeşitleri 400 ml",
+   "bitis": "2027-01-03",
+   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
+   "farkli_boyut": false,
+   "firsat_fiyati": 99.9,
+   "indirim_yuzde": null,
+   "katalog": "Zırhlı Gross 📣 Hesabını Bilenlere Yılın Son Büyük İndirimleri Zırhlı Gross'ta!",
+   "kaynak": "instagram.com",
+   "kosul": "Instagram paylaşımı (25.12–03.01)",
+   "market": "zg",
+   "normal_fiyat": null,
+   "paket_fiyati": null,
+   "pdf": null,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "katalog",
+   "url": "https://www.instagram.com/p/DhV6_N9meGS/",
+   "urun": "oz_mxkv3wmz"
+  },
+  {
+   "baslangic": "2026-12-24",
+   "baslik": "Red Bull Enerji İçeceği 250 ml",
+   "bitis": "2027-01-03",
+   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 128.66,
+   "indirim_yuzde": null,
+   "katalog": "Yunus Market Kaliteli ve güvenli alışverişin tek adresi Yunus Market'e sizleri de bekliyoruz!",
+   "kaynak": "instagram.com",
+   "kosul": "Instagram paylaşımı (24.12–03.01), ilandaki paket: 250 ml = 68.00 TL",
+   "market": "y",
+   "normal_fiyat": null,
+   "paket_fiyati": 68.0,
+   "pdf": null,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "katalog",
+   "url": "https://www.instagram.com/p/DhVS4daqO3E/",
+   "urun": "umxnnfhd7wlyc"
+  },
+  {
+   "baslangic": "2026-12-24",
+   "baslik": "Red Bull Enerji İçeceği 250 ml",
+   "bitis": "2027-01-03",
+   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 128.66,
+   "indirim_yuzde": null,
+   "katalog": "Yunus Market Kaliteli ve güvenli alışverişin tek adresi Yunus Market'e sizleri de bekliyoruz!",
+   "kaynak": "instagram.com",
+   "kosul": "Instagram paylaşımı (24.12–03.01), ilandaki paket: 250 ml = 68.00 TL",
+   "market": "y",
+   "normal_fiyat": null,
+   "paket_fiyati": 68.0,
+   "pdf": null,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "katalog",
+   "url": "https://www.instagram.com/p/DhVS4daqO3E/",
+   "urun": "umxw4o8x4wxq8"
+  },
+  {
+   "baslangic": "2026-12-29",
+   "baslik": "Red Bull Enerji İçeceği Çeşitleri 250 ml",
+   "bitis": "2027-01-03",
+   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 128.66,
+   "indirim_yuzde": null,
+   "katalog": "Yunus Market Kaliteli ve güvenli alışverişin tek adresi Yunus Market'e sizleri de bekliyoruz!",
+   "kaynak": "instagram.com",
+   "kosul": "Instagram paylaşımı (29.12–03.01), ilandaki paket: 250 ml = 68.00 TL",
+   "market": "y",
+   "normal_fiyat": null,
+   "paket_fiyati": 68.0,
+   "pdf": null,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "katalog",
+   "url": "https://www.instagram.com/p/Dhha4hrKYYo/",
+   "urun": "umxnnfhd7wlyc"
+  },
+  {
+   "baslangic": "2026-12-29",
+   "baslik": "Red Bull Enerji İçeceği Çeşitleri 250 ml",
+   "bitis": "2027-01-03",
+   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 128.66,
+   "indirim_yuzde": null,
+   "katalog": "Yunus Market Kaliteli ve güvenli alışverişin tek adresi Yunus Market'e sizleri de bekliyoruz!",
+   "kaynak": "instagram.com",
+   "kosul": "Instagram paylaşımı (29.12–03.01), ilandaki paket: 250 ml = 68.00 TL",
+   "market": "y",
+   "normal_fiyat": null,
+   "paket_fiyati": 68.0,
+   "pdf": null,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "katalog",
+   "url": "https://www.instagram.com/p/Dhha4hrKYYo/",
+   "urun": "umxw4o8x4wxq8"
+  },
+  {
+   "baslangic": "2026-12-29",
+   "baslik": "Süper Maylo Bambu Havlu 3 Katlı 12'li",
+   "bitis": "2027-01-03",
+   "dogrulama": "Instagram paylaşım resminden yapay zekâ ile okundu, paylaşımdan kontrol et",
+   "farkli_boyut": true,
+   "firsat_fiyati": 198.67,
+   "indirim_yuzde": 24,
+   "katalog": "Yıltaş Yıltaş'ta 29 Aralık - 3 Ocak İndirim Fırsatları!",
+   "kaynak": "instagram.com",
+   "kosul": "Instagram paylaşımı (29.12–03.01), ilandaki paket: 12'li = 149.00 TL",
+   "market": "yt",
+   "normal_fiyat": 260.0,
+   "paket_fiyati": 149.0,
+   "pdf": null,
+   "toplandi": "2027-01-01T09:42",
+   "tur": "katalog",
+   "url": "https://www.instagram.com/p/DhfzIYYCnMx/",
+   "urun": "maylo"
   }
  ],
  "gemini_cagri": 12,
- "grup": "1",
- "guncelleme": "2027-01-01T06:37",
+ "grup": "2",
+ "guncelleme": "2027-01-01T09:42",
  "inceleme": [
   {
    "market": "m",
@@ -25613,6 +25614,27 @@
    "sehir": "site",
    "urun": "veet",
    "yeni": 949.95
+  },
+  {
+   "market": "w",
+   "onceki": 212.38,
+   "sehir": "online",
+   "urun": "glon",
+   "yeni": 124.94
+  },
+  {
+   "market": "w",
+   "onceki": 169.9,
+   "sehir": "online",
+   "urun": "oz_mxkv1c2z",
+   "yeni": 99.95
+  },
+  {
+   "market": "w",
+   "onceki": 169.9,
+   "sehir": "online",
+   "urun": "oz_mxkv3wmz",
+   "yeni": 99.95
   }
  ],
  "kapsama": {
@@ -25994,13 +26016,13 @@
     "fiyat": 175.0,
     "guven": "yuksek",
     "kanal": "online",
-    "kart_fiyati": 87.5,
+    "kart_fiyati": 159.0,
     "kart_kosulu": "Gratis Kart ile",
     "kaynak": "gratis.com",
     "onceki": 175.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/tiras-jel-kopuk-kremleri/arko-men-cool-serinletici-tiras-kopugu-200-ml-200-ml-p-10457796"
    },
    "r": {
@@ -26014,7 +26036,7 @@
     "onceki": 215.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/arko-men-tras-kopugu-cool-200-ml-p-st11090306"
    },
    "w": {
@@ -26028,7 +26050,7 @@
     "onceki": 166.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/arko-cool-tiras-kopugu-200-ml/p/BP_119546"
    }
   },
@@ -26047,7 +26069,7 @@
     "paket_fiyati": 404.1,
     "sehir": "online",
     "stok": false,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.dermoeczanem.com/the-bath-factory-liberty-dus-jeli-400-ml"
    },
    "g": {
@@ -26058,7 +26080,7 @@
     "fiyat": 486.25,
     "guven": "orta",
     "kanal": "online",
-    "kart_fiyati": 194.5,
+    "kart_fiyati": 299.0,
     "kart_kosulu": "Gratis Kart ile",
     "kaynak": "gratis.com",
     "onceki": 486.25,
@@ -26066,7 +26088,7 @@
     "paket_fiyati": 389.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/dus-jeli/the-bath-factory-dus-jeli-liberty-400-ml-p-10213401"
    }
   },
@@ -26084,7 +26106,7 @@
     "onceki": 149.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/kuru-sampuan/bee-beauty-kuru-sampuan-orange-bliss-extra-volume-200-ml-p-10588594"
    }
   },
@@ -26100,7 +26122,7 @@
     "onceki": 879.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.dermoeczanem.com/bioderma-sensibio-h2o-yuz-ve-makyaj-temizleme-suyu-500-ml"
    },
    "w": {
@@ -26114,7 +26136,7 @@
     "onceki": 1619.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/bioderma-sensibio-h2o-hassas-ve-normal-ciltler-icin-micellar-arindirici-makyaj-temizleme-suyu-500-ml/p/BP_1456532"
    }
   },
@@ -26126,13 +26148,13 @@
     "fiyat": 449.0,
     "guven": "orta",
     "kanal": "online",
-    "kart_fiyati": 224.5,
+    "kart_fiyati": 349.0,
     "kart_kosulu": "Gratis Kart ile",
     "kaynak": "gratis.com",
     "onceki": 449.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/bebek-cocuk-dis-bakimi/colgate-harry-potter-cocuk-dis-bakim-seti-dis-fircasi-dis-macunu-50-ml-p-10223130"
    },
    "r": {
@@ -26146,7 +26168,7 @@
     "onceki": 400.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/colgate-dis-fircasi-kids-6-harry-potter-1-adet-p-st26060377"
    },
    "w": {
@@ -26160,7 +26182,7 @@
     "onceki": 239.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/colgate-harry-potter-cocuk-dis-fircasi-tekli/p/BP_1518664"
    }
   },
@@ -26176,7 +26198,7 @@
     "onceki": 1989.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/colgate-optic-white-purple-serum-40-ml-p-st25110263"
    }
   },
@@ -26195,7 +26217,7 @@
     "paket_fiyati": 109.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.dermoeczanem.com/dalin-bebek-sampuani-400-ml"
    },
    "g": {
@@ -26211,7 +26233,7 @@
     "onceki": 319.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/bebek-cocuk-sampuanlari/dalin-civciv-sise-bebek-sampuani-500-ml-asortili-p-10657879"
    },
    "w": {
@@ -26225,7 +26247,7 @@
     "onceki": 199.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/dalin-pompali-bebek-sampuani-500-ml/p/BP_152541"
    }
   },
@@ -26244,7 +26266,7 @@
     "paket_fiyati": 100.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/domestos-camasir-suyu-beyaz-sabun-ferahligi-750-ml-p-st24020204"
    }
   },
@@ -26260,7 +26282,7 @@
     "onceki": 925.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/finish-quantum-bulasik-makinesi-deterjani-tableti-50-kapsul-p-st25120173"
    }
   },
@@ -26276,7 +26298,7 @@
     "onceki": 149.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/fairy-orijinal-sivi-bulasik-deterjani-limon-kokulu-650-ml-p-st10070774"
    }
   },
@@ -26288,13 +26310,13 @@
     "fiyat": 1649.0,
     "guven": "yuksek",
     "kanal": "online",
-    "kart_fiyati": 824.5,
+    "kart_fiyati": 1499.0,
     "kart_kosulu": "Gratis Kart ile",
     "kaynak": "gratis.com",
     "onceki": 1649.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/yedek-bicaklar/gillette-fusion-4-adet-yedek-tiras-bicagi-p-10201654"
    },
    "r": {
@@ -26308,7 +26330,7 @@
     "onceki": 1420.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/gillette-fusion5-yedek-tiras-bicagi-4-adet-p-st26060346"
    }
   },
@@ -26329,7 +26351,7 @@
     "paket_fiyati": 229.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-oil-nutritive-sampuan-400-ml-p-10200712"
    },
    "r": {
@@ -26346,24 +26368,25 @@
     "paket_fiyati": 280.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/gliss-sampuan-oil-nutritive-400-ml-p-st24030480"
    },
    "w": {
+    "anormal": true,
     "baslik": "Gliss Oil Nutritive Şampuan 400 ml",
     "birim": "L",
-    "birim_fiyat": 424.76,
+    "birim_fiyat": 249.88,
     "farkli_boyut": "400 ml",
-    "fiyat": 212.38,
+    "fiyat": 124.94,
     "guven": "orta",
     "kanal": "online",
     "kaynak": "watsons.com.tr",
     "onceki": 212.38,
     "paket_boyut": "400 ml",
-    "paket_fiyati": 169.9,
+    "paket_fiyati": 99.95,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/gliss-oil-nutritive-sampuan-400-ml/p/BP_122391"
    }
   },
@@ -26384,7 +26407,7 @@
     "paket_fiyati": 229.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-ultimate-repair-sampuan-400-ml-p-10200713"
    },
    "r": {
@@ -26401,7 +26424,7 @@
     "paket_fiyati": 280.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/gliss-sampuan-ultimate-repair-400-ml-p-st24030481"
    },
    "w": {
@@ -26418,7 +26441,7 @@
     "paket_fiyati": 169.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/gliss-sampuan-ultimate-repair-400-ml/p/BP_1400840"
    }
   },
@@ -26430,13 +26453,13 @@
     "fiyat": 749.0,
     "guven": "yuksek",
     "kanal": "online",
-    "kart_fiyati": 374.5,
+    "kart_fiyati": 669.0,
     "kart_kosulu": "Gratis Kart ile",
     "kaynak": "gratis.com",
     "onceki": 749.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/yedek-bicaklar/gillette-mach3-start-yedek-tiras-bicagi-4lu-p-10173782"
    },
    "r": {
@@ -26450,7 +26473,7 @@
     "onceki": 588.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/gillette-mach3-sport-yedek-tiras-bicagi-4-lu-p-st19050367"
    },
    "w": {
@@ -26463,8 +26486,8 @@
     "kaynak": "watsons.com.tr",
     "onceki": 417.9,
     "sehir": "online",
-    "stok": false,
-    "toplandi": "2026-12-31T21:25",
+    "stok": true,
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/gillette-mach3-start-1up-yedek-basligi-4-adet/p/BP_168097"
    }
   },
@@ -26480,7 +26503,7 @@
     "onceki": 649.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.dermoeczanem.com/marvis-smokers-whitening-mint-dis-macunu-85-ml"
    },
    "r": {
@@ -26494,7 +26517,7 @@
     "onceki": 679.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/marvis-dis-macunu-smokers-whitening-mint-85-ml-p-st24050247"
    },
    "w": {
@@ -26508,7 +26531,7 @@
     "onceki": 649.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/marvis-smokers-beyazlatici-dis-macunu-85-ml/p/BP_1327417"
    }
   },
@@ -26527,7 +26550,7 @@
     "paket_fiyati": 429.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.dermoeczanem.com/morfose-milk-therapy-sac-parfumu-100-ml"
    },
    "g": {
@@ -26543,7 +26566,7 @@
     "onceki": 309.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/sac-bakim-yaglari-serumlari/morfose-milk-therapy-butter-mucizevi-sac-bakim-yagi-200-ml-p-10442295"
    },
    "r": {
@@ -26557,7 +26580,7 @@
     "onceki": 399.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/morfose-milk-therapy-kremsi-sac-kopugu-200-ml-p-st20100570"
    },
    "w": {
@@ -26571,7 +26594,7 @@
     "onceki": 179.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/morfose-milk-therapy-kremsi-sac-kopugu-200-ml/p/BP_167463"
    }
   },
@@ -26583,13 +26606,11 @@
     "fiyat": 249.0,
     "guven": "yuksek",
     "kanal": "online",
-    "kart_fiyati": 124.5,
-    "kart_kosulu": "Gratis Kart ile",
     "kaynak": "gratis.com",
     "onceki": 249.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/wax-jole/morfose-ossion-islak-gorunum-veren-sac-waxi-100-ml-p-10224140"
    },
    "r": {
@@ -26603,7 +26624,7 @@
     "onceki": 239.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/morfose-ossion-mat-pomade-wax-100-ml-p-st25040371"
    },
    "w": {
@@ -26617,7 +26638,7 @@
     "onceki": 179.9,
     "sehir": "online",
     "stok": false,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/morfose-ossion-islak-gorunumlu-kremsi-wax-100-ml/p/BP_1492309"
    }
   },
@@ -26633,7 +26654,7 @@
     "onceki": 195.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/ferrero-nutella-400-gr-p-st12050126"
    }
   },
@@ -26654,7 +26675,7 @@
     "paket_fiyati": 76.5,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/makyaj-temizleme-mendili/benri-makyaj-temizleme-mendili-kuru-ve-hassas-ciltler-icin-25li-p-10025569"
    }
   },
@@ -26672,7 +26693,7 @@
     "onceki": 153.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/vazelin/cire-aseptine-gul-vazelin-150-ml-p-10073574"
    },
    "w": {
@@ -26686,7 +26707,7 @@
     "onceki": 109.9,
     "sehir": "online",
     "stok": false,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/cire-aseptine-vazelin-gul-150-ml/p/BP_1487171"
    }
   },
@@ -26704,7 +26725,7 @@
     "onceki": 229.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-oil-nutritive-sampuan-400-ml-p-10200712"
    },
    "r": {
@@ -26718,21 +26739,22 @@
     "onceki": 280.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/gliss-sampuan-oil-nutritive-400-ml-p-st24030480"
    },
    "w": {
+    "anormal": true,
     "baslik": "Gliss Oil Nutritive Şampuan 400 ml",
     "birim": "adet",
-    "birim_fiyat": 169.9,
-    "fiyat": 169.9,
+    "birim_fiyat": 99.95,
+    "fiyat": 99.95,
     "guven": "orta",
     "kanal": "online",
     "kaynak": "watsons.com.tr",
     "onceki": 169.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/gliss-oil-nutritive-sampuan-400-ml/p/BP_122391"
    }
   },
@@ -26750,7 +26772,7 @@
     "onceki": 229.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/kadin-unisex-sampuan/gliss-oil-nutritive-sampuan-400-ml-p-10200712"
    },
    "r": {
@@ -26764,21 +26786,22 @@
     "onceki": 280.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/gliss-sampuan-oil-nutritive-400-ml-p-st24030480"
    },
    "w": {
+    "anormal": true,
     "baslik": "Gliss Oil Nutritive Şampuan 400 ml",
     "birim": "L",
-    "birim_fiyat": 424.75,
-    "fiyat": 169.9,
+    "birim_fiyat": 249.88,
+    "fiyat": 99.95,
     "guven": "orta",
     "kanal": "online",
     "kaynak": "watsons.com.tr",
     "onceki": 169.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/gliss-oil-nutritive-sampuan-400-ml/p/BP_122391"
    }
   },
@@ -26796,7 +26819,7 @@
     "onceki": 153.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/vazelin/cire-aseptine-gul-vazelin-150-ml-p-10073574"
    },
    "w": {
@@ -26810,7 +26833,7 @@
     "onceki": 109.9,
     "sehir": "online",
     "stok": false,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/cire-aseptine-vazelin-gul-150-ml/p/BP_1487171"
    }
   },
@@ -26829,7 +26852,7 @@
     "paket_fiyati": 429.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/perwoll-hassas-bakim-sivi-camasir-deterjani-siyah-yenileme-50-yikama-2970-ml-p-st21060277"
    }
   },
@@ -26841,13 +26864,13 @@
     "fiyat": 314.0,
     "guven": "yuksek",
     "kanal": "online",
-    "kart_fiyati": 157.0,
+    "kart_fiyati": 204.0,
     "kart_kosulu": "Gratis Kart ile",
     "kaynak": "gratis.com",
     "onceki": 314.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/dis-beyazlatici-parlaticilar/piu-cosmetic-beyazlatici-mor-dis-jeli-50-ml-p-10215941"
    },
    "r": {
@@ -26861,7 +26884,7 @@
     "onceki": 339.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/piu-cosmetic-beyazlatici-mor-dis-jeli-50-ml-p-st24080127"
    }
   },
@@ -26877,7 +26900,7 @@
     "onceki": 322.5,
     "sehir": "online",
     "stok": false,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.dermoeczanem.com/rexona-clinical-protection-active-fresh-45ml"
    },
    "g": {
@@ -26887,13 +26910,13 @@
     "fiyat": 569.0,
     "guven": "yuksek",
     "kanal": "online",
-    "kart_fiyati": 284.5,
+    "kart_fiyati": 299.0,
     "kart_kosulu": "Gratis Kart ile",
     "kaynak": "gratis.com",
     "onceki": 569.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/erkek-rollon-stick/rexona-men-clinical-protection-confidence-erkek-deodorant-roll-on-45-ml-p-10215925"
    },
    "r": {
@@ -26907,7 +26930,7 @@
     "onceki": 520.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/rexona-clinical-protection-confidence-erkek-45-ml-p-st26010072"
    },
    "w": {
@@ -26921,7 +26944,7 @@
     "onceki": 299.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/rexona-clinical-protection-fresh-erkek-stick-45-ml/p/BP_152372"
    }
   },
@@ -26937,7 +26960,7 @@
     "onceki": 879.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.dermoeczanem.com/bioderma-sensibio-h2o-yuz-ve-makyaj-temizleme-suyu-500-ml"
    },
    "w": {
@@ -26951,7 +26974,7 @@
     "onceki": 1619.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/bioderma-sensibio-h2o-hassas-ve-normal-ciltler-icin-micellar-arindirici-makyaj-temizleme-suyu-500-ml/p/BP_1456532"
    }
   },
@@ -26967,7 +26990,7 @@
     "onceki": 1699.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.dermoeczanem.com/bioderma-atoderm-gentle-shower-gel-1lt"
    }
   },
@@ -26983,7 +27006,7 @@
     "onceki": 150.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/master-potato-soganli-ve-eksi-kremali-cips-160-gr-p-st23090120"
    }
   },
@@ -26999,7 +27022,7 @@
     "onceki": 429.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/perwoll-sivi-camasir-deterjani-cicek-cazibesi-renkli-50-yikama-2750-ml-p-st23080295"
    }
   },
@@ -27015,7 +27038,7 @@
     "onceki": 389.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/omo-express-fresh-ultra-beyaz-sivi-camasir-deterjani-1480-ml-p-st25040333"
    }
   },
@@ -27031,7 +27054,7 @@
     "onceki": 389.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/omo-express-fresh-ultra-beyaz-sivi-camasir-deterjani-1480-ml-p-st25040333"
    }
   },
@@ -27047,7 +27070,7 @@
     "onceki": 809.91,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.dermoeczanem.com/veet-tuy-dokucu-krem-sprey-hassas-ciltler-icin-150ml"
    },
    "g": {
@@ -27057,13 +27080,13 @@
     "fiyat": 1205.0,
     "guven": "yuksek",
     "kanal": "online",
-    "kart_fiyati": 602.5,
+    "kart_fiyati": 753.0,
     "kart_kosulu": "Gratis Kart ile",
     "kaynak": "gratis.com",
     "onceki": 1205.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.gratis.com/tuy-dokucu-sararticilar/veet-tuy-dokucu-krem-sprey-150-ml-hassas-ciltler-icin-p-10038027"
    },
    "r": {
@@ -27077,7 +27100,7 @@
     "onceki": 1057.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/veet-tuy-dokucu-sprey-kopuk-hassas-ciltler-icin-150-ml-p-st11060171"
    },
    "w": {
@@ -27091,7 +27114,7 @@
     "onceki": 1207.9,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.watsons.com.tr/veet-professional-tuy-dokucu-sprey-krem-hassas-ciltler-icin-150ml/p/BP_127802"
    }
   },
@@ -27110,28 +27133,28 @@
     "paket_fiyati": 265.0,
     "sehir": "online",
     "stok": true,
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.rossmann.com.tr/yumos-extra-konsantre-camasir-yumusatici-42-yikama-lilyum-1008-ml-p-st24090023"
    }
   }
  },
  "saglik": {
   "akakce": {
-   "ardisik_basarisiz": 30,
+   "ardisik_basarisiz": 31,
    "bulunan": 0,
-   "son_tur": "2026-12-31T21:25"
+   "son_tur": "2027-01-01T09:42"
   },
   "akakce_brosur": {
    "ardisik_basarisiz": 0,
    "bulunan": 8,
-   "son_basarili": "2027-01-01T06:37",
-   "son_tur": "2027-01-01T06:37"
+   "son_basarili": "2027-01-01T09:42",
+   "son_tur": "2027-01-01T09:42"
   },
   "akakce_watsons": {
-   "ardisik_basarisiz": 5,
+   "ardisik_basarisiz": 6,
    "bulunan": 0,
    "son_basarili": "2026-12-29T07:46",
-   "son_tur": "2026-12-31T21:25"
+   "son_tur": "2027-01-01T09:42"
   },
   "amazon": {
    "ardisik_basarisiz": 6,
@@ -27143,8 +27166,8 @@
   "bim.com.tr": {
    "ardisik_basarisiz": 0,
    "bulunan": 5,
-   "son_basarili": "2027-01-01T06:37",
-   "son_tur": "2027-01-01T06:37"
+   "son_basarili": "2027-01-01T09:42",
+   "son_tur": "2027-01-01T09:42"
   },
   "bizim toptan": {
    "ardisik_basarisiz": 0,
@@ -27155,21 +27178,21 @@
   "dermoeczanem": {
    "ardisik_basarisiz": 0,
    "bulunan": 9,
-   "son_basarili": "2026-12-31T21:25",
-   "son_tur": "2026-12-31T21:25"
+   "son_basarili": "2027-01-01T09:42",
+   "son_tur": "2027-01-01T09:42"
   },
   "duydum.com": {
-   "ardisik_basarisiz": 41,
+   "ardisik_basarisiz": 42,
    "bulunan": 0,
-   "son_tur": "2027-01-01T06:37"
+   "son_tur": "2027-01-01T09:42"
   },
   "gratis": {
    "ardisik_basarisiz": 0,
    "bulunan": 19,
    "hata_nedeni": "site haritasi: https://www.gratis.com/sitemap/Product-tr-TRY.xml: HTTP Error 403: Forbidden",
-   "son_basarili": "2026-12-31T21:25",
+   "son_basarili": "2027-01-01T09:42",
    "son_basarisiz": "2026-12-21T06:31",
-   "son_tur": "2026-12-31T21:25"
+   "son_tur": "2027-01-01T09:42"
   },
   "hakmar express": {
    "ardisik_basarisiz": 0,
@@ -27183,9 +27206,9 @@
    "ardisik_basarisiz": 0,
    "bulunan": 12,
    "hata_nedeni": "@sokmarketler 17947782363397104: gemini-3.8-flash: TimeoutError The read operation timed out",
-   "son_basarili": "2027-01-01T06:37",
+   "son_basarili": "2027-01-01T09:42",
    "son_basarisiz": "2026-12-31T12:34",
-   "son_tur": "2027-01-01T06:37"
+   "son_tur": "2027-01-01T09:42"
   },
   "marketfiyati": {
    "ardisik_basarisiz": 0,
@@ -27209,29 +27232,29 @@
    "ardisik_basarisiz": 0,
    "bulunan": 20,
    "hata_nedeni": "Zırhlı Gross 115595: gemini-3.5-flash-lite: JSONDecodeError Expecting property name enclosed in double quotes: line 1820 column 1 (char 37114)",
-   "son_basarili": "2027-01-01T06:37",
+   "son_basarili": "2027-01-01T09:42",
    "son_basarisiz": "2026-12-25T16:37",
-   "son_tur": "2027-01-01T06:37"
+   "son_tur": "2027-01-01T09:42"
   },
   "rossmann": {
    "ardisik_basarisiz": 0,
    "bulunan": 25,
-   "son_basarili": "2026-12-31T21:25",
-   "son_tur": "2026-12-31T21:25"
+   "son_basarili": "2027-01-01T09:42",
+   "son_tur": "2027-01-01T09:42"
   },
   "tkkoop.com.tr": {
-   "ardisik_basarisiz": 3,
+   "ardisik_basarisiz": 4,
    "bulunan": 0,
    "hata_nedeni": "kampanya sayfasında fiyatlı ürün bulunamadı (sayfa yapısı değişmiş olabilir)",
    "son_basarili": "2026-12-31T21:25",
    "son_basarisiz": "2027-01-01T06:37",
-   "son_tur": "2027-01-01T06:37"
+   "son_tur": "2027-01-01T09:42"
   },
   "watsons": {
    "ardisik_basarisiz": 0,
    "bulunan": 17,
-   "son_basarili": "2026-12-31T21:25",
-   "son_tur": "2026-12-31T21:25"
+   "son_basarili": "2027-01-01T09:42",
+   "son_tur": "2027-01-01T09:42"
   },
   "yıltaş": {
    "ardisik_basarisiz": 0,
@@ -27247,8 +27270,8 @@
   "zirhlitoptanmarket.com": {
    "ardisik_basarisiz": 0,
    "bulunan": 1,
-   "son_basarili": "2027-01-01T06:37",
-   "son_tur": "2027-01-01T06:37"
+   "son_basarili": "2027-01-01T09:42",
+   "son_tur": "2027-01-01T09:42"
   },
   "özdilekteyim": {
    "ardisik_basarisiz": 0,
@@ -35021,7 +35044,7 @@
    }
   }
  },
- "toplama_sn": 1560,
+ "toplama_sn": 1624,
  "yaklasan": [
   {
    "baslangic": "2027-01-05",
@@ -35039,7 +35062,7 @@
    "paket_fiyati": 79.0,
    "pdf": "https://www.okatalog.com/images/katalog/115616/indirim-katalog_cf4f2e66-e9ec-4454-8a8b-6859d2d14e3b.pdf",
    "sehir": "Düzce",
-   "toplandi": "2027-01-01T06:37",
+   "toplandi": "2027-01-01T09:42",
    "tur": "katalog",
    "url": "https://www.okatalog.com/duzce/katalog-brosur/bim",
    "urun": "domes"
@@ -35058,7 +35081,7 @@
     "satici_sayisi": "40",
     "sorgu": "https://www.akakce.com/dus-jeli/en-ucuz-bioderma-atoderm-huile-shower-oil-1000-ml-dus-yagi-fiyati,6028534.html",
     "teklifler": [],
-    "toplandi": "2026-12-31T21:25",
+    "toplandi": "2027-01-01T09:42",
     "url": "https://www.akakce.com/dus-jeli/en-ucuz-bioderma-atoderm-huile-shower-oil-1000-ml-dus-yagi-fiyati,6028534.html"
    }
   }
