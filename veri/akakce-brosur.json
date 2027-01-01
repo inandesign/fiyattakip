@@ -1550,7 +1550,7 @@
    "bit": "2027-01-05",
    "kod": "s",
    "magaza": "ŞOK",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/sok-16-aralik-2026-aktuel-katalogu-haftanin-firsatlari-67401",
    "urunler": [
@@ -1649,10 +1649,10 @@
     },
     {
      "fiyat": 399.0,
-     "marka": "Sultan",
+     "marka": "Sultan Etçi",
      "miktar": "200 g",
      "sayfa": 1,
-     "urun": "Etçi Premium Dana Kangal Sucuk"
+     "urun": "Premium Dana Kangal Sucuk"
     },
     {
      "fiyat": 999.0,
@@ -2115,11 +2115,11 @@
     },
     {
      "fiyat": 359.0,
-     "marka": "Okey",
+     "marka": "",
      "miktar": "20 adet",
      "sayfa": 5,
      "url": "https://www.akakce.com/prezervatif/en-ucuz-okey-rotar-max-20-li-fiyati,1310640557.html",
-     "urun": "Rötar Max"
+     "urun": "Okey Rötar Max"
     },
     {
      "fiyat": 50.0,
@@ -2327,10 +2327,10 @@
     },
     {
      "fiyat": 100.0,
-     "marka": "Yıldız",
+     "marka": "Yıldız Ağaç",
      "miktar": "",
      "sayfa": 7,
-     "urun": "Ağaç Tepeliği 18 cm"
+     "urun": "Tepeliği 18 cm"
     },
     {
      "fiyat": 100.0,
@@ -2411,10 +2411,10 @@
     },
     {
      "fiyat": 199.0,
-     "marka": "Yıldız",
+     "marka": "Yıldız Ağaç",
      "miktar": "",
      "sayfa": 7,
-     "urun": "Ağaç Süsü 6'lı 7 cm"
+     "urun": "Süsü 6'lı 7 cm"
     },
     {
      "fiyat": 250.0,
@@ -4134,7 +4134,7 @@
    "bit": "2027-01-04",
    "kod": "c",
    "magaza": "CarrefourSA",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/carrefoursa-17-aralik-2026-aktuel-katalogu-indirim-brosuru-67605",
    "urunler": [
@@ -4488,7 +4488,7 @@
     },
     {
      "fiyat": 99.0,
-     "marka": "Uno",
+     "marka": "UNO",
      "miktar": "470 g",
      "sayfa": 9,
      "url": "https://www.akakce.com/ekmek/en-ucuz-uno-550-gr-buyuk-tost-ekmegi-fiyati,832902855.html",
@@ -4496,7 +4496,7 @@
     },
     {
      "fiyat": 99.0,
-     "marka": "Uno",
+     "marka": "UNO",
      "miktar": "",
      "sayfa": 9,
      "url": "https://www.akakce.com/ekmek/en-ucuz-uno-iki-kat-lifli-tava-ekmegi-450-gr-fiyati,217878621.html",
@@ -4504,7 +4504,7 @@
     },
     {
      "fiyat": 99.0,
-     "marka": "Uno",
+     "marka": "UNO",
      "miktar": "400 g",
      "sayfa": 9,
      "url": "https://www.akakce.com/ekmek/en-ucuz-uno-super-sandvic-400-gr-fiyati,1563200613.html",
@@ -4512,7 +4512,7 @@
     },
     {
      "fiyat": 99.0,
-     "marka": "Uno",
+     "marka": "UNO",
      "miktar": "340 g",
      "sayfa": 9,
      "url": "https://www.akakce.com/ekmek/en-ucuz-uno-hamburger-susamli-buyuk-4-lu-340-gr-fiyati,269370411.html",
@@ -4520,7 +4520,7 @@
     },
     {
      "fiyat": 99.0,
-     "marka": "Uno",
+     "marka": "UNO",
      "miktar": "282 g",
      "sayfa": 9,
      "url": "https://www.akakce.com/ekmek/en-ucuz-uno-tandir-lavas-282-gr-6-li-fiyati,340488354.html",
@@ -4528,7 +4528,7 @@
     },
     {
      "fiyat": 99.0,
-     "marka": "Uno",
+     "marka": "UNO",
      "miktar": "150 g",
      "sayfa": 9,
      "url": "https://www.akakce.com/galeta-grissini/en-ucuz-uno-grissuno-150-gr-kepekli-fiyati,357856941.html",
@@ -4536,7 +4536,7 @@
     },
     {
      "fiyat": 120.0,
-     "marka": "Uno",
+     "marka": "UNO",
      "miktar": "240 g",
      "sayfa": 9,
      "url": "https://www.akakce.com/pogaca-borek/en-ucuz-uno-cikolata-kremali-240-gr-kruvasan-fiyati,1972391677.html",
@@ -4544,7 +4544,7 @@
     },
     {
      "fiyat": 150.0,
-     "marka": "Uno",
+     "marka": "UNO",
      "miktar": "320 g",
      "sayfa": 9,
      "url": "https://www.akakce.com/pasta-keki/en-ucuz-uno-sade-3-kat-320-gr-pastaban-fiyati,117191412.html",
@@ -5641,7 +5641,7 @@
     },
     {
      "fiyat": 59.95,
-     "marka": "Mr. Oxy",
+     "marka": "Mr.Oxy",
      "miktar": "500 g",
      "sayfa": 33,
      "url": "https://www.akakce.com/camasir-sodasi/en-ucuz-mr-oxy-supersoda-arap-sabunlu-500-gr-fiyati,1681564678.html",
@@ -5649,7 +5649,7 @@
     },
     {
      "fiyat": 99.95,
-     "marka": "Mr. Oxy",
+     "marka": "Mr.Oxy",
      "miktar": "1440 ml",
      "sayfa": 33,
      "url": "https://www.akakce.com/yumusatici/en-ucuz-mr-oxy-lilyum-ve-mavi-lotus-konsantre-60-yikama-1-44-lt-fiyati,1281175863.html",
@@ -5672,7 +5672,7 @@
     },
     {
      "fiyat": 119.95,
-     "marka": "Mr. Oxy",
+     "marka": "Mr.Oxy",
      "miktar": "210 g",
      "sayfa": 33,
      "url": "https://www.akakce.com/camasir-parfumu/en-ucuz-mr-oxy-liberte-210-gr-fiyati,1735208618.html",
@@ -5680,7 +5680,7 @@
     },
     {
      "fiyat": 159.95,
-     "marka": "Mr. Oxy",
+     "marka": "Mr.Oxy",
      "miktar": "1,48 L",
      "sayfa": 33,
      "url": "https://www.akakce.com/sivi-deterjan/en-ucuz-mr-oxy-fast-beyaz-ve-renkliler-icin-sivi-camasir-detarjan-37-yikama-1-48-lt-fiyati,1331158428.html",
@@ -5942,7 +5942,7 @@
    "bit": "2027-01-04",
    "kod": "c",
    "magaza": "CarrefourSA",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/carrefoursa-17-aralik-2026-aktuel-katalogu-yilbasi-67609",
    "urunler": [
@@ -6183,10 +6183,10 @@
     },
     {
      "fiyat": 299.0,
-     "marka": "Bulut",
+     "marka": "",
      "miktar": "",
      "sayfa": 12,
-     "urun": "Seramik Kase/Dokulu Seramik Kase"
+     "urun": "Bulut Seramik Kase/Dokulu Seramik Kase"
     },
     {
      "fiyat": 399.0,
@@ -6335,10 +6335,10 @@
     },
     {
      "fiyat": 222.0,
-     "marka": "Yıldız",
+     "marka": "",
      "miktar": "4 adet",
      "sayfa": 16,
-     "urun": "Süs 7 cm"
+     "urun": "Yıldız Süs 7 cm"
     },
     {
      "fiyat": 239.0,
@@ -6480,7 +6480,7 @@
     },
     {
      "fiyat": 279.0,
-     "marka": "Uno",
+     "marka": "UNO",
      "miktar": "",
      "sayfa": 20,
      "url": "https://www.akakce.com/kutu-oyunu/en-ucuz-uno-kartlar-fiyati,734474.html",
@@ -19757,7 +19757,7 @@
    "bit": "2027-01-01",
    "kod": "s",
    "magaza": "ŞOK",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/sok-26-aralik-2026-aktuel-katalogu-instagram-postu-68181",
    "urunler": [
@@ -20068,7 +20068,7 @@
    "bit": "2027-01-01",
    "kod": "s",
    "magaza": "ŞOK",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/sok-26-aralik-2026-aktuel-katalogu-indirimli-urunler-68198",
    "urunler": [
@@ -20277,11 +20277,11 @@
     },
     {
      "fiyat": 49.95,
-     "marka": "Bounty",
+     "marka": "",
      "miktar": "57 g",
      "sayfa": 1,
      "url": "https://www.akakce.com/cikolata/en-ucuz-bounty-57-gr-hindistan-cevizli-fiyati,537161151.html",
-     "urun": "Hindistan Cevizli Çikolata"
+     "urun": "Bounty Hindistan Cevizli Çikolata"
     },
     {
      "fiyat": 49.95,
@@ -21097,7 +21097,7 @@
    "bit": "2027-01-08",
    "kod": "f",
    "magaza": "File Market",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/filemarket-25-aralik-2026-aktuel-katalogu-indirim-brosuru-68254",
    "urunler": [
@@ -21117,7 +21117,7 @@
    "bit": "2027-01-04",
    "kod": "c",
    "magaza": "CarrefourSA",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/carrefoursa-29-aralik-2026-aktuel-katalogu-manav-indirim-brosuru-68296",
    "urunler": [
@@ -21298,7 +21298,7 @@
    "bit": "2027-01-04",
    "kod": "c",
    "magaza": "CarrefourSA",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/carrefoursa-29-aralik-2026-aktuel-katalogu-instagram-postu-68298",
    "urunler": [
@@ -21397,7 +21397,7 @@
    "bit": "2027-01-04",
    "kod": "c",
    "magaza": "CarrefourSA",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/carrefoursa-29-aralik-2026-aktuel-katalogu-facebook-paylasimi-68299",
    "urunler": [
@@ -21566,7 +21566,7 @@
    "bit": "2027-01-05",
    "kod": "c",
    "magaza": "CarrefourSA",
-   "okundu": "2026-12-30T18:31",
+   "okundu": "2027-01-01T18:32",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367",
    "urunler": [
@@ -21604,19 +21604,19 @@
     },
     {
      "fiyat": 99.95,
-     "marka": "Familia",
+     "marka": "",
      "miktar": "6 adet",
      "sayfa": 3,
      "url": "https://www.akakce.com/kagit-havlu/en-ucuz-familia-plus-natural-6-li-kagit-havlu-fiyati,234511966.html",
-     "urun": "Natural Kağıt Havlu"
+     "urun": "Familia Natural Kağıt Havlu"
     },
     {
      "fiyat": 139.95,
-     "marka": "Familia",
+     "marka": "",
      "miktar": "16 adet",
      "sayfa": 3,
      "url": "https://www.akakce.com/tuvalet-kagidi/en-ucuz-familia-plus-natural-16-li-tuvalet-kagidi-fiyati,290385274.html",
-     "urun": "Natural Tuvalet Kağıdı"
+     "urun": "Familia Natural Tuvalet Kağıdı"
     },
     {
      "fiyat": 199.95,
