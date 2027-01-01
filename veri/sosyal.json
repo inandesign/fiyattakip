@@ -2948,6 +2948,54 @@
    }
   ]
  },
+ "17962782816321283": {
+  "bas": "2027-01-03",
+  "baslik": "3 Ocak’tan itibaren mağazalarımızda.",
+  "bit": "2027-01-08",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "17962782816321283",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhpGZHMACok/",
+  "tarih": "2027-01-01",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 229.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "POP Girls",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Model Dizayn Kitabı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 119.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "POP Girls",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Pvc Çanta/Dosya"
+   },
+   {
+    "adet": 4,
+    "eski_fiyat": null,
+    "fiyat": 99.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "POP Girls",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Figürlü Fosforlu Kalem"
+   }
+  ]
+ },
  "17963326731326839": {
   "bas": "2026-12-31",
   "baslik": "KOOP Market’te Kasa Arkası Fırsatları sizi bekliyor! 🛒",
@@ -3284,6 +3332,69 @@
     "miktar": "700 g",
     "sayfa": null,
     "urun": "Çıtır Tavuk Parçaları"
+   }
+  ]
+ },
+ "17972371200230413": {
+  "bas": "2027-01-02",
+  "baslik": "Bu ürünleri gören herkes ŞOK’ta! 🤩",
+  "bit": "2027-01-04",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "17972371200230413",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhpeNzZM4VC/",
+  "tarih": "2027-01-01",
+  "urunler": [
+   {
+    "aciklama": "%20 indirim",
+    "cesit": "Rize Turist",
+    "eski_fiyat": 449.0,
+    "fiyat": 359.0,
+    "kategori": "İçecek",
+    "kosul": "",
+    "marka": "Çaykur",
+    "miktar": "1000 g",
+    "sayfa": null,
+    "urun": "Rize Turist Çay"
+   },
+   {
+    "aciklama": "%17 indirim",
+    "eski_fiyat": 39.5,
+    "fiyat": 32.5,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "",
+    "miktar": "1 kg",
+    "sayfa": null,
+    "urun": "Soğan"
+   },
+   {
+    "aciklama": "%28 indirim",
+    "cesit": "Naturel Sızma",
+    "eski_fiyat": 1390.0,
+    "fiyat": 990.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Lio",
+    "miktar": "5 L",
+    "sayfa": null,
+    "urun": "Naturel Sızma Zeytinyağı"
+   },
+   {
+    "aciklama": "%11 indirim",
+    "eski_fiyat": 67.5,
+    "fiyat": 59.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Vatan",
+    "miktar": "830 g",
+    "sayfa": null,
+    "urun": "Domates Salçası"
    }
   ]
  },
@@ -5212,6 +5323,131 @@
   "tarih": "2026-12-26",
   "urunler": []
  },
+ "18014012568009398": {
+  "bas": "2027-01-01",
+  "baslik": "Tahsildaroğlu Tam Yağlı Beyaz Peynir 750 G 299,95 TL, Muratbey Lor Peyniri 500 G 99,95 TL, Kahvaltıl",
+  "bit": "2027-01-03",
+  "bitis_tahmini": false,
+  "hesap": "carrefoursa",
+  "id": "18014012568009398",
+  "kod": "c",
+  "magaza": "CarrefourSA",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhpbjA3x7Ko/",
+  "tarih": "2027-01-01",
+  "urunler": [
+   {
+    "aciklama": "1-3 Ocak tarihleri arasında geçerlidir.",
+    "cesit": "Tam Yağlı Taze",
+    "eski_fiyat": 399.95,
+    "fiyat": 299.95,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "Tahsildaroğlu",
+    "miktar": "750 G",
+    "sayfa": null,
+    "urun": "Tam Yağlı Beyaz Peynir"
+   },
+   {
+    "aciklama": "1-3 Ocak tarihleri arasında geçerlidir.",
+    "cesit": "Yarım Yağlı",
+    "eski_fiyat": 174.95,
+    "fiyat": 99.95,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "Muratbey",
+    "miktar": "500 G",
+    "sayfa": null,
+    "urun": "Lor Peyniri"
+   },
+   {
+    "aciklama": "1-10 Ocak tarihlerinde geçerlidir.",
+    "cesit": "Pesto Soslu",
+    "eski_fiyat": null,
+    "fiyat": 90.0,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "Sana",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Kremisos Pesto Sos"
+   },
+   {
+    "aciklama": "1-10 Ocak tarihlerinde geçerlidir.",
+    "eski_fiyat": null,
+    "fiyat": 200.0,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "SuperFresh",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Parmak Patates"
+   },
+   {
+    "aciklama": "1-10 Ocak tarihlerinde geçerlidir.",
+    "adet": 8,
+    "eski_fiyat": null,
+    "fiyat": 90.0,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "SuperFresh",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Mini Baget Ekmeği"
+   },
+   {
+    "aciklama": "1-10 Ocak tarihlerinde geçerlidir.",
+    "adet": 4,
+    "cesit": "Yarım Yağlı Eritme",
+    "eski_fiyat": null,
+    "fiyat": 50.0,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "İçim",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Ye Bitir Tost ve Sandviç Peyniri"
+   },
+   {
+    "aciklama": "1-10 Ocak tarihlerinde geçerlidir.",
+    "cesit": "Kekikli",
+    "eski_fiyat": null,
+    "fiyat": 100.0,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "Kiri",
+    "miktar": "150 G",
+    "sayfa": null,
+    "urun": "Kekikli Tam Yağlı Taze Peynir"
+   },
+   {
+    "aciklama": "1-10 Ocak tarihlerinde geçerlidir.",
+    "cesit": "Tam Yağlı",
+    "eski_fiyat": null,
+    "fiyat": 120.0,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "Pınar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Labne"
+   },
+   {
+    "aciklama": "1-10 Ocak tarihlerinde geçerlidir.",
+    "cesit": "Tam Yağlı",
+    "eski_fiyat": null,
+    "fiyat": 140.0,
+    "kategori": "Gıda",
+    "kosul": "CarrefourSA Kart ile",
+    "marka": "Carrefour",
+    "miktar": "500 G",
+    "sayfa": null,
+    "urun": "Tam Yağlı Krem Peynir"
+   }
+  ]
+ },
  "18015358418779735": {
   "bas": "2026-12-23",
   "baslik": "Dondurma formundaki ambalajı ve kiraz kokusuyla banyona renk katmaya geliyor. 🩷 ​",
@@ -6254,6 +6490,43 @@
   "tarih": "2026-12-31",
   "urunler": []
  },
+ "18050762930842645": {
+  "bas": "2026-12-20",
+  "baslik": "Dentasave Ağız Bakım Ürünlerinde Özel Fiyatlar Seni Bekliyor! 🦷💁‍♀️🛍️ ​",
+  "bit": "2027-01-03",
+  "bitis_tahmini": false,
+  "hesap": "gratistr",
+  "id": "18050762930842645",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/Dhpe9VID9aS/",
+  "tarih": "2027-01-01",
+  "urunler": [
+   {
+    "eski_fiyat": 451.0,
+    "fiyat": 129.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum müşterilere özel",
+    "marka": "Dentasave",
+    "miktar": "75 ml",
+    "sayfa": null,
+    "urun": "Klorhex Günlük Bakım Diş Macunu"
+   },
+   {
+    "eski_fiyat": 329.0,
+    "fiyat": 99.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum müşterilere özel",
+    "marka": "Dentasave",
+    "miktar": "300 ml",
+    "sayfa": null,
+    "urun": "Klorhex Günlük Bakım Ağız Çalkama Suyu"
+   }
+  ]
+ },
  "18055257173645705": {
   "bas": "2026-12-25",
   "baslik": "📣 Hesabını Bilenlere Yılın Son Büyük İndirimleri Zırhlı Gross'ta! ",
@@ -6623,6 +6896,22 @@
   "resim": 1,
   "sayfa": "https://www.instagram.com/p/DhhkdZBN09G/",
   "tarih": "2026-12-29",
+  "urunler": []
+ },
+ "18066749453803574": {
+  "bas": "2027-01-01",
+  "baslik": "Donut severlere küçük bir sürprizimiz var! 😍🍩​",
+  "bit": "2027-01-08",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18066749453803574",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhpeYnKnDuS/",
+  "tarih": "2027-01-01",
   "urunler": []
  },
  "18068674589633428": {
@@ -11157,6 +11446,34 @@
    }
   ]
  },
+ "18123037880114709": {
+  "bas": "2026-12-16",
+  "baslik": "Kasa Arkası İndirimleri Bizim Toptan'da! 📣",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "bizimtoptan",
+  "id": "18123037880114709",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhpbihlNSFw/",
+  "tarih": "2027-01-01",
+  "urunler": [
+   {
+    "cesit": "Yoğun Onarıcı",
+    "eski_fiyat": 299.0,
+    "fiyat": 169.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "50 TL ve üzeri alışverişlerde geçerlidir.",
+    "marka": "Dove",
+    "miktar": "600 ML",
+    "sayfa": null,
+    "urun": "Yoğun Onarıcı Şampuan"
+   }
+  ]
+ },
  "18123297346791409": {
   "baslik": "Sizi FİLE’ye yeni gelen dışı çıtır krep kırığı kaplı, içi akışkan tahinli trüf çikolata ile tanıştır",
   "hesap": "filemarketleri",
@@ -15184,6 +15501,56 @@
    }
   ]
  },
+ "18168634906449567": {
+  "bas": "2026-12-31",
+  "baslik": "Aldın Aldın! | 31 Aralık tarihinden itibaren A101 Ekstra’da!",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "18168634906449567",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/Dhm9mIIq3Hf/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "aciklama": "2 yıl garanti",
+    "eski_fiyat": null,
+    "fiyat": 13699.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "DemirDöküm",
+    "miktar": "50 L",
+    "sayfa": null,
+    "urun": "DT4 Titanium Basic Termosifon"
+   },
+   {
+    "aciklama": "3 yıl garanti",
+    "eski_fiyat": null,
+    "fiyat": 22299.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "ALTUS",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "AL KM 1160 Isı Pompalı Çamaşır Kurutma Makinesi"
+   },
+   {
+    "aciklama": "3 yıl garanti",
+    "eski_fiyat": null,
+    "fiyat": 19999.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Hoover",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "HGD 49B10C-17 Çamaşır Makinesi"
+   }
+  ]
+ },
  "18170342215440755": {
   "baslik": "Yeni yıl hazırlıklarının herkesin kendine göre bir yöntemi var! 🎄 ​",
   "hesap": "carrefoursa",
@@ -18775,6 +19142,22 @@
    }
   ]
  },
+ "18236330542332001": {
+  "bas": "2027-01-01",
+  "baslik": "Yılın ilk kahvaltısı! 🤩",
+  "bit": "2027-01-08",
+  "bitis_tahmini": true,
+  "hesap": "sokmarketler",
+  "id": "18236330542332001",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhpVSD5MQFU/",
+  "tarih": "2027-01-01",
+  "urunler": []
+ },
  "18245017837319876": {
   "bas": "2026-12-31",
   "baslik": "Yeni yılın en sevilen detayları, birbirinden keyifli kokularla buluşuyor! 🎄 ​",
@@ -20096,6 +20479,22 @@
   "tarih": "2026-12-31",
   "urunler": []
  },
+ "18369145456216801": {
+  "bas": "2026-12-30",
+  "baslik": "KOOP’ta Yıl Sonu Fırsatları için son gün! 📢",
+  "bit": "2026-12-31",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "18369145456216801",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhmjINQTJ1N/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18369834127223931": {
   "baslik": "Yeni yılda her saç ihtiyacı olan bakım yağının ışıltısıyla parlasın! ✨🎄",
   "hesap": "rossmannturkiye",
@@ -20849,6 +21248,93 @@
   "tarih": "2026-12-29",
   "urunler": []
  },
+ "18507867709105262": {
+  "bas": "2026-12-21",
+  "baslik": "Makyajına ışıltı, alışverişine fırsat kat! 💖✨",
+  "bit": "2027-01-03",
+  "bitis_tahmini": false,
+  "hesap": "rossmannturkiye",
+  "id": "18507867709105262",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhpXAz6DD-D/",
+  "tarih": "2027-01-01",
+  "urunler": [
+   {
+    "aciklama": "Toplam Stok 15.320",
+    "cesit": "01 Mintini, 02 Blue Boba, 03 Passion Jui",
+    "eski_fiyat": 474.0,
+    "fiyat": 239.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "Maybelline",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Lifter Gel Dudak Parlatıcısı Çeşitleri"
+   },
+   {
+    "aciklama": "Toplam Stok 9.000",
+    "eski_fiyat": 1059.0,
+    "fiyat": 529.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "L'Oréal Paris",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Telescopic Extensionist Maskara"
+   },
+   {
+    "aciklama": "Toplam Stok 16.290",
+    "eski_fiyat": 749.0,
+    "fiyat": 369.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "Flormar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Mascara Longer Than Ever"
+   },
+   {
+    "aciklama": "Toplam Stok 12.390",
+    "cesit": "All Night Black, Volumizing Black, Chrom",
+    "eski_fiyat": 1124.0,
+    "fiyat": 559.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "L'Oréal Paris",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Panorama Maskara Çeşitleri"
+   },
+   {
+    "aciklama": "Toplam Stok 16.490",
+    "cesit": "Black, Brown, Cosmic Black",
+    "eski_fiyat": 1049.0,
+    "fiyat": 519.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "Maybelline",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Lash Sensational Sky High Maskara"
+   },
+   {
+    "aciklama": "Toplam Stok 14.090",
+    "cesit": "001 Pinky Glow, 002 Peachy Glow, 003 Ros",
+    "eski_fiyat": 449.0,
+    "fiyat": 219.0,
+    "kategori": "Kozmetik",
+    "kosul": "ROSSMANN CARD ile",
+    "marka": "Flormar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Puffy Likit Allık & Kontür Çeşitleri"
+   }
+  ]
+ },
  "18508519708096144": {
   "bas": "2026-12-23",
   "baslik": "💳 Bizim Kart’la Çok Al Kazan!",
@@ -21100,6 +21586,35 @@
   "sayfa": "https://www.instagram.com/reel/Dhfq0FDp7Ui/",
   "tarih": "2026-12-28",
   "urunler": []
+ },
+ "18671727598011729": {
+  "bas": "2027-01-01",
+  "baslik": "Yılın ilk ojesi hangi renk olsun? 💅",
+  "bit": "2027-01-03",
+  "bitis_tahmini": false,
+  "hesap": "watsonsturkiye",
+  "id": "18671727598011729",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhpQBjig6BI/",
+  "tarih": "2027-01-01",
+  "urunler": [
+   {
+    "aciklama": "Seçili Flormar oje çeşitleri",
+    "cesit": "çeşitleri",
+    "eski_fiyat": null,
+    "fiyat": 59.0,
+    "kategori": "Kozmetik",
+    "kosul": "Kampanya seçili ürünlerde geçerlidir.",
+    "marka": "Flormar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Oje"
+   }
+  ]
  },
  "18672796873028406": {
   "bas": "2026-12-30",
