@@ -298,6 +298,22 @@
   "tarih": "2026-12-23",
   "urunler": []
  },
+ "17895160626504041": {
+  "bas": "2026-12-22",
+  "baslik": "Yeni yıl sofranda Çengelköy Börekçisi el açması lezzetlerine yer aç sen keyfine bak! 🧡",
+  "bit": "2027-01-11",
+  "bitis_tahmini": false,
+  "hesap": "migros_tr",
+  "id": "17895160626504041",
+  "kod": "m",
+  "magaza": "Migros",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhngFcVCwZ8/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "17895719601621148": {
   "baslik": "Yeni Migroskop çıktı! 🎉",
   "hesap": "migros_tr",
@@ -349,6 +365,59 @@
   "sayfa": "https://www.instagram.com/reel/DhYc9n6xbwz/",
   "tarih": "2026-12-25",
   "urunler": []
+ },
+ "17902254510414915": {
+  "bas": "2026-12-31",
+  "baslik": "Aldın Aldın! | 31 Aralık tarihinden itibaren A101 Ekstra’da!",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "a101iletisim",
+  "id": "17902254510414915",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/Dhm-Imfq1hm/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "aciklama": "36-39,5 numara",
+    "cesit": "Kadın",
+    "eski_fiyat": null,
+    "fiyat": 8999.0,
+    "kategori": "Giyim",
+    "kosul": "Peşin Fiyatına 6 Taksit",
+    "marka": "Columbia",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Peakfreak Rush Outdry Kadın Ayakkabı"
+   },
+   {
+    "aciklama": "41,5-46 numara",
+    "cesit": "Erkek",
+    "eski_fiyat": null,
+    "fiyat": 5499.0,
+    "kategori": "Giyim",
+    "kosul": "Peşin Fiyatına 6 Taksit",
+    "marka": "Salomon",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Alphaglide GTX Erkek Ayakkabı"
+   },
+   {
+    "aciklama": "35-41 numara",
+    "cesit": "Icon Silver",
+    "eski_fiyat": null,
+    "fiyat": 6299.0,
+    "kategori": "Giyim",
+    "kosul": "Peşin Fiyatına 6 Taksit",
+    "marka": "Moon Boot",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Icon Silver Kadın Bot"
+   }
+  ]
  },
  "17902349073412346": {
   "baslik": "Karnıyarık otunu merak edenlere: dytelifakca",
@@ -3835,6 +3904,143 @@
   "tarih": "2026-12-29",
   "urunler": []
  },
+ "18003296868118052": {
+  "bas": "2026-12-25",
+  "baslik": "📣 Hesabını Bilenlere Yılın Son Büyük İndirimleri Zırhlı Gross'ta!",
+  "bit": "2027-01-03",
+  "bitis_tahmini": false,
+  "hesap": "zirhlimarket",
+  "id": "18003296868118052",
+  "kod": "zg",
+  "magaza": "Zırhlı Gross",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 2,
+  "sayfa": "https://www.instagram.com/p/DhX-tS6An0c/",
+  "tarih": "2026-12-25",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 279.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "POLONEZ",
+    "miktar": "750 GR.",
+    "sayfa": null,
+    "urun": "HİNDİ DİLİMLİ SUCUK"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 399.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "BEŞLER",
+    "miktar": "500 GR.",
+    "sayfa": null,
+    "urun": "DANA DİLİMLİ SUCUK"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 149.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "BEŞLER",
+    "miktar": "500 GR.",
+    "sayfa": null,
+    "urun": "PİLİÇ DİLİMLİ SUCUK"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 129.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "KESKİNOĞLU",
+    "miktar": "1000 GR.",
+    "sayfa": null,
+    "urun": "PİLİÇ SCHNİTZEL"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 129.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "KESKİNOĞLU",
+    "miktar": "1000 GR.",
+    "sayfa": null,
+    "urun": "PİLİÇ NUGGET"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 279.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "KESKİNOĞLU",
+    "miktar": "1000 GR.",
+    "sayfa": null,
+    "urun": "PİLİÇ YAPRAK DÖNER"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 74.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "KESKİNOĞLU",
+    "miktar": "850 GR.",
+    "sayfa": null,
+    "urun": "PİLİÇ SALAM"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 189.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "BEŞLER",
+    "miktar": "850 GR.",
+    "sayfa": null,
+    "urun": "PİLİÇ MACAR SALAM"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 149.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "BEŞLER",
+    "miktar": "700 GR.",
+    "sayfa": null,
+    "urun": "PİLİÇ KOKTEYL SOSİS"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 99.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "POLONEZ",
+    "miktar": "320 GR.",
+    "sayfa": null,
+    "urun": "PİLİÇ JUMBO SOSİS"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 129.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "DANET",
+    "miktar": "70 GR.",
+    "sayfa": null,
+    "urun": "DANA FÜME KABURGA DİLİMLİ"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 189.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "DANET",
+    "miktar": "70 GR.",
+    "sayfa": null,
+    "urun": "DANA PASTIRMA ÇEMENİ SIYRILMIŞ DİLİMLİ"
+   }
+  ]
+ },
  "18003429306021185": {
   "bas": "2026-12-23",
   "baslik": "Ev yapımı reçellerle aramızda tatlı bir rekabet olabilir. 🍓 İlkgün Çilek Reçeli, BİM’de! 🍓",
@@ -5336,6 +5542,22 @@
   "tarih": "2026-12-30",
   "urunler": []
  },
+ "18075631697518887": {
+  "bas": "2026-12-28",
+  "baslik": "Silivri ve Derince’de 2 yeni FİLE bu hafta aramıza katılıyor. 💛",
+  "bit": "2027-01-04",
+  "bitis_tahmini": true,
+  "hesap": "filemarketleri",
+  "id": "18075631697518887",
+  "kod": "f",
+  "magaza": "File",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 2,
+  "sayfa": "https://www.instagram.com/p/DhfC0DXFsYW/",
+  "tarih": "2026-12-28",
+  "urunler": []
+ },
  "18076675550786796": {
   "baslik": "Ceviz kabukları bu kez yeni yıl ağacını süslemek için sahnede! 🎄​",
   "hesap": "carrefoursa",
@@ -5834,6 +6056,47 @@
   "tarih": "2026-12-29",
   "urunler": []
  },
+ "18096917690524319": {
+  "bas": "2026-12-09",
+  "baslik": "💳 Bizim Kart’la Çok Al Kazan!",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "bizimtoptan",
+  "id": "18096917690524319",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhmyJ-xJAnZ/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "aciklama": "%20'ye varan Bizim Kart para fırsatı",
+    "cesit": "Kıtırlı Domates",
+    "eski_fiyat": null,
+    "fiyat": 19.9,
+    "kategori": "Gıda",
+    "kosul": "Bizim Kart ile para fırsatı",
+    "marka": "Knorr",
+    "miktar": "22 g",
+    "sayfa": null,
+    "urun": "Çabuk Çorba"
+   },
+   {
+    "aciklama": "%20'ye varan Bizim Kart para fırsatı",
+    "cesit": "Fırında Tavuk Çeşnisi ve Köfte Harcı",
+    "eski_fiyat": null,
+    "fiyat": 63.5,
+    "kategori": "Gıda",
+    "kosul": "Bizim Kart ile para fırsatı",
+    "marka": "Knorr",
+    "miktar": "31-32 g ve 82 g",
+    "sayfa": null,
+    "urun": "Fırında Tavuk Çeşni ve Köfte Harcı"
+   }
+  ]
+ },
  "18097361825514976": {
   "bas": "2026-12-23",
   "baslik": "#Çikolata alışverişinizi ister ŞOK’tan ister Cepte ŞOK’tan yapın, her alışverişte paranızı artırın. ",
@@ -5986,6 +6249,439 @@
   "sayfa": "https://www.instagram.com/reel/DhKa7uhtEKE/",
   "tarih": "2026-12-20",
   "urunler": []
+ },
+ "18103330991449835": {
+  "bas": "2026-12-30",
+  "baslik": "Haftanın Fırsatları ŞOK’ta! 💛 Haftanın fırsat ürünleriyle alışverişinizi ister ŞOK’tan ister Cepte Ş",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "sokmarketler",
+  "id": "18103330991449835",
+  "kod": "s",
+  "magaza": "ŞOK",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhnARitjACa/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "aciklama": "6'lı",
+    "adet": 6,
+    "eski_fiyat": null,
+    "fiyat": 275.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Paşabahçe",
+    "miktar": "290 cc",
+    "sayfa": null,
+    "urun": "Bouquet Cam Kase Seti"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 175.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Paşabahçe",
+    "miktar": "26 cm",
+    "sayfa": null,
+    "urun": "Petite Patisserie Cam Servis Tabağı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 299.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Paşabahçe",
+    "miktar": "1500 cc",
+    "sayfa": null,
+    "urun": "Babylon Kavanoz"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 250.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Paşabahçe",
+    "miktar": "1120 cc",
+    "sayfa": null,
+    "urun": "Babylon Kavanoz"
+   },
+   {
+    "aciklama": "5 Parça",
+    "adet": 5,
+    "eski_fiyat": null,
+    "fiyat": 625.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Paşabahçe",
+    "miktar": "1 adet 1225 cc, 2 adet 420 cc, 2 adet 27",
+    "sayfa": null,
+    "urun": "Snowbox Saklama Kabı Seti 5 Parça"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 325.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "borcam",
+    "miktar": "1950 cc",
+    "sayfa": null,
+    "urun": "Kapaklı Dörtgen Fırın Tepsisi"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 225.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Paşabahçe",
+    "miktar": "2165 cc",
+    "sayfa": null,
+    "urun": "Vega Cam Kase"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 75.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "LAV",
+    "miktar": "330 cc",
+    "sayfa": null,
+    "urun": "Renkli Kase"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 75.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "LAV",
+    "miktar": "235 cc",
+    "sayfa": null,
+    "urun": "Renkli Cam Kase"
+   },
+   {
+    "aciklama": "4'lü",
+    "adet": 4,
+    "eski_fiyat": null,
+    "fiyat": 275.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "LAV",
+    "miktar": "330 cc",
+    "sayfa": null,
+    "urun": "Odin Su Bardağı Seti"
+   },
+   {
+    "aciklama": "4'lü",
+    "adet": 4,
+    "eski_fiyat": null,
+    "fiyat": 299.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "LAV",
+    "miktar": "356 cc",
+    "sayfa": null,
+    "urun": "Odin Meşrubat Bardağı Seti"
+   },
+   {
+    "aciklama": "Ocak üstü kullanıma uygun",
+    "eski_fiyat": null,
+    "fiyat": 899.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Papilla",
+    "miktar": "19 cm",
+    "sayfa": null,
+    "urun": "Döküm Waffle Tava"
+   },
+   {
+    "aciklama": "4'lü",
+    "adet": 4,
+    "eski_fiyat": null,
+    "fiyat": 225.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "LAV",
+    "miktar": "11 cm",
+    "sayfa": null,
+    "urun": "Motifli Porselen Çay Tabağı Seti"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 75.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "360 ml",
+    "sayfa": null,
+    "urun": "Süzgeçli Saklama Kabı"
+   },
+   {
+    "aciklama": "Farklı renk seçenekleri ile",
+    "eski_fiyat": null,
+    "fiyat": 250.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "PİRGE",
+    "miktar": "1879",
+    "sayfa": null,
+    "urun": "Yan Soyacak"
+   },
+   {
+    "aciklama": "6'lı",
+    "adet": 6,
+    "eski_fiyat": null,
+    "fiyat": 175.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "ROOC",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Meyve-Sebze Bıçak Seti"
+   },
+   {
+    "aciklama": "6'lı",
+    "adet": 6,
+    "eski_fiyat": null,
+    "fiyat": 175.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "ROOC",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Yağ Bıçağı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 100.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Un Eleği"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 125.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "3250 ml",
+    "sayfa": null,
+    "urun": "Katlanır Mikser Kabı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 100.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Katlanır Pirinç Süzgeci"
+   },
+   {
+    "aciklama": "Program sayısı: 15, A enerji sınıfı",
+    "eski_fiyat": null,
+    "fiyat": 16999.0,
+    "kategori": "Elektronik",
+    "kosul": "",
+    "marka": "superia",
+    "miktar": "8 kg",
+    "sayfa": null,
+    "urun": "SPR 810 CM 8 KG Çamaşır Makinesi"
+   },
+   {
+    "aciklama": "3 Programlı",
+    "eski_fiyat": null,
+    "fiyat": 14499.0,
+    "kategori": "Elektronik",
+    "kosul": "",
+    "marka": "superia",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "SPR 4003 BM 3 Programlı Bulaşık Makinesi"
+   },
+   {
+    "aciklama": "Statik soğutma",
+    "eski_fiyat": null,
+    "fiyat": 19999.0,
+    "kategori": "Elektronik",
+    "kosul": "",
+    "marka": "superia",
+    "miktar": "257 litre",
+    "sayfa": null,
+    "urun": "SPR 257 ST Statik Buzdolabı"
+   },
+   {
+    "aciklama": "3 Parça",
+    "adet": 3,
+    "eski_fiyat": null,
+    "fiyat": 225.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Cambu",
+    "miktar": "400 ml",
+    "sayfa": null,
+    "urun": "Borosilikat Cam Magnolia Kase Seti"
+   },
+   {
+    "aciklama": "Farklı renk seçenekleri ile",
+    "eski_fiyat": null,
+    "fiyat": 225.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Cambu",
+    "miktar": "380 ml",
+    "sayfa": null,
+    "urun": "Borosilikat Fiyonk Figürlü Kupa"
+   },
+   {
+    "aciklama": "3 Parça",
+    "adet": 3,
+    "eski_fiyat": null,
+    "fiyat": 225.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Cambu",
+    "miktar": "350 ml",
+    "sayfa": null,
+    "urun": "Borosilikat Cam Latte Seti"
+   },
+   {
+    "aciklama": "4 Parça",
+    "adet": 4,
+    "eski_fiyat": null,
+    "fiyat": 225.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Cambu",
+    "miktar": "170 ml",
+    "sayfa": null,
+    "urun": "Borosilikat Cam Renkli Kulplu Çay Bardağı Seti"
+   },
+   {
+    "aciklama": "Bambu kapaklı",
+    "eski_fiyat": null,
+    "fiyat": 425.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Cambu",
+    "miktar": "1100 ml",
+    "sayfa": null,
+    "urun": "Metal Süzgeçli Bambu Kapaklı Borosilikat Cam Demlik"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 225.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Cambu",
+    "miktar": "350 ml",
+    "sayfa": null,
+    "urun": "Borosilikat French Press"
+   },
+   {
+    "aciklama": "Farklı renk seçenekleri ile",
+    "eski_fiyat": null,
+    "fiyat": 125.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Lüsterli Borosilikat Bardak Çeşitleri"
+   },
+   {
+    "aciklama": "Farklı renk seçenekleri ile",
+    "eski_fiyat": null,
+    "fiyat": 100.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "17 cm",
+    "sayfa": null,
+    "urun": "Kurabiye Cam Tabak"
+   },
+   {
+    "aciklama": "Farklı renk seçenekleri ile",
+    "eski_fiyat": null,
+    "fiyat": 125.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "21 cm",
+    "sayfa": null,
+    "urun": "Kurabiye Cam Tabak"
+   },
+   {
+    "aciklama": "Farklı renk seçenekleri ile",
+    "eski_fiyat": null,
+    "fiyat": 499.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "800 ml",
+    "sayfa": null,
+    "urun": "304 Kalite Paslanmaz Çelik Kapaklı Çelik Saklama Kabı"
+   },
+   {
+    "aciklama": "5 katmanlı",
+    "eski_fiyat": null,
+    "fiyat": 125.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "12 L",
+    "sayfa": null,
+    "urun": "Sıcak Soğuk Taşıma Çantası"
+   },
+   {
+    "aciklama": "5 katmanlı",
+    "eski_fiyat": null,
+    "fiyat": 100.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "6.5 L",
+    "sayfa": null,
+    "urun": "Sıcak Soğuk Taşıma Çantası"
+   },
+   {
+    "aciklama": "4'lü",
+    "adet": 4,
+    "eski_fiyat": null,
+    "fiyat": 100.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "250 ml",
+    "sayfa": null,
+    "urun": "Sırlı Kase Seti"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 175.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "2500 ml",
+    "sayfa": null,
+    "urun": "Kapaklı Güveç Tencere"
+   },
+   {
+    "aciklama": "4 Kapaklı",
+    "eski_fiyat": null,
+    "fiyat": 1750.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Portatif 4 Kapaklı Dolap"
+   }
+  ]
  },
  "18103906763421942": {
   "bas": "2026-12-28",
@@ -7198,6 +7894,64 @@
   "tarih": "2026-12-27",
   "urunler": []
  },
+ "18114475238251522": {
+  "bas": "2027-01-01",
+  "baslik": "KOOP Market’te Bu Hafta Neler Var? 🛒",
+  "bit": "2027-01-11",
+  "bitis_tahmini": false,
+  "hesap": "koopmarket",
+  "id": "18114475238251522",
+  "kod": "t",
+  "magaza": "Tarım Kredi Koop",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhnbtneJI51/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "cesit": "Çıt Kapak",
+    "eski_fiyat": null,
+    "fiyat": 129.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Tarım Kredi",
+    "miktar": "280 G",
+    "sayfa": null,
+    "urun": "Süzme Çiçek Balı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 749.0,
+    "kategori": "Elektronik",
+    "kosul": "",
+    "marka": "Torima",
+    "miktar": "1200W",
+    "sayfa": null,
+    "urun": "Mini Elektrikli Isıtıcı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 1899.0,
+    "kategori": "Elektronik",
+    "kosul": "",
+    "marka": "Torima",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Ayaklı Dikey Elektrikli Isıtıcı"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 189.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Tarım Kredi",
+    "miktar": "180 G",
+    "sayfa": null,
+    "urun": "Fermente Dana Kangal Sucuk"
+   }
+  ]
+ },
  "18114505844128228": {
   "bas": "2026-12-22",
   "baslik": "Yıltaş’ta 22 - 27 Aralık İndirim Fırsatları!",
@@ -8053,6 +8807,22 @@
   "pdf": null,
   "sayfa": "https://www.instagram.com/reel/DhSJrHIlLel/",
   "tarih": "2026-12-23",
+  "urunler": []
+ },
+ "18119067737582390": {
+  "bas": "2026-01-01",
+  "baslik": "Seçili ürünler indirimli fiyatlarıyla 1-4 Ocak tarihleri arasında mağazalarımızda sizleri bekliyor. ",
+  "bit": "2026-01-04",
+  "bitis_tahmini": false,
+  "hesap": "bimturkiye",
+  "id": "18119067737582390",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhnueabCvLk/",
+  "tarih": "2026-12-31",
   "urunler": []
  },
  "18119321959851776": {
@@ -9677,6 +10447,22 @@
   "tarih": "2026-12-26",
   "urunler": []
  },
+ "18127078478069688": {
+  "bas": "2026-12-29",
+  "baslik": "Kirpiklerde cesur hacmin yeni adı: Volume Liberté! ✨ L’Oréal Paris’in yeni ‘CLICK’ maskarası ile +%8",
+  "bit": "2027-01-05",
+  "bitis_tahmini": true,
+  "hesap": "rossmannturkiye",
+  "id": "18127078478069688",
+  "kod": "r",
+  "magaza": "Rossmann",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhidQSVjURD/",
+  "tarih": "2026-12-29",
+  "urunler": []
+ },
  "18127242683075920": {
   "bas": "2026-12-22",
   "baslik": "Yılbaşı sofralarının tadı; damakta iz bırakan lezzetler ve gece boyunca eksilmeyen kahkahalarla bir ",
@@ -10260,6 +11046,34 @@
   "sayfa": "https://www.instagram.com/reel/DhYKSI7uLsk/",
   "tarih": "2026-12-25",
   "urunler": []
+ },
+ "18135528863475885": {
+  "bas": "2026-12-29",
+  "baslik": "29 Aralık 2026 - 4 Ocak 2027 Haftanın Fırsatları Hakmar Express’te!",
+  "bit": "2027-01-04",
+  "bitis_tahmini": false,
+  "hesap": "hakmarexpress",
+  "id": "18135528863475885",
+  "kod": "k",
+  "magaza": "Hakmar Express",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhkETYcChoS/",
+  "tarih": "2026-12-30",
+  "urunler": [
+   {
+    "cesit": "Rafine",
+    "eski_fiyat": 515.0,
+    "fiyat": 459.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Orkide",
+    "miktar": "5 L",
+    "sayfa": null,
+    "urun": "Ayçiçek Yağı"
+   }
+  ]
  },
  "18135844576770588": {
   "bas": "2026-12-16",
@@ -12580,6 +13394,22 @@
   "tarih": "2026-12-22",
   "urunler": []
  },
+ "18163163695521290": {
+  "bas": "2026-12-31",
+  "baslik": "Simple Pleasures Cozy Cashmere Sıvı El Sabunu ile banyona renk dolu bir dokunuş kat. 🎄​",
+  "bit": "2027-01-07",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18163163695521290",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhniwJfikjJ/",
+  "tarih": "2026-12-31",
+  "urunler": []
+ },
  "18164234239444911": {
   "baslik": "Sevdiklerin için en özel hediyeler Gratis’te! 🎁​",
   "hesap": "gratistr",
@@ -13216,6 +14046,45 @@
     "miktar": "",
     "sayfa": null,
     "urun": "Teddy / Paws Çoraplı Kupa Seti"
+   }
+  ]
+ },
+ "18175592455466009": {
+  "bas": "2026-11-30",
+  "baslik": "2027’ye hangi kokuyla giriyorsun? ✨",
+  "bit": "2027-01-04",
+  "bitis_tahmini": false,
+  "hesap": "watsonsturkiye",
+  "id": "18175592455466009",
+  "kod": "w",
+  "magaza": "Watsons",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhmuS1TtyYR/",
+  "tarih": "2026-12-31",
+  "urunler": [
+   {
+    "cesit": "KADIN EDT",
+    "eski_fiyat": null,
+    "fiyat": 1249.9,
+    "kategori": "Kozmetik",
+    "kosul": "",
+    "marka": "ANTONIO BANDERAS",
+    "miktar": "80ML",
+    "sayfa": null,
+    "urun": "KADIN EDT HER GOLDEN SECRET"
+   },
+   {
+    "cesit": "ERKEK EDP",
+    "eski_fiyat": null,
+    "fiyat": 5199.0,
+    "kategori": "Kozmetik",
+    "kosul": "",
+    "marka": "versace",
+    "miktar": "100ML",
+    "sayfa": null,
+    "urun": "EROS ERKEK EDP"
    }
   ]
  },
