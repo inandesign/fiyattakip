@@ -1107,7 +1107,7 @@
    "bit": "2027-01-01",
    "kod": "a",
    "magaza": "A101",
-   "okundu": "2026-12-30T15:26",
+   "okundu": "2027-01-01T15:27",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/a101-5-aralik-2026-aktuel-katalogu-facebook-paylasimi-66927",
    "urunler": [
@@ -1135,7 +1135,7 @@
    "bit": "2027-01-04",
    "kod": "c",
    "magaza": "CarrefourSA",
-   "okundu": "2026-12-30T15:26",
+   "okundu": "2027-01-01T15:27",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/carrefoursa-1-aralik-2026-aktuel-katalogu-instagram-postu-67238",
    "urunler": [
@@ -16842,7 +16842,7 @@
    "bit": "2027-01-03",
    "kod": "a",
    "magaza": "A101",
-   "okundu": "2026-12-30T15:26",
+   "okundu": "2027-01-01T15:27",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/a101-24-aralik-2026-aktuel-katalogu-manav-indirim-brosuru-68010",
    "urunler": [
@@ -17072,7 +17072,7 @@
    "bit": "2027-01-03",
    "kod": "a",
    "magaza": "A101",
-   "okundu": "2026-12-30T15:26",
+   "okundu": "2027-01-01T15:27",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/a101-24-aralik-2026-aktuel-katalogu-instagram-postu-68033",
    "urunler": [
@@ -17582,7 +17582,7 @@
    "bit": "2027-01-01",
    "kod": "a",
    "magaza": "A101",
-   "okundu": "2026-12-30T15:26",
+   "okundu": "2027-01-01T15:27",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/a101-26-aralik-2026-aktuel-katalogu-haftanin-yildizlari-68179",
    "urunler": [
@@ -18316,7 +18316,7 @@
    "bit": "2027-01-06",
    "kod": "a",
    "magaza": "A101",
-   "okundu": "2026-12-30T15:26",
+   "okundu": "2027-01-01T15:27",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/a101-31-aralik-2026-aktuel-katalogu-aldin-aldin-68180",
    "urunler": [
@@ -18397,7 +18397,7 @@
     },
     {
      "fiyat": 15999.0,
-     "marka": "SEG",
+     "marka": "Seg",
      "miktar": "",
      "sayfa": 2,
      "url": "https://www.akakce.com/buzdolabi/en-ucuz-seg-st24220s0d-cift-kapili-fiyati,1778226864.html",
@@ -18405,14 +18405,14 @@
     },
     {
      "fiyat": 15999.0,
-     "marka": "SEG",
+     "marka": "Seg",
      "miktar": "8 kg",
      "sayfa": 2,
      "urun": "CM 801050 D Çamaşır Makinesi"
     },
     {
      "fiyat": 15999.0,
-     "marka": "SEG",
+     "marka": "Seg",
      "miktar": "",
      "sayfa": 2,
      "url": "https://www.akakce.com/bulasik-makinesi/en-ucuz-seg-bm-501s0-d-ds-5-programli-fiyati,1667044107.html",
@@ -18528,11 +18528,11 @@
     },
     {
      "fiyat": 359990.0,
-     "marka": "Volta",
+     "marka": "",
      "miktar": "",
      "sayfa": 4,
      "url": "https://www.akakce.com/elektrikli-motosiklet/en-ucuz-volta-ev2-5300-w-elektrikli-araba-fiyati,1174558608.html",
-     "urun": "EV2 Elektrikli Araç"
+     "urun": "Volta EV2 Elektrikli Araç"
     },
     {
      "fiyat": 449990.0,
@@ -18587,10 +18587,10 @@
     },
     {
      "fiyat": 74.5,
-     "marka": "",
+     "marka": "Cambu",
      "miktar": "230 ml",
      "sayfa": 5,
-     "urun": "Cambu Bambu Kapaklı Borosilikat Saklama Kabı"
+     "urun": "Bambu Kapaklı Borosilikat Saklama Kabı"
     },
     {
      "fiyat": 79.5,
@@ -19064,7 +19064,7 @@
     },
     {
      "fiyat": 349.0,
-     "marka": "HOT WHEELS",
+     "marka": "Hot Wheels",
      "miktar": "",
      "sayfa": 7,
      "urun": "Oyuncak Canavar Kamyonlar Seti"
@@ -19610,10 +19610,10 @@
     },
     {
      "fiyat": 15.0,
-     "marka": "Bonucci",
+     "marka": "",
      "miktar": "45 g",
      "sayfa": 10,
-     "urun": "Lupix Cheesecake Limon Kek"
+     "urun": "Bonucci Lupix Cheesecake Limon Kek"
     },
     {
      "fiyat": 24.5,
@@ -19722,10 +19722,10 @@
     },
     {
      "fiyat": 79.5,
-     "marka": "Toynero",
+     "marka": "",
      "miktar": "10 g",
      "sayfa": 10,
-     "urun": "Hediyeli Sakız Market Sepeti"
+     "urun": "Toynero Hediyeli Sakız Market Sepeti"
     },
     {
      "fiyat": 80.0,
@@ -19793,7 +19793,7 @@
    "bit": "2027-01-01",
    "kod": "a",
    "magaza": "A101",
-   "okundu": "2026-12-30T15:26",
+   "okundu": "2027-01-01T15:27",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/a101-26-aralik-2026-aktuel-katalogu-indirim-brosuru-68193",
    "urunler": [
@@ -19916,7 +19916,7 @@
    "bit": "2027-01-01",
    "kod": "a",
    "magaza": "A101",
-   "okundu": "2026-12-30T15:26",
+   "okundu": "2027-01-01T15:27",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/a101-26-aralik-2026-aktuel-katalogu-instagram-postu-68194",
    "urunler": [
@@ -20346,65 +20346,65 @@
    "bit": "2027-01-29",
    "kod": "a",
    "magaza": "A101",
-   "okundu": "2026-12-30T15:26",
+   "okundu": "2027-01-01T15:27",
    "pdf": null,
    "sayfa": "https://www.akakce.com/brosurler/a101-26-aralik-2026-aktuel-katalogu-indirimli-urunler-68202",
    "urunler": [
     {
      "fiyat": 15.5,
-     "marka": "Freedo",
+     "marka": "",
      "miktar": "120 ml",
      "sayfa": 1,
      "url": "https://www.akakce.com/dondurma/en-ucuz-freedo-fantastico-cikolatali-kaymakli-120-ml-fiyati,1449926400.html",
-     "urun": "Fantastico 120 ml Çeşitleri"
+     "urun": "Freedo Fantastico 120 ml Çeşitleri"
     },
     {
      "fiyat": 45.0,
-     "marka": "Freedo",
+     "marka": "",
      "miktar": "100 ml",
      "sayfa": 1,
      "url": "https://www.akakce.com/dondurma/en-ucuz-freedo-dolce-100-ml-fiyati,1605922272.html",
-     "urun": "Dolce 100 ml Çeşitleri"
+     "urun": "Freedo Dolce 100 ml Çeşitleri"
     },
     {
      "fiyat": 64.5,
-     "marka": "Freedo",
+     "marka": "",
      "miktar": "1000 ml",
      "sayfa": 1,
      "url": "https://www.akakce.com/dondurma/en-ucuz-freedo-vini-vanilyali-kakaolu-1000-ml-fiyati,568047584.html",
-     "urun": "Vini 1000 ml Çeşitleri"
+     "urun": "Freedo Vini 1000 ml Çeşitleri"
     },
     {
      "fiyat": 77.5,
-     "marka": "Freedo",
+     "marka": "",
      "miktar": "1500 ml",
      "sayfa": 1,
      "url": "https://www.akakce.com/dondurma/en-ucuz-freedo-vini-kakao-cilek-ve-vanilyali-1-5-kg-fiyati,1219373639.html",
-     "urun": "Vini 1500 ml Çeşitleri"
+     "urun": "Freedo Vini 1500 ml Çeşitleri"
     },
     {
      "fiyat": 125.0,
-     "marka": "Freedo",
+     "marka": "",
      "miktar": "1000 ml",
      "sayfa": 1,
      "url": "https://www.akakce.com/dondurma/en-ucuz-freedo-vini-gold-kaymakli-1000-ml-fiyati,568047651.html",
-     "urun": "Vini Gold Kaymaklı Yarım Yağlı Dondurma"
+     "urun": "Freedo Vini Gold Kaymaklı Yarım Yağlı Dondurma"
     },
     {
      "fiyat": 145.0,
-     "marka": "Freedo",
+     "marka": "",
      "miktar": "60 ml",
      "sayfa": 1,
      "url": "https://www.akakce.com/dondurma/en-ucuz-freedo-dolce-mini-badem-6x60-ml-fiyati,1570885602.html",
-     "urun": "Dolce Mini 6x60 ml Çeşitleri"
+     "urun": "Freedo Dolce Mini 6x60 ml Çeşitleri"
     },
     {
      "fiyat": 145.0,
-     "marka": "Freedo",
+     "marka": "",
      "miktar": "900 ml",
      "sayfa": 1,
      "url": "https://www.akakce.com/dondurma/en-ucuz-freedo-selection-meyve-sepeti-900-ml-fiyati,1605918115.html",
-     "urun": "Selection 900 ml Çeşitleri"
+     "urun": "Freedo Selection 900 ml Çeşitleri"
     }
    ]
   },
@@ -23774,7 +23774,7 @@
      "sayfa": "https://www.akakce.com/brosurler/a101-28-aralik-2026-aktuel-katalogu-manav-indirim-brosuru-68431"
     }
    ],
-   "zaman": "2027-01-01T03:19"
+   "zaman": "2027-01-01T15:27"
   },
   "carrefoursa": {
    "brosurler": [
@@ -23828,7 +23828,7 @@
      "sayfa": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367"
     }
    ],
-   "zaman": "2027-01-01T03:19"
+   "zaman": "2027-01-01T15:27"
   },
   "filemarket": {
    "brosurler": [
@@ -23847,7 +23847,7 @@
      "sayfa": "https://www.akakce.com/brosurler/filemarket-25-aralik-2026-aktuel-katalogu-indirim-brosuru-68254"
     }
    ],
-   "zaman": "2027-01-01T03:19"
+   "zaman": "2027-01-01T15:27"
   },
   "hakmar": {
    "brosurler": [
@@ -23880,7 +23880,7 @@
      "sayfa": "https://www.akakce.com/brosurler/hakmar-29-aralik-2026-aktuel-katalogu-indirim-brosuru-68324"
     }
    ],
-   "zaman": "2027-01-01T03:19"
+   "zaman": "2027-01-01T15:27"
   },
   "migros": {
    "brosurler": [
@@ -23913,11 +23913,11 @@
      "sayfa": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-5m-migroskop-urunleri-67880"
     }
    ],
-   "zaman": "2027-01-01T03:19"
+   "zaman": "2027-01-01T15:27"
   },
   "ozkuruslargida": {
    "brosurler": [],
-   "zaman": "2027-01-01T03:19"
+   "zaman": "2027-01-01T15:27"
   },
   "sok": {
    "brosurler": [
@@ -23978,7 +23978,7 @@
      "sayfa": "https://www.akakce.com/brosurler/sok-2-ocak-2027-aktuel-katalogu-hafta-sonu-firsatlari-68407"
     }
    ],
-   "zaman": "2027-01-01T03:19"
+   "zaman": "2027-01-01T15:27"
   },
   "watsons": {
    "brosurler": [
@@ -24004,7 +24004,7 @@
      "sayfa": "https://www.akakce.com/brosurler/watsons-22-aralik-2026-aktuel-katalogu-instagram-postu-68018"
     }
    ],
-   "zaman": "2027-01-01T03:19"
+   "zaman": "2027-01-01T15:27"
   },
   "yunusmarket": {
    "brosurler": [
@@ -24044,7 +24044,7 @@
      "sayfa": "https://www.akakce.com/brosurler/yunusmarket-30-aralik-2026-aktuel-katalogu-instagram-postu-68402"
     }
    ],
-   "zaman": "2027-01-01T03:19"
+   "zaman": "2027-01-01T15:27"
   }
  }
 }
