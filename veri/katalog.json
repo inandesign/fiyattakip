@@ -19600,6 +19600,403 @@
     }
    ]
   },
+  "115673": {
+   "bas": "2027-01-02",
+   "baslik": "İndirimli Ürünler Kataloğu",
+   "bit": "2027-01-08",
+   "id": "115673",
+   "kod": "b",
+   "magaza": "BİM",
+   "model": "gemini-3.5-flash-lite",
+   "okundu": "2027-01-02T09:40",
+   "pdf": "https://www.okatalog.com/images/katalog/115673/indirimli-urunl_3db0c5f5-ead0-4dd3-a9ae-2c0373ecfa63.pdf",
+   "sayfa": "https://www.okatalog.com/duzce/katalog-brosur/bim",
+   "slug": "bim",
+   "urunler": [
+    {
+     "cesit": "Ahududu - Böğürtlen",
+     "eski_fiyat": 92.5,
+     "fiyat": 82.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "İlkgün",
+     "miktar": "380 g",
+     "sayfa": 1,
+     "urun": "Reçel Çeşitleri"
+    },
+    {
+     "cesit": "Az Tuzlu",
+     "eski_fiyat": 144.5,
+     "fiyat": 129.0,
+     "kategori": "Gıda",
+     "kosul": "261-320 Adet/Kg",
+     "marka": "İnci",
+     "miktar": "800 g",
+     "sayfa": 1,
+     "urun": "Az Tuzlu Siyah Zeytin"
+    },
+    {
+     "eski_fiyat": 359.0,
+     "fiyat": 289.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Balçiçek",
+     "miktar": "850 g",
+     "sayfa": 1,
+     "urun": "Süzme Çiçek Balı"
+    },
+    {
+     "eski_fiyat": 359.0,
+     "fiyat": 289.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Seğmen",
+     "miktar": "850 g",
+     "sayfa": 1,
+     "urun": "Süzme Çiçek Balı"
+    },
+    {
+     "eski_fiyat": 359.0,
+     "fiyat": 289.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "7bahar",
+     "miktar": "850 g",
+     "sayfa": 1,
+     "urun": "Süzme Çiçek Balı"
+    },
+    {
+     "eski_fiyat": 359.0,
+     "fiyat": 289.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Binboğa",
+     "miktar": "850 g",
+     "sayfa": 1,
+     "urun": "Süzme Çiçek Balı"
+    },
+    {
+     "eski_fiyat": 67.0,
+     "fiyat": 59.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Yurdum",
+     "miktar": "830 g",
+     "sayfa": 1,
+     "urun": "Domates Salçası"
+    },
+    {
+     "eski_fiyat": 42.5,
+     "fiyat": 37.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Fıçı",
+     "miktar": "350 ml",
+     "sayfa": 1,
+     "urun": "Salata Sosu"
+    },
+    {
+     "eski_fiyat": 125.0,
+     "fiyat": 109.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Serel",
+     "miktar": "600 g",
+     "sayfa": 1,
+     "urun": "Tahin"
+    },
+    {
+     "eski_fiyat": 94.5,
+     "fiyat": 84.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Serel",
+     "miktar": "400 g",
+     "sayfa": 1,
+     "urun": "Üzüm Pekmezi"
+    },
+    {
+     "cesit": "Sade",
+     "eski_fiyat": 76.5,
+     "fiyat": 66.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Serel",
+     "miktar": "500 g",
+     "sayfa": 1,
+     "urun": "Sade Helva"
+    },
+    {
+     "cesit": "Kakaolu",
+     "eski_fiyat": 76.5,
+     "fiyat": 66.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Serel",
+     "miktar": "500 g",
+     "sayfa": 1,
+     "urun": "Kakaolu Helva"
+    },
+    {
+     "cesit": "Tatlı / Acı",
+     "eski_fiyat": 89.5,
+     "fiyat": 80.0,
+     "kategori": "Gıda",
+     "kosul": "Tatlı / Acı",
+     "marka": "Yurdum",
+     "miktar": "650 g",
+     "sayfa": 1,
+     "urun": "Biber Salçası Çeşitleri"
+    },
+    {
+     "cesit": "Jalapeno",
+     "eski_fiyat": 55.0,
+     "fiyat": 49.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Fıçı",
+     "miktar": "330 g",
+     "sayfa": 1,
+     "urun": "Jalapeno Acı Biber Turşusu"
+    },
+    {
+     "eski_fiyat": 151.5,
+     "fiyat": 135.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Bolbol",
+     "miktar": "840 g",
+     "sayfa": 1,
+     "urun": "Mayonez"
+    },
+    {
+     "cesit": "%45 Yağlı",
+     "eski_fiyat": 124.0,
+     "fiyat": 105.0,
+     "kategori": "Gıda",
+     "kosul": "%45 Yağlı",
+     "marka": "Bolbol",
+     "miktar": "870 g",
+     "sayfa": 1,
+     "urun": "Mayonez %45 Yağlı"
+    },
+    {
+     "cesit": "Acılı",
+     "eski_fiyat": 84.0,
+     "fiyat": 75.0,
+     "kategori": "Gıda",
+     "kosul": "Acılı",
+     "marka": "Bolbol",
+     "miktar": "1000 g",
+     "sayfa": 1,
+     "urun": "Acılı Ketçap"
+    },
+    {
+     "eski_fiyat": 84.0,
+     "fiyat": 75.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Bolbol",
+     "miktar": "1000 g",
+     "sayfa": 1,
+     "urun": "Ketçap"
+    },
+    {
+     "cesit": "Ezogelin",
+     "eski_fiyat": 49.5,
+     "fiyat": 39.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Knorr",
+     "miktar": "76 g",
+     "sayfa": 1,
+     "urun": "Ezogelin Çorbası"
+    },
+    {
+     "cesit": "Kremalı Tavuk",
+     "eski_fiyat": 49.5,
+     "fiyat": 39.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Knorr",
+     "miktar": "65 g",
+     "sayfa": 1,
+     "urun": "Kremalı Tavuk Çorbası"
+    },
+    {
+     "cesit": "Kremalı Mantar",
+     "eski_fiyat": 49.5,
+     "fiyat": 39.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Knorr",
+     "miktar": "68 g",
+     "sayfa": 1,
+     "urun": "Kremalı Mantar Çorbası"
+    },
+    {
+     "cesit": "Kremalı Domates",
+     "eski_fiyat": 49.5,
+     "fiyat": 39.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Knorr",
+     "miktar": "70 g",
+     "sayfa": 1,
+     "urun": "Kremalı Domates Çorbası"
+    },
+    {
+     "eski_fiyat": 70.0,
+     "fiyat": 66.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Şafak",
+     "miktar": "1 kg",
+     "sayfa": 2,
+     "urun": "Küp Şeker"
+    },
+    {
+     "adet": 5,
+     "eski_fiyat": 23.0,
+     "fiyat": 18.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Efsane",
+     "miktar": "5x11 g",
+     "sayfa": 2,
+     "urun": "Instant Kuru Hamur Mayası"
+    },
+    {
+     "cesit": "Baldo",
+     "eski_fiyat": 87.0,
+     "fiyat": 80.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Efsane",
+     "miktar": "1 kg",
+     "sayfa": 2,
+     "urun": "Baldo Pirinç"
+    },
+    {
+     "cesit": "Pilavlık",
+     "eski_fiyat": 38.0,
+     "fiyat": 34.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Saban",
+     "miktar": "1000 g",
+     "sayfa": 2,
+     "urun": "Pilavlık Bulgur"
+    },
+    {
+     "cesit": "Köftelik",
+     "eski_fiyat": 38.0,
+     "fiyat": 34.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Saban",
+     "miktar": "1000 g",
+     "sayfa": 2,
+     "urun": "Köftelik Bulgur"
+    },
+    {
+     "cesit": "Kırmızı Mercimek",
+     "eski_fiyat": 89.5,
+     "fiyat": 74.5,
+     "kategori": "Gıda",
+     "kosul": "Yerli",
+     "marka": "Saban",
+     "miktar": "1000 g",
+     "sayfa": 2,
+     "urun": "Yerli Kırmızı Mercimek"
+    },
+    {
+     "cesit": "Tam Buğday",
+     "eski_fiyat": 69.0,
+     "fiyat": 62.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Ekmecik",
+     "miktar": "500 g",
+     "sayfa": 2,
+     "urun": "Ekşi Mayalı %100 Tam Buğday Ekmeği"
+    },
+    {
+     "cesit": "Mısır Unu",
+     "eski_fiyat": 29.0,
+     "fiyat": 23.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Ekmecik",
+     "miktar": "500 g",
+     "sayfa": 2,
+     "urun": "Mısır Unu"
+    },
+    {
+     "cesit": "Klasik / Tereyağı Keyfi",
+     "eski_fiyat": 90.0,
+     "fiyat": 54.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Becel",
+     "miktar": "250 g",
+     "sayfa": 2,
+     "urun": "Margarin Kase Klasik / Tereyağı Keyfi"
+    },
+    {
+     "cesit": "Klasik",
+     "eski_fiyat": 65.0,
+     "fiyat": 39.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Sana",
+     "miktar": "250 g",
+     "sayfa": 2,
+     "urun": "Paket Margarin"
+    },
+    {
+     "adet": 4,
+     "eski_fiyat": 15.0,
+     "fiyat": 12.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Efsane",
+     "miktar": "4x42 g",
+     "sayfa": 2,
+     "urun": "Yaş Hamur Mayası"
+    },
+    {
+     "eski_fiyat": 20.0,
+     "fiyat": 16.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Yazgan",
+     "miktar": "200 g",
+     "sayfa": 2,
+     "urun": "Mısır Nişastası"
+    },
+    {
+     "eski_fiyat": 29.5,
+     "fiyat": 23.5,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Şafak",
+     "miktar": "250 g",
+     "sayfa": 2,
+     "urun": "Pudra Şekeri"
+    },
+    {
+     "eski_fiyat": 42.0,
+     "fiyat": 34.0,
+     "kategori": "Gıda",
+     "kosul": "",
+     "marka": "Ekmecik",
+     "miktar": "400 g",
+     "sayfa": 2,
+     "urun": "Galeta Unu"
+    }
+   ]
+  },
   "zirhli:25-aralik-3-ocak-indirimleri": {
    "bas": "2026-12-25",
    "baslik": "25 Aralık – 3 Ocak İndirimleri (2 mağaza hariç)",
