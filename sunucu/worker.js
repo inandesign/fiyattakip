@@ -14,6 +14,7 @@
 //                   POST /urun elle eklenen urunu fiyat takip listesine yazar.
 //   GITHUB_DEPO     (istege bagli, Text)    Varsayilan: inandesign/fiyattakip
 //   HESAPLAR        (istege bagli, KV baglantisi) Yonetici onayli kullanici hesaplari (/hesap/...).
+//   FISLER          (istege bagli, KV baglantisi) Kasa fislerinin ozel yedegi (/fis). ERISIM_KODU da gerekir.
 //   /urun icin ERISIM_KODU zorunludur (depoya yazma izni herkese acik olmasin).
 //
 // Istek:  POST /  {"foto":"data:image/jpeg;base64,...","barkod":"869..."|null}
@@ -22,6 +23,11 @@
 //         -> {"tur":"etiket"|"ekran"|"brosur"|"diger","market","baslangic","bitis","guven",
 //             "urunler":[{"marka","urun","cesit","miktar","birim","fiyat","normal_fiyat","kosul"}]}
 //         Fiyatlar yalniz goruntude yaziliysa doner; uygulama kullanici onayi olmadan kaydetmez.
+// Fis okuma: POST / {"foto":..., "fotolar":[...en cok 8], "mod":"fis"}  kasa fisi / market faturasi
+//         -> {"market","sube","tarih","saat","toplam","genel_indirim","guven","hesap":{"satir_toplami","fark","uyumlu"},
+//             "satirlar":[{"ham","barkod","marka","urun","cesit","miktar","birim","kategori","tur":"urun"|"poset"|"diger",
+//                          "tartili","adet","birim_fiyat","tutar","indirim","odenen"}]}
+//         odenen = tutar - indirim (sunucu hesaplar). Kart, musteri adi, telefon gibi bilgiler okunmaz, fotograf saklanmaz.
 // Kontrol: GET /  -> {"durum":"hazir","anahtar":true}  (anahtarin kendisini asla gostermez)
 // Urun takibi: POST /urun {"id","marka","ad","cesit","miktar","birim","kategori","barkod"}
 //              -> {"tamam":true,"id":...}   Silmek icin {"id":..., "sil":true}
@@ -100,6 +106,73 @@ function fiyatDuzenle(ham) {
     baslangic: tarihOku(d.baslangic), bitis: tarihOku(d.bitis), guven: Math.round(guven * 100) / 100, urunler };
 }
 
+const TALIMAT_FIS = `Görüntü(ler) Türkiye'de TEK bir alışverişin kasa fişi ya da e-arşiv faturasıdır. Birden fazla görüntü varsa hepsi aynı fişe aittir:
+ilki fişin tamamı olup sonrakiler yakın plan parçaları olabilir ya da uzun fiş parça parça çekilmiş olabilir. Parçalar üst üste biner; aynı satırı iki kez YAZMA.
+Aynı ürünün fişte gerçekten ayrı ayrı basılmış satırları varsa her birini yaz. Sadece şu JSON nesnesini döndür, başka hiçbir şey yazma:
+{"market": string|null, "sube": string|null, "tarih": "YYYY-AA-GG"|null, "saat": "SS:DD"|null, "toplam": number|null, "genel_indirim": number|null, "guven": number,
+ "satirlar": [{"ham": string, "barkod": string|null, "marka": string|null, "urun": string|null, "cesit": string|null, "miktar": number|null, "birim": string|null,
+               "kategori": string, "tur": "urun"|"poset"|"diger", "tartili": boolean, "adet": number, "birim_fiyat": number|null, "tutar": number, "indirim": number|null}]}
+Fiş nasıl okunur:
+- Tutarların başındaki "*" işareti sayıya dahil değildir. "*1.055,00" = 1055.00. "%1", "%10", "%20" KDV oranıdır, fiyat ya da indirim değildir.
+- Tarih gün/ay/yıl yazılır: "11/12/2026" = 2026-12-11.
+- Barkod (8-14 hane) ürün adının üstünde, altında ya da yanında ayrı satırda olabilir; ait olduğu ürüne yaz, ayrı ürün sayma.
+- Adet satırı ("2 ST x *420,00 TL/ST", "3 AD X 45,50", "2 x 45,50") genelde ürün adının ÜSTÜNDEDİR ve altındaki ürüne aittir: adet 2, birim_fiyat 420, tutar 840. Yoksa adet 1.
+- Tartılı üründe ("0,845 KG X 89,90") tartili true, adet kilogram miktarıdır (0.845), birim_fiyat kilo fiyatıdır.
+- tutar: ürünün indirimden ÖNCEKİ satır toplamı (adet x birim_fiyat).
+- Bir ürünün altındaki eksi tutarlı satır ("%60 İndirim *-504,00", "KAMPANYA İND.", "Kart indirimi") ayrı ürün DEĞİLDİR: tutarını artı sayı olarak o ürünün indirim alanına yaz. Birden fazlaysa topla.
+- Fişin sonunda bir ürüne bağlı olmayan indirimi (kupon, puan, sepet indirimi) genel_indirim alanına yaz. "Toplam İndirim" gibi yalnız bilgi veren özet satırını genel_indirim'e YAZMA.
+- toplam: ödenen genel toplam (TOPLAM). TOPKDV, ARA TOPLAM, nakit, kart ve para üstü satırları ürün değildir.
+- İptal edilen satırı ve iptalini hiç yazma. Taşıma poşetinin tur'u "poset"; depozito, hizmet, teslimat ücreti "diger".
+- ham: fişte yazan ürün adı, aynen (kısaltmayı açma).
+- marka, urun, cesit: kısaltmayı yalnız açıkça anlaşılıyorsa aç (ör. "VEET KR.SPR HASSAS" -> marka "Veet", urun "Sprey tüy dökücü krem", cesit "Hassas"). Emin değilsen urun'e ham adı yaz, marka null.
+- miktar, birim: TEK paketin net miktarı, yalnız fişte yazıyorsa ("300ML" -> 300, "ml"). birim yalnızca: ${BIRIMLER.join(', ')}. Yazmıyorsa null; tahmin etme.
+- kategori yalnızca şunlardan biri: ${KATEGORILER.join(', ')}.
+- market: fişteki marka adı (ör. "Gratis", "Migros", "BİM"); şirket unvanını değil bilinen adını yaz.
+- Kart numarası, müşteri adı, telefon ve adres gibi kişisel bilgileri hiçbir alana yazma.
+- guven: 0 ile 1 arası. En sonda kontrol et: tutarların toplamı eksi indirimler toplam'a eşit olmalı; değilse satırları yeniden oku. Okuyamadığını uydurma.`;
+const EN_COK_FIS_SATIR = 150;
+const EN_BUYUK_FIS = 14 * 1024 * 1024; // tum goruntuler, base64 karakter
+
+// EAN/UPC kontrol hanesi: yanlis okunan barkod urune baglanmasin
+function barkodGecerli(b) {
+  if (!/^(\d{8}|\d{12,14})$/.test(b)) return false;
+  let t = 0;
+  for (let i = 0; i < b.length; i++) t += Number(b[b.length - 1 - i]) * (i % 2 ? 3 : 1);
+  return t % 10 === 0;
+}
+function fisDuzenle(ham) {
+  const d = ham && typeof ham === 'object' ? ham : {};
+  const kurus = (n) => Math.round(n * 100) / 100;
+  const satirlar = [];
+  for (const u of (Array.isArray(d.satirlar) ? d.satirlar : []).slice(0, EN_COK_FIS_SATIR)) {
+    if (!u || typeof u !== 'object') continue;
+    const t = duzenle(u, null);
+    const tartili = u.tartili === true;
+    let adet = typeof u.adet === 'number' ? u.adet : parseFloat(String(u.adet ?? '').replace(',', '.'));
+    if (!(adet > 0 && adet < 1000)) adet = 1;
+    adet = tartili ? Math.round(adet * 1000) / 1000 : Math.max(1, Math.round(adet));
+    let birimFiyat = sayiOku(u.birim_fiyat), tutar = sayiOku(u.tutar);
+    if (tutar == null && birimFiyat != null) tutar = kurus(birimFiyat * adet);
+    if (tutar == null) continue;
+    if (birimFiyat == null) birimFiyat = kurus(tutar / adet);
+    const indirim = Math.min(tutar, sayiOku(u.indirim) || 0);
+    const hamAd = metin(u.ham, 60);
+    if (!hamAd && !t.urun && !t.marka) continue;
+    const barkod = String(u.barkod ?? '').replace(/\D/g, '');
+    satirlar.push({ ham: hamAd || [t.marka, t.urun].filter(Boolean).join(' '), barkod: barkodGecerli(barkod) ? barkod : null,
+      marka: t.marka, urun: t.urun, cesit: t.cesit, miktar: t.birim ? t.miktar : null, birim: t.birim, kategori: t.kategori,
+      tur: ['poset', 'diger'].includes(u.tur) ? u.tur : 'urun', tartili, adet, birim_fiyat: birimFiyat, tutar, indirim, odenen: kurus(tutar - indirim) });
+  }
+  let guven = Number(d.guven);
+  if (!(guven >= 0 && guven <= 1)) guven = 0;
+  const toplam = sayiOku(d.toplam), genel = sayiOku(d.genel_indirim) || 0;
+  const satirToplami = kurus(satirlar.reduce((a, x) => a + x.odenen, 0) - genel);
+  const fark = toplam == null ? null : kurus(toplam - satirToplami);
+  return { market: metin(d.market, 40), sube: metin(d.sube, 40), tarih: tarihOku(d.tarih), saat: /^\d{2}:\d{2}$/.test(d.saat || '') ? d.saat : null,
+    toplam, genel_indirim: genel, guven: Math.round(guven * 100) / 100, satirlar,
+    hesap: { satir_toplami: satirToplami, fark, uyumlu: fark != null && Math.abs(fark) <= 0.05 } };
+}
+
 const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
@@ -168,12 +241,12 @@ function jsonCikar(t) {
   return null;
 }
 
-async function geminiSor(env, mime, veri, barkod, talimat) {
+async function geminiSor(env, mime, veri, barkod, talimat, ekFotolar = []) {
   const ilk = metin(env.GEMINI_MODEL, 60);
   const modeller = [...new Set([ilk, ...YEDEK_MODELLER].filter(Boolean))];
   const ek = barkod ? `\nUygulama bu barkodu okudu: ${barkod}. Ambalajla çelişmiyorsa bunu kullan.` : '';
   const govde = JSON.stringify({
-    contents: [{ role: 'user', parts: [{ inline_data: { mime_type: mime, data: veri } }, { text: (talimat || TALIMAT) + ek }] }],
+    contents: [{ role: 'user', parts: [{ inline_data: { mime_type: mime, data: veri } }, ...ekFotolar.map((f) => ({ inline_data: { mime_type: f[1], data: f[2] } })), { text: (talimat || TALIMAT) + ek }] }],
     generationConfig: { temperature: 0.1, responseMimeType: 'application/json' },
   });
   let sonHata = 'bilinmiyor';
@@ -693,6 +766,67 @@ async function hesapIstegi(request, env, yol) {
   return hata('Bilinmeyen hesap işlemi', 404);
 }
 
+// ---------------------------------------------------------------------------
+// Fis deposu. Kisisel harcama bilgisi oldugu icin GitHub deposuna YAZILMAZ; yalniz bu Worker'a
+// FISLER adiyla baglanan Cloudflare KV alaninda durur. Fotograf saklanmaz.
+//   POST /fis  {"anahtar":"<32 hex>","islem":...}   (X-Erisim-Kodu zorunlu)
+//     yaz   {"fisler":[...en cok 20]}  -> {"yazilan":[id]}   silinmis fis yeniden yazilmaz
+//     liste                            -> {"fisler":[{"id","tarih"} | {"id","sil":true}]}
+//     al    {"idler":[...en cok 50]}   -> {"fisler":[...]}
+//     sil   {"idler":[...en cok 50]}   -> {"silinen":[id]}   (180 gun "silindi" izi kalir, diger telefon da silsin diye)
+//     bosalt                           -> {"silinen":n,"bitti":true|false}   (istege bagli "idler")   hepsini kalici siler
+// anahtar her kullanicinin telefonunda rastgele uretilir; sunucuda yalniz SHA-256 ozeti anahtar adinda
+// kullanilir. Erisim kodunu bilen baska bir kullanici, bu anahtari bilmeden fisleri goremez.
+const FIS_ID = /^f[a-z0-9]{6,30}$/, FIS_EN_BUYUK = 1000000;
+function fisTemizle(f) {
+  if (!f || typeof f !== 'object' || !FIS_ID.test(f.id) || !tarihOku(f.tarih) || !Array.isArray(f.satirlar)) return null;
+  const n = (x, y = 0) => (typeof x === 'number' && isFinite(x) && Math.abs(x) < 1e7 ? x : y), m = (x, u) => metin(x, u) || '';
+  const satirlar = f.satirlar.slice(0, 200).map((s) => {
+    s = s && typeof s === 'object' ? s : {};
+    const u = s.u && typeof s.u === 'object' ? s.u : null, ref = s.ref && typeof s.ref === 'object' && JSON.stringify(s.ref).length <= 600 ? s.ref : null;
+    return { tur: m(s.tur, 10), ham: m(s.ham, 120), ad: m(s.ad, 120), barkod: m(s.barkod, 14) || null, adet: n(s.adet, 1) || 1, tartili: !!s.tartili, paket: m(s.paket, 40),
+      tutar: n(s.tutar), indirim: n(s.indirim), odenen: n(s.odenen), it: m(s.it, 40) || null, ev: !!s.ev, ref,
+      u: u ? { kid: m(u.kid, 60) || null, barkod: m(u.barkod, 14), ad: m(u.ad, 160) } : null };
+  });
+  return { id: f.id, t: m(f.t, 40), tarih: f.tarih, saat: m(f.saat, 5), m: m(f.m, 40), market: m(f.market, 60), toplam: n(f.toplam), genel: n(f.genel), satirlar };
+}
+async function fisDeposu(request, kv) {
+  const ham = await request.text();
+  if (ham.length > FIS_EN_BUYUK) return hata('İstek çok büyük', 413);
+  let g; try { g = JSON.parse(ham); } catch (e) { return hata('Geçersiz istek', 400); }
+  if (!g || typeof g.anahtar !== 'string' || !/^[a-f0-9]{32}$/.test(g.anahtar)) return hata('Fiş anahtarı geçersiz', 400);
+  const on = 'f:' + hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode('fis:' + g.anahtar))) + ':';
+  const idler = (Array.isArray(g.idler) ? g.idler : []).filter((x) => typeof x === 'string' && FIS_ID.test(x)).slice(0, 50);
+  const liste = async () => {
+    const out = []; let cursor;
+    do { const r = await kv.list({ prefix: on, cursor }); out.push(...r.keys); cursor = r.list_complete ? null : r.cursor; } while (cursor);
+    return out;
+  };
+  if (g.islem === 'liste') return yanit({ fisler: (await liste()).map((k) => Object.assign({ id: k.name.slice(on.length) }, k.metadata || {})) });
+  if (g.islem === 'al') return yanit({ fisler: (await Promise.all(idler.map((id) => kv.get(on + id, 'json')))).filter((f) => f && !f.sil) });
+  if (g.islem === 'yaz') {
+    const yazilan = [];
+    for (const x of (Array.isArray(g.fisler) ? g.fisler : []).slice(0, 20)) {
+      const f = fisTemizle(x); if (!f) continue;
+      const eski = await kv.get(on + f.id, 'json');
+      if (!eski) await kv.put(on + f.id, JSON.stringify(f), { metadata: { tarih: f.tarih } });
+      yazilan.push(f.id);
+    }
+    return yanit({ yazilan });
+  }
+  if (g.islem === 'sil') {
+    for (const id of idler) await kv.put(on + id, '{"sil":true}', { metadata: { sil: true }, expirationTtl: 180 * 86400 });
+    return yanit({ silinen: idler });
+  }
+  if (g.islem === 'bosalt') {
+    // KV listesi yeni yazilan kaydi bir dakikaya kadar gostermeyebilir: telefonun bildigi idler de silinir.
+    const l = (await liste()).map((k) => k.name), ek = (Array.isArray(g.idler) ? g.idler : []).filter((x) => typeof x === 'string' && FIS_ID.test(x)).slice(0, 300).map((x) => on + x);
+    const hepsi = [...new Set(l.slice(0, 500).concat(ek))]; for (const k of hepsi) await kv.delete(k);
+    return yanit({ silinen: hepsi.length, bitti: l.length <= 500 });
+  }
+  return hata('Bilinmeyen fiş işlemi', 400);
+}
+
 export default {
   // Beklenmeyen her hata CORS basligiyla JSON doner; yoksa uygulama yalniz "Failed to fetch" gorur.
   async fetch(request, env, ctx) {
@@ -706,7 +840,7 @@ async function isle(request, env, ctx) {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 
     if (request.method === 'GET') {
-      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true, fiyatOku: true, kesif: true, hesap: !!env.HESAPLAR });
+      return yanit({ durum: 'hazir', anahtar: !!env.GEMINI_API_KEY, erisimKoduVar: !!env.ERISIM_KODU, urunTakibi: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), guncelleme: !!(env.GITHUB_TOKEN && env.ERISIM_KODU), ara: true, site: true, asistan: true, fiyatOku: true, fisOku: true, kesif: true, hesap: !!env.HESAPLAR, fisDepo: !!(env.FISLER && env.ERISIM_KODU) });
     }
     if (request.method !== 'POST') return hata('Yalnızca POST kabul edilir', 405);
 
@@ -720,6 +854,12 @@ async function isle(request, env, ctx) {
       let girdi = {};
       try { girdi = await request.json(); } catch (e) { return hata('Geçersiz istek', 400); }
       try { return await canliAra(girdi, ctx); } catch (e) { return hata('Market Fiyatı’na ulaşılamadı: ' + (e && e.message || 'bağlantı hatası'), 502); }
+    }
+
+    if (new URL(request.url).pathname.replace(/\/+$/, '') === '/fis') {
+      if (!env.FISLER) return hata('Sunucuda fiş deposu (FISLER) bağlı değil', 503);
+      if (!env.ERISIM_KODU || request.headers.get('X-Erisim-Kodu') !== env.ERISIM_KODU) return hata('Erişim kodu yanlış', 401);
+      try { return await fisDeposu(request, env.FISLER); } catch (e) { return hata('Fiş deposu hatası (günlük ücretsiz sınır dolmuş olabilir)', 502); }
     }
 
     if (new URL(request.url).pathname.replace(/\/+$/, '') === '/guncelle') {
@@ -772,12 +912,24 @@ async function isle(request, env, ctx) {
     if (env.ERISIM_KODU && request.headers.get('X-Erisim-Kodu') !== env.ERISIM_KODU) return hata('Erişim kodu yanlış', 401);
 
     const boy = Number(request.headers.get('Content-Length') || 0);
-    if (boy > EN_BUYUK_FOTO + 2000) return hata('Fotoğraf çok büyük', 413);
+    if (boy > EN_BUYUK_FIS + 4000) return hata('Fotoğraf çok büyük', 413);
 
     let istek;
     try { istek = await request.json(); } catch (e) { return hata('Geçersiz istek', 400); }
 
-    const m = /^data:(image\/(?:jpeg|png|webp|heic|heif));base64,([A-Za-z0-9+/=]+)$/.exec(String(istek?.foto || ''));
+    const FOTO = /^data:(image\/(?:jpeg|png|webp|heic|heif));base64,([A-Za-z0-9+/=]+)$/;
+    if (istek?.mod === 'fis') {
+      const liste = (Array.isArray(istek.fotolar) && istek.fotolar.length ? istek.fotolar : [istek.foto]).slice(0, 8).map((f) => FOTO.exec(String(f || '')));
+      if (liste.some((f) => !f)) return hata('Fotoğraf bulunamadı (data:image/...;base64 bekleniyor)', 400);
+      if (liste.reduce((a, f) => a + f[2].length, 0) > EN_BUYUK_FIS) return hata('Fotoğraflar çok büyük', 413);
+      try {
+        const s = await geminiSor(env, liste[0][1], liste[0][2], null, TALIMAT_FIS, liste.slice(1));
+        if (s.anahtarHatasi) return hata('Gemini anahtarı geçersiz ya da yetkisiz', 502);
+        if (s.hata) return hata(s.hata, 502);
+        return yanit({ ...fisDuzenle(s.sonuc), model: s.model });
+      } catch (e) { return hata('Fiş okunurken bağlantı hatası', 502); }
+    }
+    const m = FOTO.exec(String(istek?.foto || ''));
     if (!m) return hata('Fotoğraf bulunamadı (data:image/...;base64 bekleniyor)', 400);
     if (m[2].length > EN_BUYUK_FOTO) return hata('Fotoğraf çok büyük', 413);
 
