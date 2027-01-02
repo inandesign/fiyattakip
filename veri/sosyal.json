@@ -2504,6 +2504,35 @@
   "tarih": "2026-12-25",
   "urunler": []
  },
+ "17921734740482095": {
+  "bas": "2027-01-03",
+  "baslik": "Piccolo Mondi Manyetik Bloklar Harf ve Rakamlar 499 TL adet fiyatıyla 3 Ocak'tan itibaren tüm BİM ma",
+  "bit": "2027-01-09",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "17921734740482095",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhrsNIdQLSO/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "aciklama": "40 Parça",
+    "adet": 40,
+    "eski_fiyat": null,
+    "fiyat": 499.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Piccolo Mondi",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Manyetik Bloklar Harf ve Rakamlar"
+   }
+  ]
+ },
  "17922165447512901": {
   "bas": "2027-01-01",
   "baslik": "Maybelline New York seninle buluşmaya geliyor! 💜​",
@@ -6058,6 +6087,43 @@
    }
   ]
  },
+ "17999504058113228": {
+  "bas": "2027-01-03",
+  "baslik": "Stanley IceFlow Twist Flip Termos 0.71 L 1.899 TL, Stanley IceFlow Twist Flip Termos 0.47 L 1.799 TL",
+  "bit": "2027-01-09",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "17999504058113228",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/Dhrs3YyJAR_/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 1899.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Stanley",
+    "miktar": "0.71 L",
+    "sayfa": null,
+    "urun": "IceFlow Twist Flip Termos"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 1799.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "",
+    "marka": "Stanley",
+    "miktar": "0.47 L",
+    "sayfa": null,
+    "urun": "IceFlow Twist Flip Termos"
+   }
+  ]
+ },
  "18000502101069766": {
   "baslik": "Yenileyici el bakımıyla şekillenen tırnaklar, peeling ile arınan eller… Yeni yıl öncesi ellerinde yu",
   "hesap": "gratistr",
@@ -6472,6 +6538,118 @@
   "tarih": "2026-12-30",
   "urunler": []
  },
+ "18006449010045285": {
+  "bas": "2027-01-01",
+  "baslik": "Makyaj Ürünleri, Yüz Bakım, Yüz Bakım Paket Maskeleri, Vücut Bakım ve Dudak Kremleri, Şampuan, Saç K",
+  "bit": "2027-01-04",
+  "bitis_tahmini": false,
+  "hesap": "gratistr",
+  "id": "18006449010045285",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhrvBgwCngN/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "cesit": "001 Black",
+    "eski_fiyat": 972.0,
+    "fiyat": 486.0,
+    "kategori": "Kozmetik",
+    "kosul": "Gold ve Platinum Gratis kartlılara özel",
+    "marka": "Flormar",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Longer Than Ever Kirpik Uzatıcı Etkili Besleyici Maskara"
+   },
+   {
+    "cesit": "100 Black",
+    "eski_fiyat": 169.0,
+    "fiyat": 84.5,
+    "kategori": "Kozmetik",
+    "kosul": "Gold ve Platinum Gratis kartlılara özel",
+    "marka": "Beaulis",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Drag It Inkpen Keçe Uçlu Eyeliner"
+   },
+   {
+    "cesit": "Clear",
+    "eski_fiyat": 1274.0,
+    "fiyat": 637.0,
+    "kategori": "Kozmetik",
+    "kosul": "Gold ve Platinum Gratis kartlılara özel",
+    "marka": "Maybelline New York",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Super Lock Brow Glue Kaş Sabitleyici Maskara"
+   },
+   {
+    "cesit": "Normal & Karma Cilt",
+    "eski_fiyat": 243.0,
+    "fiyat": 121.5,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum Gratis kartlılara özel",
+    "marka": "Nivea",
+    "miktar": "150 ml",
+    "sayfa": null,
+    "urun": "Canlandırıcı Yüz Temizleme ve Yıkama Köpüğü"
+   },
+   {
+    "cesit": "Kusursuz Makyaj Temizleme Suyu",
+    "eski_fiyat": 377.5,
+    "fiyat": 188.5,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum Gratis kartlılara özel",
+    "marka": "Garnier",
+    "miktar": "400 ml",
+    "sayfa": null,
+    "urun": "Micellar Makyaj Temizleme Suyu"
+   },
+   {
+    "eski_fiyat": 408.0,
+    "fiyat": 204.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum Gratis kartlılara özel",
+    "marka": "Dermal",
+    "miktar": "34 gr",
+    "sayfa": null,
+    "urun": "Korea Seoul Face Hyaluronic Hydrogel Eriyen Yüz Maskesi"
+   },
+   {
+    "eski_fiyat": 489.0,
+    "fiyat": 244.5,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum Gratis kartlılara özel",
+    "marka": "Sinoz",
+    "miktar": "300 gr",
+    "sayfa": null,
+    "urun": "Vücut Peelingi"
+   },
+   {
+    "eski_fiyat": 224.0,
+    "fiyat": 112.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum Gratis kartlılara özel",
+    "marka": "Vaseline",
+    "miktar": "100 ml",
+    "sayfa": null,
+    "urun": "Nemlendirici Jel Original"
+   },
+   {
+    "eski_fiyat": 525.0,
+    "fiyat": 262.5,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum Gratis kartlılara özel",
+    "marka": "Blistex",
+    "miktar": "4,25 gr",
+    "sayfa": null,
+    "urun": "MedPlus Stick - Kuru ve Çatlamış Dudaklar İçin Onarıcı ve Koruyucu Dudak Bakım Kremi"
+   }
+  ]
+ },
  "18007367172105010": {
   "bas": "2027-01-01",
   "baslik": "Kışın soğuk günlerinde ellerine meyve ve çiçek kokularının eşlik ettiği bir bakım molası! ❤️❄️ Isana",
@@ -6554,6 +6732,59 @@
   "sayfa": "https://www.instagram.com/p/DhYezQAO8XC/",
   "tarih": "2026-12-25",
   "urunler": []
+ },
+ "18012083265041019": {
+  "bas": "2027-01-02",
+  "baslik": "10 TL ve Üzeri | 2 - 8 Ocak tarihleri arasında A101’lerde ve A101 Kapıda’da!",
+  "bit": "2027-01-08",
+  "bitis_tahmini": false,
+  "hesap": "a101iletisim",
+  "id": "18012083265041019",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhrwTRBQ_os/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "aciklama": "Yoğun Onarım *Kepek Karşıtı *Güçlü ve Parlak",
+    "eski_fiyat": 299.0,
+    "fiyat": 149.5,
+    "kategori": "Kişisel bakım",
+    "kosul": "10 TL ve üzeri alışverişlerinizde",
+    "marka": "Duru",
+    "miktar": "900 ml",
+    "sayfa": null,
+    "urun": "Nem Bombası Şampuan"
+   },
+   {
+    "aciklama": "*Çay, Kahve ve Tütün Kullananlar İçin *Kalıcı Beyazlık",
+    "adet": 2,
+    "eski_fiyat": 299.5,
+    "fiyat": 119.5,
+    "kategori": "Kişisel bakım",
+    "kosul": "10 TL ve üzeri alışverişlerinizde",
+    "marka": "Colgate",
+    "miktar": "75x75 ml",
+    "sayfa": null,
+    "urun": "Brilliant Diş Fırçası + Max White Diş Macunu"
+   },
+   {
+    "aciklama": "3 Katlı",
+    "adet": 12,
+    "cesit": "Silky Soft",
+    "eski_fiyat": 259.0,
+    "fiyat": 125.0,
+    "kategori": "Temizlik",
+    "kosul": "10 TL ve üzeri alışverişlerinizde",
+    "marka": "Papia",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Silky Soft 3 Katlı Tuvalet Kağıdı"
+   }
+  ]
  },
  "18013793334001025": {
   "baslik": "Kelimelere bile gerek yok, sadece emojilerle derdini anlat! 🥦🚫🌾💪💸 Migros’un yeni yapay zeka asistanı",
@@ -9750,6 +9981,34 @@
   "tarih": "2026-12-29",
   "urunler": []
  },
+ "18094475474302714": {
+  "bas": "2027-01-03",
+  "baslik": "Piccolo Mondi Pelüş Oyuncak Kedi 349 TL adet fiyatıyla 3 Ocak'tan itibaren tüm BİM mağazalarında!",
+  "bit": "2027-01-09",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18094475474302714",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhrsdsXRv-j/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "aciklama": "adet fiyatıyla 3 Ocak'tan itibaren tüm BİM mağazalarında",
+    "eski_fiyat": null,
+    "fiyat": 349.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Piccolo Mondi",
+    "miktar": "",
+    "sayfa": null,
+    "urun": "Pelüş Oyuncak Kedi"
+   }
+  ]
+ },
  "18096917690524319": {
   "bas": "2026-12-09",
   "baslik": "💳 Bizim Kart’la Çok Al Kazan!",
@@ -10818,6 +11077,55 @@
     "miktar": "180 g",
     "sayfa": null,
     "urun": "Çokomel"
+   }
+  ]
+ },
+ "18105872621651846": {
+  "bas": "2026-12-15",
+  "baslik": "FAVORİ ÜRÜNLERİNDE ÖZEL FİYATLARI KEŞFET! 💁‍♀️🛍️ ​",
+  "bit": "2027-01-03",
+  "bitis_tahmini": false,
+  "hesap": "gratistr",
+  "id": "18105872621651846",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhrvgGzirdT/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "cesit": "Strawberry Milkshake",
+    "eski_fiyat": null,
+    "fiyat": 59.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum Özel Fiyat",
+    "marka": "BEE BEAUTY",
+    "miktar": "400 ml",
+    "sayfa": null,
+    "urun": "Duş Jeli"
+   },
+   {
+    "eski_fiyat": 249.0,
+    "fiyat": 99.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum Özel Fiyat",
+    "marka": "DURU",
+    "miktar": "450 ml",
+    "sayfa": null,
+    "urun": "Creamy Touch Silky & Smooth Kremli Duş Jeli"
+   },
+   {
+    "cesit": "Vanilya Sütü",
+    "eski_fiyat": 327.0,
+    "fiyat": 169.0,
+    "kategori": "Kişisel bakım",
+    "kosul": "Gold ve Platinum Özel Fiyat",
+    "marka": "LE PETIT MARSEILLAIS",
+    "miktar": "650 ml",
+    "sayfa": null,
+    "urun": "Duş Jeli"
    }
   ]
  },
@@ -15158,6 +15466,22 @@
   "tarih": "2026-12-29",
   "urunler": []
  },
+ "18127136815964858": {
+  "bas": "2027-01-02",
+  "baslik": "Özel dokular, zarif dokunuşlar! ✨​",
+  "bit": "2027-01-09",
+  "bitis_tahmini": true,
+  "hesap": "gratistr",
+  "id": "18127136815964858",
+  "kod": "g",
+  "magaza": "Gratis",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhrvJGzirPG/",
+  "tarih": "2027-01-02",
+  "urunler": []
+ },
  "18127141832050874": {
   "bas": "2027-01-02",
   "baslik": "#ÜlkerHobby ürün alışverişinizi ister ŞOK’tan ister Cepte ŞOK’tan yapın, her alışverişte paranızı ar",
@@ -15898,6 +16222,35 @@
     "miktar": "5 L",
     "sayfa": null,
     "urun": "Ayçiçek Yağı"
+   }
+  ]
+ },
+ "18135561926480958": {
+  "bas": "2027-01-03",
+  "baslik": "Piccolo Mondi Manyetik Bloklar 1.790 TL adet fiyatıyla 3 Ocak'tan itibaren tüm BİM mağazalarında!",
+  "bit": "2027-01-09",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18135561926480958",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhrsYeaA0N0/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "aciklama": "3 Ocak'tan itibaren tüm BİM mağazalarında",
+    "adet": 42,
+    "eski_fiyat": null,
+    "fiyat": 1790.0,
+    "kategori": "Diğer",
+    "kosul": "",
+    "marka": "Piccolo Mondi",
+    "miktar": "42 Parça",
+    "sayfa": null,
+    "urun": "Manyetik Bloklar"
    }
   ]
  },
@@ -16647,6 +17000,58 @@
    }
   ]
  },
+ "18141317992769683": {
+  "bas": "2027-01-02",
+  "baslik": "10 TL ve Üzeri | 2 - 8 Ocak tarihleri arasında A101’lerde ve A101 Kapıda’da!",
+  "bit": "2027-01-08",
+  "bitis_tahmini": false,
+  "hesap": "a101iletisim",
+  "id": "18141317992769683",
+  "kod": "a",
+  "magaza": "A101",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 3,
+  "sayfa": "https://www.instagram.com/p/DhrvKB9RkFD/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "adet": 6,
+    "cesit": "Şeftali",
+    "eski_fiyat": 184.5,
+    "fiyat": 110.0,
+    "kategori": "İçecek",
+    "kosul": "10 TL ve üzeri alışverişlerinizde",
+    "marka": "Didi",
+    "miktar": "330 ml",
+    "sayfa": null,
+    "urun": "Şeftali Aromalı Soğuk Çay"
+   },
+   {
+    "adet": 100,
+    "cesit": "Earl Grey / Yellow Label",
+    "eski_fiyat": 330.0,
+    "fiyat": 170.0,
+    "kategori": "İçecek",
+    "kosul": "10 TL ve üzeri alışverişlerinizde",
+    "marka": "Lipton",
+    "miktar": "320 g",
+    "sayfa": null,
+    "urun": "Demlik Poşet Çay"
+   },
+   {
+    "cesit": "Sütlü",
+    "eski_fiyat": 190.0,
+    "fiyat": 99.5,
+    "kategori": "Gıda",
+    "kosul": "10 TL ve üzeri alışverişlerinizde",
+    "marka": "Kahve Dünyası",
+    "miktar": "160 g",
+    "sayfa": null,
+    "urun": "Bonte Bisküvili Draje"
+   }
+  ]
+ },
  "18141346253499122": {
   "bas": "2026-12-31",
   "baslik": "31 Aralık 2026 tarihinde Yemeksepeti üzerinden vereceğiniz Hakmar Express market siparişlerinde ücre",
@@ -17179,6 +17584,178 @@
   "sayfa": "https://www.instagram.com/reel/DhfdMArNT-w/",
   "tarih": "2026-12-28",
   "urunler": []
+ },
+ "18145898410712011": {
+  "bas": "2026-12-16",
+  "baslik": "🛎️Bizim Toptan’da yıl biter ucuzluk bitmez! 🌟",
+  "bit": "2027-01-05",
+  "bitis_tahmini": false,
+  "hesap": "bizimtoptan",
+  "id": "18145898410712011",
+  "kod": "bt",
+  "magaza": "Bizim Toptan",
+  "model": "gemini-3.6-flash",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/p/DhrruV8BYh-/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 399.0,
+    "kategori": "Gıda",
+    "kosul": "1 alana 1 bedava",
+    "marka": "Sultan",
+    "miktar": "200 g",
+    "sayfa": null,
+    "urun": "Elçi Premium Dana Kangal Sucuk"
+   },
+   {
+    "eski_fiyat": 199.0,
+    "fiyat": 189.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Besler Mutfak",
+    "miktar": "2.5 kg",
+    "sayfa": null,
+    "urun": "Baldo Pirinç"
+   },
+   {
+    "eski_fiyat": 199.0,
+    "fiyat": 139.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "SuperFresh",
+    "miktar": "400 g",
+    "sayfa": null,
+    "urun": "Mantı Kayseri"
+   },
+   {
+    "adet": 2,
+    "eski_fiyat": 66.0,
+    "fiyat": 49.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Polonez",
+    "miktar": "2x50 g",
+    "sayfa": null,
+    "urun": "Piliç Jambon"
+   },
+   {
+    "eski_fiyat": 210.0,
+    "fiyat": 149.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Aspiliç",
+    "miktar": "1000 g",
+    "sayfa": null,
+    "urun": "Kokteyl Sosis"
+   },
+   {
+    "eski_fiyat": 84.5,
+    "fiyat": 69.9,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Vatan",
+    "miktar": "670 g",
+    "sayfa": null,
+    "urun": "Kornişon Turşusu"
+   },
+   {
+    "eski_fiyat": 119.0,
+    "fiyat": 99.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Besler",
+    "miktar": "680 g",
+    "sayfa": null,
+    "urun": "Közlenmiş Biber"
+   },
+   {
+    "eski_fiyat": 70.0,
+    "fiyat": 59.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Besler",
+    "miktar": "510 g",
+    "sayfa": null,
+    "urun": "Közlenmiş Patlıcan"
+   },
+   {
+    "eski_fiyat": 29.5,
+    "fiyat": 25.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Anadolu Mutfağı",
+    "miktar": "500 g",
+    "sayfa": null,
+    "urun": "Patlayan Mısır"
+   },
+   {
+    "eski_fiyat": 699.0,
+    "fiyat": 499.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Balparmak",
+    "miktar": "850 g",
+    "sayfa": null,
+    "urun": "Yayla ve Ova Çiçek Balı"
+   },
+   {
+    "eski_fiyat": 175.0,
+    "fiyat": 139.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Dr. Oetker",
+    "miktar": "378 g",
+    "sayfa": null,
+    "urun": "Kakao Glazürlü Cupcake"
+   },
+   {
+    "aciklama": "Adet fiyatıdır",
+    "cesit": "Ranch Sos, Cheddar Sos, Barbekü Sos",
+    "eski_fiyat": 124.0,
+    "fiyat": 79.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Calve",
+    "miktar": "240 g / 245 g / 290 g",
+    "sayfa": null,
+    "urun": "Sos Çeşitleri"
+   },
+   {
+    "eski_fiyat": 139.0,
+    "fiyat": 99.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Tat",
+    "miktar": "230 g",
+    "sayfa": null,
+    "urun": "Hardal"
+   },
+   {
+    "eski_fiyat": 159.0,
+    "fiyat": 99.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Tat",
+    "miktar": "330 g",
+    "sayfa": null,
+    "urun": "Mayonez"
+   },
+   {
+    "aciklama": "Adet fiyatıdır",
+    "cesit": "Sade, Acılı",
+    "eski_fiyat": 115.0,
+    "fiyat": 79.0,
+    "kategori": "Gıda",
+    "kosul": "",
+    "marka": "Tat",
+    "miktar": "300 g",
+    "sayfa": null,
+    "urun": "Ketçap Çeşitleri"
+   }
+  ]
  },
  "18145987987715681": {
   "bas": "2026-12-22",
@@ -18885,6 +19462,45 @@
   "sayfa": "https://www.instagram.com/p/DhQXLj1gw1o/",
   "tarih": "2026-12-22",
   "urunler": []
+ },
+ "18162462187534696": {
+  "bas": "2027-01-03",
+  "baslik": "Stanley The Wellspring Termos 0.71 L 1.899 TL, Stanley The Wellspring Termos 0.47 L 1.799 TL adet fi",
+  "bit": "2027-01-09",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18162462187534696",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/Dhrsj1_pM5d/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "aciklama": "adet fiyatı",
+    "eski_fiyat": null,
+    "fiyat": 1899.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "PEŞİN FİYATINA 6 TAKSİT",
+    "marka": "Stanley",
+    "miktar": "0.71 L",
+    "sayfa": null,
+    "urun": "The Wellspring Termos"
+   },
+   {
+    "aciklama": "adet fiyatı",
+    "eski_fiyat": null,
+    "fiyat": 1799.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "PEŞİN FİYATINA 6 TAKSİT",
+    "marka": "Stanley",
+    "miktar": "0.47 L",
+    "sayfa": null,
+    "urun": "The Wellspring Termos"
+   }
+  ]
  },
  "18163163695521290": {
   "bas": "2026-12-31",
@@ -23815,6 +24431,43 @@
     "miktar": "2 lt",
     "sayfa": null,
     "urun": "Ayçiçek Yağı"
+   }
+  ]
+ },
+ "18351591829274280": {
+  "bas": "2027-01-03",
+  "baslik": "Stanley IceFlow Bottle Pipetli Termos 1.749 TL, Stanley The Fliptop Mug Termos 1.999 TL adet fiyatıy",
+  "bit": "2027-01-09",
+  "bitis_tahmini": true,
+  "hesap": "bimturkiye",
+  "id": "18351591829274280",
+  "kod": "b",
+  "magaza": "BİM",
+  "model": "gemini-3.5-flash-lite",
+  "pdf": null,
+  "resim": 1,
+  "sayfa": "https://www.instagram.com/reel/DhrsvPshckQ/",
+  "tarih": "2027-01-02",
+  "urunler": [
+   {
+    "eski_fiyat": null,
+    "fiyat": 1749.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "PEŞİN FİYATINA 6 TAKSİT",
+    "marka": "Stanley",
+    "miktar": "0.47 L",
+    "sayfa": null,
+    "urun": "IceFlow Bottle Pipetli Termos"
+   },
+   {
+    "eski_fiyat": null,
+    "fiyat": 1999.0,
+    "kategori": "Ev ve mutfak",
+    "kosul": "PEŞİN FİYATINA 6 TAKSİT",
+    "marka": "Stanley",
+    "miktar": "0.59 L",
+    "sayfa": null,
+    "urun": "The Fliptop Mug Termos"
    }
   ]
  },
