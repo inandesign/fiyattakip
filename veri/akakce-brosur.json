@@ -22333,6 +22333,1840 @@
      "urun": "Kestane"
     }
    ]
+  },
+  "68479": {
+   "bas": "2027-01-07",
+   "baslik": "Aldın Aldın",
+   "bit": "2027-01-13",
+   "kod": "a",
+   "magaza": "A101",
+   "okundu": "2027-01-02T15:17",
+   "pdf": null,
+   "sayfa": "https://www.akakce.com/brosurler/a101-7-ocak-2027-aktuel-katalogu-aldin-aldin-68479",
+   "urunler": [
+    {
+     "fiyat": 79.5,
+     "marka": "KVK Teknik Servis",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "18 W USB-A to Type-C Şarj Kablosu"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "KVK Teknik Servis",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "66 W Type-C to Type-C Şarj Kablosu"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "KVK Teknik Servis",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "20 W Type-C-Lightning Şarj Kablosu"
+    },
+    {
+     "fiyat": 379.0,
+     "marka": "KVK Teknik Servis",
+     "miktar": "",
+     "sayfa": 1,
+     "urun": "33 W Çift Çıkışlı Şarj Adaptörü"
+    },
+    {
+     "fiyat": 10499.0,
+     "marka": "İffalcon",
+     "miktar": "",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/televizyon/en-ucuz-iffalcon-32s55a-full-hd-32-82-ekran-uydu-alicli-led-tv-fiyati,1461926733.html",
+     "urun": "32' S55A FHD QLED TV"
+    },
+    {
+     "fiyat": 22999.0,
+     "marka": "Onvo",
+     "miktar": "",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/televizyon/en-ucuz-onvo-55vq90f3ub-4k-ultra-hd-55-140-ekran-uydu-alicili-google-smart-qled-tv-fiyati,1768400107.html",
+     "urun": "55VQ90F3UB 55 inç Frameless 4K UHD Google QLED TV"
+    },
+    {
+     "fiyat": 29999.0,
+     "marka": "Onvo",
+     "miktar": "",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/televizyon/en-ucuz-onvo-65vq90f3ua-4k-ultra-hd-65-165-ekran-uydu-alicli-google-smart-qled-tv-fiyati,1308889702.html",
+     "urun": "65VQ90F3UA 65 inç Frameless 4K UHD Google QLED TV"
+    },
+    {
+     "fiyat": 32999.0,
+     "marka": "TOSHIBA",
+     "miktar": "",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/televizyon/en-ucuz-toshiba-65uv1563dt-4k-ultra-hd-65-165-ekran-uydu-alicili-smart-led-tv-fiyati,1711612731.html",
+     "urun": "65UV1563DT 65 inç 4K UHD Vidaa TV"
+    },
+    {
+     "fiyat": 13999.0,
+     "marka": "Seg",
+     "miktar": "",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/bulasik-makinesi/en-ucuz-seg-bm-401s0-d-4-programli-fiyati,1596200741.html",
+     "urun": "BM 401S0 D Bulaşık Makinesi 4 Programlı"
+    },
+    {
+     "fiyat": 16999.0,
+     "marka": "Seg",
+     "miktar": "",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/camasir-makinesi/en-ucuz-seg-cmi-90101s0-d-1000-devir-9-kg-fiyati,1699654196.html",
+     "urun": "CMI 90101S0 D Çamaşır Makinesi 9 kg 1000 Devir"
+    },
+    {
+     "fiyat": 26999.0,
+     "marka": "Seg",
+     "miktar": "",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/buzdolabi/en-ucuz-seg-nf43420s0d-cift-kapili-no-frost-fiyati,1745131944.html",
+     "urun": "NF43420S0D No Frost Buzdolabı"
+    },
+    {
+     "fiyat": 429.0,
+     "marka": "Atlantis",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "A6406 Şarjlı Masa Lambası"
+    },
+    {
+     "fiyat": 479.0,
+     "marka": "Sinbo",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/baskul/en-ucuz-sinbo-sbs-4466-akilli-dijital-fiyati,775551497.html",
+     "urun": "SBS-4466/4469 Yağ Ölçerli Baskül"
+    },
+    {
+     "fiyat": 699.0,
+     "marka": "Pierre Cardin",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Saç Maşası"
+    },
+    {
+     "fiyat": 899.0,
+     "marka": "Pierre Cardin",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/kettle/en-ucuz-pierre-cardin-1500-w-cam-fiyati,1610222939.html",
+     "urun": "Cam Su Isıtıcı 1500 W"
+    },
+    {
+     "fiyat": 899.0,
+     "marka": "Pierre Cardin",
+     "miktar": "",
+     "sayfa": 3,
+     "urun": "Saç Düzleştirici"
+    },
+    {
+     "fiyat": 1099.0,
+     "marka": "Aprilla",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/erkek-bakim-seti/en-ucuz-aprilla-amg-6003-6-si-1-arada-fiyati,1878284058.html",
+     "urun": "AMG-6003 Erkek Bakım Seti"
+    },
+    {
+     "fiyat": 1199.0,
+     "marka": "English Home",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/sac-kurutma-makinesi/en-ucuz-english-home-skm-4010-2200-w-fiyati,1214041887.html",
+     "urun": "SKM 4010 Saç Kurutma Makinesi"
+    },
+    {
+     "fiyat": 1299.0,
+     "marka": "Kiwi",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/blender/en-ucuz-kiwi-ksb-2214-250-w-kisisel-smoothie-fiyati,808010311.html",
+     "urun": "KSB2214 Kişisel Blender"
+    },
+    {
+     "fiyat": 2299.0,
+     "marka": "Schafer",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/blender/en-ucuz-schafer-chef-mix-mega-set-fiyati,1314487720.html",
+     "urun": "Chef Mix Mega Blender Seti 1800 W"
+    },
+    {
+     "fiyat": 2299.0,
+     "marka": "Schafer",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/tost-makinesi/en-ucuz-schafer-tosthaus-1800-w-tost-makinesi-fiyati,105588281.html",
+     "urun": "Tosthaus Tost Makinesi 1800 W"
+    },
+    {
+     "fiyat": 3499.0,
+     "marka": "Kiwi",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/somine/en-ucuz-kiwi-kht-8491-1500-w-elektrikli-fiyati,1868822059.html",
+     "urun": "KHT-8491 Elektrikli Şömine"
+    },
+    {
+     "fiyat": 4499.0,
+     "marka": "Samsung",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/elektrikli-supurge/en-ucuz-samsung-vc07r302mvb-mavi-750-w-fiyati,557687886.html",
+     "urun": "VC07R302MVB/TR Cyclone Süpürge"
+    },
+    {
+     "fiyat": 74990.0,
+     "marka": "Volta",
+     "miktar": "",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/elektrikli-motosiklet/en-ucuz-volta-vm2-1000-w-3-tekerlekli-fiyati,1628083692.html",
+     "urun": "VM2 Üç Tekerlekli Moped"
+    },
+    {
+     "fiyat": 94990.0,
+     "marka": "Volta",
+     "miktar": "",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/elektrikli-motosiklet/en-ucuz-volta-vt5-pro-3500-w-3-tekerlekli-fiyati,1352338861.html",
+     "urun": "VT5 PRO Üç Tekerlekli Moped"
+    },
+    {
+     "fiyat": 109990.0,
+     "marka": "Volta",
+     "miktar": "",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/motosiklet/en-ucuz-volta-revolt-rsx7-150-cc-scooter-fiyati,1125718128.html",
+     "urun": "RSX7 150CC Benzinli Motosiklet"
+    },
+    {
+     "fiyat": 179990.0,
+     "marka": "Volta",
+     "miktar": "",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/motosiklet/en-ucuz-volta-demon-gr250r-250-cc-racing-fiyati,1736725299.html",
+     "urun": "GPX Demon GR250R Motosiklet"
+    },
+    {
+     "fiyat": 219.0,
+     "marka": "Piranha",
+     "miktar": "",
+     "sayfa": 5,
+     "urun": "Plastik Saplı Demir Testere"
+    },
+    {
+     "fiyat": 265.0,
+     "marka": "Piranha",
+     "miktar": "",
+     "sayfa": 5,
+     "url": "https://www.akakce.com/multimetre/en-ucuz-piranha-multimetre-fiyati,1808073535.html",
+     "urun": "Multimetre"
+    },
+    {
+     "fiyat": 349.0,
+     "marka": "Piranha",
+     "miktar": "",
+     "sayfa": 5,
+     "url": "https://www.akakce.com/kumpas/en-ucuz-piranha-dijital-fiyati,1415503025.html",
+     "urun": "Dijital Kumpas"
+    },
+    {
+     "fiyat": 369.0,
+     "marka": "Piranha",
+     "miktar": "",
+     "sayfa": 5,
+     "urun": "Lehim Havya Seti 60 Watt 6'lı Set"
+    },
+    {
+     "fiyat": 499.0,
+     "marka": "Piranha",
+     "miktar": "4 adet",
+     "sayfa": 5,
+     "url": "https://www.akakce.com/akim-korumali-priz/en-ucuz-piranha-45715-akim-korumali-4-lu-priz-2-x-usb-2-x-type-c-cikis-cocuk-korumasi-2m-uzatma-kablosu-fiyati,1788513720.html",
+     "urun": "45715 Akım Korumalı 2xUSB&2xType-C Uzatma Kablosu"
+    },
+    {
+     "fiyat": 869.0,
+     "marka": "Aprilla",
+     "miktar": "",
+     "sayfa": 5,
+     "url": "https://www.akakce.com/vidalama-makinesi/en-ucuz-aprilla-asd-3511-55-parca-sarjli-fiyati,300741128.html",
+     "urun": "Şarjlı Vidalama 55 parça 3.6 V 1500 mAh"
+    },
+    {
+     "fiyat": 1099.0,
+     "marka": "Aprilla",
+     "miktar": "",
+     "sayfa": 5,
+     "url": "https://www.akakce.com/diger/en-ucuz-asd-3521-4-v-sarjli-tornavida-seti-3-tork-ayari-ayarlanabilir-aci-usb-c-fiyati,1806735264.html",
+     "urun": "ASD-3521 Şarjlı Tornavida 4 V 800 mAh"
+    },
+    {
+     "fiyat": 3499.0,
+     "marka": "Piranha",
+     "miktar": "",
+     "sayfa": 5,
+     "url": "https://www.akakce.com/kaynak-makinesi/en-ucuz-sz-pwm-9566-inverter-kaynak-makinesi-130-a-igbt-mma-elektrot-kaynagi-dijital-led-gosterge-fiyati,1921732938.html",
+     "urun": "PWM-9566 Kaynak Makinesi"
+    },
+    {
+     "fiyat": 20.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Mini Süzgeç"
+    },
+    {
+     "fiyat": 49.5,
+     "marka": "",
+     "miktar": "6 adet",
+     "sayfa": 6,
+     "urun": "Renkli Cam Pipet"
+    },
+    {
+     "fiyat": 49.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Pirinç Süzgeci ve Mikser Kabı"
+    },
+    {
+     "fiyat": 69.5,
+     "marka": "Rakle",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Harry Potter Lisanslı Meşrubat Bardağı 290 cc"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Saklama Kabı Seti 3'lü Set/4'lü Set"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Renkli Metal Süzgeç 20 cm"
+    },
+    {
+     "fiyat": 109.5,
+     "marka": "Rakle",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Harry Potter Lisanslı Cam Kupa 250 cc"
+    },
+    {
+     "fiyat": 109.5,
+     "marka": "",
+     "miktar": "4 adet",
+     "sayfa": 6,
+     "urun": "Çekmece İçi Düzenleyici"
+    },
+    {
+     "fiyat": 119.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Tabaklıklı Bulaşık Kurutma Matı"
+    },
+    {
+     "fiyat": 119.5,
+     "marka": "Kütahya Porselen",
+     "miktar": "",
+     "sayfa": 6,
+     "url": "https://www.akakce.com/kase/en-ucuz-kutahya-porselen-moderna-15-cm-kase-pearl-02-tarcin-mod15ks730p02-fiyati,1171036578.html",
+     "urun": "Pearl Moderna Kase 15 cm"
+    },
+    {
+     "fiyat": 119.5,
+     "marka": "LAV",
+     "miktar": "",
+     "sayfa": 6,
+     "url": "https://www.akakce.com/viski-bardagi/en-ucuz-lav-hestia-cam-3-lu-340-ml-mesrubat-su-bardagi-fiyati,1287611910.html",
+     "urun": "Hestia Su Bardağı 3'lü 340 cc"
+    },
+    {
+     "fiyat": 119.5,
+     "marka": "Tantitoni",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Silikon Servis Gereçleri"
+    },
+    {
+     "fiyat": 129.5,
+     "marka": "Kütahya Porselen",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Pearl Moderna Yemek Tabağı 20 cm"
+    },
+    {
+     "fiyat": 149.5,
+     "marka": "Çiçek",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Şekilli Cam Tepsi 23.5 cm"
+    },
+    {
+     "fiyat": 189.5,
+     "marka": "",
+     "miktar": "3 adet",
+     "sayfa": 6,
+     "urun": "Ahşap Servis Seti"
+    },
+    {
+     "fiyat": 199.5,
+     "marka": "Bambum",
+     "miktar": "500 ml",
+     "sayfa": 6,
+     "urun": "Silikon Saklama Kabı 3'lü 1500 ml+1000 ml+"
+    },
+    {
+     "fiyat": 199.5,
+     "marka": "Rakle",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Harry Potter Lisanslı Başucu Sürahisi 700 cc"
+    },
+    {
+     "fiyat": 199.5,
+     "marka": "",
+     "miktar": "400 ml",
+     "sayfa": 6,
+     "urun": "Borosilikat Kupa 2'li"
+    },
+    {
+     "fiyat": 199.5,
+     "marka": "",
+     "miktar": "4 x 330 ml",
+     "sayfa": 6,
+     "urun": "Borosilikat Bombeli Meşrubat Bardağı 4'lü"
+    },
+    {
+     "fiyat": 229.0,
+     "marka": "Hascevher",
+     "miktar": "",
+     "sayfa": 6,
+     "url": "https://www.akakce.com/cezve/en-ucuz-hascevher-octavia-celik-cezve-fiyati,1805837114.html",
+     "urun": "Octavia Çelik Cezve"
+    },
+    {
+     "fiyat": 249.0,
+     "marka": "Akasya",
+     "miktar": "900 ml",
+     "sayfa": 6,
+     "urun": "Kapaklı Baharatlık"
+    },
+    {
+     "fiyat": 279.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Çok Amaçlı Bambu Kutu"
+    },
+    {
+     "fiyat": 299.0,
+     "marka": "",
+     "miktar": "90 ml",
+     "sayfa": 6,
+     "urun": "Standlı Borosilikat Fincan 4'lü"
+    },
+    {
+     "fiyat": 299.0,
+     "marka": "Kütahya Porselen",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Pearl Moderna Porselen Çerezlik 4'lü 10 cm"
+    },
+    {
+     "fiyat": 299.0,
+     "marka": "",
+     "miktar": "220 ml",
+     "sayfa": 6,
+     "urun": "Borosilikat Kulplu Çay Bardağı 6'lı"
+    },
+    {
+     "fiyat": 349.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 6,
+     "urun": "Ayaklı Bambu Kesme ve Sunum Tahtası"
+    },
+    {
+     "fiyat": 379.0,
+     "marka": "",
+     "miktar": "90 ml",
+     "sayfa": 6,
+     "urun": "Porselen Fincan Takımı 2'li"
+    },
+    {
+     "fiyat": 499.0,
+     "marka": "",
+     "miktar": "3.5 L",
+     "sayfa": 6,
+     "urun": "Emaye Kızartma Tenceresi 24 cm"
+    },
+    {
+     "fiyat": 599.0,
+     "marka": "Paşabahçe",
+     "miktar": "",
+     "sayfa": 6,
+     "url": "https://www.akakce.com/kase/en-ucuz-pasabahce-arda-turkmen-hazirlik-seti-fiyati,474783941.html",
+     "urun": "Borcam Arda Türkmen Mutfak Yardımcıları Seti 4 Parça"
+    },
+    {
+     "fiyat": 599.0,
+     "marka": "Hascevher",
+     "miktar": "",
+     "sayfa": 6,
+     "url": "https://www.akakce.com/tencere/en-ucuz-hascevher-octavia-celik-derin-20-cm-siyah-fiyati,1661025845.html",
+     "urun": "Octavia Çelik Derin Tencere 20 cm"
+    },
+    {
+     "fiyat": 699.0,
+     "marka": "Hascevher",
+     "miktar": "",
+     "sayfa": 6,
+     "url": "https://www.akakce.com/tencere/en-ucuz-hascevher-octavia-celik-basik-24-cm-fiyati,1790827511.html",
+     "urun": "Octavia Çelik Basık Tencere 24 cm"
+    },
+    {
+     "fiyat": 999.0,
+     "marka": "Hascevher",
+     "miktar": "",
+     "sayfa": 6,
+     "url": "https://www.akakce.com/caydanlik/en-ucuz-hascevher-octavia-orta-boy-celik-fiyati,1686426995.html",
+     "urun": "Octavia Orta Boy Çelik Çaydanlık"
+    },
+    {
+     "fiyat": 55.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Peşkir Kurulama Bezi 3'lü 30x50 cm"
+    },
+    {
+     "fiyat": 85.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Ayak Havlusu 50x70 cm"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Bubble Çerçeve 10x15 cm"
+    },
+    {
+     "fiyat": 129.5,
+     "marka": "Melonie",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Çocuk Çarıklı Çorap"
+    },
+    {
+     "fiyat": 129.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "3 Parça Banyo Seti"
+    },
+    {
+     "fiyat": 139.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "url": "https://www.akakce.com/alez/en-ucuz-yatas-frio-sivi-gecirmez-2-li-50x70-cm-yastik-i-fiyati,411233906.html",
+     "urun": "Yastık Alezi 2'li 50x70 cm"
+    },
+    {
+     "fiyat": 179.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Pötikare Masa Örtüsü 160x160 cm"
+    },
+    {
+     "fiyat": 179.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Bubble Bulut Ayna"
+    },
+    {
+     "fiyat": 249.0,
+     "marka": "Rainwalker",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Kadın/Erkek Şemsiye"
+    },
+    {
+     "fiyat": 279.0,
+     "marka": "",
+     "miktar": "18 L",
+     "sayfa": 7,
+     "urun": "Pedallı Çöp Kovası"
+    },
+    {
+     "fiyat": 299.0,
+     "marka": "English Home",
+     "miktar": "",
+     "sayfa": 7,
+     "url": "https://www.akakce.com/carsaf/en-ucuz-english-home-lastikli-beyaz-duz-penye-pamuklu-tek-kisilik-100x200-cm-fiyati,483774552.html",
+     "urun": "Tek Kişilik Lastikli Çarşaf"
+    },
+    {
+     "fiyat": 299.0,
+     "marka": "English Home",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Tek Kişilik Yatak Alezi"
+    },
+    {
+     "fiyat": 299.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Büyük Basamaklı Tabure"
+    },
+    {
+     "fiyat": 299.0,
+     "marka": "Juno",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Paraşüt Kumaş Havuz Taban Kadın Ayakkabı"
+    },
+    {
+     "fiyat": 389.0,
+     "marka": "",
+     "miktar": "8 L",
+     "sayfa": 7,
+     "urun": "Çöp Kovalı Tuvalet Kağıtlık"
+    },
+    {
+     "fiyat": 399.0,
+     "marka": "English Home",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Çift Kişilik Lastikli Çarşaf"
+    },
+    {
+     "fiyat": 399.0,
+     "marka": "English Home",
+     "miktar": "",
+     "sayfa": 7,
+     "url": "https://www.akakce.com/alez/en-ucuz-english-home-cift-kisilik-yatak-alezi-160x200-cm-fiyati,1609651988.html",
+     "urun": "Çift Kişilik Yatak Alezi"
+    },
+    {
+     "fiyat": 399.0,
+     "marka": "Bambum",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Katlanabilir Koltuk Kolçak Tepsi"
+    },
+    {
+     "fiyat": 499.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Kadın Polar Pijama Takımı"
+    },
+    {
+     "fiyat": 549.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Erkek Polar Pijama Takımı"
+    },
+    {
+     "fiyat": 599.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 7,
+     "urun": "Erkek Ekose İçi Yün Görünümlü Gömlek"
+    },
+    {
+     "fiyat": 79.5,
+     "marka": "MGS",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Oyuncak Sürtmeli Küçük Araçlar"
+    },
+    {
+     "fiyat": 89.5,
+     "marka": "Hot Wheels",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Monster Trucks 1:70 Arabalar"
+    },
+    {
+     "fiyat": 119.5,
+     "marka": "Barbie",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "100 Parça Puzzle"
+    },
+    {
+     "fiyat": 139.5,
+     "marka": "Matchbox",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Özel Lisanslı Araçlar"
+    },
+    {
+     "fiyat": 159.5,
+     "marka": "Martı",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Dünyayı Dokunarak Keşfet Kitapları"
+    },
+    {
+     "fiyat": 169.5,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Molmo Oyuncak Hayvanlı Taşıyıcı Araç"
+    },
+    {
+     "fiyat": 249.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Molmo Oyuncak Pikap Gemi Çekici"
+    },
+    {
+     "fiyat": 259.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Dikkat Atölyesi Kolay Öğrenme Yöntemiyle Dört İşlem Kartları"
+    },
+    {
+     "fiyat": 269.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Oyuncak Sürtmeli İş Araçları"
+    },
+    {
+     "fiyat": 299.0,
+     "marka": "MGS",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Oyuncak Deluxe Testereli Tamir Seti"
+    },
+    {
+     "fiyat": 319.0,
+     "marka": "MGS",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Oyuncak Kslifonlu Bul-Tak Araba"
+    },
+    {
+     "fiyat": 329.0,
+     "marka": "Birlik",
+     "miktar": "",
+     "sayfa": 8,
+     "url": "https://www.akakce.com/cocuk-muzik-aleti/en-ucuz-oyuncak-gitar-pilli-sesli-isikli-muzikli-egitici-oyuncak-muzik-aleti-fiyati,1168723493.html",
+     "urun": "Oyuncak Işıklı Sesli Pilli Gitar"
+    },
+    {
+     "fiyat": 399.0,
+     "marka": "",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Oyuncak Sesli Işıklı Römorklu Traktör"
+    },
+    {
+     "fiyat": 529.0,
+     "marka": "LEGO",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "31376 Creator Sevimli Hamster ile Çiçek"
+    },
+    {
+     "fiyat": 529.0,
+     "marka": "LEGO",
+     "miktar": "",
+     "sayfa": 8,
+     "url": "https://www.akakce.com/lego-parcali-bloklar/en-ucuz-lego-42218-technic-john-deere-1470h-tekerlekli-orman-makinesi-fiyati,1331952634.html",
+     "urun": "42218 Technic John Deere 1470H Tekerlekli Orman Makinesi"
+    },
+    {
+     "fiyat": 579.0,
+     "marka": "MGS",
+     "miktar": "",
+     "sayfa": 8,
+     "url": "https://www.akakce.com/yurutec/en-ucuz-mgs-oyuncak-smartland-aktiviteli-ilk-adim-arabasi-fiyati,363062595.html",
+     "urun": "Aktiviteli İlk Adım Arabası"
+    },
+    {
+     "fiyat": 749.0,
+     "marka": "Weigo",
+     "miktar": "",
+     "sayfa": 8,
+     "urun": "Peluş Oyuncak 45 cm"
+    },
+    {
+     "fiyat": 19.5,
+     "marka": "English Home",
+     "miktar": "14 g",
+     "sayfa": 9,
+     "urun": "Koku Kesesi"
+    },
+    {
+     "fiyat": 41.5,
+     "marka": "Logi",
+     "miktar": "750 ml",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/sivi-sabun/en-ucuz-logi-zeytinyagli-750-ml-fiyati,955160856.html",
+     "urun": "Sıvı Sabun"
+    },
+    {
+     "fiyat": 45.0,
+     "marka": "Pure Korean",
+     "miktar": "",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/yuz-maskesi/en-ucuz-pure-korean-burun-maskesi-fiyati,212370538.html",
+     "urun": "Kömürlü Burun Maskesi"
+    },
+    {
+     "fiyat": 45.0,
+     "marka": "Pure Korean",
+     "miktar": "",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/yuz-maskesi/en-ucuz-pure-korean-kolajen-goz-alti-maskesi-fiyati,212370596.html",
+     "urun": "Göz Altı Maskesi"
+    },
+    {
+     "fiyat": 59.5,
+     "marka": "Doa",
+     "miktar": "500 g",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/camasir-sodasi/en-ucuz-doa-500-gr-fiyati,1666867502.html",
+     "urun": "Çamaşır Sodası"
+    },
+    {
+     "fiyat": 69.5,
+     "marka": "Alvin",
+     "miktar": "30 g",
+     "sayfa": 9,
+     "urun": "İzmir Kekiği Okaliptüs ve Afrika Sardunyası İçeren Pastil"
+    },
+    {
+     "fiyat": 89.5,
+     "marka": "Difaş",
+     "miktar": "",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/dis-fircasi/en-ucuz-difas-pro-clinic-slim-yumusak-fiyati,781972348.html",
+     "urun": "Proclinic Kutulu Diş Fırçası"
+    },
+    {
+     "fiyat": 89.5,
+     "marka": "New Well",
+     "miktar": "",
+     "sayfa": 9,
+     "urun": "Make-Up Station Lip&Cheek Ruj ve Allık"
+    },
+    {
+     "fiyat": 89.5,
+     "marka": "New Well",
+     "miktar": "",
+     "sayfa": 9,
+     "urun": "Make-Up Station Teddy Lip Gloss"
+    },
+    {
+     "fiyat": 89.5,
+     "marka": "Fresh&Go",
+     "miktar": "100 ml",
+     "sayfa": 9,
+     "urun": "Ayakkabı Deodorantı"
+    },
+    {
+     "fiyat": 99.0,
+     "marka": "Miss",
+     "miktar": "750 ml",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/leke-cikaricilar/en-ucuz-miss-lekesiz-sprey-750-ml-fiyati,1672330720.html",
+     "urun": "Lekesiz Leke Çıkarıcı Sprey"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "Hops",
+     "miktar": "100 adet",
+     "sayfa": 9,
+     "urun": "Islak Bebek Havlusu"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "Bingo",
+     "miktar": "1.5 kg",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/bulasik-makinesi-tuzu/en-ucuz-bingo-pro-expert-bulasik-makinesi-ozel-tuz-1-5-lt-fiyati,1154679701.html",
+     "urun": "Pro Expert Bulaşık Makinesi Tuzu"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "Bingo",
+     "miktar": "400 ml",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/bulasik-makinesi-parlaticisi/en-ucuz-bingo-dinamik-400-ml-fiyati,1098481052.html",
+     "urun": "Pro Expert Bulaşık Makinesi Parlatıcısı"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "Bingo",
+     "miktar": "250 ml",
+     "sayfa": 9,
+     "urun": "Pro Expert Bulaşık Makinesi Temizleyici"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "Pure Korean",
+     "miktar": "",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/dudak-nemlendirici/en-ucuz-pure-korean-hydrogel-dudak-maskesi-fiyati,758486416.html",
+     "urun": "Hydrogel Dudak Maskesi"
+    },
+    {
+     "fiyat": 109.0,
+     "marka": "Doa",
+     "miktar": "2.5 L",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/yuzey-temizleyici/en-ucuz-doa-2-5-lt-fiyati,1238305169.html",
+     "urun": "Yüzey Temizleyici"
+    },
+    {
+     "fiyat": 119.5,
+     "marka": "Maxx Deluxe",
+     "miktar": "",
+     "sayfa": 9,
+     "urun": "Premium Krem Saç Boyası"
+    },
+    {
+     "fiyat": 132.5,
+     "marka": "Logi",
+     "miktar": "4 L",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/sivi-sabun/en-ucuz-logi-mango-ve-kavun-4-lt-fiyati,955156124.html",
+     "urun": "Sıvı Sabun"
+    },
+    {
+     "fiyat": 139.5,
+     "marka": "Agarta",
+     "miktar": "100 ml",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/dis-macunu/en-ucuz-agarta-dogal-misvak-ozlu-100-ml-fiyati,243905221.html",
+     "urun": "Doğal Diş Macunu"
+    },
+    {
+     "fiyat": 149.5,
+     "marka": "L'Oréal Paris",
+     "miktar": "26 g",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/yuz-maskesi/en-ucuz-loreal-paris-revitalift-clinical-aninda-aydinlatici-c-vitamini-serum-etkili-kagit-maske-fiyati,357576101.html",
+     "urun": "Revitalift Clinical Anında Aydınlatıcı C Vitamini Serum Etkili Maske"
+    },
+    {
+     "fiyat": 149.5,
+     "marka": "Pure Korean",
+     "miktar": "",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/ayak-maskesi/en-ucuz-pure-korean-ayak-peelingi-fiyati,560499108.html",
+     "urun": "Ayak Peeling Maskesi"
+    },
+    {
+     "fiyat": 149.5,
+     "marka": "Pure Korean",
+     "miktar": "",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/ayak-maskesi/en-ucuz-pure-korean-shea-butter-nemlendirici-fiyati,989287132.html",
+     "urun": "Nemlendirici Ayak Bakım Maskesi"
+    },
+    {
+     "fiyat": 219.0,
+     "marka": "Pantene",
+     "miktar": "500 ml",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/sac-kremi/en-ucuz-pantene-onarici-koruyucu-500-ml-fiyati,1033425978.html",
+     "urun": "Pro-V Onarıcı ve Koruyucu Saç Bakım Kremi"
+    },
+    {
+     "fiyat": 219.0,
+     "marka": "Pantene",
+     "miktar": "625 ml",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/sampuan/en-ucuz-pantene-onarici-koruyucu-625-ml-fiyati,953543917.html",
+     "urun": "Pro-V Şampuan"
+    },
+    {
+     "fiyat": 249.0,
+     "marka": "Head & Shoulders",
+     "miktar": "625 ml",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/sampuan/en-ucuz-head-shoulders-head-shoulders-klasik-bakim-2-si-1-arada-kepege-karsi-625-ml-fiyati,629010857.html",
+     "urun": "2'si 1 Arada Şampuan"
+    },
+    {
+     "fiyat": 249.0,
+     "marka": "L'Oréal Paris",
+     "miktar": "150 ml",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/yuz-temizleme-jeli/en-ucuz-loreal-paris-bright-reveal-spot-fading-jeli-150-ml-fiyati,621092163.html",
+     "urun": "Bright Reveal Spot Fading Serum İçerikli Temizleme Jeli"
+    },
+    {
+     "fiyat": 349.0,
+     "marka": "L'Oréal Paris",
+     "miktar": "50 ml",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/gunduz-kremi/en-ucuz-loreal-paris-revitalift-clinical-aydinlatici-c-vitamini-50-ml-fiyati,769408576.html",
+     "urun": "Revitalift Clinical Aydınlatıcı C Vitamini Krem"
+    },
+    {
+     "fiyat": 379.0,
+     "marka": "ABC",
+     "miktar": "10 kg",
+     "sayfa": 9,
+     "url": "https://www.akakce.com/toz-deterjan/en-ucuz-abc-matik-10-kg-66-yikama-toz-camasir-deterjani-fiyati,461668655.html",
+     "urun": "Toz Deterjan"
+    },
+    {
+     "fiyat": 15.0,
+     "marka": "Ülker",
+     "miktar": "28 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/kek/en-ucuz-ulker-dan-muz-kremali-rulo-28-gr-fiyati,1320921928.html",
+     "urun": "Dankek Rulo Kek Çikolata Kremalı/Muzlu"
+    },
+    {
+     "fiyat": 17.5,
+     "marka": "Tofita",
+     "miktar": "47 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/diger/en-ucuz-kent-tofita-bogurtlen-yumusak-seker-47-g-fiyati,1919175079.html",
+     "urun": "Yumuşak Şeker Böğürtlen/Portakal"
+    },
+    {
+     "fiyat": 21.5,
+     "marka": "Yayla",
+     "miktar": "30 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/diger/en-ucuz-yayla-glutensiz-popnays-yogurtlu-kaplamali-cilek-parcacikli-pirinc-patlagi-30-gr-fiyati,1921639795.html",
+     "urun": "Çilekli Yoğurtlu Pirinç Patlağı"
+    },
+    {
+     "fiyat": 21.5,
+     "marka": "Bonucci Lupix",
+     "miktar": "55 g",
+     "sayfa": 10,
+     "urun": "Antep Fıstık Aromalı Kaplamalı Kek"
+    },
+    {
+     "fiyat": 25.0,
+     "marka": "Olips",
+     "miktar": "12.5 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/sekerleme/en-ucuz-olips-12-5-gr-mini-mints-nane-fiyati,708541422.html",
+     "urun": "Şeker Nane Aromalı/Nane Okaliptüs Aromalı/Karpuz Aromalı"
+    },
+    {
+     "fiyat": 35.0,
+     "marka": "Yayla",
+     "miktar": "30 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/diger/en-ucuz-yayla-glutensiz-popnays-bitter-cikolata-kaplamali-karabugday-patlagi-30-gr-fiyati,1921639792.html",
+     "urun": "Bitter Çikolatalı Karabuğday Patlağı"
+    },
+    {
+     "fiyat": 35.0,
+     "marka": "Ülker",
+     "miktar": "175 g",
+     "sayfa": 10,
+     "urun": "Krispi Peynirli Çubuk Kraker"
+    },
+    {
+     "fiyat": 41.5,
+     "marka": "Haribo",
+     "miktar": "200 g",
+     "sayfa": 10,
+     "urun": "Chamallows Stixx Yumuşak Şeker"
+    },
+    {
+     "fiyat": 59.5,
+     "marka": "Miskets",
+     "miktar": "50 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/diger/en-ucuz-miskets-tavuk-sekilli-cikolata-50-g-fiyati,1919180035.html",
+     "urun": "Tavuk Şekilli Çikolata"
+    },
+    {
+     "fiyat": 67.5,
+     "marka": "Ülker",
+     "miktar": "150 g",
+     "sayfa": 10,
+     "urun": "Kekstra Jölebol Portakallı Soslu ve Krema Dolgulu Kek"
+    },
+    {
+     "fiyat": 69.0,
+     "marka": "Eti",
+     "miktar": "3 x 50 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/gofret/en-ucuz-eti-karam-gurme-3-lu-150-gr-bitter-cikolatali-kremali-fiyati,1299588204.html",
+     "urun": "Karam Gurme Bitter Çikolatalı Gofret"
+    },
+    {
+     "fiyat": 75.0,
+     "marka": "Nourich",
+     "miktar": "60 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/diger/en-ucuz-yayla-nourich-drizzle-krema-desenli-tarcinli-mini-patlak-60-gr-fiyati,1884666274.html",
+     "urun": "Drizzle Tarçınlı Mini Pirinç Patlağı"
+    },
+    {
+     "fiyat": 75.0,
+     "marka": "Torku",
+     "miktar": "290 g",
+     "sayfa": 10,
+     "urun": "Vanilyalı Gofret"
+    },
+    {
+     "fiyat": 79.5,
+     "marka": "Eti",
+     "miktar": "3 x 100 g",
+     "sayfa": 10,
+     "urun": "Burçak Sütlü Çikolata Kremalı Bisküvi"
+    },
+    {
+     "fiyat": 79.5,
+     "marka": "Eti",
+     "miktar": "3 x 100 g",
+     "sayfa": 10,
+     "urun": "Burçak Hindistan Cevizli Kremalı Bisküvi"
+    },
+    {
+     "fiyat": 89.0,
+     "marka": "Vince Romeo",
+     "miktar": "150 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/cikolata/en-ucuz-vince-romeo-150-gr-butun-bademli-ve-dolgulu-hindistan-cevizi-toplari-fiyati,1252179824.html",
+     "urun": "Badem Dolgulu Çikolata"
+    },
+    {
+     "fiyat": 125.0,
+     "marka": "Toblerone",
+     "miktar": "100 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/cikolata/en-ucuz-toblerone-sutlu-100-gr-fiyati,396731323.html",
+     "urun": "Sütlü Çikolata"
+    },
+    {
+     "fiyat": 149.0,
+     "marka": "Milka",
+     "miktar": "190 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/cikolata/en-ucuz-milka-extra-chunky-alpine-milk-chocolate-190g-190-gr-fiyati,1891243420.html",
+     "urun": "Extra Sütlü Çikolata"
+    },
+    {
+     "fiyat": 149.0,
+     "marka": "Milka",
+     "miktar": "190 g",
+     "sayfa": 10,
+     "url": "https://www.akakce.com/cikolata/en-ucuz-milka-extra-chunky-caramel-salted-almond-190-gr-fiyati,1220180960.html",
+     "urun": "Extra Tuzlu Karamelli ve Bademli Sütlü Çikolata"
+    },
+    {
+     "fiyat": 259.5,
+     "marka": "Kahve Dünyası",
+     "miktar": "240 g",
+     "sayfa": 10,
+     "urun": "Tambol Şeker İlavesiz Sütlü ve Bitter Çikolata Çeşitleri"
+    },
+    {
+     "fiyat": 29.5,
+     "marka": "Sırma",
+     "miktar": "250 ml",
+     "sayfa": 11,
+     "urun": "Maden Suyu Churchill"
+    },
+    {
+     "fiyat": 49.5,
+     "marka": "Akmina",
+     "miktar": "1 L",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/maden-suyu/en-ucuz-akmina-mango-ve-ananas-1-lt-fiyati,568047705.html",
+     "urun": "Maden Suyu Mango& Ananas"
+    },
+    {
+     "fiyat": 59.0,
+     "marka": "Züber",
+     "miktar": "75 g",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/diger/en-ucuz-zuber-noutos-eksi-krema-ve-sogan-75-g-1-adet-fiyati,1918534418.html",
+     "urun": "Nohut Cipsi Ekşi Krema&Soğan Çeşnili"
+    },
+    {
+     "fiyat": 65.0,
+     "marka": "",
+     "miktar": "165 g",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/dibek-kahvesi/en-ucuz-minnettar-sade-165-gr-fiyati,530204217.html",
+     "urun": "Şekeroğlu Minnettar Dibek Türk Kahvesi"
+    },
+    {
+     "fiyat": 65.0,
+     "marka": "Perfect Delights",
+     "miktar": "100 g",
+     "sayfa": 11,
+     "urun": "Kuru Cennet Hurması"
+    },
+    {
+     "fiyat": 69.5,
+     "marka": "Patos",
+     "miktar": "185 g",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/cips/en-ucuz-patos-parti-boy-185-gr-fiyati,1171130791.html",
+     "urun": "Mısır Cipsi Çeşitleri"
+    },
+    {
+     "fiyat": 69.5,
+     "marka": "Café Crown",
+     "miktar": "10 adet",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/hazir-kahve/en-ucuz-cafe-crown-3-u-1-arada-17-5-gr-10-lu-fiyati,1024957174.html",
+     "urun": "Kahve"
+    },
+    {
+     "fiyat": 75.0,
+     "marka": "Sırma",
+     "miktar": "6 x 200 ml",
+     "sayfa": 11,
+     "urun": "Mandalina Aromalı Maden Suyu"
+    },
+    {
+     "fiyat": 85.0,
+     "marka": "Doğanay",
+     "miktar": "2 L",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/diger/en-ucuz-doganay-limonata-pet-2-l-1-adet-fiyati,1918541775.html",
+     "urun": "Limonata"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "Doğanay",
+     "miktar": "750 ml",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/geleneksel-icecek/en-ucuz-doganay-acili-tursu-suyu-750-ml-fiyati,1080638136.html",
+     "urun": "Acılı Fermente Turşu Suyu Cam Şişe"
+    },
+    {
+     "fiyat": 109.5,
+     "marka": "Perfect Delights",
+     "miktar": "100 g",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/diger/en-ucuz-perfect-delights-visne-100-g-1-adet-0-10-kg-fiyati,1918534395.html",
+     "urun": "Kuru Meyve Çeşitleri"
+    },
+    {
+     "fiyat": 109.5,
+     "marka": "İnci",
+     "miktar": "50 g",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/bitki-cayi/en-ucuz-inci-50-gr-ihlamur-fiyati,1012889746.html",
+     "urun": "Ihlamur"
+    },
+    {
+     "fiyat": 129.5,
+     "marka": "Benorganik",
+     "miktar": "946 ml",
+     "sayfa": 11,
+     "urun": "%100 Karpuz-Çilek Meyve Suyu"
+    },
+    {
+     "fiyat": 189.0,
+     "marka": "Kahve Dünyası",
+     "miktar": "400 g",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/toz-icecek/en-ucuz-kahve-dunyasi-400-gr-sicak-cikolata-fiyati,812867100.html",
+     "urun": "Sıcak Çikolata Toz İçecek"
+    },
+    {
+     "fiyat": 189.0,
+     "marka": "Kahve Dünyası",
+     "miktar": "400 g",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/salep/en-ucuz-kahve-dunyasi-400-gr-salep-fiyati,886711209.html",
+     "urun": "Salep Toz İçecek"
+    },
+    {
+     "fiyat": 275.0,
+     "marka": "Harmana",
+     "miktar": "150 g",
+     "sayfa": 11,
+     "url": "https://www.akakce.com/hindiba-kahvesi/en-ucuz-harmana-hindiba-detox-kahve-60-kullanim-150-gr-fiyati,365763703.html",
+     "urun": "Hindiba Kahvesi"
+    }
+   ]
+  },
+  "68480": {
+   "bas": "2027-01-02",
+   "baslik": "Haftanın Yıldızları",
+   "bit": "2027-01-08",
+   "kod": "a",
+   "magaza": "A101",
+   "okundu": "2027-01-02T15:17",
+   "pdf": null,
+   "sayfa": "https://www.akakce.com/brosurler/a101-2-ocak-2027-aktuel-katalogu-haftanin-yildizlari-68480",
+   "urunler": [
+    {
+     "fiyat": 49.5,
+     "marka": "Çokça",
+     "miktar": "450 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/konserve/en-ucuz-cokca-450-gr-misir-fiyati,1170271882.html",
+     "urun": "Dondurulmuş Mısır"
+    },
+    {
+     "fiyat": 53.5,
+     "marka": "Nimet",
+     "miktar": "360 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/yufka/en-ucuz-nimet-360-gr-ucgen-fiyati,1666066554.html",
+     "urun": "Üçgen Yufka"
+    },
+    {
+     "fiyat": 62.5,
+     "marka": "Lezita",
+     "miktar": "300 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/dondurulmus-gida/en-ucuz-lezita-300-gr-pilic-nugget-fiyati,1181742673.html",
+     "urun": "Piliç Nugget"
+    },
+    {
+     "fiyat": 92.5,
+     "marka": "Lezita",
+     "miktar": "200 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/hazir-yemek/en-ucuz-lezita-200-gr-pilic-yaprak-doner-fiyati,1055081672.html",
+     "urun": "Piliç Döner"
+    },
+    {
+     "fiyat": 165.0,
+     "marka": "Ahir",
+     "miktar": "400 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/peynir/en-ucuz-ahir-400-gr-tost-i-fiyati,1099776020.html",
+     "urun": "Tam Yağlı Tost Peyniri"
+    },
+    {
+     "fiyat": 209.0,
+     "marka": "Birşah",
+     "miktar": "3 kg",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/yogurt/en-ucuz-birsah-tam-kivaminda-3-kg-fiyati,1170161833.html",
+     "urun": "Tam Kıvamında Homojenize Yoğurt"
+    },
+    {
+     "fiyat": 235.0,
+     "marka": "Sütaş",
+     "miktar": "700 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/peynir/en-ucuz-sutas-tam-yagli-beyaz-700-gr-fiyati,372865209.html",
+     "urun": "Tam Yağlı Beyaz Peynir"
+    },
+    {
+     "fiyat": 295.0,
+     "marka": "Besler",
+     "miktar": "350 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/sucuk/en-ucuz-besler-dana-kangal-fermente-350-gr-fiyati,1188064588.html",
+     "urun": "Dana Kangal Sucuk"
+    },
+    {
+     "fiyat": 369.0,
+     "marka": "Torku",
+     "miktar": "350 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/sucuk/en-ucuz-torku-350-gr-kasap-fiyati,1191986329.html",
+     "urun": "Dana Kangal Sucuk"
+    },
+    {
+     "fiyat": 439.0,
+     "marka": "Tarabya",
+     "miktar": "1 kg",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/peynir/en-ucuz-tarabya-1-kg-kasar-i-fiyati,1086007768.html",
+     "urun": "Tam Yağlı Taze Kaşar Peyniri"
+    },
+    {
+     "fiyat": 31.5,
+     "marka": "Eti",
+     "miktar": "114 g",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/biskuvi/en-ucuz-eti-burcak-sutlu-cikolatali-114-gr-fiyati,405079779.html",
+     "urun": "Burçak Bisküvi Çeşitleri"
+    },
+    {
+     "fiyat": 32.5,
+     "marka": "Filiz",
+     "miktar": "500 g",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/makarna/en-ucuz-filiz-500-gr-fiyati,322990454.html",
+     "urun": "Makarna Çeşitleri"
+    },
+    {
+     "fiyat": 49.5,
+     "marka": "Silk&Blue",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Erkek Boxer"
+    },
+    {
+     "fiyat": 54.5,
+     "marka": "Dove",
+     "miktar": "90 g",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/sabun/en-ucuz-dove-cream-bar-guzellik-u-90-gr-fiyati,1942443723.html",
+     "urun": "Güzellik Sabunu Çeşitleri"
+    },
+    {
+     "fiyat": 57.5,
+     "marka": "Yöremce",
+     "miktar": "1 kg",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/mercimek/en-ucuz-yoremce-1000-gr-yesil-fiyati,422639438.html",
+     "urun": "Yeşil Mercimek"
+    },
+    {
+     "fiyat": 63.0,
+     "marka": "Ülker",
+     "miktar": "10 x 30 g",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/biskuvi/en-ucuz-ulker-cokoprens-300-gr-fiyati,368044095.html",
+     "urun": "Çokoprens Çikolata Kremalı Sandviç Bisküvi"
+    },
+    {
+     "fiyat": 69.5,
+     "marka": "Silk&Blue",
+     "miktar": "",
+     "sayfa": 2,
+     "urun": "Erkek Atlet"
+    },
+    {
+     "fiyat": 69.5,
+     "marka": "Kocatepe",
+     "miktar": "100 g",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/turk-kahvesi/en-ucuz-kocatepe-100-gr-fiyati,4604101.html",
+     "urun": "Türk Kahvesi"
+    },
+    {
+     "fiyat": 69.5,
+     "marka": "Kahve Dünyası",
+     "miktar": "100 g",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/turk-kahvesi/en-ucuz-kahve-dunyasi-orta-kavrulmus-100-gr-fiyati,43817004.html",
+     "urun": "Türk Kahvesi"
+    },
+    {
+     "fiyat": 75.0,
+     "marka": "Akmina",
+     "miktar": "6 x 200 ml",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/maden-suyu/en-ucuz-akmina-c-limon-200-ml-6-li-fiyati,1103196122.html",
+     "urun": "Maden Suyu C Vitaminli Limon"
+    },
+    {
+     "fiyat": 79.5,
+     "marka": "Palmolive",
+     "miktar": "500 ml",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/dus-jeli/en-ucuz-palmolive-elixir-dahlia-scent-500-ml-fiyati,1252349456.html",
+     "urun": "Duş Jeli"
+    },
+    {
+     "fiyat": 79.5,
+     "marka": "Yöremce",
+     "miktar": "1 kg",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/mercimek/en-ucuz-yoremce-yerli-kirmizi-1-kg-fiyati,384909841.html",
+     "urun": "Yerli Kırmızı Mercimek"
+    },
+    {
+     "fiyat": 105.0,
+     "marka": "Ovadan",
+     "miktar": "1 kg",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/pirinc/en-ucuz-ovadan-basmati-1-kg-fiyati,542279941.html",
+     "urun": "Basmati Pirinç"
+    },
+    {
+     "fiyat": 112.0,
+     "marka": "Ülker",
+     "miktar": "4 x 200 g",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/biskuvi/en-ucuz-ulker-potibor-800-gr-fiyati,470262378.html",
+     "urun": "Pötibör Bisküvi"
+    },
+    {
+     "fiyat": 169.0,
+     "marka": "Bingo",
+     "miktar": "1440 ml",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/yumusatici/en-ucuz-bingo-soft-sensitive-1-44-lt-60-yikama-fiyati,2409359.html",
+     "urun": "Soft Konsantre Yumuşatıcı Sensitive/Lovely/Manolya"
+    },
+    {
+     "fiyat": 169.0,
+     "marka": "Veet",
+     "miktar": "100 ml",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/tuy-dokucu/en-ucuz-veet-krem-100-ml-fiyati,1776288597.html",
+     "urun": "Klasik Tüy Dökücü Krem"
+    },
+    {
+     "fiyat": 172.5,
+     "marka": "",
+     "miktar": "3 kg",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/seker/en-ucuz-balkupu-kristal-3-kg-toz-fiyati,1093514.html",
+     "urun": "Bal Küpü/Irmak/Nar/Doğuş/Bor Toz Şeker"
+    },
+    {
+     "fiyat": 174.0,
+     "marka": "Rexona",
+     "miktar": "150 ml",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/deodorant/en-ucuz-rexona-men-invisible-black-white-150-ml-deo-spray-fiyati,5111653.html",
+     "urun": "Deodorant"
+    },
+    {
+     "fiyat": 189.0,
+     "marka": "Axe",
+     "miktar": "150 ml",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/deodorant/en-ucuz-axe-black-150-ml-deo-spray-fiyati,4764659.html",
+     "urun": "Erkek Deodorant"
+    },
+    {
+     "fiyat": 204.95,
+     "marka": "Çaykur",
+     "miktar": "500 g",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/cay/en-ucuz-caykur-tiryaki-500-gr-fiyati,1095936.html",
+     "urun": "Tiryaki Siyah Çay"
+    },
+    {
+     "fiyat": 219.0,
+     "marka": "Bingo",
+     "miktar": "36 adet",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/bulasik-makinesi-tableti/en-ucuz-bingo-akilli-kapsul-pro-36-li-fiyati,741252699.html",
+     "urun": "Pro Bulaşık Makinesi Kapsülü"
+    },
+    {
+     "fiyat": 239.0,
+     "marka": "Bingo",
+     "miktar": "3 L",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/sivi-deterjan/en-ucuz-bingo-renkli-3-lt-fiyati,1690789457.html",
+     "urun": "Sıvı Çamaşır Deterjanı Tüm Renkler/Renkli"
+    },
+    {
+     "fiyat": 499.0,
+     "marka": "Komili",
+     "miktar": "5 L",
+     "sayfa": 2,
+     "url": "https://www.akakce.com/sivi-yag/en-ucuz-komili-kubbeli-pet-aycicek-yagi-5lt-fiyati,48056176.html",
+     "urun": "Ayçiçek Yağı"
+    },
+    {
+     "fiyat": 75.0,
+     "marka": "Doğadan",
+     "miktar": "18 adet",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/bitki-cayi/en-ucuz-dogadan-form-kayisili-18-li-fiyati,1842424657.html",
+     "urun": "Bitki Çayı"
+    },
+    {
+     "fiyat": 82.95,
+     "marka": "Doğadan",
+     "miktar": "",
+     "sayfa": 3,
+     "url": "https://www.akakce.com/bitki-cayi/en-ucuz-dogadan-buyulu-bohca-10-lu-fiyati,1929618044.html",
+     "urun": "Büyülü Bohça 10'lu Çeşitleri"
+    },
+    {
+     "fiyat": 80.0,
+     "marka": "Indomie",
+     "miktar": "5 x 80 g",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/makarna/en-ucuz-indomie-gurme-80-gr-5-li-paket-aci-ve-baharatli-hazir-noodle-fiyati,1565506459.html",
+     "urun": "Gurme Noodle Acı ve Baharatlı Soya Soslu"
+    },
+    {
+     "fiyat": 99.5,
+     "marka": "Kahve Dünyası",
+     "miktar": "160 g",
+     "sayfa": 4,
+     "urun": "Bonte Bisküvili Draje"
+    },
+    {
+     "fiyat": 110.0,
+     "marka": "Didi",
+     "miktar": "6 x 330 ml",
+     "sayfa": 4,
+     "urun": "Şeftali Aromalı Soğuk Çay"
+    },
+    {
+     "fiyat": 119.5,
+     "marka": "Colgate",
+     "miktar": "",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/dis-fircasi/en-ucuz-colgate-brilliant-black-1-1-fiyati,1261699878.html",
+     "urun": "Brilliant Diş Fırçası 1+1"
+    },
+    {
+     "fiyat": 119.5,
+     "marka": "Colgate",
+     "miktar": "75 ml",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/dis-macunu/en-ucuz-colgate-max-white-kalici-beyazlik-75-ml-2-adet-fiyati,745016522.html",
+     "urun": "Max White Diş Macunu 75+"
+    },
+    {
+     "fiyat": 125.0,
+     "marka": "Papia",
+     "miktar": "12 adet",
+     "sayfa": 4,
+     "urun": "Silky Soft 3 Katlı Tuvalet Kağıdı"
+    },
+    {
+     "fiyat": 149.5,
+     "marka": "Duru",
+     "miktar": "900 ml",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/sampuan/en-ucuz-duru-nem-bombasi-900-ml-kepek-i-fiyati,1839214860.html",
+     "urun": "Nem Bombası Şampuan"
+    },
+    {
+     "fiyat": 170.0,
+     "marka": "Lipton",
+     "miktar": "100 adet",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/cay/en-ucuz-lipton-earl-grey-3-2-gr-100-lu-demlik-poset-fiyati,1099620.html",
+     "urun": "Demlik Poşet Çay Earl Grey/Yellow Label"
+    },
+    {
+     "fiyat": 325.0,
+     "marka": "Dardanel",
+     "miktar": "6 x 75 g",
+     "sayfa": 4,
+     "url": "https://www.akakce.com/ton-baligi/en-ucuz-dardanel-aycicek-yagli-6-x75-gr-6-li-fiyati,1193838087.html",
+     "urun": "Ton Balığı"
+    }
+   ]
+  },
+  "68481": {
+   "bas": "2027-01-02",
+   "baslik": "İndirim Broşürü",
+   "bit": "2027-01-08",
+   "kod": "a",
+   "magaza": "A101",
+   "okundu": "2027-01-02T15:17",
+   "pdf": null,
+   "sayfa": "https://www.akakce.com/brosurler/a101-2-ocak-2027-aktuel-katalogu-indirim-brosuru-68481",
+   "urunler": [
+    {
+     "fiyat": 49.5,
+     "marka": "Pastat",
+     "miktar": "150 g",
+     "sayfa": 1,
+     "urun": "Sütlü ve Ballı Pankek"
+    },
+    {
+     "fiyat": 99.0,
+     "marka": "Pınar",
+     "miktar": "180 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/peynir/en-ucuz-pinar-tam-yagli-sade-labne-180-gr-fiyati,238958321.html",
+     "urun": "Labne"
+    },
+    {
+     "fiyat": 109.5,
+     "marka": "Pınar",
+     "miktar": "180 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/peynir/en-ucuz-pinar-180-gr-surulebilir-beyaz-fiyati,876798247.html",
+     "urun": "Beyaz Sürülebilir Taze Peynir"
+    },
+    {
+     "fiyat": 110.0,
+     "marka": "Bolmix",
+     "miktar": "1 kg",
+     "sayfa": 1,
+     "urun": "Reçel Portakal/Kayısı/Gül/Kuru İncir/Ayva"
+    },
+    {
+     "fiyat": 145.0,
+     "marka": "Hun",
+     "miktar": "500 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/helva/en-ucuz-hun-500-gr-fistikli-fiyati,1110226343.html",
+     "urun": "Fıstıklı Tahin Helvası"
+    },
+    {
+     "fiyat": 169.0,
+     "marka": "Findux",
+     "miktar": "320 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/ezme-krem-cikolata/en-ucuz-findux-320-gr-findik-ezmesi-fiyati,926428113.html",
+     "urun": "Fındık Ezmesi"
+    },
+    {
+     "fiyat": 169.0,
+     "marka": "Hun",
+     "miktar": "800 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/pekmez/en-ucuz-hun-800-gr-uzum-i-fiyati,339158983.html",
+     "urun": "Üzüm Pekmezi"
+    },
+    {
+     "fiyat": 169.0,
+     "marka": "Taciroğlu",
+     "miktar": "600 g",
+     "sayfa": 1,
+     "urun": "Tam Yağlı Taze Tava Peyniri"
+    },
+    {
+     "fiyat": 215.0,
+     "marka": "Balparmak",
+     "miktar": "350 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/bal/en-ucuz-parmak-cit-kapak-350-gr-suzme-cam-i-fiyati,5903074.html",
+     "urun": "Balkovan Çıt Kapak Çam Balı"
+    },
+    {
+     "fiyat": 219.0,
+     "marka": "Öncü",
+     "miktar": "",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/zeytin/en-ucuz-oncu-1-kg-351-380-dogal-salamura-siyah-fiyati,1037048773.html",
+     "urun": "Doğal Salamura Siyah Zeytin 1 kg 251-380 Kalibre"
+    }
+   ]
+  },
+  "68482": {
+   "bas": "2027-01-02",
+   "baslik": "İndirim Broşürü",
+   "bit": "2027-01-04",
+   "kod": "s",
+   "magaza": "ŞOK",
+   "okundu": "2027-01-02T15:17",
+   "pdf": null,
+   "sayfa": "https://www.akakce.com/brosurler/sok-2-ocak-2027-aktuel-katalogu-indirim-brosuru-68482",
+   "urunler": [
+    {
+     "fiyat": 24.9,
+     "kosul": "kg fiyatı",
+     "marka": "",
+     "miktar": "1 kg",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/sebze/en-ucuz-beyaz-lahana-kg-fiyati,1220196686.html",
+     "urun": "Beyaz Lahana"
+    },
+    {
+     "fiyat": 32.5,
+     "kosul": "kg fiyatı",
+     "marka": "",
+     "miktar": "1 kg",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/sebze/en-ucuz-sogan-kuru-yeni-mahsul-kg-fiyati,1022934247.html",
+     "urun": "Soğan"
+    },
+    {
+     "fiyat": 42.0,
+     "marka": "Bizim",
+     "miktar": "250 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/margarin/en-ucuz-bizim-250-gr-paket-fiyati,5896121.html",
+     "urun": "Paket Margarin"
+    },
+    {
+     "fiyat": 54.7,
+     "marka": "Barilla",
+     "miktar": "500 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/makarna/en-ucuz-barilla-fusilli-burgu-500-gr-fiyati,2410152.html",
+     "urun": "Fusilli(Burgu)/Penne Rigate(Kalem)/Spaghetti"
+    },
+    {
+     "fiyat": 59.9,
+     "marka": "Bizim",
+     "miktar": "830 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/salca/en-ucuz-bizim-vatan-domates-si-830-gr-fiyati,1169193560.html",
+     "urun": "Vatan Domates Salçası"
+    },
+    {
+     "fiyat": 90.0,
+     "marka": "Gedik Piliç",
+     "miktar": "250 g",
+     "sayfa": 1,
+     "urun": "Kıtır Kıtır Fileto"
+    },
+    {
+     "fiyat": 109.0,
+     "marka": "",
+     "miktar": "300 g",
+     "sayfa": 1,
+     "urun": "Çıtır Kıtır Fileto"
+    },
+    {
+     "fiyat": 119.0,
+     "marka": "",
+     "miktar": "500 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/peynir/en-ucuz-mis-500-gr-tam-yagli-suzme-taze-beyaz-fiyati,1639152317.html",
+     "urun": "Mis Tam Yağlı Süzme Beyaz Peynir"
+    },
+    {
+     "fiyat": 149.0,
+     "marka": "Anadolu",
+     "miktar": "",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/yumurta/en-ucuz-anadolu-ciftligi-53-62-gr-m-30-lu-fiyati,280678333.html",
+     "urun": "Çiftliği M Yumurta 30'lu 53-62 g"
+    },
+    {
+     "fiyat": 359.0,
+     "marka": "Çaykur",
+     "miktar": "1000 g",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/cay/en-ucuz-caykur-rize-turist-1000-gr-fiyati,1095932.html",
+     "urun": "Rize Turist Çay"
+    },
+    {
+     "fiyat": 990.0,
+     "marka": "",
+     "miktar": "5 L",
+     "sayfa": 1,
+     "url": "https://www.akakce.com/sivi-yag/en-ucuz-lio-5-lt-naturel-sizma-zeytinyagi-fiyati,207737748.html",
+     "urun": "Lio Naturel Sızma Zeytinyağı"
+    }
+   ]
   }
  },
  "listeler": {
@@ -22393,9 +24227,30 @@
      "bit": "2027-01-03",
      "id": "68431",
      "sayfa": "https://www.akakce.com/brosurler/a101-28-aralik-2026-aktuel-katalogu-manav-indirim-brosuru-68431"
+    },
+    {
+     "bas": "2027-01-07",
+     "baslik": "Aldın Aldın",
+     "bit": "2027-01-13",
+     "id": "68479",
+     "sayfa": "https://www.akakce.com/brosurler/a101-7-ocak-2027-aktuel-katalogu-aldin-aldin-68479"
+    },
+    {
+     "bas": "2027-01-02",
+     "baslik": "Haftanın Yıldızları",
+     "bit": "2027-01-08",
+     "id": "68480",
+     "sayfa": "https://www.akakce.com/brosurler/a101-2-ocak-2027-aktuel-katalogu-haftanin-yildizlari-68480"
+    },
+    {
+     "bas": "2027-01-02",
+     "baslik": "İndirim Broşürü",
+     "bit": "2027-01-08",
+     "id": "68481",
+     "sayfa": "https://www.akakce.com/brosurler/a101-2-ocak-2027-aktuel-katalogu-indirim-brosuru-68481"
     }
    ],
-   "zaman": "2027-01-02T03:18"
+   "zaman": "2027-01-02T15:17"
   },
   "carrefoursa": {
    "brosurler": [
@@ -22449,7 +24304,7 @@
      "sayfa": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367"
     }
    ],
-   "zaman": "2027-01-02T03:18"
+   "zaman": "2027-01-02T15:17"
   },
   "filemarket": {
    "brosurler": [
@@ -22468,7 +24323,7 @@
      "sayfa": "https://www.akakce.com/brosurler/filemarket-25-aralik-2026-aktuel-katalogu-indirim-brosuru-68254"
     }
    ],
-   "zaman": "2027-01-02T03:18"
+   "zaman": "2027-01-02T15:17"
   },
   "hakmar": {
    "brosurler": [
@@ -22501,7 +24356,7 @@
      "sayfa": "https://www.akakce.com/brosurler/hakmar-29-aralik-2026-aktuel-katalogu-indirim-brosuru-68324"
     }
    ],
-   "zaman": "2027-01-02T03:18"
+   "zaman": "2027-01-02T15:17"
   },
   "migros": {
    "brosurler": [
@@ -22534,11 +24389,11 @@
      "sayfa": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-5m-migroskop-urunleri-67880"
     }
    ],
-   "zaman": "2027-01-02T03:18"
+   "zaman": "2027-01-02T15:17"
   },
   "ozkuruslargida": {
    "brosurler": [],
-   "zaman": "2027-01-02T03:18"
+   "zaman": "2027-01-02T15:17"
   },
   "sok": {
    "brosurler": [
@@ -22583,9 +24438,16 @@
      "bit": "2027-01-05",
      "id": "68407",
      "sayfa": "https://www.akakce.com/brosurler/sok-2-ocak-2027-aktuel-katalogu-hafta-sonu-firsatlari-68407"
+    },
+    {
+     "bas": "2027-01-02",
+     "baslik": "İndirim Broşürü",
+     "bit": "2027-01-04",
+     "id": "68482",
+     "sayfa": "https://www.akakce.com/brosurler/sok-2-ocak-2027-aktuel-katalogu-indirim-brosuru-68482"
     }
    ],
-   "zaman": "2027-01-02T03:18"
+   "zaman": "2027-01-02T15:17"
   },
   "watsons": {
    "brosurler": [
@@ -22611,7 +24473,7 @@
      "sayfa": "https://www.akakce.com/brosurler/watsons-22-aralik-2026-aktuel-katalogu-instagram-postu-68018"
     }
    ],
-   "zaman": "2027-01-02T03:18"
+   "zaman": "2027-01-02T15:17"
   },
   "yunusmarket": {
    "brosurler": [
@@ -22651,7 +24513,7 @@
      "sayfa": "https://www.akakce.com/brosurler/yunusmarket-30-aralik-2026-aktuel-katalogu-instagram-postu-68402"
     }
    ],
-   "zaman": "2027-01-02T03:18"
+   "zaman": "2027-01-02T15:17"
   }
  }
 }
