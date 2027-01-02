@@ -22339,13 +22339,6 @@
   "a101": {
    "brosurler": [
     {
-     "bas": "2026-12-05",
-     "baslik": "Facebook Paylaşımı",
-     "bit": "2027-01-01",
-     "id": "66927",
-     "sayfa": "https://www.akakce.com/brosurler/a101-5-aralik-2026-aktuel-katalogu-facebook-paylasimi-66927"
-    },
-    {
      "bas": "2026-12-24",
      "baslik": "Manav İndirim Broşürü",
      "bit": "2027-01-03",
@@ -22360,32 +22353,11 @@
      "sayfa": "https://www.akakce.com/brosurler/a101-24-aralik-2026-aktuel-katalogu-instagram-postu-68033"
     },
     {
-     "bas": "2026-12-26",
-     "baslik": "Haftanın Yıldızları",
-     "bit": "2027-01-01",
-     "id": "68179",
-     "sayfa": "https://www.akakce.com/brosurler/a101-26-aralik-2026-aktuel-katalogu-haftanin-yildizlari-68179"
-    },
-    {
      "bas": "2026-12-31",
      "baslik": "Aldın Aldın",
      "bit": "2027-01-06",
      "id": "68180",
      "sayfa": "https://www.akakce.com/brosurler/a101-31-aralik-2026-aktuel-katalogu-aldin-aldin-68180"
-    },
-    {
-     "bas": "2026-12-26",
-     "baslik": "İndirim Broşürü",
-     "bit": "2027-01-01",
-     "id": "68193",
-     "sayfa": "https://www.akakce.com/brosurler/a101-26-aralik-2026-aktuel-katalogu-indirim-brosuru-68193"
-    },
-    {
-     "bas": "2026-12-26",
-     "baslik": "Instagram Post'u",
-     "bit": "2027-01-01",
-     "id": "68194",
-     "sayfa": "https://www.akakce.com/brosurler/a101-26-aralik-2026-aktuel-katalogu-instagram-postu-68194"
     },
     {
      "bas": "2026-12-26",
@@ -22423,7 +22395,7 @@
      "sayfa": "https://www.akakce.com/brosurler/a101-28-aralik-2026-aktuel-katalogu-manav-indirim-brosuru-68431"
     }
    ],
-   "zaman": "2027-01-01T15:27"
+   "zaman": "2027-01-02T03:18"
   },
   "carrefoursa": {
    "brosurler": [
@@ -22477,7 +22449,7 @@
      "sayfa": "https://www.akakce.com/brosurler/carrefoursa-30-aralik-2026-aktuel-katalogu-at-sepete-68367"
     }
    ],
-   "zaman": "2027-01-01T15:27"
+   "zaman": "2027-01-02T03:18"
   },
   "filemarket": {
    "brosurler": [
@@ -22496,7 +22468,7 @@
      "sayfa": "https://www.akakce.com/brosurler/filemarket-25-aralik-2026-aktuel-katalogu-indirim-brosuru-68254"
     }
    ],
-   "zaman": "2027-01-01T15:27"
+   "zaman": "2027-01-02T03:18"
   },
   "hakmar": {
    "brosurler": [
@@ -22529,7 +22501,7 @@
      "sayfa": "https://www.akakce.com/brosurler/hakmar-29-aralik-2026-aktuel-katalogu-indirim-brosuru-68324"
     }
    ],
-   "zaman": "2027-01-01T15:27"
+   "zaman": "2027-01-02T03:18"
   },
   "migros": {
    "brosurler": [
@@ -22562,11 +22534,11 @@
      "sayfa": "https://www.akakce.com/brosurler/migros-22-aralik-2026-aktuel-katalogu-5m-migroskop-urunleri-67880"
     }
    ],
-   "zaman": "2027-01-01T15:27"
+   "zaman": "2027-01-02T03:18"
   },
   "ozkuruslargida": {
    "brosurler": [],
-   "zaman": "2027-01-01T15:27"
+   "zaman": "2027-01-02T03:18"
   },
   "sok": {
    "brosurler": [
@@ -22599,20 +22571,6 @@
      "sayfa": "https://www.akakce.com/brosurler/sok-12-aralik-2026-aktuel-katalogu-facebook-paylasimi-67598"
     },
     {
-     "bas": "2026-12-26",
-     "baslik": "Instagram Post'u",
-     "bit": "2027-01-01",
-     "id": "68181",
-     "sayfa": "https://www.akakce.com/brosurler/sok-26-aralik-2026-aktuel-katalogu-instagram-postu-68181"
-    },
-    {
-     "bas": "2026-12-26",
-     "baslik": "İndirimli Ürünler",
-     "bit": "2027-01-01",
-     "id": "68198",
-     "sayfa": "https://www.akakce.com/brosurler/sok-26-aralik-2026-aktuel-katalogu-indirimli-urunler-68198"
-    },
-    {
      "bas": "2026-12-30",
      "baslik": "Haftanın Fırsatları",
      "bit": "2027-01-05",
@@ -22627,7 +22585,7 @@
      "sayfa": "https://www.akakce.com/brosurler/sok-2-ocak-2027-aktuel-katalogu-hafta-sonu-firsatlari-68407"
     }
    ],
-   "zaman": "2027-01-01T15:27"
+   "zaman": "2027-01-02T03:18"
   },
   "watsons": {
    "brosurler": [
@@ -22653,7 +22611,7 @@
      "sayfa": "https://www.akakce.com/brosurler/watsons-22-aralik-2026-aktuel-katalogu-instagram-postu-68018"
     }
    ],
-   "zaman": "2027-01-01T15:27"
+   "zaman": "2027-01-02T03:18"
   },
   "yunusmarket": {
    "brosurler": [
@@ -22693,7 +22651,7 @@
      "sayfa": "https://www.akakce.com/brosurler/yunusmarket-30-aralik-2026-aktuel-katalogu-instagram-postu-68402"
     }
    ],
-   "zaman": "2027-01-01T15:27"
+   "zaman": "2027-01-02T03:18"
   }
  }
 }
